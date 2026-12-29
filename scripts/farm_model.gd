@@ -27,6 +27,8 @@ const BRIDGE_MAX := 2
 const WILD := ["thistle", "dandelions", "tuft", "daisies", "leaves", "boulder", "pebbles", "stump", "spruce", "frost-lily", "reeds", "mushrooms", "lily"]
 ## The grounds whose clearing is remarked on, in the order of the lines in bark.arabella.zone (the marsh, number 4, counts as clear when it is drained).
 const ZONES := [[2, 15, 20, 22], [2, 26, 20, 31], [2, 1, 21, 12], [34, 1, 55, 12], [2, 34, 25, 46], [28, 34, 55, 46], [42, 26, 55, 31], [24, 26, 29, 31]]
+const HOME := [2, 15, 43, 31]       ## the terrace the Manor stands on, as far as the Orchard Rise
+const DANDELIONS := 8               ## as many as grow there again in Spring
 
 var ground := PackedByteArray()
 var elev := PackedByteArray()
@@ -139,6 +141,16 @@ func _widen_benches() -> void:
 				props[k + dx] = {"kind": "bench-end"}
 				break
 
+## Dandelions that came up again before they were marked: those standing where the new valley had none.
+func _know_the_new_dandelions() -> void:
+	var first := {}
+	for p: Array in Defs.WORLD["farm"]["props"]:
+		if str(p[1]) == "dandelions":
+			first[int(p[0])] = true
+	for k: int in props:
+		if props[k]["kind"] == "dandelions" and not first.has(k):
+			props[k]["again"] = 1
+
 ## Which side the bench's second square is on: -1, 1, or 0 for none.
 func bench_side(k: int) -> int:
 	for dx: int in [-1, 1]:
@@ -168,6 +180,7 @@ static func from_save(d: Dictionary) -> FarmModel:
 	f.clean_harvests = d["clean_harvests"]
 	f.rainy = d["rainy"]
 	f._widen_benches()
+	f._know_the_new_dandelions()
 	f.compute_water()
 	# Nobody has told it yet whether it is winter or a day without wind (Estate.settle does): what this first look would soak is not kept,
 	# or opening a save would water beds from frozen canals and from pumps that stand still.
@@ -589,7 +602,7 @@ func facts() -> Dictionary:
 	for z in ZONES:
 		var clear := true
 		for k in props:
-			if in_rect(z, k) and props[k]["kind"] in WILD and props[k]["kind"] != "lily":
+			if in_rect(z, k) and props[k]["kind"] in WILD and props[k]["kind"] != "lily" and not props[k].has("again"):
 				clear = false
 				break
 		cleared.append(clear)
@@ -921,25 +934,31 @@ func _sprinkled(x: int, y: int, from: int, cells: Array) -> void:
 					if inside(tx, ty):
 						cells.append([idx(tx, ty), from])
 
-## Wild dandelions come up again on ground nobody is using: never on a bed, a path, water, or beside the Manor door. Returns the squares.
-func sprout_dandelions(n: int, seed: int) -> Array:
+## Wild dandelions come up again on the Manor's own terrace, where she walks every day, until DANDELIONS stand there: on ground nobody
+## is using, a few steps from each other, never on a bed, a path, water, or beside the Manor door. They are marked "again", because a
+## ground once cleared stays cleared (see facts). Returns the squares. (The first version set three anywhere on the estate: nobody found them.)
+func sprout_dandelions(seed: int) -> Array:
 	var open: Array[int] = []
-	for y in range(1, HIDDEN_ROW):
-		for x in range(1, FW - 1):
+	var there: Array[int] = []
+	for y in range(HOME[1], HOME[3] + 1):
+		for x in range(HOME[0], HOME[2] + 1):
 			var k := idx(x, y)
-			if is_free(x, y) and ground[k] != Defs.M["tilled"] and ground[k] != Defs.M["watered"] \
+			if kind_at(k) == "dandelions":
+				there.append(k)
+			elif is_free(x, y) and not blocked(x, y) and ground[k] != Defs.M["tilled"] and ground[k] != Defs.M["watered"] \
 					and not (absi(x - HOUSE["doorX"]) <= 2 and y >= HOUSE["doorY"] and y <= HOUSE["doorY"] + 3):
 				open.append(k)
 	var out: Array = []
 	var r := (seed * 2654435761) & 0xFFFFFFFF
-	for i in n:
-		if open.is_empty():
-			break
+	while there.size() < DANDELIONS and not open.is_empty():
 		r = (r * 1664525 + 1013904223) & 0xFFFFFFFF
 		var at := r % open.size()
 		var k := open[at]
 		open.remove_at(at)
-		props[k] = {"kind": "dandelions"}
+		if there.any(func(n: int) -> bool: return absi(n % FW - k % FW) < 3 and absi(n / FW - k / FW) < 3):
+			continue
+		props[k] = {"kind": "dandelions", "again": 1}
+		there.append(k)
 		out.append(k)
 	return out
 

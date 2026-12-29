@@ -123,9 +123,9 @@ func turn_over(fainted: bool) -> Dictionary:
 		logs[0] += 1
 		return true
 	var night := f.new_day(season, (s["rain"] or bool(G.flag("valley_water"))) and not f.winter, burn)
-	# Wild dandelions return in spring (build 17: once picked they were gone for good, and the remedy needs them): three on days 1, 11 and 21.
+	# Wild dandelions return in spring (build 17: once picked they were gone for good, and the remedy needs them), on days 1, 11 and 21.
 	if season == "Spring" and G.day_of_season() % 10 == 1:
-		f.sprout_dandelions(3, s["day"])
+		f.sprout_dandelions(s["day"])
 	night["frozen"] = f.frost() if G.frosty() else []
 	night["logs"] = logs[0]
 	night["watered"] = done[0]
@@ -136,7 +136,6 @@ func turn_over(fainted: bool) -> Dictionary:
 	for k in facts:
 		if k != "cleared":
 			Achieve.farm_facts[k] = facts[k]
-	Barks.watch_zones(facts["cleared"])
 	Achieve.check()
 	return night
 

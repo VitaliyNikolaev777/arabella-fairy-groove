@@ -149,29 +149,23 @@ func _forecast() -> void:
 		Sfx.play("forecast-chime", 0.6)
 		shout("bark.arabella.forecast", at)
 
-## A ground cleared is news: Arabella says it over her head, and it stays in the frame at the top until it is dismissed.
-func _zone_note(i: int) -> bool:
-	var all := _worded("bark.arabella.zone")
-	if i >= all.size():
-		return false
-	Hud.notice(all[i]["text"])
-	shout("bark.arabella.zone", i)
-	return true
-
-## The farm tells which of its eight grounds are clear (in the order of the lines); she remarks on a new one.
+## The farm tells which of its eight grounds are clear (in the order of the lines); she remarks on a new one, over her head and nowhere
+## else. While she is not there to say it (asleep, in a talk) nothing is ticked off, and she says it when she next stands on the farm.
 func watch_zones(cleared: Array) -> void:
+	if G.locked > 0 or not Stage.is_active("Farm"):
+		return
 	var first: bool = not G.flag("zones_primed")
 	G.set_flag("zones_primed")
-	var said := false
 	for i in cleared.size():
 		if cleared[i] and not G.flag("zone_said_%d" % i):
 			G.set_flag("zone_said_%d" % i)
-			if not first and not said:
-				said = _zone_note(i)
+			if not first:
+				shout("bark.arabella.zone", i)
+				return   # one at a time: the next is said a few seconds later
 	if cleared.all(func(c: bool) -> bool: return c) and not G.flag("zone_said_all"):
 		G.set_flag("zone_said_all")
-		if not said and not first:
-			_zone_note(8)
+		if not first:
+			shout("bark.arabella.zone", 8)
 
 # ---- First-time prompts: one short instruction the first time a thing becomes possible ----
 # Few, and never on top of a story: none for a while after a talk or a menu, none for a good while after a quest, and none about

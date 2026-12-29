@@ -6,7 +6,7 @@ extends StoryEvent
 
 ## The paintings, in order. A page without a text of its own shows only its caption.
 const PAGES := ["key-art-wide", "turnip-cart", "pip-and-scarecrow", "ember-asleep-at-bench", "lumi-reading-to-fireflies", "bramble-with-wolf-pup",
-	"barnaby-counting", "saffron-and-bees", "nerine-on-her-round", "vesper-brewing", "chime-and-sprocket", "five-bowls", "the-sill"]
+	"barnaby-counting", "saffron-and-bees", "nerine-on-her-round", "chime-and-sprocket", "five-bowls", "the-sill"]
 
 func run(short := false):
 	var headings := _headings()
