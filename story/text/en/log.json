@@ -1,0 +1,587 @@
+{
+ "log.pip_01": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Dig up three thistles and replant them along my fence edge, since Pip refuses to let me purge weeds."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Replanted three thistles as a slime perimeter and got stuck watching a suspiciously shy potted seed."
+  }
+ ],
+ "log.pip_02": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Track those Sprout Slimes down the hollow stump and scoop them gently into a basket without squishing them."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Rescued three slimes in a basket like a nanny. They now run my Manor compost pit."
+  }
+ ],
+ "log.pip_03": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Bake a Honey Tart with Saffron's recipe and bring it to Pip before my chest tightens any further."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Delivered a warm Honey Tart and my first real apology. Pip forgave me before I finished speaking."
+  }
+ ],
+ "log.pip_04": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "March over to Sunleaf Farm and deliver motivational threats to Pip's six drooping Sunwheel Squash."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Bullied six gourds into winning a fair ribbon, then got caught muttering to my own turnips."
+  }
+ ],
+ "log.pip_05": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Follow the grey blighted roots deep into the Rootway and cut whatever monster is choking the clover."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Smashed the Blightcap after Pip shielded a sprout and carried her home on my back in silence."
+  }
+ ],
+ "log.pip_06": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Craft pots, frames, and panes at the workbench, then place our glass cold frame in full daylight."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Built a shared cold frame. Pip claimed the left bench and noticed where I moved the shy seed."
+  }
+ ],
+ "log.pip_07": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Meet Pip at sunrise, plant Star Corn and Pearl Peas on the Clover Steps, and restart the windmill."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Restored the terrace mill, earned warm tarts, and let my wing go numb while Pip slept on me."
+  }
+ ],
+ "log.pip_08": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Pip vanished on Bloom Roll morning. Ask Barnaby, then climb alone down into the deepest Rootway hollow."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Found Pip crying among discarded weeds because no clerk ever wrote a ditch dandelion in the Roll."
+  }
+ ],
+ "log.pip_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Gather thistle, hollow dandelion, and bench daisy, weave a crown, and sneak past Barnaby to the ledger."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Wrote Pip into the Bloom Roll as First of Her Kind and admitted how I weeded my legion."
+  }
+ ],
+ "log.pip_10": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "The shy seed opened at last. Sow the shared strip between Turnip Manor and Sunleaf Farm with Pip."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Planted forty rows of 'Arabella's Scowl' with my absolute favourite farming partner in this meadow."
+  }
+ ],
+ "log.ember_01": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Ember latched her workbench shut. Swallow my royal pride and ask the forge-fairy for the key."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Said 'please' out loud, unlocked the workbench, and secured a Lever Pump and six copper pipes."
+  }
+ ],
+ "log.ember_02": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Dig a canal, then tune Ember's leaky sprinkler valve, nozzle, and gasket until the gauge holds green."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Fixed her two-millimetre gasket error, argued tolerances for an hour, and walked away with two Sprinklers."
+  }
+ ],
+ "log.ember_03": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Enter the Sunken Grotto north of the spring with Ember and retrieve her 'dropped' Gear-Fairy blueprint."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Found the blueprint sealed on a dry shelf. Ember hid it just to see if I would bother."
+  }
+ ],
+ "log.ember_04": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Harvest Firepeppers and Copper Onions, cook Spiced Stew, and force Ember to eat before the forge bell."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Sat at the anvil until she cleaned her bowl and instituted mandatory engineer-maintenance dinners."
+  }
+ ],
+ "log.ember_05": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Return to Copperwheel Forge after dark and wrestle the overheating Steam Pump prototype through the drought."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Singed my wings shielding Ember from a burst pipe, fixed the boiler, and accidentally said 'we'."
+  }
+ ],
+ "log.ember_06": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hunt Cinder Slimes in the Rootway ember vents and sprint three glowing cores back before they cool."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Forged proper Heat Braziers and made sure Ember kept the second one so my engineer never freezes."
+  }
+ ],
+ "log.ember_07": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Visit the tree forge across three days to cast gears, wind the spring, and tune Sprocket's wings."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Finished Sprocket — Ember's first completed work in years — and allowed it to carry my watering can."
+  }
+ ],
+ "log.ember_08": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Follow Ember down the cellar trapdoor beneath Copperwheel Forge through her vault of unfinished machines."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Beat Unfinished No. 99 and faced ninety-nine brass cowards left one bolt short of being judged."
+  }
+ ],
+ "log.ember_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Assemble every rare component for the Moon Pump, ride to Copperfall at dawn, and face the guild judges."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Shouted down the hall, told the judges she outclasses every smith I ever commanded, and handed Ember the shim."
+  }
+ ],
+ "log.ember_10": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Crack open all three valley trunk valves, then haul up the giant Golden Glow Turnip back home."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Two names stamped on the Moon Pump, a forge hammer in my belt, and every bed self-watering."
+  }
+ ],
+ "log.lumi_01": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Visit my field after dark and sow three Moon Cabbage seeds inside Lumi's lantern circle."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Learned night planting while a dreamy lantern fairy praised my worst glare as 'quite lovely'."
+  }
+ ],
+ "log.lumi_02": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Drain the Sunken Grotto hall, open its west door with Lumi, and match the singing stones."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Opened the spring shortcut and watched Lumi read her own carved name like a stranger's."
+  }
+ ],
+ "log.lumi_03": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Cook a bowl of Starlight Soup from Star Corn and bring it to Lumi after dusk."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Shared soup on the porch under the first stars — strictly for nocturnal dew observation, obviously."
+  }
+ ],
+ "log.lumi_04": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Water glowing trails across the field at dusk to guide fireflies into all five star-lantern jars."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Lit every lantern along the fence and admitted aloud that my old realm had no stars."
+  }
+ ],
+ "log.lumi_05": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Hold off the new-moon wolves while Lumi's lantern gutters, then relight four dark watch posts."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Lit every post, only to feel Lumi forget my name for three terrifying seconds."
+  }
+ ],
+ "log.lumi_06": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Press Nightbell ink and help Lumi stitch and re-bind all eight crumbling journals at the Observatory."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Learned her lone watch-lantern eats her memories — and found a note calling me kind in ink."
+  }
+ ],
+ "log.lumi_07": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Collect Ember's lens and Chime's gears, align Lumi's brass telescope, and chart a proper constellation."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Restored the Observatory scope and etched the seven-starred, two-horned Greater Arabella across her sky."
+  }
+ ],
+ "log.lumi_08": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Drain the lowest Sunken Grotto sluice with Lumi, cross the dark shrine, and shatter the Hollow Wick."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Read the shrine bargain: a watch-flame shared between two keepers burns zero memories."
+  }
+ ],
+ "log.lumi_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Brew Star Oil from all four valley ingredients and offer the watch-lantern a memory given freely."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Confessed how small and frightened I felt on my first night. Our braided flame caught bright."
+  }
+ ],
+ "log.lumi_10": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Carry our shared gold-and-violet flame to all five valley lanterns before the harvest moon sets."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Lit every lane against the dark and promised Starlight Soup for every autumn to come."
+  }
+ ],
+ "log.bramble_01": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Salvage what survived the first frost and plant the Frost Carrots that icy stranger dropped on me."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Caught mourning a frozen sprout by Bramble. Learned frost-hardy crops do not need my scowling."
+  }
+ ],
+ "log.bramble_02": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Enter the Frost Cavern on the top east terrace in winter and slide the ice blocks gently."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Stopped smashing crystals, pushed gently on the fourth try, and claimed Frostbloom seeds."
+  }
+ ],
+ "log.bramble_03": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Steep Frost Tea from Frostbloom petals and honey, then sit across from Bramble without blurting."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "Lasted a whole silent pot of Frost Tea without commanding anyone — deeply unsettling, oddly peaceful."
+  }
+ ],
+ "log.bramble_04": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Put up three jars of winter preserves, then stare Barnaby down at Moss & Key without speaking."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Won fifteen percent above market through weaponized silence. Imperial pride finally earns Dew."
+  }
+ ],
+ "log.bramble_05": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Chase the Russet Wolves that raided my larder into the blizzard and reclaim my winter stores."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "Fought back to back with Bramble in the whiteout and shared one small brazier till dawn."
+  }
+ ],
+ "log.bramble_06": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Arrange six Frostbloom trees and three braziers on the bridge plot so neither ruins the other."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Planted a permanent snow orchard. Bramble said my horns suit snow without calling them cute."
+  }
+ ],
+ "log.bramble_07": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Gather glowcaps and a frost lily for Vesper, nurse Bramble three days, and craft a pollen veil."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Tended a sneezing frost fairy for three mornings and pretended not to hear her thank me."
+  }
+ ],
+ "log.bramble_08": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Take Bramble's misdelivered Council report and march alone down the warden's stair to the sealed gate."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Learned Bramble was my warden — read the resignation letter she never sent, and walked out silent."
+  }
+ ],
+ "log.bramble_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Gather frost crystal, Ember's brass, and a chip of my horn to hold and reseal the gate."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Sealed my own road home with a notch of my horn and forgave the one warden I kept."
+  }
+ ],
+ "log.bramble_10": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Keep the solstice vigil with Bramble in the snow orchard until the Midwinter Bloom opens at dawn."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Dictated 'Subject remains insufferable', watched the solstice bloom open, and stayed for winter tea."
+  }
+ ],
+ "log.all_03": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Run my turnip stall at the First Harvest Fair while all four neighbours inevitably meddle."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Ambushed by all four comparing my 'tactical' excuses — lost the argument and sold out every crate."
+  }
+ ],
+ "log.all_06": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Cook Honey Tart, Spiced Stew, Starlight Soup, and Frost Tea, and host winter dinner at Turnip Manor."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Laid five places without noticing and kept the Manor hearth lit with friends well past midnight."
+  }
+ ],
+ "log.all_09": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Read the Council's gold-ribbon summons waiting in the yard — the sentence ends once the gate settles."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Realized passage back to my old throne now terrifies me more than exile ever did."
+  }
+ ],
+ "log.main": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Dumped in Turnip Manor with glittery wings until I learn how to make genuine friends. Ridiculous."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "First harvest secured — Turnip Manor is officially under imperial agricultural command."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "The Rootway opens beneath the west stump. Push down to its deepest root chamber."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Reach the lowest sluice of the Sunken Grotto north of the upper spring."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Traverse the Frost Cavern east of the top terrace and reach its crystal shrine."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "All three deep shrines reached — the ancient iron keep door behind the frost shrine stands unsealed."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Descend five ashlar floors of the Underkeep, my own buried fortress, toward the bottom."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "The gate hall waits at the foot of the keep, cold mist seeping through its iron seams."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "The Council's final summons has arrived. Whatever I choose at the gate settles my sentence."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Faced my own Empress Shadow at the threshold and chose what truly belongs to me."
+  }
+ ],
+ "log.empty": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Zero pending crises. Clearly my neighbours are finally learning basic self-sufficiency — go check on them anyway."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Nothing urgent on the slate. Dig another canal, cook extra tarts, or see who needs a stern visit."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Quiet morning across the valley. Tend the fields, delve a dungeon, or share tea until someone calls."
+  }
+ ]
+}

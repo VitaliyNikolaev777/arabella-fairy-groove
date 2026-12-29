@@ -1,0 +1,777 @@
+{
+ "book.creature.sprout-slime": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A soft green sweeper of the Rootway that curls into a small hop before lunging. Warm fire weakens it most quickly."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Brace the hop or roast it with Pepper Jam. Pip insists they are 'cute'. They are compost labour."
+  }
+ ],
+ "book.creature.spring-slime": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Clear blue jelly born in stagnant channels and flooded cisterns. Sprout oil or Pip's tangled vines drink its strength right up."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Stop leaving dead-end canals and they stop spawning. Otherwise, root them and reap cleanly."
+  }
+ ],
+ "book.creature.cinder-slime": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "A glowing coal wrapped in amber jelly along the ember vents. Cool water oil quenches its shell in moments."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Do not stand still on hot stone while chasing one. Quench it, grab the warm core, and sprint."
+  }
+ ],
+ "book.creature.redcap": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "A brisk scarlet mushroom that winds its cap low before charging straight ahead. Stepping aside or bracing its rush leaves it dizzy."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Telegraphed like an amateur duellist. Perfect Brace the rush, then finish it in three clean cuts."
+  }
+ ],
+ "book.creature.chanterelle": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A golden bell-cap that puffs slow rings of spores from afar. Hop cleanly over the cloud and strike before it inhales again."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Cowards lobbing dust from the far wall. Hop straight through the ring and cut their stem."
+  }
+ ],
+ "book.creature.nightcap": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "A velvet shadow-cap that slips unseen along dark seams. Lantern light or starlight oil forces it out into the open."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Drag it into a lit pool or swing with light oil. Without shadow, it folds like wet paper."
+  }
+ ],
+ "book.creature.pond-crab": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A stout river-stone crustacean guarding cistern shallows. Its front shell shrugs off cuts, though its softer back yields easily."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hop behind its claws or let Ember's hammer crack the shell. Frontal attacks only dull your sickle."
+  }
+ ],
+ "book.creature.drip-bat": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "A fluttering cavern dweller that swoops low after a brief screech. Time a single clean swing or Reap as it dips."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Noisy little pests. Wait for the swoop, spin Crescent Reap, and sweep the ceiling clean."
+  }
+ ],
+ "book.creature.rime-wisp": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A pale frost spark drifting across icy halls, tossing slow crystal shards. Fire oil melts its chill before it can freeze your boots."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Hop the ice shard and burn it down fast. Letting it linger turns the whole floor slick."
+  }
+ ],
+ "book.creature.timber-wolf": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "A lean grey hunter driven down only in hungry weeks. It crouches low for a heartbeat before leaping. Brace that pounce."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Watch the crouch, Brace the lunge, and counter hard. Do not let a pack circle behind you."
+  }
+ ],
+ "book.creature.russet-wolf": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Swifter winter kin with thick red fur that strikes twice in quick succession. Frost slows its feet, or brace both snaps."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Larder thieves. Chill their paws with Bramble's staff or hold Brace through the second bite."
+  }
+ ],
+ "book.creature.midnight-wolf": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "A shadow-coated hound that stalks the dark edges of watch-lanterns. Bright light stings its eyes and breaks its ambush."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Keep inside Lumi's light ring or coat your sickle in starlight. Never let it pull you into darkness."
+  }
+ ],
+ "book.creature.brass-automaton": [
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "One of Ember's sleeping workshop shells, woken by footsteps. Heavy brass plates guard its front, yet its wind-up leaves its back wide open."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hop behind the heavy swing or smash its plating with Ember's hammer. Clumsy, yet hits like an anvil."
+  }
+ ],
+ "book.creature.gear-drone": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A buzzing clockwork rotor that hovers out of reach before darting straight down a line. Step sideways and catch it while it recovers."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Crooked rotors telegraph every dash. Sidestep, wait for the sputter, and bat it out of the air."
+  }
+ ],
+ "book.creature.scrap-crawler": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A skittering crab of bent springs and loose bolts that curls into a spinning wheel. A crisp Brace stops its roll cold."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Let it bounce straight off a perfect Brace, then reap it while its springs untangle."
+  }
+ ],
+ "book.creature.hollow-armour": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Empty imperial mail still marching its silent watch in the Underkeep. Its broad halberd swings slowly — dodge behind the shield or stagger it."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "My old palace guard, still stubbornly armoured. Crack the plate with Ember or circle behind the slow sweep."
+  }
+ ],
+ "book.creature.gargoyle": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Keep stonework that wakes with a grinding rumble and drops from above. Hop out of its shadow ring and strike while its wings settle."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "My own roof ornaments attacking me! Clear the landing ring, then punish it before its stone hardens."
+  }
+ ],
+ "book.creature.shadow-imp": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Quick little whispers from beyond the iron gate that swarm in rings. One wide Crescent Reap clears a whole cluster at once."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Insubordinate former recruits. Charge Reap or flash starlight oil and dismiss the whole lot together."
+  }
+ ],
+ "book.creature.blightcap": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "A towering grey root-toadstool that slams the earth and vents choking clouds. Hop its shockwave, burst spore pods, and burn it when it slumps."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Watch the ground ring, save Demon Flare for its open stun, and leave nothing but harmless mulch."
+  }
+ ],
+ "book.creature.unfinished-99": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Ember's tallest half-built giant, venting scalding rings and tossing bouncing cogs. Stagger it to shed its three loose plates, and mind its growing speed."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Brace the straight punch, hop the steam ring, and keep striking faster each time a brass panel drops."
+  }
+ ],
+ "book.creature.hollow-wick": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "A starved watch-lantern that dims the room and steals skills on contact. Strike its glowing glass chest as it inhales light to take them back."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Watch its glass flash in the dark, punish every inhale to reclaim your kit, and shatter the frame."
+  }
+ ],
+ "book.crop.golden-glow-turnip": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "A plump gold root that ripens in four watered days and glows faintly beside the scullery lamp."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Fast, lucrative, and the foundation of Turnip Manor. Roast two to raise your maximum Health all day."
+  }
+ ],
+ "book.crop.firepepper": [
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "A bright scarlet pod that drinks scarcely any water yet burns hot enough to startle an unwary botanist."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Low thirst, fierce heat — essential for Spiced Stew and Pepper Jam. Do NOT feed raw to Pip."
+  }
+ ],
+ "book.crop.frost-carrot": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A pale crisp root that shrugs off hard winter freezes and turns sweeter after the snow settles."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Winter insurance. Survives frost without a brazier and pickles into rations that never spoil."
+  }
+ ],
+ "book.crop.moon-cabbage": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Silver-veined leaves that wake only when sown after dark and drink deeply under lantern light."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Thirsty nocturnal produce. Keep it beside a canal and roll it with Pearl Peas for sturdy defence."
+  }
+ ],
+ "book.crop.sunwheel-squash": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "A grand ribbed gourd taking eight full days to swell — Pip swears it grows straighter when spoken to."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Top market value and full-party healing as pie. Threatening it with compost demonstrably improves posture."
+  }
+ ],
+ "book.crop.heart-beet": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A deep crimson root treasured by travellers. Boiled with honey, it keeps indefinitely on any pantry shelf."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Two Heart Beets and honey yield a preserve that drags you off the dungeon floor once. Never delve without it."
+  }
+ ],
+ "book.crop.star-corn": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Pale gold kernels that shimmer at dusk and simmer into the warmest Starlight Soup in the valley."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "High profit, heals over time as soup, or pops into Crackle to charge Demon Flare twice as fast."
+  }
+ ],
+ "book.crop.nightbell-aubergine": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "A glossy violet fruit that thrives in star-lantern glow and presses into fine indigo bookbinder's ink."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Useful for ink, profitable at Barnaby's counter, and fried into fritters that dull enemy eyes underground."
+  }
+ ],
+ "book.crop.copper-onion": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A brisk four-day bulb with papery bronze skin that scarcely asks for water even in dry weeks."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Cheap, fast, and turns into Copper Onion Soup so every Brace blocks every drop of damage."
+  }
+ ],
+ "book.crop.pearl-peas": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Round ivory pods climbing neat vines. They are thirsty growers, yet one hot cup of their broth restores weary arms."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Keep them along wet banks. Pearl Pea Broth refills Vigor so you can swing all afternoon."
+  }
+ ],
+ "book.crop.sunberry": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Sweet amber berries ripening in five sunny days — baked with clover honey, they make Pip bounce three feet high."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Fast turnaround and bakes into speed-boosting Honey Tarts. Also functions as an effective apology."
+  }
+ ],
+ "book.crop.frostbloom": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "A delicate blue crystal blossom that flowers in winter snow, hates warm braziers, and steeps into clear Frost Tea."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Keep it far from heat and give it clean meltwater. One cup of Frost Tea keeps Vigor flowing."
+  }
+ ],
+ "book.crop.dandelion": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "A bright wild sun once called a ditch weed, now entered proudly in the Bloom Roll and grown in neat rows.",
+   "after": "pip_09"
+  },
+  {
+   "who": "Lumi",
+   "text": "A small bright sun that opens wherever the wind sets it down. It asks for nothing but a corner of light.",
+   "face": "joy",
+   "until": "pip_09"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Three days to bloom, barely needs water, cures every ailment as a tonic, and outlasts every snob in town."
+  }
+ ],
+ "book.crop.arabellas-scowl": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "A dark-violet flower edged in gold found in no almanac — it opens only when nobody is looking straight at it."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I still refuse to endorse that name! ...Ripens fastest while I am away from the field. Ridiculous plant."
+  }
+ ],
+ "book.pump.lever": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ember's stout hand-worked brass pump: six tiles of level reach once you give its handle a crisp morning pull."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Cheap, reliable, and earned by saying one miserable 'please'. Good starter gear before automation."
+  }
+ ],
+ "book.pump.windmill": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Tall cloth sails that lift water up a whole terrace across sixteen pipes whenever the meadow breeze wakes."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Stalls on dead-still days until you add Ember's balanced manifold — then nothing stops my terraces."
+  }
+ ],
+ "book.pump.waterwheel": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A steady wooden wheel set right in the east creek, climbing one terrace and pushing water twenty-four tiles."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Zero fuel, tireless current, massive reach. Build the east footbridge early just to claim creek sites."
+  }
+ ],
+ "book.pump.steam": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "A fierce iron boiler burning firewood or cinder cores to hurl water up two whole terraces across thirty pipes."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Singed my wings proving it works, and worth every feather. Just remember to feed its firebox."
+  }
+ ],
+ "book.place.manor": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "A quiet cottage perched across three terraced slopes — once overgrown, now humming with canals, lanterns, and neat rows."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Turnip Manor. My imperial estate in exile. Nine zones, one scullery, and zero tolerated weeds."
+  }
+ ],
+ "book.place.pip": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Sunleaf Farm: a sunlit glasshouse bursting with cuttings, potted squash, and cheerful wooden labels in crooked paint."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Cluttered, sunny, and dangerously full of pep talks. Still, Pip's soil stock is second to none."
+  }
+ ],
+ "book.place.ember": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Copperwheel Forge: a ringing waterwheel workshop scented with hot brass, coal smoke, and half-eaten onion soup."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Finest workbench in the valley. Check in at suppertime or the chief engineer forgets to eat."
+  }
+ ],
+ "book.place.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Twilight Observatory: my lantern conservatory, bookshelves, and brass dome — far warmer now that the watch-flame is shared."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Quiet by day, glowing by night. Visit after dusk unless you enjoy waking a half-asleep moth."
+  }
+ ],
+ "book.place.bramble": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Frostbloom Chalet: a crisp white tea salon beside the stone bridge, guarding both winter blossoms and old snow slopes."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Cold air, hot Frost Tea, zero small talk. Somehow became my favourite place to catch my breath."
+  }
+ ],
+ "book.place.shop": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Moss & Key: Barnaby's timber store and lively market square, scented with Saffron's oven and pinned with local notices."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Seeds, basket upgrades, and the Bloom Roll stand. Stare silently across the counter for fifteen percent more."
+  }
+ ],
+ "book.place.copperfall": [
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "A bustling clockwork town above the mountain pass where river shafts drive smithies, guild halls, and one proud brass duck."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Steep toll, steeper stall prices, immaculate valves. Rivet, Maris, and Chime keep the guild honest."
+  }
+ ],
+ "book.place.rootway": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Hollow ancient tree roots winding beneath the farms, swept clean by slimes and lit by pale glowcaps."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Entered through my west stump. Watch for spore pods, ember vents down low, and deep weed hollows."
+  }
+ ],
+ "book.place.grotto": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "The Sunken Grotto: cool cisterns and singing stones cut long ago by Pip and me so the valley's cups never ran dry."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Sluice puzzles above, drowned shrine below. Opening its lowest gate doubles Turnip Manor's spring supply."
+  }
+ ],
+ "book.place.frost-cavern": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Rime-lit slate halls east of the upper slope where winter wolves shelter and blue ice crystals wait for a gentle push."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Push ice gently — smashing it resets the whole room. Passable in winter or with a warm brazier."
+  }
+ ],
+ "book.place.scrap-vault": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "A vast brass cellar tucked beneath Copperwheel Forge, holding ninety-nine brilliant inventions stopped one screw short of done."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Watch dormant shells as you walk past — they wake up angry. Still holds the finest salvage in the valley."
+  }
+ ],
+ "book.place.underkeep": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Five silent floors of dark ashlar buried beneath the Frost Cavern, descending past old portcullises to a sealed iron gate."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "The outer wing of my own former fortress. Linked winches, hollow armour, and my Shadow waiting at the foot."
+  }
+ ],
+ "book.place.copper-kettle": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A quiet timber tea house tucked off Copperfall Square, kept by a mistress who measures hospitality in hot water and unhurried silence."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Suspiciously comfortable chairs. She barely speaks three syllables, yet somehow tricks you into staying an hour. Approach with caution."
+  }
+ ],
+ "book.place.seed-wagon": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A painted travelling cart that parks beside the Guild steps, carrying waxed packets of out-of-season seeds gathered three valleys away."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Shameless double pricing! Though his frost-hardy stock is annoyingly viable if you own a proper cold frame."
+  }
+ ],
+ "book.creature.root-grub": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A pale segmented burrower of the Rootway that tunnels swiftly beneath the dirt and surfaces directly under hurried footsteps."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Cowardly subterranean ambushers! Watch the soil ripple, sidestep the breach, and reap it before it ducks back under."
+  }
+ ],
+ "book.creature.drip-jelly": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A translucent dome of grotto water that clings silently to wet stalactites and drops down whenever warmth passes below."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Check the dark rings on the stone floor before marching under them! Nothing ruins imperial hair like surprise ceiling slime."
+  }
+ ],
+ "book.creature.rime-hare": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A brisk silver-furred hare of the Frost Cavern that darts in wide arcs and kicks blinding plumes of dry snow behind its heels."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Infuriatingly nimble little frost-rat! Do not chase it in circles — cut across the lane and meet it with a sweep."
+  }
+ ],
+ "book.creature.spanner-imp": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A noisy brass-skinned sprite nesting in the Scrap Vault that hoards loose hardware and hurls hex nuts and bolts with alarming aim."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Keep moving or Brace the hardware! Honestly, half Ember's missing washers are probably hiding in their pockets."
+  }
+ ],
+ "book.creature.ash-moth": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A soot-winged moth born near the Ember Vents. Drawn irresistibly toward lanterns, flames, and any bright blade in the dark."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "They orbit your light until you are dizzy, then shed hot cinders on your collar! Swat them early before they swarm."
+  }
+ ],
+ "book.creature.drowned-candle": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A pale blue wisp drifting through the Sunken Shrine, floating quietly from sconce to sconce to relight the spirits that have gone out."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Prioritise it immediately! Leave one hovering at the back and it will revive half the room while your back is turned."
+  }
+ ],
+ "book.creature.hollow-page": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "An empty suit of velvet livery pacing the Underkeep corridors, still balancing a tarnished silver tray for masters long departed."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Empty uniform, impeccable posture, lethal silver platter! ...Actually, its footwork is annoyingly formal. Break its guard cleanly."
+  }
+ ],
+ "book.creature.elite-sprout-slime": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "An elder Sprout Slime wearing a tiny woven twig-crown, directing the lesser sweepers of the Rootway with surprising vigour."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "A CROWNED JELLY?! Wearing twigs like a monarch in MY root cellar?! Confiscate that usurper's headgear on sight!"
+  }
+ ],
+ "book.creature.elite-redcap": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A grizzled Redcap captain topped with a dented tin circlet, rallying every stray trickster in the passage behind its banner."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "A tin-hatted garden goblin pretending to royalty! Strike hard, break its morale, and remind it who holds the actual title!"
+  }
+ ],
+ "book.creature.elite-frost-wolf": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A towering pack leader crowned in natural hoarfrost antlers, commanding the cavern snowpack with a single resonant howl."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Majestic, swift, and entirely unauthorised to wear ice regalia in my presence! Brace the charge and answer with fire."
+  }
+ ],
+ "book.creature.elite-gear-drone": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A heavy master automaton fitted with a gilded cog-crest, coordinating lesser vault drones with sharp rhythmic clicks."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Someone bolted a brass crown onto a walking kettle and called it a commander! Crack its outer housing and dismantle the ego!"
+  }
+ ]
+}

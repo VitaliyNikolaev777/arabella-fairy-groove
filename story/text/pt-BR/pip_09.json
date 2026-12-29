@@ -1,0 +1,285 @@
+{
+ "pip_09.start": [
+  {
+   "who": "",
+   "text": "A bancada do Solar do Nabo está vazia, exceto por barbante e tesoura de poda. Arabella encara o tampo."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Um livro escrito por burocratas que se esqueceram de olhar para a vala. Inadmissível.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Três flores. Uma de cada lugar onde ela bateu o pé comigo. Depois, sigo para a praça do mercado."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Se falta um nome no Livro das Flores, alguém simplesmente terá de escrevê-lo.",
+   "pose": "calm"
+  }
+ ],
+ "pip_09.gather": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Um cardo da beira do campo. A primeira erva que ela não me deixou arrancar."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Um Dente-de-Leão do Fundo Oco. Crescendo no escuro sem pedir licença a ninguém."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "E uma margarida da Fazenda Folha-do-Sol, bem ao lado do banco onde gritamos com seis cabaças."
+  }
+ ],
+ "pip_09.barnaby": [
+  {
+   "who": "",
+   "text": "O Livro das Flores repousa aberto em seu suporte de madeira na praça. Barnaby lustra um pote a três passos dali.",
+   "sting": "comic"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Aham. Não repare em mim, mercador. Estou apenas... inspecionando a qualidade da tinta do seu registro.",
+   "pose": "blush"
+  },
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "Hum? Ah, minha vista é péssima antes do meio-dia. Um, dois, três potes para espanar nesta prateleira bem longe daí.",
+   "emote": "dots"
+  },
+  {
+   "who": "Barnaby",
+   "face": "smug",
+   "text": "Curioso, porém. Lumi costurou uma página novinha em folha no fim do livro mês passado. Espaço de sobra para uma linha inteira."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Mulher sensata. Continue espanando.",
+   "pose": "joy"
+  }
+ ],
+ "pip_09.roll": [
+  {
+   "who": "",
+   "text": "Os moradores se reúnem em volta da banca. Arabella marcha direto até a escrivaninha, molha a pena e escreve.",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "A-Arabella?! O que você está fazendo com o Livro das Flores?!",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Corrigindo um erro burocrático. Leia em voz alta, Pip.",
+   "pose": "resolve"
+  },
+  {
+   "who": "",
+   "text": "Na página nova, em tinta escura e firme, há uma única linha: 'Pip. Dente-de-Leão, primeira de sua espécie.'"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Dente-de-Leão... primeira de sua espécie. Você escreveu meu nome. Até fez uma coroinha de cardos e dentes-de-leão..."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Arabella, por quê? Por que você se importa tanto com uma erva de vala?",
+   "pose": "sad"
+  },
+  {
+   "who": "",
+   "text": "Arabella pousa a pena. Suas mãos permanecem espalmadas sobre a mesa."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Eu costumava podar minha legião. Quem fosse pequeno, quem fosse lento... fora. Eu chamava isso de eficiência.",
+   "pose": "sad",
+   "emote": "tear"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Dizia a mim mesma que um jardim forte não tinha lugar para o que crescia torto. Descartava qualquer um que não parecesse útil de cara."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Eu estava errada, e não vou repetir isso. Ponha a coroa, Pip.",
+   "pose": "blush"
+  },
+  {
+   "who": "",
+   "text": "Arabella estende a coroa trançada de cardo, margarida e dente-de-leão dourado sem desviar o olhar."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "...Tá bom! Pode ver, vou usar todo santo dia!",
+   "pose": "joy"
+  }
+ ],
+ "pip_09.end": [
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Espera... está todo mundo aplaudindo! A Saffron está chorando! O Barnaby está limpando os óculos!",
+   "sting": "triumph",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "E-é bom mesmo que aplaudam. Agora endireite a postura, Primeira de Sua Espécie.",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hihi! Sim, Vossa Majestade! A melhor coroinha do prado inteiro!",
+   "pose": "joy",
+   "emote": "flower"
+  }
+ ],
+ "pip_09.caught": [
+  {
+   "who": "Barnaby",
+   "face": "surprise",
+   "text": "Aha! Senhorita Arabella, por que o Livro das Flores está debaixo do seu braço atrás do meu caixote de cenouras?"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "E-eu estava verificando se a encadernação pegou umidade! Volte aos seus potes, mercador!",
+   "pose": "blush"
+  },
+  {
+   "who": "Barnaby",
+   "face": "smug",
+   "text": "Certo, certo! Ponha de volta na escrivaninha — e da próxima vez espere eu espanar a prateleira do fundo, hein?"
+  }
+ ],
+ "pip_09.early": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Bom dia, Arabella!! Ih, hoje você está com aquela carinha séria de quem trama algo — vou deixar você com seus assuntos ultrassecretos da fazenda!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "NÃO é uma cara de quem trama algo! Continue cuidando dos seus canteiros e não me siga até a vila!"
+  }
+ ],
+ "pip_09.picked": [
+  {
+   "who": "",
+   "text": "Arabella corta um cardo roxo espinhoso na borda do Prado dos Cardos, bem onde a Pip parou a enxada pela primeira vez."
+  },
+  {
+   "who": "",
+   "text": "No silêncio escuro do Fundo Oco, Arabella ergue pelo talo, com perfeição, um único e teimoso dente-de-leão dourado."
+  },
+  {
+   "who": "",
+   "text": "Ao lado da bancada de vasos da Pip, Arabella colhe uma margarida branca e a ajeita com cuidado junto às outras duas."
+  }
+ ],
+ "pip_09.crown": [
+  {
+   "who": "",
+   "text": "A Coroa de Cardos está pronta — ligeiramente torta, um pouco espinhosa e totalmente inconfundível."
+  }
+ ],
+ "pip_09.reward": [
+  {
+   "who": "",
+   "text": "Pip usa a Coroa de Cardos com orgulho. Suas cercas de cardos agora afastam slimes do dobro da distância."
+  }
+ ],
+ "pip_09.plan": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Certo—plano de operação! Se vou trançar uma coroa para uma ervinha sem registro, farei isso com precisão militar."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Primeiro: um cardo, cavado com a enxada no Campo dos Cardos, a oeste do Solar. Segundo: um dente-de-leão do Fundo Oco, no fundo da Trilha das Raízes."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Terceiro: uma margarida ao lado do banco no quintal da Pip, na Fazenda Folha-do-Sol—sem deixá-la me flagrar colhendo flores feito um bardo!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Com as três em mãos, volto para dentro do Solar para trançar a coroa direito—nenhum talo solto."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Depois, direto à praça do mercado: o Livro das Flores fica no suporte fora do Musgo & Chave. Registro o nome da Pip sem Barnaby ver, e justiça será feita!"
+  }
+ ],
+ "pip_09.goal_roll": [
+  {
+   "who": "",
+   "text": "A Coroa de Cardos está pronta. Pegue emprestado o Livro das Flores do suporte fora do Musgo & Chave, na praça do mercado, sem Barnaby ver."
+  }
+ ],
+ "pip_09.goal_weave": [
+  {
+   "who": "",
+   "text": "A Coroa de Cardos: as três flores estão em mãos. Entre no Solar para trançá-la."
+  }
+ ],
+ "pip_09.got": [
+  {
+   "who": "",
+   "text": " (tem)"
+  }
+ ],
+ "pip_09.goal_flowers": [
+  {
+   "who": "",
+   "text": "A Coroa de Cardos, três flores. Um cardo: cave um com a enxada, o Campo dos Cardos a oeste do Solar está cheio deles{thistle}. Um dente-de-leão: no fundo da Trilha das Raízes, no Fundo Oco{dandelion}. Uma margarida: ao lado do banco no quintal da Fazenda Folha-do-Sol{daisy}."
+  }
+ ],
+ "pip_09.crown_name": [
+  {
+   "who": "",
+   "text": "A Coroa de Cardo"
+  }
+ ],
+ "pip_09.crown_under": [
+  {
+   "who": "",
+   "text": "Cardo, dente-de-leão e margarida, trançados por uma imperatriz que nunca trançou nada."
+  }
+ ]
+}

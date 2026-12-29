@@ -1,0 +1,210 @@
+{
+ "walk.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ai, olha aquela mamangava gordinha tirando um cochilo no trevo!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Caminhar com você ganha de trabalhar sozinha todo santo dia!"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "Psiu — aquele dente-de-leãozinho perto da pedra acabou de piscar pra gente!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Tá sentindo o cheirinho do forno da Saffron lá do fim da estradinha?!"
+  },
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "Brisa gostosa hoje — tempinho perfeito pra crescer bem alto!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ei, aposta corrida até o próximo mourão! ...Tá bom, tá bom, sem correr!"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Ui, olha aquelas nuvens — acha que vem chuvinha hoje à noite?"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Suas asas brilham tão bonitinhas no sol quando você marcha!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Trouxe lanchinhos extras pro caso de nossas barriguinhas roncarem!"
+  },
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Melhor parceira de plantio de todo o prado, bem aqui do lado!"
+  }
+ ],
+ "walk.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Opa, bela alvenaria nesse muro do terraço — quase sem trinca!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Aposto que eu improviso uma bombinha ali direto daquela poça!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Bom demais esticar as pernas longe da fuligem de vez em quando!"
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Escuta o riacho — pressão firme a tarde inteira."
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Espera, meu martelo acabou de bater no ritmo das suas botas?"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Ei, dá um grito se avistar sucata de cobre solta pelo acostamento!"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Hmm… será que eu fechei o registro da forja antes de sair? Ah, provavelmente!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Fazendo ronda com a Imperatriz — quem diria, hein, parceira?"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Seus canais são mais retos que metade dos canos de Copperfall!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Já tem um projeto novo fervilhando na minha cabeça — espera só até de noite!"
+  }
+ ],
+ "walk.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah… como a relva se curva mansinha sob os nossos passos hoje."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Uma brisa serena, um caminho limpo… tão bom andar ao seu lado."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Veja como a luz do sol repousa nos seus canais feito vidro líquido…"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Mesmo à luz do dia, sua aura crepuscular cintila suave ao meu lado."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Preciso guardar a cor dessas nuvens para anotar no meu diário…"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Sem pressa, Arabella. O vale nunca se importa com passos lentos."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ouve o moinho girando lá no alto da colina? Parece uma canção de ninar…"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Minha lanterna balança tão leve sempre que percorremos a estrada juntas."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah… olhe, uma mariposinha pousou bem na ponta da minha manga."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Para onde quer que você vá hoje, fico feliz de caminhar junto."
+  }
+ ],
+ "walk.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Bom ritmo. Sem enrolar, sem correr."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Vento virando para o norte. Espere ar mais frio ao cair da tarde."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Estrada silenciosa hoje. Do jeito que eu gosto."
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "Se um dente-de-leão passar perto do meu nariz, congelo a cerca viva inteira."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Suas botas não batem tão pesado quanto antes."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "O toldo do Barnaby parece torto daqui. Não avise — ele vai querer contar."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Ar fresco ganha de ficar trancada atrás de uma escrivaninha."
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "O chá vai cair bem depois dessa caminhada."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Você de fato verifica o perímetro direito. Bom hábito."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Companhia decente, para uma ex-tirana. Não repita isso."
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "lumi_06.start": [
+  {
+   "who": "",
+   "text": "A neve de inverno silencia o teto de vidro do conservatório. Pilhas de páginas soltas e gastas de diário inclinam-se sobre a mesa de Lumi."
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Ah… as velhas encadernações cederam de vez. Se entrar uma brisa, metade das histórias do vale se espalhará como folhas.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Então vamos reencaderná-las direito. Do que precisamos? Tinta nova, linha e capas firmes?",
+   "pose": "calm"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Berinjela Sino-Noturno e Cogumelos-Brilho dão a tinta mais nítida. Cortar reto as páginas, costurar a lombada e prensar as capas.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Já mantive arquivos imperiais em ordem muito melhor que esta. Passe-me a agulha.",
+   "pose": "joy"
+  }
+ ],
+ "lumi_06.bind": [
+  {
+   "who": "",
+   "text": "O primeiro diário recém-costurado fecha com um baque firme e satisfatório, sua tinta violeta ainda cintilando."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Oh, que capricho nos seus pontos… nem uma costura torta. Você tem mãos mais gentis do que admite.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "É apenas tensão estrutural básica. Faltam sete livros — passe a próxima pilha.",
+   "pose": "blush"
+  }
+ ],
+ "lumi_06.page": [
+  {
+   "who": "",
+   "text": "Uma folha úmida desliza do topo da pilha e cai bem ao lado da bota de Arabella. Ela a apanha e lê.",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "A demônio de aura crepuscular chama-se Arabella. Ela é gentil. Não esquecer."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "O que… o que é isso? Por que precisou anotar o meu nome para não perdê-lo?",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Uma lâmpada mantida sozinha precisa queimar alguma coisa. A minha queima coisas pequenas primeiro. Um nome, um rosto, uma terça-feira.",
+   "pose": "sad"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "É só um pouco de óleo, Arabella. Contanto que eu anote tudo rápido o bastante, nada desaparece de verdade.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Você fala como se tivesse perdido uma xícara de chá! Essa lanterna está devorando a sua própria mente, pedaço por pedaço!",
+   "pose": "anger"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Oh, por favor, não feche a cara com tanta fúria… ela queima assim há tanto tempo que eu quase nem noto mais.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Você escreveu que eu sou GENTIL? A TINTA? …Me dê a pena. Se insiste em fazer anotações, ao menos serão precisas.",
+   "pose": "blush",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "",
+   "text": "Arabella rabisca uma nota rápida sob a caligrafia caprichada de Lumi e devolve a folha sem encarar seu olhar."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "(Diz 'Formidável, pontual e NÃO deve ser esquecida.' …Tem que haver um jeito de deter aquela lâmpada.)",
+   "pose": "resolve"
+  }
+ ],
+ "lumi_06.end": [
+  {
+   "who": "",
+   "text": "Oito diários recém-encadernados perfilam-se na estante do conservatório, com as lombadas brilhando à luz da lamparina."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Todas as histórias a salvo entre boas capas. Você pode ler qualquer uma quando desejar, Arabella.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "E pretendo. Especialmente as que você esqueceu que escreveu.",
+   "pose": "calm"
+  }
+ ],
+ "lumi_06.indoors": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A tinta está pronta, mas papel novo detesta brisa de rua. Venha para dentro da cúpula do Observatório—livros não devem ser costurados lá fora."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Sensato o bastante. Vá na frente—se uma folha cair no meu pote de cola, responsabilizo o vento pessoalmente."
+  }
+ ],
+ "lumi_06.goal_ink": [
+  {
+   "who": "",
+   "text": "Leve a Lumi 2 Berinjelas Sino-Noturno e 2 Cogumelos-Brilho (Trilha das Raízes) para a tinta."
+  }
+ ],
+ "lumi_06.note_parts": [
+  {
+   "who": "",
+   "text": "Berinjela Sino-Noturno {aubergines} de 2, Cogumelo-Brilho {glowcaps} de 2"
+  }
+ ],
+ "lumi_06.ink": [
+  {
+   "who": "",
+   "text": "Cascas de Sino-Noturno e cogumelos moídos rendem uma tinta violeta que cintila no escuro da estufa."
+  }
+ ],
+ "lumi_06.goal_bind": [
+  {
+   "who": "",
+   "text": "Encaderne os diários ({n} de 8)"
+  }
+ ],
+ "lumi_06.done": [
+  {
+   "who": "",
+   "text": "Os oito diários recém-costurados estão na Estante do menu. Arabella pode lê-los onde estiver."
+  }
+ ],
+ "lumi_06.cut_title": [
+  {
+   "who": "",
+   "text": "Cortar páginas"
+  }
+ ],
+ "lumi_06.cut_how": [
+  {
+   "who": "",
+   "text": "Baixe a lâmina na linha."
+  }
+ ],
+ "lumi_06.press_title": [
+  {
+   "who": "",
+   "text": "Prensar a capa"
+  }
+ ],
+ "lumi_06.press_how": [
+  {
+   "who": "",
+   "text": "Com firmeza. Só isso."
+  }
+ ]
+}

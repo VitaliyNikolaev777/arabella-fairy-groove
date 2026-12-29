@@ -1,0 +1,556 @@
+{
+ "enter.rootway-1": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "湿った根っこにスライムの這い跡。素敵ですこと。"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "いい土のにおいがするよ！忘れないでね、やさしくすくうんだよ！"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "足元に気をつけな、スライムは革をかじるのが大好きだぜ！"
+  }
+ ],
+ "enter.rootway-2": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "灰色の胞子だらけですわ。息を止めなさい。"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "pip",
+   "text": "根っこがかわいそう…。プシューって吹く傘には近づいちゃだめだよ！"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "tag": "lumi",
+   "text": "ランタンの光に胞子の雲が浮かぶわ…。足元に気をつけてね…。"
+  }
+ ],
+ "enter.rootway-2b": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "根の迷路？たやすいことですわ。わたくしの鎌についていらっしゃい。"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "わあ、茨がからまってる！合図してくれたら、あたしが片づけるよ！"
+  }
+ ],
+ "enter.hollow-1": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "こんな深くに狼の足跡。気を抜かないこと。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "ここの森オオカミは音もなく狩る。曲がり角に注意しろ。"
+  }
+ ],
+ "enter.hollow-2": [
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "抜かれた雑草の山…こんな暗がりに。"
+  }
+ ],
+ "enter.vents-1": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "故郷の匂いですわ。足元は熱い玄武岩。"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "ember",
+   "text": "うおおっ、これこそ本物の鍛冶場の熱さだぜ！跳ね続けろよ！"
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "tag": "bramble",
+   "text": "すでに暑い。早く済ませよう。"
+  }
+ ],
+ "enter.vents-2": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "深い裂け目…この先に燃え殻スライムですわ！"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "熱々の核を三つつかんだら、尻尾に火がついたつもりで走れ！"
+  }
+ ],
+ "enter.grotto-1": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "水に沈んだ石の広間。水門はどこですの？"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "ember",
+   "text": "見ろよ、この古い石組み…まさに水力の詩だぜ！"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "lumi",
+   "text": "あら…ここは水の音がやさしく響くのね…。"
+  }
+ ],
+ "enter.grotto-2": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "水門の回廊ですわね。さあ、水に命令する時間ですわ。"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "ハンドルを順番に回せば、水たまりがどんどん引いてくぜ！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "わあ、この手すりに緑の糸を結んだの、覚えてる！"
+  }
+ ],
+ "enter.grotto-3": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "罠はなし。あるのは水と歌う石だけですわ。"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "lumi",
+   "text": "耳をすまして…泉はまだあの調べを覚えているわ…。"
+  }
+ ],
+ "enter.shrine-1": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "貯水槽の下は真っ暗ですわ。ランタンを高く。"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "tag": "lumi",
+   "text": "夜傘は、わたしの光のすぐ外に隠れているの…。"
+  }
+ ],
+ "enter.shrine-2": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "水没した祭壇。そして、最初の夜番の灯。"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "tag": "lumi",
+   "text": "ああ…こんなに長いあいだ、ここで待っていたのね…。"
+  }
+ ],
+ "enter.frost-1": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "皇族の威厳に痣ができそうなほど、つるつるの氷ですわ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "tag": "bramble",
+   "text": "小股で、膝はしっかり。私の横を滑っていくな。"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "ember",
+   "text": "ぶるるっ！熱いハンマーを持ってきて正解だぜ！"
+  }
+ ],
+ "enter.frost-den": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "狼の巣穴。静かに…すり抜けられますわ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "追い詰めなければ噛まない。奥の壁沿いを行け。"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "tag": "lumi",
+   "text": "あら…七匹ぶんの足が、寄り添って温まっているわ…。"
+  }
+ ],
+ "enter.frost-2": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "結晶の塊ですわ。強くではなく、そっと押すのよ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "ひとつ割れば最初からだ。辛抱。"
+  }
+ ],
+ "enter.frost-3": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "結晶の祠…そしてその奥には、鉄ですわ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "山でいちばん冷たい石だ。足元に注意。"
+  }
+ ],
+ "enter.vault-1": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "あの子の鍛冶場の真下に、果てしない真鍮の棚。"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "ember",
+   "text": "ああ…アタシの言い訳だらけの地下室へようこそ、ってな。"
+  }
+ ],
+ "enter.vault-2": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "眠っている機械の抜け殻…背後で目を覚ましますわよ、油断しないで。"
+  },
+  {
+   "who": "Ember",
+   "face": "anger",
+   "tag": "ember",
+   "text": "おい、あいつら勝手に起動するはずじゃなかったんだぞ！"
+  }
+ ],
+ "enter.vault-3": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "最奥の区画。この先で、何か巨大なものが唸っていますわ。"
+  },
+  {
+   "who": "Ember",
+   "face": "sadness",
+   "tag": "ember",
+   "text": "あれが九十九号だ…。気を抜くなよ、アラベラ。"
+  }
+ ],
+ "enter.keep-1": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "昔の衛兵詰所。相変わらず冷たい匂いがしますわ。"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "pip",
+   "text": "うわあ、ぜんぶ黒い石…。そばにいてね、いい？"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "堅い石組みだ。誰も入れないための造り。"
+  }
+ ],
+ "enter.keep-2": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "武器庫ですわ。錆びた刃に、空っぽの鎖帷子。"
+  },
+  {
+   "who": "Ember",
+   "face": "pout",
+   "tag": "ember",
+   "text": "ったく、何百年も蝶番ひとつ油を差してねえじゃねえか！"
+  }
+ ],
+ "enter.keep-3": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "長い厨房。一度も足を踏み入れたことはありませんでしたわ。"
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "tag": "pip",
+   "text": "席が六十もあるのに、テーブルにお花がひとつもない…さみしいね。"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "tag": "lumi",
+   "text": "かまどがこんなにあるのに、ぬくもりの火種ひとつないのね…。"
+  }
+ ],
+ "enter.keep-4": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "昔の作戦地図の間。…狭くなった気がする。"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "tag": "bramble",
+   "text": "あなたの地図までこの谷を無価値と呼んだ。いい冗談だ。"
+  }
+ ],
+ "enter.keep-5": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "最後の階段。下から冷たい霧が上がってきますわ。"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "pip",
+   "text": "あたしたち、すぐ後ろにいるからね、アラベラ！"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "下に何がいようと、あんた一人で立ち向かわせやしねえぜ。"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "tag": "lumi",
+   "text": "この階段では、わたしのランタンは揺らがないわ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "最後のひと続きだ。鎌を構えろ。"
+  }
+ ],
+ "enter.gate-hall": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "鉄の門。故郷…そして、わたくしの過去。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "私の昔の持ち場だ。あなたが隣に立つと、違って見える。"
+  }
+ ],
+ "enter.orchard-rise": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "わたくしの新しい果樹園。…甘いリンゴの香りがする。"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "わあっ！！見て見て、あのりっぱなリンゴの古木と、うれしそうなハチさんたち！！"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "いい斜面じゃねえか！ここまで管を一本引きゃ、谷でいちばんイカした果樹園になるぜ！"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "lumi",
+   "text": "ああ…ここでは花びらが、なんてやわらかく草の上を舞うのかしら…。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "いい高台だ。風が枝を健やかに保つ。"
+  }
+ ],
+ "enter.home.saffron": [
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "おやまあ、やっとカウンターの奥に入りたいって言ったね！お入り、お豆ちゃん。敷物のそばの粉だまりに気をつけて！"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "ただの好奇心で頼んだのではありませんわ！わたくしの蜂蜜の仕入れ先のために、公的なかまど安全監査を行うのです！"
+  },
+  {
+   "who": "Saffron",
+   "face": "smug",
+   "text": "そうだろうともさ。その「監査」が、午後のハチミツパンの焼き上がりにぴったり重なるなんて、おかしなもんだねえ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "純粋に日程上の効率ですわ！…ふん。ここは本当に、ばかみたいに暖かい。おどきなさい、構内を検分しますわ。"
+  }
+ ],
+ "enter.home.vesper": [
+  {
+   "who": "Vesper",
+   "face": "joy",
+   "text": "どうぞ中へ、アラベラ。奥の部屋を見たがる客はまれでしてね。たいていはガラス管に恐れをなして帰ります。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "ガラス器具ごときで女帝はひるみませんわ！わたくしの薬草の行き先を確かめるため、立ち入りを求めたまでです。"
+  },
+  {
+   "who": "Vesper",
+   "face": "neutral",
+   "text": "賢明な用心です。冷却管のそばはお静かに。夕方の仕込みが、いい具合に落ち着いてきたところですので。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "ふん。清潔な棚、ラベルつきの栓、散らかりは皆無。ようやく、錬金術の基本規律を重んじる隣人がいましたわ。"
+  }
+ ],
+ "enter.home.nerine": [
+  {
+   "who": "Nerine",
+   "face": "surprise",
+   "text": "わっ、待って、予備の郵便袋を腰かけの裏に蹴りこむから！仕分け部屋を本当に見たがるなんて思わなかったよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "見「たい」のではありませんわ！わたくしの書状は専門的な扱いに値しますから、郵便の物流を査察するのです！"
+  },
+  {
+   "who": "Nerine",
+   "face": "joy",
+   "text": "はいはい！ネリネの司令部へようこそ！ぶら下がってる麻ひもに、角を引っかけないでね！"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "こんなに天井の低い部屋で角の話をしないで！…待って。あの壁、谷の小道ごとに名前順で仕分けてありますの？"
+  }
+ ],
+ "enter.home.rivet": [
+  {
+   "who": "Rivet",
+   "face": "neutral",
+   "text": "ギルド会館の作業場を見たいと言ったな。入れ。左の樋のそばの熱い鉱滓に気をつけろ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "コッパーフォールの冶金水準を評価するためだけに頼んだのです！女帝は仕入れ先を自らの目で査察しますのよ。"
+  },
+  {
+   "who": "Rivet",
+   "face": "smug",
+   "text": "もっともだ。好きなだけ見ろ。校正済みの計器に触ったら、ギルド会費を取る。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "ふん。まともな鉄、まともな熱、無駄口は皆無。この工房なら我慢できますわ。"
+  }
+ ],
+ "enter.home.maris": [
+  {
+   "who": "Maris",
+   "face": "joy",
+   "text": "おやまあ、カブ屋敷の女主人がうちの奥の事務所を見たいって！入った入った、峠のすきま風が入るから掛け金をかけとくれ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "感傷的にならないで！取引記録の正確さを確かめるだけで…そ、それと、なぜあなたの窓が広場を一望できるのか調べるだけですわ！"
+  },
+  {
+   "who": "Maris",
+   "face": "smug",
+   "text": "街道を下ってくる荷車が全部見えるからさ。好きなだけ見て回りな。ただしインクはこぼさないどくれよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "わたくしは帝国の条約に、染みひとつなく署名してきましたのよ。下がって、書類を調べさせなさい。"
+  }
+ ],
+ "enter.home.chime": [
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "わあ！階段を上がってきて。三段目は気をつけて、シのフラットできしむから！屋根裏を見たいなんて人、初めてだよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "通りまで聞こえるあの執拗なチクタク音の正体を調べるためだけに、立ち入りを求めたのですわ！"
+  },
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "半分は修理中で、半分は話し相手だよ！小さなネジがのってないとこなら、どこでも座って！"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "ここの平らな場所には全部、小さなネジがのっていますわ！（…なぜこの屋根裏は、温かい懐中時計の中に入ったみたいなの？）"
+  }
+ ]
+}

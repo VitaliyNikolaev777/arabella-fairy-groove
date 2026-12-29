@@ -1,0 +1,120 @@
+{
+ "shop.basket": [
+  {
+   "who": "Barnaby",
+   "face": "joy",
+   "text": "Fine woven upgrade right here! One, two, three, four — even a side pocket for a flask of Frost Tea!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "More rations per expedition means deeper delves without retreating. Wrap it up, shopkeeper."
+  },
+  {
+   "who": "Barnaby",
+   "face": "smug",
+   "text": "Done and counted! Pack it heavy, Miss Arabella."
+  }
+ ],
+ "shop.toll": [
+  {
+   "who": "",
+   "text": "At the stone pass to Copperfall stands a stout brass toll box, its plate stamped cleanly: 'Road Toll: 2,000 Dew'."
+  },
+  {
+   "who": "",
+   "text": "Arabella drops the heavy coin sack into the slot with a resonant chime. The iron gate clicks open."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Two thousand Dew, paid without blinking. Let Copperfall know their new benefactor has arrived."
+  }
+ ],
+ "shop.barnaby.keeps-one": [
+  [
+   {
+    "who": "Barnaby",
+    "text": "Ah — sold the bushel and tucked the single plumpest one right back into your apron, Miss Arabella? Saving supper, or seed stock?",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "Maintaining a strategic reserve of one unit is basic supply doctrine, Barnaby! Ring up the rest and mind your abacus!",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Barnaby",
+    "text": "Kept one back again! Always can tell a proper farmer — never empties the basket down to the bare wicker.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "I am NOT a 'proper farmer'! I simply refuse to surrender every trophy root to retail shelves!",
+    "face": "blush"
+   }
+  ]
+ ],
+ "shop.tea_ask": [
+  {
+   "who": "",
+   "text": "The Copper Kettle  ·  {dew} Dew\nA pot of tea and an hour at a table: {cost} Dew. Vigor comes back in full, and a little Health."
+  }
+ ],
+ "shop.deed_about": [
+  {
+   "who": "",
+   "text": "The chained slope east of the Manor: old fruit trees behind a hedge. Barnaby has kept the key twelve years."
+  }
+ ],
+ "shop.note_deed_poor": [
+  {
+   "who": "",
+   "text": "The deed costs {cost} Dew. Barnaby keeps it under the counter."
+  }
+ ],
+ "shop.note_deed_signed": [
+  {
+   "who": "",
+   "text": "The Orchard Rise is yours. The gate on the east slope is open."
+  }
+ ],
+ "shop.note_wagon_empty": [
+  {
+   "who": "",
+   "text": "The wagon is empty today."
+  }
+ ],
+ "shop.note_nothing_to_forge": [
+  {
+   "who": "",
+   "text": "Nothing left to forge for now."
+  }
+ ],
+ "shop.note_no_harvest": [
+  {
+   "who": "",
+   "text": "No harvest in the bag."
+  }
+ ],
+ "shop.barnaby_tenth": [
+  {
+   "who": "",
+   "text": "Barnaby pays a tenth over the handcart for everything ripe in the bag."
+  }
+ ],
+ "shop.barnaby_piece": [
+  {
+   "who": "",
+   "text": "Choose what goes on the scales and how many, and keep the rest."
+  }
+ ],
+ "shop.barnaby_gift": [
+  {
+   "who": "",
+   "text": "A dish from the lunch basket, across the counter."
+  }
+ ]
+}

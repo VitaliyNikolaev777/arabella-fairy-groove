@@ -1,0 +1,629 @@
+{
+ "hint": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "move",
+   "text": "Ande por este prado ridículo em vez de ficar aí feito espantalho."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "tools",
+   "text": "Alterne suas ferramentas para parar de golpear slimes com a Enxada."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "talk",
+   "text": "Converse com vizinhos, abra portas e inspecione o que estiver bem à sua frente."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "hoe",
+   "text": "Prepare a terra com a Enxada antes de semear ou arranque cardos desgarrados."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "water",
+   "text": "Encha o Regador na água e molhe os canteiros arados — sementes secas não brotam."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "canal",
+   "text": "Cave canais a partir da água com a Pá. Ambas as margens se mantêm regadas sozinhas."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "pipes",
+   "text": "Instale uma bomba junto à água e estenda Canos de cobre para irrigar até morro acima."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "cook",
+   "text": "Cozinhe sua colheita no fogão da copa para pratos de verdade e bônus duradouros."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "basket",
+   "text": "Guarde pratos prontos na cesta de almoço e coma na expedição antes de desabar."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "brace",
+   "text": "Agache para cortar o dano pela metade. Use Guarda no impacto para atordoar o inimigo."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "hop",
+   "text": "Salte limpo sobre canais, fendas e golpes baixos — nada acerta você no ar."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "tag": "wrath",
+   "text": "Quando sua barra de Ira encher, libere Chama Demoníaca para dobrar o dano."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "reap",
+   "text": "Segure o ataque para carregar o Ceifar Crescente — varre inimigos em círculo ou colhe nove espaços."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "bond",
+   "text": "Dê o sinal para sua aliada disparar o golpe de vínculo — estritamente por vantagem tática."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "gate",
+   "text": "Acione uma Comporta para desviar a água do canal sempre que outro canteiro secar."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "reservoir",
+   "text": "Construa um Reservatório para guardar água da chuva e manter o fluxo por três manhãs secas."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "gift",
+   "text": "Entregue um prato da cesta a uma vizinha — o favorito dela rende o dobro de afeto."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "oil",
+   "text": "Unte sua Foice com óleo artesanal para imbuir cada golpe com um elemento o dia inteiro."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "elements",
+   "text": "Água vence fogo, fogo vence broto, broto vence água. Gelo desacelera e luz queima sombras."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "armour",
+   "text": "Inimigos blindados ignoram golpes frontais — salte às costas ou traga o martelo da Ember para rachá-los."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "link",
+   "text": "Gaste uma barra cheia de Ira junto a uma aliada de confiança para um golpe em conjunto — pura tática."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "pep",
+   "text": "Faça um Discurso Motivacional diário a uma planta para intimidá-la — ou incentivá-la — ao próximo estágio."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "frame",
+   "text": "Plante qualquer semente na Estufa fria de vidro e ela crescerá mesmo sob geada e fora de estação."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "sprocket",
+   "text": "Designe Sprocket a um canteiro e ele rega e colhe até doze espaços automaticamente toda manhã."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "forecast",
+   "text": "Consulte o telescópio restaurado da Lumi no menu para ver o clima de amanhã e ataques noturnos."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "bookshelf",
+   "text": "Leia os diários do vale encadernados pela Lumi na estante do menu em busca de história ou pistas."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "witchlight",
+   "text": "Descanse em um fogo-fátuo aceso no subsolo para salvar, cozinhar o básico, viajar ou trocar de aliada."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "map",
+   "text": "Siga pela estrada oeste da fazenda para abrir o mapa do vale e ir às propriedades, à vila e a Copperfall."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "tag": "sleep",
+   "text": "Deite-se na cama do Solar para encerrar o dia, fazer crescer a colheita regada e recuperar Vida e Vigor."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "save",
+   "text": "Registre seu progresso no menu ou num fogo-fátuo — nunca confie uma colheita cheia ao destino."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "affinity",
+   "text": "Observe a flor ao lado de cada vizinha no menu. Conversas, presentes e passeios liberam o próximo evento."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "seasons",
+   "text": "A maioria das plantas dorme fora de época — veja o que prospera na estação ou proteja as favoritas sob vidro."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "tag": "frost",
+   "text": "A geada mata plantas sensíveis à noite do fim do Outono ao Inverno, salvo perto de um Braseiro."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "tag": "stagnant",
+   "text": "Canais sem saída ficam parados e geram Slimes-Nascente — feche o circuito ou dê escoamento limpo."
+  }
+ ],
+ "hint.stuck.pip_04": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "As seis abóboras murchas da Pip continuam esperando na bancada dela, lá na Fazenda Folha-do-Sol."
+  }
+ ],
+ "hint.stuck.pip_05": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "As raízes cinzentas da praga descem pelo toco oco a oeste do Solar do Nabo até o trecho médio da Trilha das Raízes."
+  }
+ ],
+ "hint.stuck.pip_06": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Faça os vasos, molduras e vidraças na bancada e depois instale a estufa fria no quintal do Solar do Nabo."
+  }
+ ],
+ "hint.stuck.pip_07": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Encontre Pip antes das 11:00 na Fazenda Folha-do-Sol ou nos Degraus do Trevo para termos o dia inteiro no moinho."
+  }
+ ],
+ "hint.stuck.pip_08": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Converse com Barnaby na Musgo & Chave e depois desça sozinha pelo toco oco até o fundo mais remoto da Trilha das Raízes."
+  }
+ ],
+ "hint.stuck.pip_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Colha cardo no Campo dos Cardos, Dente-de-Leão no Fundo Oco e margarida em Folha-do-Sol; faça a coroa e vá à Musgo & Chave."
+  }
+ ],
+ "hint.stuck.pip_10": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Confira a semente tímida florescendo no parapeito do Solar e encontre Pip no campo compartilhado junto à Fazenda Folha-do-Sol."
+  }
+ ],
+ "hint.stuck.ember_04": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Plante Pimentas-de-Fogo e Cebolas-de-Cobre na estufa da Ember, cozinhe Ensopado Picante no Solar e chegue à Forja Roda-de-Cobre antes das 18:00."
+  }
+ ],
+ "hint.stuck.ember_05": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "A Bomba a Vapor superaquecida só funciona ao cair da noite — visite a Forja Roda-de-Cobre à noite para consertá-la."
+  }
+ ],
+ "hint.stuck.ember_06": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Desça pelas Fendas de Brasa na Trilha das Raízes, pegue três Núcleos de Brasa quentes de Slimes-Brasa e corra até a jaula de fogo-fátuo."
+  }
+ ],
+ "hint.stuck.ember_07": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Volte à Forja Roda-de-Cobre em outro dia para concluir a próxima etapa da Fada-Engrenagem nº 1."
+  }
+ ],
+ "hint.stuck.ember_08": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Ember sumiu pelo alçapão do porão na Forja Roda-de-Cobre — siga-a até o Cofre de Sucata."
+  }
+ ],
+ "hint.stuck.ember_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Termine de reunir as peças da Bomba Lunar e encontre Ember na Forja Roda-de-Cobre antes das 16:00 para ir a Copperfall."
+  }
+ ],
+ "hint.stuck.ember_10": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Abra as três válvulas do vale na Fazenda Folha-do-Sol, no Chalé Flor-de-Geada e no Observatório do Crepúsculo, depois volte ao Solar do Nabo."
+  }
+ ],
+ "hint.stuck.lumi_04": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Vá ao campo do Solar do Nabo ao entardecer e regue trilhas úmidas para atrair vaga-lumes aos cinco potes."
+  }
+ ],
+ "hint.stuck.lumi_05": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Espere a noite no campo do Solar para defender Lumi e depois acenda os quatro postes de vigília apagados nos cantos do quintal do Observatório."
+  }
+ ],
+ "hint.stuck.lumi_06": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Prepare tinta com Berinjela Sino-Noturno e Cogumelos-Brilho, depois entre no Observatório do Crepúsculo para encadernar os oito diários da Lumi."
+  }
+ ],
+ "hint.stuck.lumi_07": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Busque a lente com Ember na Forja e as engrenagens com Chime na Musgo & Chave ou em Copperfall, depois volte ao Observatório."
+  }
+ ],
+ "hint.stuck.lumi_08": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Entre na Gruta Submersa ao norte da nascente superior e drene a comporta mais baixa até o Santuário Submerso."
+  }
+ ],
+ "hint.stuck.lumi_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Misture Milho-Estelar, Repolho-da-Lua, orvalho de Flor-de-Geada e um Núcleo de Brasa em Óleo Estelar, e leve ao Observatório do Crepúsculo."
+  }
+ ],
+ "hint.stuck.lumi_10": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Leve a chama compartilhada à noite às cinco lanternas: no Solar, em Folha-do-Sol, na Forja, no Chalé e no Observatório."
+  }
+ ],
+ "hint.stuck.bramble_04": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Prepare três potes de conservas de inverno na copa do Solar e encontre Bramble do lado de fora da Musgo & Chave."
+  }
+ ],
+ "hint.stuck.bramble_05": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Espere a nevasca de Inverno no Solar do Nabo e siga as pegadas de lobo a leste, rumo aos campos nevados."
+  }
+ ],
+ "hint.stuck.bramble_06": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Vá ao pomar nevado ao lado do Chalé Flor-de-Geada para dispor as seis árvores de Flor-de-Geada e os três Braseiros."
+  }
+ ],
+ "hint.stuck.bramble_07": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Leve dois Cogumelos-Brilho da Trilha das Raízes e um Lírio-de-Geada a Vesper, depois entregue xícaras diárias a Bramble no Chalé Flor-de-Geada."
+  }
+ ],
+ "hint.stuck.bramble_08": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Desça sozinha a escada do guardião atrás do Chalé Flor-de-Geada — ou pela Caverna de Geada — até o salão do portão."
+  }
+ ],
+ "hint.stuck.bramble_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Pegue latão com Ember na Forja, Cristal de Geada no santuário da Caverna de Geada e leve o selo ao salão do portão da Cidadela Subterrânea."
+  }
+ ],
+ "hint.stuck.bramble_10": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Visite o Chalé Flor-de-Geada na noite do solstício de Inverno para manter a vigília da meia-noite no pomar com Bramble."
+  }
+ ],
+ "hint.word.pip": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Pip está rondando a cerca com aquele pulinho de 'tive uma grande ideia' faz três dias. Melhor ir ouvi-la antes que ela exploda.",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Aquela brotinho fica acenando e se segurando sempre que passo. Claramente quer pedir algo—melhor ir logo lá e resolver isso.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "hint.word.ember": [
+  [
+   {
+    "who": "Arabella",
+    "text": "A sujinha de graxa fica olhando para cima da bancada toda vez que eu passo. Ela tem algo para pedir. Melhor ouvir antes que quebre uma chave.",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Ember está batucando o martelo num ritmo impaciente faz três manhãs seguidas. Seja o que for que esteja tramando, é melhor eu ir ouvir.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "hint.word.lumi": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Lumi tem segurado o caderno fechado com dois dedos sempre que nos cruzamos—sinal claro de que tem algo na cabeça. É melhor eu ir perguntar.",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "A astrônoma começou a falar há três dias e se perdeu num murmúrio educado. Se eu não for provocá-la, ela fica nessa educação até o inverno.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "hint.word.bramble": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Bramble parou no meu portão três manhãs seguidas e saiu sem dizer nada. Para ela, isso praticamente conta como gritar por uma audiência.",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "A guardiã do gelo tem algo pesando na testa e se recusa a mandar bilhete. Acho que vou ter de subir lá e arrancar isso dela.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "hint.grow.lumi.glass": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ah... {crop} está fora de época agora, mas a estufa de vidro da Pip junto ao lago ignora o calendário. Barnaby, no Musgo & Chave, vende a semente se você pedir."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Não se preocupe com o calendário para {crop}: dentro da estufa de vidro nasce até hoje, e Barnaby guarda a semente enquanto você precisar."
+  }
+ ],
+ "hint.grow.lumi.noglass": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "{crop} está fora de época, receio. Pip anda querendo construir uma estufa de vidro — sob vidro cresceria em qualquer estação. Senão, esperamos. Sou boa em esperar."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A terra aberta dorme para {crop} agora. Só uma estufa de vidro da Pip a acordaria fora de época—ou deixamos o ano girar no seu tempo."
+  }
+ ],
+ "hint.grow.lumi.hollow": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A Flor-de-Geada só bebe neve. O Recanto de Geada, no canto superior direito da sua fazenda, guarda neve o ano inteiro—e a semente está no carrinho junto à sua porta."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Mesmo no calor, a Flor-de-Geada se abre no Recanto de Geada, no canto superior direito da sua fazenda. Procure a semente no carrinho junto à porta do Solar."
+  }
+ ],
+ "hint.grow.ember.hollow": [
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Flor-de-Geada precisa de neve de verdade, parceira! Ainda bem que o Recanto de Geada, no canto superior direito da sua fazenda, fica gelado o ano todo—a semente está no carrinho."
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Não dá para plantar Flor-de-Geada em terra morna. Plante lá no Recanto de Geada, no canto superior direito da fazenda. A semente fica no carrinho."
+  }
+ ],
+ "hint.grow.ember.glass": [
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "{crop} está fora de época, é verdade, mas a estufa de vidro da Pip ri do calendário! Pegue a semente com Barnaby no Musgo & Chave e plante sob vidro."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Não precisa esperar um ano por {crop}—a estufa de vidro junto ao seu lago cresce qualquer coisa a qualquer hora, e Barnaby tem a semente!"
+  }
+ ],
+ "hint.grow.ember.noglass": [
+  {
+   "who": "Ember",
+   "face": "pout",
+   "text": "Que pena: {crop} está fora de época agora. A Pip vive falando em construir uma estufa de vidro que ignora o calendário—senão, o jeito é esperar a estação voltar."
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Não brota lá fora até a estação virar, majestade. A menos que você ajude a Pip a erguer uma estufa de vidro, {crop} vai ter que esperar."
+  }
+ ],
+ "hint.grow.bramble.glass": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "{crop} está fora de época. A estufa de vidro junto ao lago ignora o calendário. Barnaby, no Musgo & Chave, tem a semente."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Você não vai cultivar {crop} em campo aberto hoje. Use a estufa de vidro e peça a semente ao Barnaby."
+  }
+ ],
+ "hint.grow.bramble.noglass": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "{crop} está fora de época. A brotinho quer construir uma estufa de vidro—sob vidro cresceria agora. Senão, espere o ano virar."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Estação errada para {crop}. Ou ajude a Pip a erguer a estufa de vidro, ou espere os meses certos voltarem."
+  }
+ ],
+ "hint.taste.pip": [
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Dica de padeira, querida: a Pip trocaria o chapéu de palha por uma Fruta-do-Sol fresca—ou por uma Torta de Mel quentinha, se o seu forno estiver aceso."
+  },
+  {
+   "who": "Saffron",
+   "face": "smug",
+   "text": "Quer ver as asas da Pip vibrarem, querida? Coloque uma Fruta-do-Sol madura ou uma Torta de Mel nas mãos dela e veja o sorriso atravessar o prado."
+  }
+ ],
+ "hint.taste.ember": [
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Aquela moça da forja esquece o jantar metade da semana, querida. Leve uma Pimenta-de-Fogo ou uma tigela de Ensopado Picante para a Ember e veja ela largar o martelo na hora."
+  },
+  {
+   "who": "Saffron",
+   "face": "smug",
+   "text": "Entre nós duas, querida, a Ember funciona a fogo: dê a ela uma Pimenta-de-Fogo firme ou um Ensopado Picante quente e você ganha uma amiga para a vida toda."
+  }
+ ],
+ "hint.taste.lumi": [
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "A Lumi se ilumina toda com um Repolho-da-Lua, querida—e uma tigela de Sopa Luz-Estelar mantém ela sorrindo bem depois da meia-noite."
+  },
+  {
+   "who": "Saffron",
+   "face": "smug",
+   "text": "Se você subir até a lanterna da Lumi, querida, leve um Repolho-da-Lua fresco ou uma Sopa Luz-Estelar—nada aquece uma vigia silenciosa mais depressa."
+  }
+ ],
+ "hint.taste.bramble": [
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "A Bramble faz pose de pedra, querida, mas nunca recusa uma Cenoura de Geada ou uma Flor-de-Geada—e com um Chá Gelado de Geada ela quase sorri."
+  },
+  {
+   "who": "Saffron",
+   "face": "smug",
+   "text": "Segredo de trás do balcão, querida: leve para a Bramble uma Cenoura de Geada crocante ou uma Flor-de-Geada—ou um bom Chá Gelado de Geada—e veja o gelo derreter."
+  }
+ ],
+ "hint.planned.ember_04": [
+  {
+   "who": "Arabella",
+   "text": "(A lâmpada da forja ainda estava acesa depois da meia-noite. Eu disse que ia dar uma olhada em Ember na Forja Roda-de-Cobre — melhor ir logo.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Ainda nenhum sinal da Ember na estrada. Se ela se fundiu à própria bigorna dentro da Forja Roda-de-Cobre, vou ter de arrancá-la de lá pessoalmente.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Três dias sem uma única opinião barulhenta sobre meus canos de cobre. Isso não é normal para a Ember. Forja Roda-de-Cobre, hoje.)",
+   "face": "grim"
+  }
+ ]
+}

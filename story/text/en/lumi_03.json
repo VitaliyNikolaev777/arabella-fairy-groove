@@ -1,0 +1,77 @@
+{
+ "lumi_03.no_soup": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Star Corn, and patience. The soup tastes best a little after dusk."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I am not cooking for you. I am testing a recipe. You may be present for the test."
+  }
+ ],
+ "lumi_03.porch": [
+  {
+   "who": "",
+   "text": "Two bowls on the porch step. The first stars come out over the turnips."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Eat. It is adequate. I measured everything twice."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Mm... it tastes the way I hoped it would. Thank you for remembering it for me."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "My lantern shines a little warmer when you visit. Have you been stargazing from your porch?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I was NOT stargazing! I was checking nocturnal dew condensation on the Moonmelons!"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Of course. Then I will walk beside you, if I may. Wherever you go after dark, take the lantern with you — and me."
+  },
+  {
+   "who": "",
+   "text": "Lumi can now walk with you: her lantern mends Arabella slowly.  ♥ Lumi: 3"
+  }
+ ],
+ "lumi_03.plan": [
+  {
+   "who": "Arabella",
+   "text": "(Lumi stayed out on those cold flagstones till her sleeves were stiff with dew, and never once complained or asked for a thing.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Honestly, keeping watch over an entire valley on an empty stomach and a thin cloak is appalling logistics.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Star Corn ripens in Autumn. Simmered right, it makes a glowing broth that keeps night chill out of a person's fingers.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "(Star Corn, then. One hot bowl, after dusk, under the Autumn stars. I am testing a recipe. That is all this is.)"
+  }
+ ],
+ "lumi_03.goal_soup": [
+  {
+   "who": "",
+   "text": "Cook Starlight Soup (2 Star Corn) and take Lumi a bowl."
+  }
+ ]
+}

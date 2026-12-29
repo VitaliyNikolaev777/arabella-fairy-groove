@@ -1,0 +1,296 @@
+{
+ "ending.good": [
+  {
+   "who": "",
+   "text": "Luz dourada banha Arabella. O selo do Conselho se rompe limpo — sua aura demoníaca volta a arder plena, e as asas brilhantes permanecem vivas às suas costas.",
+   "sting": "triumph"
+  },
+  {
+   "who": "",
+   "text": "Além das portas de ferro abertas, a grande estrada até seu trono de obsidiana reluz livre e convidativa."
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "A maldição acabou. Seu poder voltou, e o caminho de casa está aberto.",
+   "pose": "sad"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Ah... se quiser voltar aos seus salões, Arabella, nós nos lembraremos de você toda noite.",
+   "pose": "sad"
+  },
+  {
+   "who": "",
+   "text": "Arabella olha uma vez para a estrada sombria, então segura as pesadas portas de ferro e as bate com as próprias mãos."
+  },
+  {
+   "who": "",
+   "text": "Uma única flor violeta — Carranca da Arabella — desabrocha na fenda do ferro, selando-a. Arabella cruza os braços e ergue o queixo."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hmph! Que o Conselho ouça alto e claro: eu vou ficar. Estritamente pela colheita!",
+   "pose": "joy",
+   "emote": "turnip"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Quem mais operaria a Bomba Lunar, vigiaria os nabos e impediria essas quatro de desmaiar ou congelar?!)",
+   "pose": "blush"
+  },
+  {
+   "stage": "exit",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Nossa!! Você fechou!! Vai mesmo ficar no nosso valezinho pra sempre?!",
+   "pose": "joy",
+   "emote": "flower"
+  },
+  {
+   "stage": "exit",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "UAU!! Essa é a minha coinventora!! Esquece o nome antigo — daqui pra frente a gente chama esse lugar de Groove!",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Arabella Fairy Groove. Péssimo trocadilho. Aprovado.",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Que adorável... um vale inteiro que enfim conhece o próprio nome.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "P-parem de comemorar! É mera realocação eficiente do quartel-general imperial! ...Agora subam. Eu fiz sopa.",
+   "pose": "tender",
+   "emote": "heart"
+  },
+  {
+   "who": "",
+   "text": "De braços dados, as cinco deixam as pedras profundas rumo à luz da manhã do Groove."
+  }
+ ],
+ "ending.good.letter": [
+  {
+   "who": "Letter",
+   "text": "Decreto Final do Conselho das Fadas. Cláusula 1: Pena cumprida na íntegra. Quatro amizades genuínas comprovadas sem sombra de dúvida burocrática."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Solar do Nabo escriturado em definitivo para Lady Arabella, asas opcionais, foice mantida."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: O registro do vale foi atualizado para 'o Groove'. Com alegria imensurável, o Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "'Alegria imensurável'?! ...Tsc. Pregue perto da prateleira de receitas.",
+   "pose": "blush"
+  }
+ ],
+ "ending.tsundere": [
+  {
+   "who": "",
+   "text": "Manhã no Solar do Nabo. Nerine pousa um envelope bem dobrado do Conselho no corrimão da varanda.",
+   "sting": "comic"
+  },
+  {
+   "who": "Letter",
+   "text": "Aviso Provisório, Cláusula 1: Embora a Sombra tenha recuado, o portão da Cidadela Subterrânea segue destrancado e seu círculo, incompleto."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Sua estadia no Solar do Nabo fica prorrogada até que cada vínculo floresça por completo. Com otimismo comedido, o Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Prorrogada?! Mais estações de nabos, válvulas vazando, mato teimoso e chá sem fim?! Que ultraje burocrático inadmissível!",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Exijo um recurso formal! Tenho reinos para — bem, canteiros para irrigar primeiro, obviamente!",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Ainda bem. Eu não estava pronta para deixá-las ainda. Nem de perto.)",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Pois bem! Se o Conselho insiste em prolongar meu exílio, cultivarei a colheita mais gloriosa que já viram!",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "Lá no fundo da Caverna de Geada, o portão entreaberto aguarda o dia em que ela estiver pronta para voltar."
+  }
+ ],
+ "ending.thorn": [
+  {
+   "who": "",
+   "text": "Arabella pousa a pequena mão na palma gélida da Sombra. As asas brilhantes se desfazem em cinzas.",
+   "sting": "sad"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Escolha sábia, Imperatriz. Deixe a terra e os nabos para as criaturas pequenas."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "...Assim é mais silencioso.",
+   "pose": "sad"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Bem mais silencioso. Sem mato batendo à porta ao amanhecer. Sem mecânicas desastradas. Sem lanternas perguntando seu nome."
+  },
+  {
+   "who": "",
+   "text": "Juntas, atravessam as portas de ferro. Atrás delas, a Cidadela Subterrânea se fecha em silêncio."
+  },
+  {
+   "stage": "exit",
+   "who": "Arabella",
+   "side": "left"
+  },
+  {
+   "stage": "exit",
+   "who": "Shadow",
+   "side": "right"
+  },
+  {
+   "who": "",
+   "text": "No salão de obsidiana, dez mil chifres se curvam sob um teto de pedra sem janelas."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "...Silêncio na corte.",
+   "pose": "calm"
+  },
+  {
+   "who": "",
+   "text": "Lá em cima, numa casa vazia junto a uma lagoa tomada pelo mato, a flor tímida no parapeito empoeirado voltou a se fechar."
+  }
+ ],
+ "ending.after": [
+  {
+   "who": "",
+   "text": "A luz do sol banha o Solar do Nabo. Sprocket pia baixinho lá fora, já erguendo o regador.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Hmph. Poder demoníaco restaurado por completo, e qual é a primeiríssima crise imperial da manhã?",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "O campo sul precisa ser colhido, Pip quer ajuda com mudas e Ember deixou uma válvula frouxa."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "(Exilada para colher, condenada a se importar. ...Suponho que posso conviver com isso.) Foice em punho. De volta ao trabalho.",
+   "pose": "tender",
+   "emote": "heart"
+  }
+ ],
+ "ending.thorn.back": [
+  {
+   "who": "",
+   "text": "Aquele caminho nunca foi o único. A manhã anterior ao portão se abre fresca e luminosa sobre o Solar do Nabo."
+  },
+  {
+   "who": "",
+   "text": "A flor tímida ainda espera no parapeito, a foice se apoia junto à porta, e cada amizade continua aberta à sua escolha."
+  }
+ ],
+ "ending.good.groove": [
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Ai, não! Pintei a plaquinha nova do vale com tanta pressa que escrevi 'Arabella Fairy Groove' com DOIS Os! Devo raspar?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "(Dois Os. 'Groove'. Ridículo... e estranhamente cativante.) Deixe assim! Uma imperatriz jamais admite erro de grafia — fica o Groove mesmo!"
+  }
+ ],
+ "ending.good.done": [
+  {
+   "who": "",
+   "text": "O portão está selado e o Groove é seu lar. Campos, masmorras e vizinhos ficam aqui pelo tempo que quiser jogar."
+  }
+ ],
+ "ending.tsundere.done": [
+  {
+   "who": "",
+   "text": "A Sombra voltará, e você também pode voltar. O salão do portão segue aberto, e cada amizade completa traz uma amiga escada abaixo para quebrar uma das fases dela."
+  }
+ ]
+}

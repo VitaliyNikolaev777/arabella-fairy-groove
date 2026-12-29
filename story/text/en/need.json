@@ -1,0 +1,71 @@
+{
+ "need.hollow": [
+  {
+   "who": "",
+   "text": "Thick tangled roots block the descent to the deep hollow. Nothing down there calls to Arabella today."
+  }
+ ],
+ "need.shrine-stair": [
+  {
+   "who": "",
+   "text": "Dark water brims over the lowest cistern steps. Only Lumi's watch-lantern can wake the sluice that drains this stair."
+  }
+ ],
+ "need.warden-stair": [
+  {
+   "who": "",
+   "text": "A narrow frost-bound stair behind the Chalet, locked fast with a Council ward. It is not yet hers to walk."
+  }
+ ],
+ "need.keep-door": [
+  {
+   "who": "",
+   "text": "An ancient iron keep door sealed by three dark crests — root, cistern, and frost. All three deep shrines must be reached first."
+  }
+ ],
+ "need.vault-trapdoor": [
+  {
+   "who": "",
+   "text": "Ember's cellar trapdoor is bolted tight from below with three brass latches. Whatever she hides down there is not open yet."
+  }
+ ],
+ "need.gate": [
+  {
+   "who": "",
+   "text": "The great iron gate to the underworld looms silent and cold. Its time has not yet come."
+  }
+ ],
+ "need.orchard-gate": [
+  {
+   "who": "",
+   "text": "A weathered timber gate stands bound with a rusted chain along the east slope. Fruit trees and quiet beehives wait behind the hedge."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Prime orchard slope, chained shut and sitting idle! Somebody in town holds the deed to this land — likely Barnaby."
+  }
+ ],
+ "need.workbench": [
+  {
+   "who": "Arabella",
+   "text": "Hmph. The brass latch will not budge, and the vise is clamped shut tight. Locked.",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "There is a little anvil crest stamped right into the brass. That must belong to the goggled fairy hammering away just over there.",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Ordinarily I would melt this clasp with one snap of imperial fire. Instead, my power is sealed and I am stuck with glittery wings.)",
+   "face": "grim"
+  },
+  {
+   "who": "Arabella",
+   "text": "Unacceptable! Am I genuinely expected to walk over there and ASK her to open it?!",
+   "face": "anger"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "bramble_09.start": [
+  {
+   "who": "",
+   "text": "一週間後。地下城の門がうめき、霜で固めた錠に黒い亀裂が這う。ブランブルはひとり、杖で門を支えていた。",
+   "sting": "mystery"
+  },
+  {
+   "who": "",
+   "text": "番人の階段に足音が響く。ブランブルが顔を上げると、アラベラが松明の光の中に歩み出た。"
+  },
+  {
+   "stage": "enter",
+   "who": "Arabella",
+   "side": "left"
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "アラベラ。古い封印が割れかけている。門が引いている間は、ここに下りてくるな。",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "なら、新しい封印に要るものを教えなさい。霜の結晶、鍛えた真鍮、それから何ですの？",
+   "pose": "resolve"
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "…門が従う者の、体の一部。でなければ鉄は言うことを聞かない。",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "では火鉢に火を入れなさい。あなたがひとりで支えるのを眺めるために、この階段を下りてきたのではありませんわ。"
+  }
+ ],
+ "bramble_09.seal": [
+  {
+   "who": "",
+   "text": "アラベラは鎌を抜くと、自らの角の先に刃をぴたりと当て、黒曜石のような小さなかけらを打ち落とした。",
+   "sting": "shock"
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "アラベラ。そこまでしなくても――",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "刻み目であって、傷ではありませんわ。影が這い出す前に、結晶と真鍮の中へ落としなさい。",
+   "pose": "resolve"
+  },
+  {
+   "who": "",
+   "text": "角のかけらは澄んだ音とともに霜と真鍮の印章に溶け込んだ。亀裂から影の小鬼がなだれ出る。"
+  }
+ ],
+ "bramble_09.hold": [
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "封印に近づけるな。あと三十秒。"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "鉄の向こうへお戻りなさい、害虫ども！　わたくしはどこへも行きませんわ！"
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "もうすぐ結べる。錠に触れさせるな。"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "呪文を仕上げなさい、番人！　一匹たりとも通しませんわ！"
+  }
+ ],
+ "bramble_09.after": [
+  {
+   "who": "",
+   "text": "青い霜の波が鉄の扉を走り抜けた。ささやきが止む。角のかけらの封印が、石の中で固く輝いている。",
+   "sting": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "自分の帰り道を封じた。自分の一部で。なぜだ。",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "玉座にいた頃、わたくしは誰も信じませんでしたわ。将軍も、相談役も、扉の外の衛兵も。",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "わたくしを見張れと命じられた者は誰であれ、逃げるか折れるまで、叩きのめしてきましたの。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "わたくしを見張れと言われた者は、皆壊してきた。…あなたは、許すことにする。妙な空気にしないで。",
+   "pose": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "アラベラ…"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "霜の妖精の信頼を得たな、アラベラ。真冬の花より珍しい。",
+   "pose": "tender",
+   "emote": "snowflake"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "ふ、ふん。それにこの角の刻み目で、わたくしはいっそう恐ろしげに見えますもの。これでおあいこですわ。",
+   "pose": "blush"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "似合っている。上へ来い。報告書抜きの茶をポット一杯、借りがある。",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "…ポット二杯よ。一週間分、埋め合わせてもらうわ。",
+   "pose": "calm"
+  }
+ ],
+ "bramble_09.wait": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "封印はあと数日もつ。一週間たって、頭が冷えたら来い。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "頭なら十分に冷えていますわ。よろしい…霜がゆるむ頃に、また来ますわ。",
+   "pose": "resolve"
+  }
+ ],
+ "bramble_09.brass": [
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "頑固で危なくて、でもやらなきゃなんねえことをやる奴の顔だな、それ。ほら、アタシの一番きれいな真鍮の延べ棒だ。何も聞かねえよ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "ふ、ふん。顔を読みすぎですわ、鍛冶妖精。…ありがとう、エンバー。"
+  }
+ ],
+ "bramble_09.crystal": [
+  {
+   "who": "",
+   "text": "アラベラは洞窟の祠から、青い霜の結晶のきれいな欠片を打ち欠いた。手袋ごしにも刺すほど冷たい。"
+  }
+ ],
+ "bramble_09.reward": [
+  {
+   "who": "",
+   "text": "鉄の門は、アラベラ自身の角の欠片で封じられた。ブランブルは再び彼女の隣を歩く。"
+  }
+ ],
+ "bramble_09.part": [
+  {
+   "who": "",
+   "text": "{item} {have}／{need}（{from}）"
+  }
+ ],
+ "bramble_09.from_shrine": [
+  {
+   "who": "",
+   "text": "水晶の祠から"
+  }
+ ],
+ "bramble_09.ask_ember": [
+  {
+   "who": "",
+   "text": "エンバーに頼む"
+  }
+ ],
+ "bramble_09.goal_parts": [
+  {
+   "who": "",
+   "text": "悪魔のしたこと：{parts}。そのあと番人の階段を下りて門の間へ。"
+  }
+ ],
+ "bramble_09.note_days": [
+  {
+   "who": "",
+   "text": "あと{n}日。"
+  }
+ ],
+ "bramble_09.goal_alone": [
+  {
+   "who": "",
+   "text": "門の間。ブランブルがひとりで錠を押さえている。"
+  }
+ ],
+ "bramble_09.goal_sealed": [
+  {
+   "who": "",
+   "text": "門の間。封印は保たれている：霜と、真鍮と、角のかけら。"
+  }
+ ],
+ "bramble_09.goal_voices": [
+  {
+   "who": "",
+   "text": "門の間。鉄の向こうから声がする。"
+  }
+ ],
+ "bramble_09.goal_hold": [
+  {
+   "who": "",
+   "text": "ブランブルの詠唱が終わるまで門の間を守り抜く：{seconds}秒"
+  }
+ ],
+ "bramble_09.done": [
+  {
+   "who": "",
+   "text": "アラベラ自身の角のかけらで封じられた。ブランブルは再び隣を歩き、角の小さな欠けはずっと残る。"
+  }
+ ],
+ "bramble_09.plan": [
+  {
+   "who": "Arabella",
+   "text": "（ブランブルが振り返りもせず番人の階段を上ってから、もう一週間。一度も農場へ降りてきていないわ。）",
+   "face": "grim"
+  },
+  {
+   "who": "Arabella",
+   "text": "（洞窟の下の鉄の門は、ひび割れた霜の奥でまだ軋んでいるのに。頑固な馬鹿――砕けるまで一人で立つ気だわ、助けを乞うくらいなら凍りつくほうを選ぶ人よ。）",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "（結構よ。頼まないなら押しかけてやるわ。洞窟の青い霜の結晶、錠を支えるエンバーの真鍮――ほかに門が何を求めようと、くれてやるわ。）",
+   "face": "determined"
+  },
+  {
+   "who": "Arabella",
+   "text": "（わたくしの古い門の前で、誰ひとり孤独に番をさせたりしない。絶対に。）",
+   "face": "grim"
+  }
+ ]
+}

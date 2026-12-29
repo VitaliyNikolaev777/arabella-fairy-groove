@@ -1,0 +1,77 @@
+{
+ "gear.oil": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Ei, testa este óleo de foice! Uma demão dá elemento à lâmina o dia todo — fogo, geada ou luz estelar!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Alquimia eficaz, mas por que o frasco tem formato de margarida gordinha com rolha rosa?!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Hehe! Era o único vidro que sobrou no Barnaby! Não estraga a queima nem um pouco!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Temida imperatriz passando óleo de batalha de um frasquinho de flor...) Hum! Passe para cá antes que alguém veja!"
+  }
+ ],
+ "gear.sickle-brass": [
+  {
+   "who": "",
+   "text": "Ember ergue do tanque de têmpera uma reluzente Foice de Latão, com o vapor ainda subindo da lâmina em crescente."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Forjada direto das suas barras da masmorra! Corte pesado, balanço limpo — dá uma voltinha com ela, Vossa Majestade!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Equilíbrio primoroso. Nenhuma folga na espiga. Meu próprio minério, moldado por uma ferreira à altura."
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Hehe! Espera só os cogumelos da Trilha das Raízes conhecerem esse fio!"
+  }
+ ],
+ "gear.sickle-moonsteel": [
+  {
+   "who": "",
+   "text": "Uma foice prata-pálida repousa sobre lã escura na bigorna, refletindo o brilho da forja como um filete de lua invernal."
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Aço-Lunar. A melhor lâmina que já martelei na vida. Não tenho mais nada a ensinar a esse fio."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "(Ela nem está fazendo piada.) ...Parece não ter peso na minha mão, Ember. Obrigada."
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "Cuida bem dela, parceira. E deixa ela cuidar de você."
+  }
+ ],
+ "gear.apron": [
+  {
+   "who": "",
+   "text": "Arabella amarra o grosso avental tecido nas costas, testando os bolsos reforçados e a barra resistente."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Espera — cabe certinho nos meus ombros e não prende as asas?!) Hum! Estritamente armadura de campo contra impactos! Nada de aconchegante!"
+  }
+ ]
+}

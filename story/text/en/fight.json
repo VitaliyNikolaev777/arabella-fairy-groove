@@ -1,0 +1,74 @@
+{
+ "fight.level": [
+  {
+   "who": "",
+   "text": "Level {level}!"
+  }
+ ],
+ "fight.tired_reap": [
+  {
+   "who": "",
+   "text": "Not enough Vigor to spin Reap — eat or drink first."
+  }
+ ],
+ "fight.weak": [
+  {
+   "who": "",
+   "text": "Weak!"
+  }
+ ],
+ "fight.glance": [
+  {
+   "who": "",
+   "text": "Armoured: strike from behind"
+  }
+ ],
+ "fight.bond_stolen": [
+  {
+   "who": "",
+   "text": "The Hollow Wick stole that! Strike its glowing glass chest when it inhales to take it back."
+  }
+ ],
+ "fight.bond_nobody": [
+  {
+   "who": "",
+   "text": "Nobody is walking beside me right now."
+  }
+ ],
+ "fight.bond_distant": [
+  {
+   "who": "",
+   "text": "{who} isn't ready for that move yet — deepen the bond first."
+  }
+ ],
+ "fight.bond_used": [
+  {
+   "who": "",
+   "text": "That move only fires once per room — rely on the sickle!"
+  }
+ ],
+ "fight.too_tired": [
+  {
+   "who": "",
+   "text": "Too tired."
+  }
+ ],
+ "fight.wrath_low": [
+  {
+   "who": "",
+   "text": "Wrath gauge isn't full yet — keep swinging!"
+  }
+ ],
+ "fight.link": [
+  {
+   "who": "",
+   "text": "Link attack!"
+  }
+ ],
+ "fight.flare": [
+  {
+   "who": "",
+   "text": "Demon Flare!"
+  }
+ ]
+}

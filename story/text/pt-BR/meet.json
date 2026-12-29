@@ -1,0 +1,143 @@
+{
+ "meet.barnaby": [
+  {
+   "who": "Barnaby",
+   "face": "joy",
+   "text": "Musgo & Chave, sementes e miudezas. Olho no degrau e nos preços e vamos nos dar bem."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Já negociei a rendição de fortalezas. Dou conta de um vendedor de nabos."
+  }
+ ],
+ "meet.saffron": [
+  {
+   "who": "Saffron",
+   "face": "worry",
+   "text": "Olha ela aí! Tá abatida, flor. Quando foi a última vez que comeu algo com mel?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Não estou “abatida”. Sou esguia. Por estratégia. ...Que tipo de mel?"
+  }
+ ],
+ "meet.nerine": [
+  {
+   "who": "Nerine",
+   "face": "joy",
+   "text": "As cartas do Solar vêm por água, então chegam comigo! Hoje nada. Amanhã, quem sabe!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Não espero correspondência. Quem me escreveria? ...Não responda."
+  }
+ ],
+ "meet.vesper": [
+  {
+   "who": "Vesper",
+   "face": "smug",
+   "text": "Hum. Boa cor. Olhos claros. Leve caso de orgulho. Tenho tintura pra dois desses."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Meu orgulho goza de perfeita saúde, boticária."
+  }
+ ],
+ "meet.rivet": [
+  {
+   "who": "Rivet",
+   "face": "neutral",
+   "text": "Guilda aberta. Bancas caras. Trabalho honesto."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "(Três frases. Gostei dele.) Aceitável."
+  }
+ ],
+ "meet.maris": [
+  {
+   "who": "Maris",
+   "face": "neutral",
+   "text": "Cada peça no mercado passa pelos testes da guilda. Você paga pelos testes. Vale a pena."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Então espero que dure mais do que eu."
+  }
+ ],
+ "meet.chime": [
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "É verdade que conhece a Ember? A EMBER? Ela ainda cantarola quando lima uma engrenagem?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Sem parar. É intolerável. ...Em ré."
+  }
+ ],
+ "meet.bramble_at_shop": [
+  {
+   "who": "",
+   "text": "Uma fada de branco lê os rótulos das sementes um a um, como se procurasse erros."
+  }
+ ],
+ "meet.bramble_at_home": [
+  {
+   "who": "",
+   "text": "No terraço de pedra há uma fada de branco, varrendo uma laje de cada vez com reprovação nítida e metódica."
+  }
+ ],
+ "meet.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Você é a dos chifres. O vale comenta. Disseram que era mais alta."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "O vale que se... Tenho EXATAMENTE a altura ideal para uma fada de minha posição!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Hum. Cuido das encostas frias lá na caverna. Vai me ver pouco até a geada."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Nem ia procurar."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Ótimo. Quando sua primeira safra congelar, tente não levar pro lado pessoal."
+  }
+ ],
+ "meet.lumi_by_day": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Ah... uma visita à luz do dia. Antes do anoitecer só metade de mim está aqui. Vá à sua roça à noite. Faço vigília lá."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Faz vigília na MINHA roça? Desde quando? ...Humf. Vamos discutir isso. À noite."
+  }
+ ],
+ "meet.bramble_in_spring": [
+  {
+   "who": "",
+   "text": "Todas as venezianas da sala estão trancadas num dia claro de primavera. Uma fada de branco encara a porta aberta atrás de Arabella com reprovação glacial."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "map.note_toll": [
+  {
+   "who": "",
+   "text": "コッパーフォール街道の通行料は{toll}デュー。"
+  }
+ ],
+ "map.note_paid": [
+  {
+   "who": "",
+   "text": "真鍮の通行料箱に{toll}デューを入れた。コッパーフォールへの山道は、これでずっと通れる。"
+  }
+ ],
+ "map.here": [
+  {
+   "who": "",
+   "text": "{place}：アラベラは今ここ。   {button}  とどまる   ·   {clock}"
+  }
+ ],
+ "map.walk": [
+  {
+   "who": "",
+   "text": "{place}：道なりに{minutes}分。   {button}  歩いて行く   ·   {back}  とどまる   ·   {clock}"
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "journal.road": [
+  {
+   "who": "",
+   "text": "Chegue ao Solar do Nabo."
+  },
+  {
+   "who": "",
+   "text": "Faça a primeira colheita."
+  },
+  {
+   "who": "",
+   "text": "Desça a Trilha das Raízes sob o velho carvalho e enfrente a podridão."
+  },
+  {
+   "who": "",
+   "text": "Abra as comportas da Gruta Submersa."
+  },
+  {
+   "who": "",
+   "text": "Chegue ao fundo da Caverna de Geada."
+  },
+  {
+   "who": "",
+   "text": "Chegue ao fundo dos três locais."
+  },
+  {
+   "who": "",
+   "text": "Ache a descida pela Cidadela Subterrânea."
+  },
+  {
+   "who": "",
+   "text": "Chegue ao salão do portão."
+  },
+  {
+   "who": "",
+   "text": "Atenda à intimação."
+  },
+  {
+   "who": "",
+   "text": "Encare a Sombra da Imperatriz."
+  }
+ ],
+ "journal.between": [
+  {
+   "who": "",
+   "text": "Aprenda a fazer amizades verdadeiras."
+  }
+ ],
+ "journal.together_titles": [
+  {
+   "who": "",
+   "text": "Feira da Primeira Colheita"
+  },
+  {
+   "who": "",
+   "text": "A Mesa Longa"
+  },
+  {
+   "who": "",
+   "text": "A Intimação"
+  }
+ ],
+ "journal.served": [
+  {
+   "who": "",
+   "text": "A sentença está cumprida."
+  }
+ ],
+ "journal.served_text": [
+  {
+   "who": "",
+   "text": "Ela fica para a colheita."
+  }
+ ],
+ "journal.now": [
+  {
+   "who": "",
+   "text": "Agora: {goal}"
+  }
+ ],
+ "journal.all_five": [
+  {
+   "who": "",
+   "text": "As cinco"
+  }
+ ],
+ "journal.all_five_later": [
+  {
+   "who": "",
+   "text": "Todas as cinco  ·  por vir"
+  }
+ ],
+ "journal.card_not_met": [
+  {
+   "who": "",
+   "text": "Ainda não conhecida."
+  }
+ ],
+ "journal.card_season": [
+  {
+   "who": "",
+   "text": "Aguarda {season}."
+  }
+ ],
+ "journal.card_under_way": [
+  {
+   "who": "",
+   "text": "Em andamento."
+  }
+ ],
+ "journal.card_ready": [
+  {
+   "who": "",
+   "text": "Pronta: vá falar com ela."
+  }
+ ],
+ "journal.card_soon": [
+  {
+   "who": "",
+   "text": "Algo está na cabeça dela. Não vai demorar."
+  }
+ ],
+ "journal.card_time": [
+  {
+   "who": "",
+   "text": "Ela precisa de tempo primeiro: converse todo dia, caminhem juntas, dividam o almoço e leve algo de que ela goste."
+  }
+ ],
+ "journal.line_all": [
+  {
+   "who": "",
+   "text": "todos os dez"
+  }
+ ],
+ "journal.line_not_met": [
+  {
+   "who": "",
+   "text": "não se conhecem"
+  }
+ ],
+ "journal.line_season": [
+  {
+   "who": "",
+   "text": "aguarda {season}"
+  }
+ ],
+ "journal.line_under_way": [
+  {
+   "who": "",
+   "text": "em andamento"
+  }
+ ],
+ "journal.line_ready": [
+  {
+   "who": "",
+   "text": "pronto"
+  }
+ ],
+ "journal.line_time": [
+  {
+   "who": "",
+   "text": "precisa de tempo"
+  }
+ ],
+ "journal.first_harvest": [
+  {
+   "who": "",
+   "text": "a primeira colheita"
+  }
+ ],
+ "journal.first_canal": [
+  {
+   "who": "",
+   "text": "o primeiro canal"
+  }
+ ]
+}

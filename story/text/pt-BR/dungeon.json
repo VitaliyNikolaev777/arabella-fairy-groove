@@ -1,0 +1,204 @@
+{
+ "dungeon.steal": [
+  {
+   "who": "",
+   "text": "O Pavio Oco roubou {what}. Ataque o peito de vidro luminoso dele quando inspirar."
+  }
+ ],
+ "dungeon.steal_what": [
+  {
+   "who": "",
+   "text": "a técnica de elo"
+  },
+  {
+   "who": "",
+   "text": "a cesta de almoço"
+  },
+  {
+   "who": "",
+   "text": "sua Guarda"
+  }
+ ],
+ "dungeon.returned": [
+  {
+   "who": "",
+   "text": "{what} volta num estalo às mãos de Arabella."
+  }
+ ],
+ "dungeon.returned_what": [
+  {
+   "who": "",
+   "text": "A técnica de elo"
+  },
+  {
+   "who": "",
+   "text": "A cesta de almoço"
+  },
+  {
+   "who": "",
+   "text": "Guarda"
+  }
+ ],
+ "dungeon.basket_stolen": [
+  {
+   "who": "",
+   "text": "O Pavio Oco tem a cesta de almoço. Ataque o peito de vidro quando ele inspirar."
+  }
+ ],
+ "dungeon.parry": [
+  {
+   "who": "",
+   "text": "Guarda perfeita!"
+  }
+ ],
+ "dungeon.revived": [
+  {
+   "who": "",
+   "text": "Geleia de Beterraba-Coração! De pé de novo!"
+  }
+ ],
+ "dungeon.stone_sings": [
+  {
+   "who": "",
+   "text": "A pedra entoa {note}."
+  }
+ ],
+ "dungeon.stone_notes": [
+  {
+   "who": "",
+   "text": "nota grave e cheia"
+  },
+  {
+   "who": "",
+   "text": "nota vibrante"
+  },
+  {
+   "who": "",
+   "text": "nota suave e soprada"
+  },
+  {
+   "who": "",
+   "text": "nota aguda e límpida"
+  }
+ ],
+ "dungeon.tune": [
+  {
+   "who": "",
+   "text": "A água toca {n} notas. Observe as pedras."
+  }
+ ],
+ "dungeon.tune_wrong": [
+  {
+   "who": "",
+   "text": "A água se cala. Ouça de novo."
+  }
+ ],
+ "dungeon.tune_longer": [
+  {
+   "who": "",
+   "text": "A água responde com uma melodia mais longa."
+  }
+ ],
+ "dungeon.block_stuck": [
+  {
+   "who": "",
+   "text": "Nem um milímetro nessa direção."
+  }
+ ],
+ "dungeon.door_opens": [
+  {
+   "who": "",
+   "text": "Pedra range contra pedra. Caminho livre."
+  }
+ ],
+ "dungeon.door_shuts": [
+  {
+   "who": "",
+   "text": "A porta se fecha."
+  }
+ ],
+ "dungeon.shatter": [
+  {
+   "who": "",
+   "text": "O cristal se estilhaça e todos voltam a crescer nos lugares de origem."
+  }
+ ],
+ "dungeon.valve_swap": [
+  {
+   "who": "",
+   "text": "A roda gira. Uma bacia se esvazia e a outra se enche."
+  }
+ ],
+ "dungeon.valve_fill": [
+  {
+   "who": "",
+   "text": "A roda gira. A água entra com força."
+  }
+ ],
+ "dungeon.valve_drain": [
+  {
+   "who": "",
+   "text": "A roda gira. A água escoa."
+  }
+ ],
+ "dungeon.mimic_eyes": [
+  {
+   "who": "",
+   "text": "Ele cospe {got} Orvalho e encara a cesta de almoço. Dê um prato a ele e ele devolve um melhor."
+  }
+ ],
+ "dungeon.mimic_sulks": [
+  {
+   "who": "",
+   "text": "Ele cospe {got} Orvalho e fica emburrado. Queria algo da cesta de almoço."
+  }
+ ],
+ "dungeon.mimic_twice": [
+  {
+   "who": "",
+   "text": "O mímico mastiga {fed}, pensa um pouco e devolve dois do mesmo."
+  }
+ ],
+ "dungeon.mimic_better": [
+  {
+   "who": "",
+   "text": "O mímico mastiga {fed}, pensa um pouco e devolve algo melhor: {back}."
+  }
+ ],
+ "dungeon.witchlight_nobody": [
+  {
+   "who": "",
+   "text": "O fogo-fátuo tremula, à espera de quem ande ao lado dela."
+  }
+ ],
+ "dungeon.witchlight_ask": [
+  {
+   "who": "",
+   "text": "Fogo-fátuo  ·  quem vai com Arabella?"
+  }
+ ],
+ "dungeon.witchlight_comes": [
+  {
+   "who": "",
+   "text": "{who} sai da luz."
+  }
+ ],
+ "dungeon.witchlight_alone": [
+  {
+   "who": "",
+   "text": "Arabella segue sozinha."
+  }
+ ],
+ "dungeon.take_sickle": [
+  {
+   "who": "",
+   "text": "Enxada não é arma. Equipe a Foice primeiro."
+  }
+ ],
+ "dungeon.cleared": [
+  {
+   "who": "",
+   "text": "Sala limpa!  +40 de Orvalho"
+  }
+ ]
+}

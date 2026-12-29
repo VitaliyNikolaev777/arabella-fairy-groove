@@ -1,0 +1,380 @@
+{
+ "ember_05.start": [
+  {
+   "who": "",
+   "text": "Night in the waterwheel workshop. Outside, cracked summer soil lies dry. Inside, the Steam Pump shudders violently.",
+   "sting": "shock"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Pressure's climbing past the red! If the Steam Pump blows, the whole valley stays dry another week!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Then it does not blow. Tell me which valves vent the boiler and where the spare seals sit.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "You're staying in here with a live boiler?! Get clear if that dial hits the peg!",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "I have stood in dragonfire, forge-fairy. Open the parts tray and call the faults!",
+   "pose": "joy"
+  }
+ ],
+ "ember_05.barks": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Pressure's spiking! Vent the left valve!"
+  },
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "Flange cracked on pipe two! Toss me a seal!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Nice catch! Needle's dropping!"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Steam's howling! Watch your wings!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Valve vented! Call the next fault!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Hold steady, you stubborn brass beast!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Seal seated! That gauge obeys ME now!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Keep your hands clear of the manifold!"
+  }
+ ],
+ "ember_05.burst": [
+  {
+   "who": "",
+   "text": "A copper seam splits with a sharp hiss. Scalding steam blasts straight toward Ember's face.",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "Arabella steps between them and snaps her wings wide, taking the white cloud full across the feathers."
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Arabella!! Your wings-- why did you step in front of that?!",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Because you are holding the wrench! Stop staring and clamp the joint!",
+   "pose": "anger"
+  }
+ ],
+ "ember_05.confess": [
+  {
+   "who": "",
+   "text": "The brass needle trembles, drops out of the red, and settles dead centre. Quiet fills the workshop.",
+   "sting": "tender"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Arabella... your wing tips are blackened. You didn't even blink.",
+   "pose": "sad"
+  },
+  {
+   "who": "Ember",
+   "face": "sadness",
+   "text": "Last time a gauge did that I just... left. Walked out. Whole guild watching."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Well, tonight nobody is walking anywhere. Hand me the wrench. We fix it.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "...'We'?",
+   "pose": "surprise",
+   "emote": "lightbulb"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I said hand me the wrench! The secondary collar still needs half a turn before dawn!",
+   "pose": "blush"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Heh. Yeah. Right away, partner.",
+   "pose": "tender"
+  },
+  {
+   "who": "",
+   "text": "Ember passes the wrench over, smiling quietly at the word Arabella didn't notice she used."
+  }
+ ],
+ "ember_05.fail": [
+  {
+   "who": "",
+   "text": "The relief latch blows open in a roar of harmless white cloud. The boiler goes dead and cold."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Blast... blew the safety plug. Fields will stay dry today, but nobody's hurt.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Tch. Minor setback. Reset the gaskets. Tomorrow night we beat that gauge into submission.",
+   "pose": "resolve"
+  }
+ ],
+ "ember_05.end": [
+  {
+   "who": "",
+   "text": "Dawn breaks to the steady hiss of fresh water rushing through every canal in the valley.",
+   "sting": "triumph"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Water's flowing everywhere! ...Hey, let me put some salve on those singed wings, alright?",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(They sting like blazes, and she is fussing over me.) They are NOT singed! That is merely... hearth patina!",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Sure, Your Majesty. Hold still while I polish your patina.",
+   "pose": "joy"
+  }
+ ],
+ "ember_05.boom": [
+  [
+   {
+    "who": "Ember",
+    "text": "KOFF — WHOA!! Well, the pressure gauge definitely works! ...Wait, don't move, majesty — you've got soot rings right round your eyes like a raccoon!",
+    "face": "surprise"
+   },
+   {
+    "who": "Arabella",
+    "text": "Do NOT laugh while my cape is smoking!! Nothing broke — reset the first valve and let us crush this cursed iron kettle from the top!",
+    "face": "fury"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "BANG — phew! Safety rivets held! Everybody still got all ten fingers? Good! Back to fault number one, faster this time!",
+    "face": "worry"
+   },
+   {
+    "who": "Arabella",
+    "text": "My imperial dignity is coated in ash! Step aside — this time I am hitting every release lever before the needle even thinks of twitching!",
+    "face": "anger"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Hah! Blew the soot straight out of the chimney — free sweep! No harm done, partner. Catch your breath and let's start the valves over!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "There is ash inside my left horn-curl. That boiler just made this personal. Wind it back to the first gauge at once!",
+    "face": "pout"
+   }
+  ]
+ ],
+ "ember_05.pilot": [
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Wait a second — hold everything! My hands are still shaking and you just called three relief valves by pitch alone! How on earth does an Empress know live boilers like that?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Before the Council clipped my wings, I was not merely a ruler, grease-monkey. I was a pilot. I flew my own war-frame — a suit of armour the size of your forge, and I sat in its chest."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Every pressure gauge, every feed line, every seam — I kept it running with my own hands. I never let a single court mechanic lay a wrench on my machine."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "WHAT?! You sat INSIDE a forge-sized suit of armour and FLEW it?! How tall was it?! What did the core burn?! Coal? Brass springs? Tell me everything!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Three stories at the shoulder, twin hearth-burners fed on refined ash-oil, and the pitch dropped half a tone whenever the port damper stuck — ahem! Enough!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "That is ancient history and entirely irrelevant to turnips! Wipe the soot off your cheek and pack your tools! (...She is grinning like I just handed her the sun.)"
+  }
+ ],
+ "ember_05.goal_evening": [
+  {
+   "who": "",
+   "text": "Come to Ember after 19:00 for the Steam Pump test."
+  }
+ ],
+ "ember_05.game": [
+  {
+   "who": "",
+   "text": "Boiler Night  ·  fault {n} of 4{red}\nFit the part that answers the fault. A wrong part makes the pressure jump; a vent lets some out. At 100 she blows.\n\n{fault}"
+  }
+ ],
+ "ember_05.game_red": [
+  {
+   "who": "",
+   "text": "  ·  RED"
+  }
+ ],
+ "ember_05.game_faults": [
+  {
+   "who": "",
+   "text": "A seam at the elbow joint is weeping steam. It wants something slid over it."
+  },
+  {
+   "who": "",
+   "text": "The feed line rattles: the coupling has shaken loose and wants a flat ring to seat it."
+  },
+  {
+   "who": "",
+   "text": "The safety valve chatters. Its spring has lost its temper."
+  },
+  {
+   "who": "",
+   "text": "The gauge glass has cracked clean across."
+  }
+ ],
+ "ember_05.game_fit": [
+  {
+   "who": "",
+   "text": "Fit the {part}"
+  }
+ ],
+ "ember_05.game_washer": [
+  {
+   "who": "",
+   "text": "Brass washer"
+  }
+ ],
+ "ember_05.game_sleeve": [
+  {
+   "who": "",
+   "text": "Copper sleeve"
+  }
+ ],
+ "ember_05.game_coil": [
+  {
+   "who": "",
+   "text": "Spring coil"
+  }
+ ],
+ "ember_05.game_glass": [
+  {
+   "who": "",
+   "text": "Sight glass"
+  }
+ ],
+ "ember_05.game_vent": [
+  {
+   "who": "",
+   "text": "Vent a valve ({n} left)"
+  }
+ ],
+ "ember_05.game_gauge": [
+  {
+   "who": "",
+   "text": "Boiler pressure"
+  }
+ ],
+ "ember_05.game_vented": [
+  {
+   "who": "",
+   "text": "Pssshh!  Pressure −18"
+  }
+ ],
+ "ember_05.game_no_vents": [
+  {
+   "who": "",
+   "text": "Every relief valve is already wide open — check the pipe faults!"
+  }
+ ],
+ "ember_05.game_right": [
+  {
+   "who": "",
+   "text": "Fitted. It holds."
+  }
+ ],
+ "ember_05.game_last": [
+  {
+   "who": "",
+   "text": "Fitted. She is holding!"
+  }
+ ],
+ "ember_05.game_wrong": [
+  {
+   "who": "",
+   "text": "HISS!  Wrong part: pressure +14"
+  }
+ ],
+ "ember_05.game_boom": [
+  {
+   "who": "",
+   "text": "BOOM"
+  }
+ ],
+ "ember_05.reward": [
+  {
+   "who": "",
+   "text": "The Steam Pump holds steady. One is yours, and the workbench now unlocks Steam, Turbine, and Flywheel pumps."
+  }
+ ]
+}

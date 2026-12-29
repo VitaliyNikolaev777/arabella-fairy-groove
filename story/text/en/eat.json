@@ -1,0 +1,182 @@
+{
+ "eat.roast-turnip": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Crisp skin, golden centre. Naturally my own roast tastes imperial!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Nothing fortifies a commander like her own Golden Glow Turnips."
+  }
+ ],
+ "eat.pea-broth": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Clean, hot, restores the arms at once. Adequate scullery work."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Vigor back in one cup — I could dig three canals before noon."
+  }
+ ],
+ "eat.onion-soup": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Rich, sharp, and my Brace feels like forged obsidian now!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Hmph. Not even Saffron seasons Copper Onion Soup this sharply."
+  }
+ ],
+ "eat.honey-tart": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Flaky, warm, far too delicious...) Strictly for sprinting velocity!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Light on my feet — and zero peppers in this batch, obviously."
+  }
+ ],
+ "eat.spiced-stew": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Hah! Real underworld heat! Let the dungeon pests step up now!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Proper warrior fuel. No wonder Ember cleans the whole bowl."
+  }
+ ],
+ "eat.pepper-jam": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Catch this, pests! Smoked Pepper Jam — imperial fire in a jar!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Eat flames! Far better thrown at monsters than fed to Pip!"
+  }
+ ],
+ "eat.star-corn-soup": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Warm all the way down... Fine, Lumi has good taste in soup."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Gentle glow, steady mending. I measured every grain twice."
+  }
+ ],
+ "eat.frosted-tea": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Steeped to the exact second. Crisp, quiet, clears the head."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Cool finish, fresh Vigor. Even Bramble could not fault this steep."
+  }
+ ],
+ "eat.popcorn": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Crunchy little sparks — my Wrath gauge is practically humming!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Hah! Star Corn Crackle! Time to light these horns up!"
+  }
+ ],
+ "eat.beet-jam": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Sweet, thick, and keeps me standing even if a boss gets lucky."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Heart Beet Jam — the proudest preserve in my pantry."
+  }
+ ],
+ "eat.cabbage-rolls": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Tightly rolled, stoutly seasoned. Feels like eating extra armour."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Moon Cabbage Rolls — worth every drop of nocturnal watering!"
+  }
+ ],
+ "eat.squash-pie": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(That crust melts on the tongue!) ...Purely full-strength restoration!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "My pep-talked squash makes the finest pie in the entire valley."
+  }
+ ],
+ "eat.aubergine-fritters": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Crisp outside, quiet footsteps after. Shadow empress rations!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Nightbell Fritters — wolves won't hear me coming until the sickle drops."
+  }
+ ],
+ "eat.pickled-carrots": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Sharp crunch, cools a burn, never spoils. Superior campaign food."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Pickled Frost Carrots — even Barnaby envies my brine!"
+  }
+ ],
+ "eat.remedy": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Ugh, tastes like boiled weeds — yet my head cleared instantly!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Bitter as Vesper's jokes, twice as effective. Back to work."
+  }
+ ]
+}

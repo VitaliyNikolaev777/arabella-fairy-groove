@@ -1,0 +1,212 @@
+{
+ "bramble_04.start": [
+  {
+   "who": "",
+   "text": "A névoa de outono embaça as janelas da copa do Solar. Potes de vidro se alinham sobre a bancada."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Pratos frescos estragam em três dias. O inverno não liga. Faça conservas agora, ou coma neve no auge do inverno.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Picles de Cenoura de Geada, Cebolas-de-Cobre e Geleia de Beterraba-Coração. Provisões que não estragam — logística sensata.",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Faça três potes. Depois leve ao Musgo & Chave. Barnaby vai jogar o preço lá embaixo por hábito."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Oferecer migalhas a uma imperatriz? Que tente.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_04.lesson": [
+  {
+   "who": "",
+   "text": "Sob a lanterna quente do Musgo & Chave, Bramble para com as mãos cruzadas sobre o cajado.",
+   "sting": "comic"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Mercadores esperam constrangimento ao pedir mais. Diga seu preço com frieza e deixe o silêncio trabalhar.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "(Encarar um mortal até ele ceder? Enfim, uma lição à altura dos meus talentos reais.)",
+   "pose": "joy",
+   "emote": "lightbulb"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Dizer o valor. Não dizer mais nada. Observe-me cobrar o que é devido.",
+   "pose": "calm"
+  }
+ ],
+ "bramble_04.haggle": [
+  [
+   {
+    "who": "Barnaby",
+    "face": "neutral",
+    "text": "Picles de Cenoura de Geada, hein? Boa crocância. Um, dois, três… Posso oferecer quarenta de Orvalho pelo lote."
+   },
+   {
+    "who": "Barnaby",
+    "face": "worry",
+    "text": "Hum… ainda encarando, senhorita Arabella? Tá, tá! Cinquenta e cinco de Orvalho, e não conte à Saffron que cedi tão rápido!"
+   }
+  ],
+  [
+   {
+    "who": "Barnaby",
+    "face": "smug",
+    "text": "Conserva de Cebola-de-Cobre! Dura até a primavera, sim, mas estou com prateleiras cheias. Sessenta de Orvalho, pegar ou largar."
+   },
+   {
+    "who": "Barnaby",
+    "face": "surprise",
+    "text": "Minha nossa, nem piscou! Setenta e cinco de Orvalho! Andou tendo aulas com a Bramble, não foi?"
+   }
+  ],
+  [
+   {
+    "who": "Barnaby",
+    "face": "neutral",
+    "text": "Geleia de Beterraba-Coração. Isso sim é capricho. Fica por noventa de Orvalho — preço justo numa tarde de outono."
+   },
+   {
+    "who": "Barnaby",
+    "face": "sadness",
+    "text": "Um, dois, três… ai, piedade! Cento e vinte de Orvalho! Leve minha bolsa de moedas e me deixe respirar!"
+   }
+  ]
+ ],
+ "bramble_04.fold": [
+  {
+   "who": "Barnaby",
+   "face": "joy",
+   "text": "Ahá! Piscou primeiro! Meu preço se mantém, limpo e justo. Prazer fazer negócios!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Você falou. Nunca preencha um silêncio que já venceu.",
+   "pose": "calm"
+  }
+ ],
+ "bramble_04.end": [
+  {
+   "who": "",
+   "text": "Uma bolsa pesada de Orvalho tilinta no balcão enquanto elas voltam ao ar fresco de outono.",
+   "sting": "triumph"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Quinze por cento acima do mercado, sem erguer a voz uma vez. Nada mal.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Heh. O lojista nem recuou. Nem eu.",
+   "pose": "joy",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Orgulho atrapalha na horta. Do outro lado de um balcão, paga a própria conta.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Lembre-se disso da próxima vez que zombar da minha dignidade imperial, Fada da Geada."
+  }
+ ],
+ "bramble_04.end.fold": [
+  {
+   "who": "",
+   "text": "Uma bolsa de Orvalho mais leve do que o preço que ela pediu tilinta no balcão. As duas saem para o ar frio diante do Musgo & Chave."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Ele piscou primeiro! Tenho quase certeza de que a pálpebra esquerda tremeu—eu apenas... falei no mesmo instante."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Você falou. O silêncio já era seu, Demônio, e você o devolveu pelo balcão em troca de nada."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "...Era insuportável. Três batidas lentas de um comerciante me encarando mudo, e minha boca implorava para preencher o vazio."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Essa coceira é o que ele vendia. Agora você sabe o preço exato dela—a maioria negocia a vida inteira sem nunca aprender."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hmph. Aula cara, Fada da Geada—mas bem aprendida. Da próxima vez que Barnaby quiser silêncio, pode encarar até o balcão apodrecer!"
+  }
+ ],
+ "bramble_04.learned": [
+  {
+   "who": "",
+   "text": "Faça três conservas. Picles de Cenoura de Geada (2 cenouras), Geleia de Beterraba-Coração (2 beterrabas e 1 Mel) e Sopa de Cebola-de-Cobre (2 cebolas). Procure Bramble."
+  }
+ ],
+ "bramble_04.goal_preserves": [
+  {
+   "who": "",
+   "text": "Cozinhe Picles de Cenoura de Geada, Geleia de Beterraba-Coração e Sopa de Cebola-de-Cobre, e encontre Bramble diante do Musgo & Chave de dia."
+  }
+ ],
+ "bramble_04.note_missing": [
+  {
+   "who": "",
+   "text": "Falta preparar {dishes}"
+  }
+ ],
+ "bramble_04.stare": [
+  {
+   "who": "",
+   "text": "Arabella dá o preço friamente. Barnaby a encara. Fique imóvel. Não aperte nada."
+  }
+ ],
+ "bramble_04.stare_bar": [
+  {
+   "who": "",
+   "text": "Barnaby encara."
+  }
+ ],
+ "bramble_04.sold": [
+  {
+   "who": "",
+   "text": "Vendeu por {dew} de Orvalho. As colheitas e conservas de Arabella agora rendem 15% a mais."
+  }
+ ],
+ "bramble_04.sold_fold": [
+  {
+   "who": "",
+   "text": "Vendido por {dew} Orvalho. Lição aprendida: de agora em diante, tudo o que Arabella vende rende 5% a mais."
+  }
+ ]
+}

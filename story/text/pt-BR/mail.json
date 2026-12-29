@@ -1,0 +1,720 @@
+{
+ "mail.pip": [
+  {
+   "who": "Letter",
+   "text": "Oi, Arabella!! Achei essas sementes extras de Fruta-do-Sol atrás da minha bancada e guardei as mais gordinhas pros seus canteiros! Faça um bom discurso motivacional por mim! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Deixei um potinho de composto de slime fresquinho e uma muda de margarida na sua porta! Não diga que é só logística, só plante num cantinho de sol! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Achei um canteirinho de trevos em formato de pazinha atrás do moinho! Prensado aqui dentro vai o mais sortudo, pros seus nabos crescerem o dobro de gordinhos. Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Uma das minhas Abóboras Roda-Solar se inclinou toda pelo muro pra encarar seu telhado hoje cedo. Acho que sente falta de levar bronca sobre a postura! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Deixei três vasos de barro sobrando na porta do seu galpão porque os meus se multiplicaram de noite — ou esqueci que comprei. De qualquer jeito, são seus! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Um Slime-Broto azulzinho me seguiu até metade da vila carregando um rabanete como troféu. Mandei ele se apresentar direto na sua composteira! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Vi as primeiras abelhinhas acordando perto dos trevos hoje! Avise a Saffron que não mexi nas colmeias, só dei um bom-dia bem educadinho! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Se suas botas sujarem de lama de novo, não esfregue no degrau — Barnaby me emprestou uma escova dura sobressalente e eu deixei sob o banco da varanda! Pip."
+  }
+ ],
+ "mail.ember": [
+  {
+   "who": "Letter",
+   "text": "E aí, Vossa Majestade! Cortei uns engates de latão extras na fornada de hoje e achei que seus terraços iam curtir antes que eu perca debaixo da bigorna! Ember."
+  },
+  {
+   "who": "Letter",
+   "text": "Larguei aí uma lata quente de Pimentas-de-Fogo assadas na forja e uma junta de válvula extra! Coma as pimentas, encaixe a junta — não troque as bolas! Ember."
+  },
+  {
+   "who": "Letter",
+   "text": "Torneei um engate de latão extra enquanto a chaleira fervia. Serve em cotovelo de canal de duas polegadas — guarde no galpão antes que Sprocket coma. Ember.",
+   "after": "ember_07"
+  },
+  {
+   "who": "Letter",
+   "text": "Aviso: se ouvir um estouro alto da forja ao anoitecer, ninguém foi pelos ares. Só testando uma válvula de mola nova, e a parede já me perdoou. Ember."
+  },
+  {
+   "who": "Letter",
+   "text": "Sprocket voltou rolando pra casa com uma fita limpa amarrada no chassi e não me deixou desatar. Se foi obra sua, belo nó, majestade. Ember.",
+   "after": "ember_07"
+  },
+  {
+   "who": "Letter",
+   "text": "Guardei uma pitada de grafite seco pras dobradiças travadas da comporta. Passe no pino e ela fecha mais quieta que Bramble na neve fresca. Ember."
+  },
+  {
+   "who": "Letter",
+   "text": "Um mensageiro da guilda de Copperfall perguntou quem soldou as juntas do Solar do Nabo. Disse que foi uma demônia de pavio curtíssimo e ele vazou rápido. Ember."
+  },
+  {
+   "who": "Letter",
+   "text": "Deixei um par extra de luvas de couro de fornalha no seu portão — ótimo pra carregar braseiros quentes sem chamuscar esses seus punhos chiques. Ember."
+  }
+ ],
+ "mail.lumi": [
+  {
+   "who": "Letter",
+   "text": "Querida Arabella, o orvalho noturno brilhou forte nas folhas de Repolho-da-Lua, então separei um pacotinho de sementes para o seu campo antes da aurora. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "Copiei uma velha receita de tempero para Milho-Estelar em papel limpo e coloquei uma pitada de ervas secas junto para a prateleira da sua cozinha. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "A lua crescente passou pela crista três minutos cedo hoje, ou meu relógio atrasou de novo. De todo modo, a água do seu canal refletiu a prata com um brilho lindo. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "Achei uma asa de vaga-lume — não, só um pedacinho de mica — na minha manga após passear no seu terraço de baixo. Guardei no pote das pedrinhas boas. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "Um casal de corujas fez ninho sob o beiral do Observatório. Não ligam para mapas estelares, mas ficaram encantadas com suas luminárias de Nabo Brilho-Dourado. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "Preparei o dobro de chá da noite que uma fada aguenta e adormeci antes da segunda xícara. Lembre-me de usar o bule menor na semana que vem, por favor. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "Anotei seu nome na margem do meu calendário de geada para lembrar em quais noites você prefere a estrada quieta. Suba quando o céu abrir. Lumi.",
+   "after": "lumi_05"
+  },
+  {
+   "who": "Letter",
+   "text": "Deixei um mata-borrão limpo e uma pena aparada na sua caixa de correio. Sua letra fica bem menos feroz quando a ponta não respinga nos traços. Lumi."
+  }
+ ],
+ "mail.bramble": [
+  {
+   "who": "Letter",
+   "text": "Em anexo: sementes de Cenoura de Geada que aguentaram o gelo de ontem sem piscar. Plante antes de o solo endurecer e pare de encarar o tempo. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Deixei uma latinha de pétalas secas de Flor-de-Geada no seu degrau. Faça a infusão até o vapor cessar e beba as duas xícaras devagar. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Chequei a cerca norte antes do amanhecer. Dois rastros de lobo pararam na sua linha de lanternas e voltaram aos pinheiros. Seu espaçamento funciona. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Uma frente fria desce a passagem amanhã à noite. Chegue terra nos caules tenros antes do pôr do sol e não venha dizer que esqueceu. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Deixei atrás do galpão lenha de bétula seca o bastante para pegar fogo em ventania molhada. Alimente os braseiros e os canais não congelam. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Vi uma Lebre-Geada sentada bem no meio do seu canteiro de repolhos, mastigando folhas sem pressa. Conserte a trava de baixo antes do anoitecer. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Meu manto de patrulha rasgou num espinheiro perto da depressão e sua linha reserva segurou melhor que o fio da guilda. Mérito a quem merece. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "A crosta de neve no terraço superior enfim amoleceu e os ratos voltaram a se mexer. Os lobos ficam na crista esta semana. Durma tranquila. Bramble."
+  }
+ ],
+ "mail.barnaby": [
+  {
+   "who": "Letter",
+   "text": "Senhorita Arabella, contei quarenta e um pacotes de sementes numa caixa de quarenta hoje cedo, então o extra é da minha cliente mais afiada. Um, dois, três — aproveite! Barnaby."
+  },
+  {
+   "who": "Letter",
+   "text": "Coloquei junto um rolo de barbante de cânhamo bom e uma amostra de Ervilha-Pérola para o Solar do Nabo. Considere um desconto de vizinho. Barnaby."
+  },
+  {
+   "who": "Letter",
+   "text": "Senhorita Arabella, conferi o livro da Primavera duas vezes e sua colheita de nabos segue três linhas acima de qualquer outra na página. Trabalho admirável. Barnaby."
+  },
+  {
+   "who": "Letter",
+   "text": "Separei dois sacos de calcário fino no balcão caso seus canteiros de baixo fiquem ácidos depois da chuva. Só tocar a sineta quando passar. Barnaby."
+  },
+  {
+   "who": "Letter",
+   "text": "O pessoal da paróquia de baixo não para de perguntar qual adubo secreto o Solar do Nabo usa. Disse que são olhares fuzilantes e rega pontual. Não acreditaram. Barnaby."
+  }
+ ],
+ "mail.saffron": [
+  {
+   "who": "Letter",
+   "text": "Docinho, sobrou um pote de mel de trevo da fornada de hoje e eu sabia que você pularia o almoço se ninguém interviesse. Coma direito! Saffron."
+  },
+  {
+   "who": "Letter",
+   "text": "Embrulhei em linho dois bolinhos quentinhos de Fruta-do-Sol para o seu bolso, junto com minha receita de massa para sua cozinha cheirar a lar. Saffron."
+  },
+  {
+   "who": "Letter",
+   "text": "Docinho, tirei uma assadeira de bolinhos de aveia crocantes demais para a vitrine — perfeitos para molhar no ensopado. Deixei quatro na sua porta! Saffron."
+  },
+  {
+   "who": "Letter",
+   "text": "As abelhas estão zumbindo alto no trevo desde que você cavou aquele canal lateral — melhor safra de mel em cinco verões, e sei a quem agradecer! Saffron."
+  },
+  {
+   "who": "Letter",
+   "text": "Se tiver Frutas-do-Sol amassadas que não sirvam para o mercado, traga nos fundos. Nada supera geleia feita de frutinhas que já viveram um pouco! Saffron."
+  }
+ ],
+ "mail.nerine": [
+  {
+   "who": "Letter",
+   "text": "Passei voando pelo riacho de cima e pesquei um feixe de canos de cobre secos que caiu de uma carroça de Copperfall! Achado não é roubado — é seu! Nerine."
+  },
+  {
+   "who": "Letter",
+   "text": "Peguei um sachê fresquinho de hortelã-do-rio na rota da balsa e joguei na sua caixa antes da próxima maré! Fui! Nerine."
+  },
+  {
+   "who": "Letter",
+   "text": "Deixando um catálogo solto de Copperfall — sem frete, o atendente só queria saber se demônios compram mesmo regadores às dúzias! Nerine."
+  },
+  {
+   "who": "Letter",
+   "text": "Aviso, Vossa Majestade: a lama perto da ponte de baixo bate no tornozelo depois da chuva de ontem. Quase perdi uma bota raspando por lá ao amanhecer! Nerine."
+  },
+  {
+   "who": "Letter",
+   "text": "Preguei os horários novos no quadro da praça! Se quiser mandar encomenda pela passagem antes do pôr do sol, acene um pano vermelho da varanda! Nerine."
+  }
+ ],
+ "mail.vesper": [
+  {
+   "who": "Letter",
+   "text": "Em anexo, um frasco de pomada da Trilha das Raízes para bolhas de foice e queimaduras leves de slime. Avise se os nós dos dedos ficarem levemente violeta. Vesper."
+  },
+  {
+   "who": "Letter",
+   "text": "Sequei um lote extra de esporos inofensivos de Cogumelo-Brilho para sua composteira. Crescimento fúngico vigoroso garantido — de nada. Vesper."
+  },
+  {
+   "who": "Letter",
+   "text": "Arabella, os Cogumelos-Brilho secos que você trouxe semana passada renderam o tônico mais límpido da estação. Reservei dois frascos rotulados para você. Vesper."
+  },
+  {
+   "who": "Letter",
+   "text": "Se o frio úmido doer nas juntas após horas na comporta, faça chá de raiz de Dente-de-Leão com uma lasca de gengibre antes de dormir. Vesper."
+  },
+  {
+   "who": "Letter",
+   "text": "Um dos meus pilões rachou no frio, e Ember reforçou o colar com latão. Este vale anda se remendando admiravelmente bem ultimamente. Vesper."
+  }
+ ],
+ "mail.rivet": [
+  {
+   "who": "Letter",
+   "text": "Forjei uma pedra de amolar extra. Grão fino. Mantenha o fio da foice em dia. Rivet."
+  },
+  {
+   "who": "Letter",
+   "text": "Parafuso de latão reserva para a bomba do terraço. Testado duas vezes. Não espane a rosca. Rivet."
+  },
+  {
+   "who": "Letter",
+   "text": "Chegou barra nova na carroça da passagem hoje cedo. Latão limpo, sem escória. Guardei dois trechos caso o Solar do Nabo precise mexer em válvulas. Rivet."
+  },
+  {
+   "who": "Letter",
+   "text": "Um fiscal da guilda perguntou se o demônio do vale paga direito. Disse que você paga na hora e não gasta saliva. Ele seguiu caminho. Rivet."
+  },
+  {
+   "who": "Letter",
+   "text": "Afiei sua foice reserva no rebolo úmido enquanto a forja esfriava. Cuidado com os polegares ao tirar da lona. Rivet."
+  }
+ ],
+ "mail.maris": [
+  {
+   "who": "Letter",
+   "text": "Lady Arabella, segue uma arruela de pressão certificada pela guilda da minha bancada. Fazenda com contas limpas merece vedações limpas. Maris."
+  },
+  {
+   "who": "Letter",
+   "text": "Montei uma tabela curta de folgas de canos no Inverno para propriedades de três terraços e juntei um calço de latão reserva para sua bancada. Maris."
+  },
+  {
+   "who": "Letter",
+   "text": "Comprei um rolo de lona encerada reforçada de um mascate — protege sacos de sementes da chuva melhor que oleado. Guardei um metro para o seu galpão! Maris."
+  },
+  {
+   "who": "Letter",
+   "text": "Três mercadores da estrada alta perguntaram pelos Nabos Brilho-Dourado esta semana! Continue assim e Copperfall terá de ampliar a barraca! Maris."
+  },
+  {
+   "who": "Letter",
+   "text": "Deixei uma lata de cera de abelha no seu portão — passe um pouco nos cabos de madeira antes do Inverno e não soltam uma farpa sequer. Maris."
+  }
+ ],
+ "mail.chime": [
+  {
+   "who": "Letter",
+   "text": "Oi, Arabella!! Limei este amuleto de engrenagem de latão no almoço sem lascar um dentinho! Ponha na bancada ou dê para o Sprocket! Chime.",
+   "after": "ember_07"
+  },
+  {
+   "who": "Letter",
+   "text": "Mandei um pacote de rebites de cobre e meu desenho do pato de latão de Copperfall! Diga à Ember que lembrei de checar a folga de dois milímetros! Chime."
+  },
+  {
+   "who": "Letter",
+   "text": "Cronometrei o sino do moinho com meu mecanismo hoje e só deu dois segundos de diferença! Passe lá se seu relógio de bolso precisar de ajuste. Chime."
+  },
+  {
+   "who": "Letter",
+   "text": "O Sprocket visitou meu balcão, encarou um pêndulo por vinte minutos inteiros e deixou uma arruela de latão brilhante como pagamento. Uma graça de sujeitinho! Chime.",
+   "after": "ember_07"
+  },
+  {
+   "who": "Letter",
+   "text": "Coloquei três contrapinos minúsculos no envelope — do tamanho exato que sempre voa na grama quando você aperta a cabeça de um aspersor. Chime."
+  }
+ ],
+ "mail.pip.groove": [
+  {
+   "who": "Letter",
+   "text": "Troca semanal da Folha-do-Sol!! Coloquei sementes extras de Carranca da Arabella e um biscoitinho de mel quentinho — não encare as pétalas senão elas se escondem! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Colhi os Dentes-de-Leão mais brilhantes da nossa encosta e deixei uma cestinha de composto fresco no seu portão! Melhor parceira do Groove! Pip."
+  }
+ ],
+ "mail.ember.groove": [
+  {
+   "who": "Letter",
+   "text": "Entrega semanal da forja, coinventora! Conexões extras de latão e uma lata fresca de temperos de Ensopado Picante pro seu fogão nunca ficar sem graça! Ember."
+  },
+  {
+   "who": "Letter",
+   "text": "Ajustei uma engrenagem reserva pro nosso ajudantezinho de metal e mandei dois bulbos de Cebola-de-Cobre no pacote! Até o jantar! Ember."
+  }
+ ],
+ "mail.lumi.groove": [
+  {
+   "who": "Letter",
+   "text": "Um pacote semanal silencioso do Observatório: grãos frescos de Milho-Estelar e uma folha prateada prensada da caminhada de ontem sob nossa chama partilhada. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "Deixei um potinho de tinta de Sino-Noturno e duas folhas em branco à sua porta, caso queira escrever seu próprio capítulo do Groove. Lumi."
+  }
+ ],
+ "mail.bramble.groove": [
+  {
+   "who": "Letter",
+   "text": "Entrega semanal do Chalé: pétalas secas de Flor-de-Geada e duas Cenouras de Geada crocantes do pomar nevado. Deixe em infusão devagar. Pare de correr. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Envio um saquinho de mel de inverno e um pano de chá limpo. Sua cadeira junto ao fogão continua livre quando se cansar de dar ordens a nabos. Bramble."
+  }
+ ],
+ "mail.pip.year2": [
+  {
+   "who": "Letter",
+   "text": "Dá para acreditar que já faz um ano inteiro desde que você gritou com seu primeiro nabinho?! Olha pela janela — até os dentes-de-leão da cerca se inclinam para a casa! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Guardei um potinho cheio de sementes de Carranca da Arabella da moita mais forte da estação passada. Na próxima primavera vamos plantar até a ponte! Pip.",
+   "after": "pip_10"
+  }
+ ],
+ "mail.ember.year2": [
+  {
+   "who": "Letter",
+   "text": "Segundo ano da Bomba Lunar rodando e nenhuma vedação estourada! Bota o polimento da nossa placa na lista — parceiras mantêm o padrão lá em cima! Ember.",
+   "after": "ember_10"
+  },
+  {
+   "who": "Letter",
+   "text": "Fiz limpa no porão e transformei metade das prateleiras de sucata em suportes de cano decentes. Engraçado como o lugar clareia quando a gente termina o que começa. Ember.",
+   "after": "ember_08"
+  }
+ ],
+ "mail.lumi.year2": [
+  {
+   "who": "Letter",
+   "text": "Abri um segundo volume de notas do vale hoje cedo e percebi que seu nome está em quase todas as páginas do primeiro. Obrigada por ficar na margem, Arabella. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "Nosso lampião brilhou firme em cada tempestade deste primeiro ano juntas. Nenhuma lembrança se perdeu no escuro — e da sua carranca ainda me lembro melhor que tudo. Lumi.",
+   "after": "lumi_09"
+  }
+ ],
+ "mail.bramble.year2": [
+  {
+   "who": "Letter",
+   "text": "Um inverno inteiro superado: os lobos da crista bem alimentados, os pomares verdes e nenhum canal congelado. Nada mal para uma soberana exilada. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Fiz um bule duplo de Chá Gelado de Geada pelo seu segundo ano no vale. Suba a crista antes do crepúsculo ou bebo sua parte por questão de princípio. Bramble."
+  }
+ ],
+ "mail.barnaby.year2": [
+  {
+   "who": "Letter",
+   "text": "O segundo livro-caixa do Solar do Nabo abre limpo e no azul, senhorita Arabella. O povo nem chama mais de velha ruína — só de sua casa. Barnaby."
+  },
+  {
+   "who": "Letter",
+   "text": "Disse ao conselho do vale que devemos pregar um segundo gancho na porta do mercado para sua cesta. Um ano faz vizinha. Dois anos fazem família. Barnaby."
+  }
+ ],
+ "mail.saffron.year2": [
+  {
+   "who": "Letter",
+   "text": "Segundo ano na colina, querida! Assei uma torta de mel de massa dupla para comemorar — e já sei que vai dizer que só leva pelas calorias. Saffron."
+  },
+  {
+   "who": "Letter",
+   "text": "Minha janela da cozinha cheira o dobro melhor desde que seu pomar e suas ervas vingaram. Que venha outro ano fingindo não gostar de bolinhos quentes! Saffron."
+  }
+ ],
+ "mail.nerine.year2": [
+  {
+   "who": "Letter",
+   "text": "Feliz Ano Dois no Solar do Nabo! Minha bolsa pesa o triplo da primavera passada porque meio vale escreve para você agora — e não estou reclamando! Nerine."
+  },
+  {
+   "who": "Letter",
+   "text": "Lembra quando eu largava sua carta e saía correndo pela estrada? Agora fico para um copo de água e um olhar fulminante. Progresso! Nerine."
+  }
+ ],
+ "mail.vesper.year2": [
+  {
+   "who": "Letter",
+   "text": "Um segundo ano de estações serenas e ervas bem cuidadas não é milagre pequeno, Arabella. Minhas prateleiras nunca estiveram tão cheias, nem minhas noites tão tranquilas. Vesper."
+  },
+  {
+   "who": "Letter",
+   "text": "Se alguém de Copperfall perguntar pela melhor cultivadora de raízes medicinais do vale, já não hesito antes de indicar o caminho da sua colina. Vesper."
+  }
+ ],
+ "mail.rivet.year2": [
+  {
+   "who": "Letter",
+   "text": "Segundo ano vendo sua tubulação aguentar degelo e geada. Latão sólido, juntas honestas. Você ganhou fiado permanente na minha forja. Rivet."
+  },
+  {
+   "who": "Letter",
+   "text": "O povo do desfiladeiro perguntava se o demônio ia incendiar a cidade. Agora perguntam se você vende projetos de bomba. Vitória silenciosa. Rivet.",
+   "after": "ember_09"
+  }
+ ],
+ "mail.maris.year2": [
+  {
+   "who": "Letter",
+   "text": "Segundo ano e sua colheita ainda zera minha banca antes do meio-dia! Se resolver subir os preços, me avise antes para eu preparar a freguesia! Maris."
+  },
+  {
+   "who": "Letter",
+   "text": "Pendurei um sininho de latão na barraca pela segunda colheita do Solar do Nabo — toca toda vez que um cliente pede seus Nabos Brilho-Dourado. Maris."
+  }
+ ],
+ "mail.chime.year2": [
+  {
+   "who": "Letter",
+   "text": "Trezentos e sessenta e cinco tiques do grande calendário desde sua chegada a Copperfall, salvo nossas curiosas estações de vinte e oito dias! Que bom que ficou! Chime."
+  },
+  {
+   "who": "Letter",
+   "text": "Suas bombas mantêm um ritmo mais firme que metade dos relógios da sede da Guilda. Se precisar de um pinhão reserva neste segundo ano, é por conta da casa! Chime."
+  }
+ ],
+ "mail.council": [
+  {
+   "who": "Letter",
+   "text": "AVISO 01: Lembra-se à Soberana Exilada Arabella que o Solar do Nabo é solo probatório. Escavar canais, surtos mágicos ou intimidar a flora local são proibidos. Conselho das Fadas."
+  },
+  {
+   "who": "Letter",
+   "text": "AVISO 02: Nosso agrimensor relata que você cavou quarenta metros de canais de alvenaria, melhorando a drenagem em 60%. Conformidade irregular. Cesse as melhorias. Conselho das Fadas."
+  },
+  {
+   "who": "Letter",
+   "text": "AVISO 03: Por que um dente-de-leão de vala consta no Livro das Flores oficial com sua rubrica? O arquivista foi deitar-se com uma compressa fria. Conselho das Fadas.",
+   "after": "pip_09"
+  },
+  {
+   "who": "Letter",
+   "text": "AVISO 04: A Guilda de Copperfall enviou sua patente da Bomba Lunar com elogios. Demônios exilados devem amargar em porões, não resolver hidráulica municipal. Conselho das Fadas.",
+   "after": "ember_09"
+  },
+  {
+   "who": "Letter",
+   "text": "AVISO 05: Chegaram três petições da vila exigindo que paremos de enviar cartas severas pois você baixou o preço do nabo. Abriremos um comitê para nos inquietarmos. Conselho das Fadas."
+  },
+  {
+   "who": "Letter",
+   "text": "AVISO 06: Sobre a Flor do Solstício irregular no seu peitoril — nosso botânico diz ser impossível, mas pede uma muda para o conservatório real, se puder. Conselho das Fadas.",
+   "after": "bramble_10"
+  },
+  {
+   "who": "Letter",
+   "text": "AVISO 07: O Escrivão-Mor pergunta em sigilo se a Torta de Mel da Saffron leva duas ou três colheres de mel de trevo. Ignore o selo. Consulta informal. Escrivão do Conselho das Fadas."
+  },
+  {
+   "who": "Letter",
+   "text": "AVISO 08: Caso encerrado. Probatória revogada por exaustão unânime. O Solar do Nabo passa a Arabella em definitivo. Pare de superar nosso ministério agrícola. Conselho das Fadas.",
+   "after": "ending_good"
+  }
+ ],
+ "mail.fix.pip": [
+  {
+   "who": "Letter",
+   "text": "Deixei um potinho de composto de slime fresco e um pacote de sementes de Dente-de-Leão na sua porta! Não diga que é logística, só plante no sol! Pip.",
+   "tag": "Left a small pot of fresh"
+  },
+  {
+   "who": "Letter",
+   "text": "Achei o canteiro de trevos mais sortudo atrás do moinho, então coloquei sementes extras de Nabo Brilho-Dourado aqui dentro! Faz eles crescerem bem gordinhos! Pip.",
+   "tag": "Found a whole patch of shamrocks"
+  },
+  {
+   "who": "Letter",
+   "text": "Troca semanal da Fazenda Folha-do-Sol!! Coloquei sementes extras de Fruta-do-Sol e um potinho de Mel de trevo—não finja que não vai assar algo! Pip.",
+   "tag": "Weekly farm swap from Sunleaf!! Tucked"
+  },
+  {
+   "who": "Letter",
+   "text": "Guardei um saquinho inteiro de sementes de Abóbora Roda-Solar da rama mais orgulhosa da última safra! Na próxima primavera vamos plantar até a ponte! Pip.",
+   "tag": "Saved a whole jar of Arabella's"
+  }
+ ],
+ "mail.fix.lumi": [
+  {
+   "who": "Letter",
+   "text": "Copiei uma velha anotação de tempero em papel limpo e coloquei um pacote de sementes de Milho-Estelar dentro para o seu canteiro. Lumi.",
+   "tag": "I copied an old star-corn seasoning"
+  }
+ ],
+ "mail.fix.maris": [
+  {
+   "who": "Letter",
+   "text": "Senhora Arabella, segue um pequeno reembolso em Orvalho do meu livro-caixa. Uma fazenda com contas em dia merece acerto pontual. Maris.",
+   "tag": "Lady Arabella, enclosed is a guild-certified"
+  },
+  {
+   "who": "Letter",
+   "text": "Compilei uma tabela de folgas de canos no inverno para terras de três níveis e enviei um pouco de Madeira seca para sua bancada. Maris.",
+   "tag": "I compiled a brief table of"
+  },
+  {
+   "who": "Letter",
+   "text": "Peguei uma ótima saca de Farinha moída de um mascate da passagem—rende pães macios o inverno todo. Separei uma parte para sua despensa! Maris.",
+   "tag": "Picked up a roll of stout"
+  }
+ ],
+ "mail.fix2.chime": [
+  {
+   "tag": "Hi Arabella!! I filed this",
+   "text": "Oi, Arabella!! Cortei 1 Vidraça novinha de um mostrador reserva no almoço sem lascar nada! Use numa estufa fria ou na bancada! Chime."
+  },
+  {
+   "tag": "Sent down a packet of",
+   "text": "Mandei 2 Canos de cobre cortados bem certinhos no meu torno! Avisa a Ember que lembrei de checar a folga de dois milímetros nas duas pontas! Chime."
+  },
+  {
+   "tag": "Tucked three tiny cotter pins",
+   "text": "Deixei 1 Aspersor que ajustei na minha bancada para a cabeça de latão não escapar na grama quando você apertar! Boa rega! Chime."
+  }
+ ],
+ "mail.fix2.ember": [
+  {
+   "tag": "Saved you a pinch of",
+   "text": "Guardei 1 Óleo de Brasa da minha prateleira, Vossa Majestade! Passe na lâmina da foice para ter fogo no fio o dia inteiro—bate aço frio de longe! Ember."
+  },
+  {
+   "tag": "Left a spare pair of",
+   "text": "Deixei 3 Madeiras bem secas junto ao seu portão, Vossa Majestade—lenha de primeira para a bomba a vapor ou braseiros sem chamuscar seus punhos chiques! Ember."
+  }
+ ],
+ "mail.fix2.lumi": [
+  {
+   "tag": "Left a clean blotter and",
+   "text": "Deixei 1 Óleo de Lanterna ao lado da sua caixa de correio. Passe na lâmina da foice para ter luz firme no fio o dia inteiro—e noites mais calmas. Lumi."
+  },
+  {
+   "tag": "Left a small jar of",
+   "text": "Deixei 2 Berinjelas Sino-Noturno na sua porta—maduras e bem violetas, prontas para espremer sua própria tinta se quiser escrever um capítulo do vale. Lumi."
+  }
+ ],
+ "mail.fix2.maris": [
+  {
+   "tag": "Left a tin of beeswax",
+   "text": "Deixei 1 Mel junto ao seu portão, de um ótimo lote do pomar—bem denso e lacrado para o inverno. Troca justa pela sua última colheita! Maris."
+  }
+ ],
+ "mail.fix2.nerine": [
+  {
+   "tag": "Picked up a fresh sachet",
+   "text": "Peguei 1 Óleo do Rio na rota da balsa e deixei na sua caixa antes da maré—passe na foice para ter água na lâmina o dia todo! Fui! Nerine."
+  }
+ ],
+ "mail.fix2.pip": [
+  {
+   "tag": "If your boots are muddy",
+   "text": "Se suas botas estão enlameadas de novo, ponha essa terra boa para trabalhar! Deixei 2 Compostos de slime no banco da varanda para adiantar seus brotos! Pip."
+  }
+ ],
+ "mail.fix2.rivet": [
+  {
+   "tag": "Forged one extra whetstone. Fine",
+   "text": "Cortei 3 Pedras na pedreira do desfiladeiro. Grão firme, bordas retas. Boas para muros ou caminhos. Rivet."
+  },
+  {
+   "tag": "Spare brass bolt for your",
+   "text": "Soldei 2 Canos de cobre para sua bomba do terraço. Testados sob pressão duas vezes. Não entorte. Rivet."
+  }
+ ],
+ "mail.fix2.saffron": [
+  {
+   "tag": "Wrapped two warm sunberry scones",
+   "text": "Embrulhei 2 Tortas de Mel em linho limpo para o seu bolso, querida—mel fresco e Frutas-do-Sol assadas até a massa cantar! Saffron."
+  },
+  {
+   "tag": "Sweet pea, pulled a tray",
+   "text": "Querida, moí um lote fresco ao amanhecer e deixei 2 Farinhas na sua porta—bem fininha, perfeita para tortas e ensopados! Saffron."
+  },
+  {
+   "tag": "Second year on the hill,",
+   "text": "Segundo ano na colina, querida! Assei 1 Torta de Mel para comemorar—e sim, já sei que você vai dizer que só aceitou pelas calorias! Saffron."
+  }
+ ],
+ "mail.fix2.vesper": [
+  {
+   "tag": "Enclosed is a small vial",
+   "text": "Envio 2 Cogumelos-Brilho secos na minha prateleira—úteis para tinta luminosa, tônicos ou para lembrar que a Trilha das Raízes tem colheitas gentis. Vesper."
+  },
+  {
+   "tag": "Arabella, the dried glowcaps you",
+   "text": "Arabella, sua última colheita rendeu 1 Óleo de Espinho limpo para o seu armário. Passe na lâmina da foice para poder de broto o dia inteiro. Vesper."
+  }
+ ],
+ "mail.fix3.chime": [
+  {
+   "tag": "Hi Arabella!! I filed this",
+   "text": "Oi, Arabella!! Cortei uma Vidraça novinha de um mostrador reserva no almoço sem lascar nenhuma ponta! Use numa estufa fria ou guarde na bancada! Chime."
+  },
+  {
+   "tag": "Sent down a packet of",
+   "text": "Mandei dois trechos de Cano de cobre acertados bem certinho no meu torno! Avisa a Ember que lembrei de conferir a folga de dois milímetros nas duas pontas! Chime."
+  },
+  {
+   "tag": "Tucked three tiny cotter pins",
+   "text": "Deixei um Aspersor que regulei na bancada para a cabeça de latão não escapar na grama quando você apertar! Boa rega! Chime."
+  }
+ ],
+ "mail.fix3.ember": [
+  {
+   "tag": "Saved you a pinch of",
+   "text": "Guardei um frasco de Óleo de Brasa da minha prateleira, Vossa Majestade! Passe na lâmina da foice para ter fogo no fio o dia todo—bate aço frio de longe! Ember."
+  },
+  {
+   "tag": "Left a spare pair of",
+   "text": "Deixei três feixes de Madeira seca empilhados no seu portão, Vossa Majestade—lenha de primeira para a bomba a vapor ou braseiros sem chamuscar seus punhos chiques! Ember."
+  }
+ ],
+ "mail.fix3.lumi": [
+  {
+   "tag": "Left a clean blotter and",
+   "text": "Deixei um frasquinho de Óleo de Lanterna ao lado da sua caixa de correio. Passe na lâmina da foice para ter luz firme no fio o dia inteiro—e noites mais calmas. Lumi."
+  },
+  {
+   "tag": "Left a small jar of",
+   "text": "Deixei duas Berinjelas Sino-Noturno maduras na sua porta—bem violetas, prontas para espremer sua própria tinta se quiser escrever um capítulo do vale. Lumi."
+  }
+ ],
+ "mail.fix3.maris": [
+  {
+   "tag": "Left a tin of beeswax",
+   "text": "Deixei um pote de Mel junto ao seu portão, de um ótimo lote do pomar—bem denso e lacrado para o inverno. Troca justa pela sua última colheita! Maris."
+  }
+ ],
+ "mail.fix3.nerine": [
+  {
+   "tag": "Picked up a fresh sachet",
+   "text": "Peguei um frasco de Óleo do Rio na rota da balsa e deixei na sua caixa antes da maré—passe na foice para ter água na lâmina o dia todo! Fui! Nerine."
+  }
+ ],
+ "mail.fix3.pip": [
+  {
+   "tag": "If your boots are muddy",
+   "text": "Se suas botas estão enlameadas de novo, ponha essa terra boa para trabalhar! Deixei dois potes de Composto de slime sob o banco da varanda para adiantar seus brotos! Pip."
+  }
+ ],
+ "mail.fix3.rivet": [
+  {
+   "tag": "Forged one extra whetstone. Fine",
+   "text": "Cortei três boas Pedras na pedreira do desfiladeiro. Grão firme, bordas retas. Boas para muros ou caminhos. Rivet."
+  },
+  {
+   "tag": "Spare brass bolt for your",
+   "text": "Soldei dois trechos de Cano de cobre para sua bomba do terraço. Testados sob pressão duas vezes. Não entorte. Rivet."
+  }
+ ],
+ "mail.fix3.saffron": [
+  {
+   "tag": "Wrapped two warm sunberry scones",
+   "text": "Embrulhei duas Tortas de Mel quentinhas em linho limpo para o seu bolso, querida—mel fresco e Frutas-do-Sol assadas até a massa cantar! Saffron."
+  },
+  {
+   "tag": "Sweet pea, pulled a tray",
+   "text": "Querida, moí um lote fresco ao amanhecer e deixei dois sacos de Farinha na sua porta—bem fininha, perfeita para tortas e ensopados! Saffron."
+  },
+  {
+   "tag": "Second year on the hill,",
+   "text": "Segundo ano na colina, querida! Assei uma Torta de Mel para comemorar—e sim, já sei que você vai dizer que só aceitou pelas calorias! Saffron."
+  }
+ ],
+ "mail.fix3.vesper": [
+  {
+   "tag": "Enclosed is a small vial",
+   "text": "Envio dois Cogumelos-Brilho secos da minha prateleira—úteis para tinta luminosa, tônicos ou para lembrar que a Trilha das Raízes tem colheitas gentis. Vesper."
+  },
+  {
+   "tag": "Arabella, the dried glowcaps you",
+   "text": "Arabella, sua última colheita rendeu um frasco de Óleo de Espinho limpo para o seu armário. Passe na lâmina da foice para poder de broto o dia inteiro. Vesper."
+  }
+ ],
+ "mail.note_flag": [
+  {
+   "who": "",
+   "text": "A bandeirinha do correio subiu."
+  }
+ ],
+ "mail.note_flags": [
+  {
+   "who": "",
+   "text": "Bandeirinha do correio erguida: {n} cartas."
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "credits.thanks": [
+  {
+   "who": "",
+   "text": "Obrigado por cuidar do Solar do Nabo, cavar cada canal e caminhar ao lado de quatro fadas teimosas."
+  },
+  {
+   "who": "",
+   "text": "Para onde quer que as estações levem você, a chaleira segue quente e o Groove estará sempre de portas abertas."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "O-o que ainda está encarando nos créditos?! Os nabos não vão se colher sozinhos! …Obrigada por jogar."
+  }
+ ],
+ "credits.roles": [
+  {
+   "who": "",
+   "tag": "direction",
+   "text": "Redigiu a Sentença"
+  },
+  {
+   "who": "",
+   "tag": "programming",
+   "text": "Cavou os Canais"
+  },
+  {
+   "who": "",
+   "tag": "systems",
+   "text": "Calibrou as Válvulas de Pressão"
+  },
+  {
+   "who": "",
+   "tag": "writing",
+   "text": "Transcreveu as Carrancas"
+  },
+  {
+   "who": "",
+   "tag": "art",
+   "text": "Pintou o Vale"
+  },
+  {
+   "who": "",
+   "tag": "characters",
+   "text": "Teceu as Asas e os Chifres"
+  },
+  {
+   "who": "",
+   "tag": "music",
+   "text": "Afinou as Pedras Cantantes"
+  },
+  {
+   "who": "",
+   "tag": "sound",
+   "text": "Acendeu as Lanternas de Vigia"
+  },
+  {
+   "who": "",
+   "tag": "ui",
+   "text": "Encadernou os Diários de Campo"
+  },
+  {
+   "who": "",
+   "tag": "qa",
+   "text": "Contou os Nabos Duas Vezes"
+  },
+  {
+   "who": "",
+   "tag": "character-voice",
+   "text": "Passou na Inspeção Imperial"
+  },
+  {
+   "who": "",
+   "tag": "special-thanks",
+   "text": "Manteve a Chaleira Quente"
+  }
+ ],
+ "credits.vignette": [
+  {
+   "who": "",
+   "tag": "turnip-cart",
+   "text": "Um carrinho de mão de madeira rangendo ladeira acima sob uma pirâmide absurdamente reluzente de Nabos Brilho-Dourado."
+  },
+  {
+   "who": "",
+   "tag": "pip-and-scarecrow",
+   "text": "Pip amarrando uma fita fresca de dente-de-leão no espantalho do Solar enquanto lhe faz um sério Discurso Motivacional."
+  },
+  {
+   "who": "",
+   "tag": "ember-asleep-at-bench",
+   "text": "Ember dormindo profundamente sobre suas plantas, óculos tortos, com uma tigela limpa e vazia de ensopado junto ao cotovelo."
+  },
+  {
+   "who": "",
+   "tag": "lumi-reading-to-fireflies",
+   "text": "Lumi lendo em voz alta um diário recém-encadernado enquanto uma nuvem de vaga-lumes dourados escuta lá no alto."
+  },
+  {
+   "who": "",
+   "tag": "bramble-with-wolf-pup",
+   "text": "Bramble sentada imóvel na neve enquanto um pequeno filhote de lobo de inverno cochila em paz encostado em sua bota."
+  },
+  {
+   "who": "",
+   "tag": "barnaby-counting",
+   "text": "Barnaby batendo pilhas de moedas no balcão da Musgo & Chave, contando baixinho para si mesmo."
+  },
+  {
+   "who": "",
+   "tag": "saffron-and-bees",
+   "text": "Saffron erguendo um favo dourado das colmeias do pomar, cantarolando enquanto as abelhas rondam de leve o seu avental."
+  },
+  {
+   "who": "",
+   "tag": "nerine-on-her-round",
+   "text": "Nerine deslizando leve pelo riacho leste, com a bolsa estufada de cartas e barbante seco."
+  },
+  {
+   "who": "",
+   "tag": "vesper-brewing",
+   "text": "Vesper espiando contente um caldeirão de vapor violeta, pena em riste à espera de um sintoma bem interessante."
+  },
+  {
+   "who": "",
+   "tag": "chime-and-sprocket",
+   "text": "Chime de cócoras, cara a cara com Sprocket, rabiscando sem parar as dobradiças de latão de suas asas num pedaço de papel."
+  },
+  {
+   "who": "",
+   "tag": "five-bowls",
+   "text": "Cinco tigelas fumegantes dispostas com capricho na mesa longa do Solar do Nabo, todas as cadeiras aconchegadas."
+  },
+  {
+   "who": "",
+   "tag": "the-sill",
+   "text": "A luz da manhã banhando o parapeito do Solar, onde a Carranca da Arabella floresce dourada quando ninguém está olhando."
+  }
+ ],
+ "credits.road": [
+  {
+   "who": "",
+   "text": "A estrada serpenteia por três terraços onde os canais ainda carregam a nascente da manhã."
+  },
+  {
+   "who": "",
+   "text": "Passa por uma estufa banhada de sol, uma roda de forja a zumbir e um pomar branco e calmo junto à ponte."
+  },
+  {
+   "who": "",
+   "text": "Sob lanternas de latão que mantêm o escuro manso do crepúsculo até a primeira luz."
+  },
+  {
+   "who": "",
+   "text": "Onde a pedra antiga dorme em silêncio sob a montanha, e uma flor violeta guarda a fenda."
+  },
+  {
+   "who": "",
+   "text": "A chaleira segue quente, os campos seguem verdes, e o Groove espera sempre que você voltar."
+  }
+ ],
+ "credits.page.key-art-wide": [
+  {
+   "who": "",
+   "text": "Arabella Fairy Groove"
+  },
+  {
+   "who": "",
+   "text": "Exilada para colher, condenada a se importar."
+  }
+ ],
+ "credits.page.turnip-cart": [
+  {
+   "who": "",
+   "text": "{direction} — Vitalii Nikolaev"
+  }
+ ],
+ "credits.page.pip-and-scarecrow": [
+  {
+   "who": "",
+   "text": "{writing} e {character_voice} — agente de roteiro Arabella"
+  }
+ ],
+ "credits.page.ember-asleep-at-bench": [
+  {
+   "who": "",
+   "text": "{art}, {characters} — Astra, seguindo um guia de estilo fixo"
+  }
+ ],
+ "credits.page.lumi-reading-to-fireflies": [
+  {
+   "who": "",
+   "text": "{music}, {sound} — Astra"
+  },
+  {
+   "who": "",
+   "text": "Todas as imagens e sons do jogo foram criados com ferramentas generativas. A seleção, os ajustes e a montagem foram manuais."
+  }
+ ],
+ "credits.page.bramble-with-wolf-pup": [
+  {
+   "who": "",
+   "text": "{programming}, {systems}, {ui} — Claude"
+  },
+  {
+   "who": "",
+   "text": "Feito com Godot. Fonte Alegreya."
+  }
+ ],
+ "credits.page.barnaby-counting": [
+  {
+   "who": "",
+   "text": "{qa} — teste automatizado e Vitalii com um controle"
+  }
+ ],
+ "credits.page.five-bowls": [
+  {
+   "who": "",
+   "text": "{special_thanks} — a você, por jogar."
+  }
+ ],
+ "credits.plain.direction": [
+  {
+   "who": "",
+   "text": "design e direção"
+  }
+ ],
+ "credits.plain.writing": [
+  {
+   "who": "",
+   "text": "texto"
+  }
+ ],
+ "credits.plain.character-voice": [
+  {
+   "who": "",
+   "text": "voz de Arabella"
+  }
+ ],
+ "credits.plain.art": [
+  {
+   "who": "",
+   "text": "pinturas e sprites"
+  }
+ ],
+ "credits.plain.characters": [
+  {
+   "who": "",
+   "text": "personagens"
+  }
+ ],
+ "credits.plain.music": [
+  {
+   "who": "",
+   "text": "música"
+  }
+ ],
+ "credits.plain.sound": [
+  {
+   "who": "",
+   "text": "som"
+  }
+ ],
+ "credits.plain.programming": [
+  {
+   "who": "",
+   "text": "código"
+  }
+ ],
+ "credits.plain.systems": [
+  {
+   "who": "",
+   "text": "sistemas"
+  }
+ ],
+ "credits.plain.ui": [
+  {
+   "who": "",
+   "text": "interface"
+  }
+ ],
+ "credits.plain.qa": [
+  {
+   "who": "",
+   "text": "testes"
+  }
+ ],
+ "credits.plain.special-thanks": [
+  {
+   "who": "",
+   "text": "obrigado"
+  }
+ ]
+}

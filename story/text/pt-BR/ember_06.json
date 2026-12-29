@@ -1,0 +1,222 @@
+{
+ "ember_06.start": [
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "E aí, Arabella! Sentiu esse friozinho na brisa de Outono? A primeira geada tá logo ali na esquina.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Já fortifiquei meus canteiros. Embora mais alguns Braseiros viessem a calhar antes de a neve cair.",
+   "pose": "joy"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Aí que tá o pulo do gato! Bons Braseiros precisam de Núcleos de Brasa sempre quentes, que vêm dos Slimes-Brasa nas Fendas de Brasa da Trilha das Raízes.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Rocha em brasa e slimes flamejantes? Enfim, uma tarefa que me lembra de casa.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Não se acomoda demais! Os núcleos esfriam rápido depois que caem, então corre pro fogo-fátuo antes que fiquem cinzentos!",
+   "pose": "sad"
+  }
+ ],
+ "ember_06.vents": [
+  {
+   "who": "",
+   "text": "O calor tremula sobre as fendas de basalto rachado. O chão sob os pés brilha num laranja fosco e furioso."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Uou, quente demais! Continua se mexendo na rocha em brasa, senão suas botas vão soltar fumaça!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Ficar parada e queimar, seguir em movimento e atacar. Simples o bastante.",
+   "pose": "joy"
+  }
+ ],
+ "ember_06.cool": [
+  {
+   "who": "",
+   "text": "O Núcleo de Brasa na mochila de Arabella apaga-se em cinza fria e se desfaz."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tsc! Lenta demais! De volta às fendas para pegar um mais quente.",
+   "pose": "blush"
+  }
+ ],
+ "ember_06.end": [
+  {
+   "who": "",
+   "text": "Três Núcleos de Brasa incandescentes se encaixam nas gaiolas de ferro da Forja Roda-de-Cobre, banhando a sala de luz âmbar.",
+   "sting": "tender"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Um Braseiro deixa um canteiro inteiro quentinho. O primeiro que fiz foi pro Bramble. Ninguém devia passar frio sozinho, sabe?",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Trabalho atencioso. ...E quem, exatamente, fez um para a sua oficina quando o riacho congela?",
+   "pose": "calm"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Hã? Pra mim? Ah, eu tenho o fogo da forja quando tô martelando. Nas noites que apaga, eu só empilho uns cobertores extras!",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Ela aquece todo mundo e dorme numa oficina gelada.)",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Humf. Então o segundo é seu. Não vou deixar minha engenheira morrer de frio.",
+   "emote": "flame"
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "Uou... ei, tá falando sério? Um Braseiro só meu?",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Dedos frios arruínam a precisão do latão. Pegue a gaiola de ferro e pare de sorrir assim.",
+   "pose": "joy"
+  }
+ ],
+ "ember_06.reach": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "UOU, sinta esse calorão!! Com Núcleos de Brasa acesos lá dentro, cada Braseiro agora aquece dois espaços inteiros em vez de um!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "O dobro de alcance térmico numa única gaiola. Valeu cada sola de bota chamuscada.",
+   "pose": "joy"
+  }
+ ],
+ "ember_06.waiting": [
+  {
+   "who": "Ember",
+   "text": "Ora, ora—olha quem marchou direto para as Fendas de Brasa sem nem bater na minha forja! Ainda bem que cheguei antes.",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "E-Ember?! Há quanto tempo você está agachada atrás dessa pedra parafusando uma gaiola de ferro?!",
+   "face": "surprise"
+  },
+  {
+   "who": "Ember",
+   "text": "Tempo suficiente para firmar a trava direito! Traz três Núcleos de Brasa quentinhos e joga aqui dentro—eu seguro a tampa!",
+   "face": "joy"
+  }
+ ],
+ "ember_06.not-here": [
+  {
+   "who": "Ember",
+   "text": "Epa, calma com essa gaiola de ferro, majestade! Três Núcleos de Brasa vivos não se abrem no meio da estrada!",
+   "face": "pout"
+  },
+  {
+   "who": "Ember",
+   "text": "Leva de volta para a Forja Roda-de-Cobre—essa gaiola vai direto para a minha bancada, perto da água de têmpera. Te espero lá!",
+   "face": "smug"
+  }
+ ],
+ "ember_06.goal_forge": [
+  {
+   "who": "",
+   "text": "Três núcleos estão seguros na gaiola. Encontre Ember na forja dela."
+  }
+ ],
+ "ember_06.goal_begin": [
+  {
+   "who": "",
+   "text": "Pegue três Núcleos de Brasa quentes nas Fendas de Brasa, pela escada leste da Trilha das Raízes."
+  }
+ ],
+ "ember_06.done": [
+  {
+   "who": "",
+   "text": "Braseiro pronto. Agora protege da geada num raio de duas casas em vez de uma. Ember sempre tem alguns na bancada."
+  }
+ ],
+ "ember_06.note_core": [
+  {
+   "who": "",
+   "text": "Um Núcleo de Brasa ardente! Em 60 segundos vira cinza. Corra para a jaula de ferro junto à escada."
+  }
+ ],
+ "ember_06.note_cold": [
+  {
+   "who": "",
+   "text": "Tarde demais. O núcleo esfriou e se desfez na bolsa."
+  }
+ ],
+ "ember_06.goal_none": [
+  {
+   "who": "",
+   "text": "   ·   Slimes-Brasa levam os núcleos"
+  }
+ ],
+ "ember_06.goal_carrying": [
+  {
+   "who": "",
+   "text": "   ·   levando {n}, o mais frio esfria em {seconds} s"
+  }
+ ],
+ "ember_06.goal_cores": [
+  {
+   "who": "",
+   "text": "Núcleos de Brasa na jaula — {n} de 3{in_hand}"
+  }
+ ],
+ "ember_06.note_cage": [
+  {
+   "who": "",
+   "text": "A gaiola de ferro. Núcleos quentes vão aqui: {n} de 3 até agora."
+  }
+ ],
+ "ember_06.note_full": [
+  {
+   "who": "",
+   "text": "Três núcleos na gaiola. Ember vai carregá-la: encontre-a na forja."
+  }
+ ],
+ "ember_06.note_in": [
+  {
+   "who": "",
+   "text": "{n} de 3 na jaula."
+  }
+ ]
+}

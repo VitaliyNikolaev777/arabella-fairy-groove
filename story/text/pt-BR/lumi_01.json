@@ -1,0 +1,91 @@
+{
+ "lumi_01.start": [
+  {
+   "who": "Arabella",
+   "text": "(Ninguém está olhando. Estou apenas inspecionando os brotos depois de escurecer. A esta hora. Como qualquer tirana responsável faria.)",
+   "face": "pout"
+  },
+  {
+   "who": "Lumi",
+   "text": "Ah... então você é aquela Arabella. A vizinha exilada do Solar. Pip quase não parou de falar de você a semana inteira.",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "Espera — a Pip andou espalhando relatórios sobre mim?! E quem é você, saindo do escuro flutuando feita uma mariposa perdida?",
+   "face": "anger"
+  },
+  {
+   "who": "Lumi",
+   "text": "Sou Lumi. E oh... sua aura tremula como brasas do crepúsculo. Muito bonita, mesmo quando você faz carranca.",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "E-eu NÃO estou fazendo carranca! Esta é minha expressão padrão de pensamento estratégico! Pare de encarar minha aura, isso... distrai!",
+   "face": "blush"
+  },
+  {
+   "who": "Lumi",
+   "text": "Hum. Já que está acordada... o Repolho-da-Lua só desperta quando é semeado à luz de lanterna. Eu seguro a lanterna. Você semeia.",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "Não aceito ordens de jardinagem de um lampião ambulante! ...Passe essas sementes.",
+   "face": "pout"
+  }
+ ],
+ "lumi_01.goal_sow": [
+  {
+   "who": "",
+   "text": "Plante Repolho-da-Lua na luz de Lumi: {n} / 3"
+  }
+ ],
+ "lumi_01.goal_tell": [
+  {
+   "who": "",
+   "text": "Avise Lumi que plantou o Repolho-da-Lua."
+  }
+ ],
+ "lumi_01.count": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Dentro da luz, por favor. Já foram {n} de três. Sem pressa. A noite é longa."
+  }
+ ],
+ "lumi_01.note_seeds": [
+  {
+   "who": "",
+   "text": "Lumi entrega mais algumas sementes."
+  }
+ ],
+ "lumi_01.done": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... olhe. Já estão se virando para você. Que lindo."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Estão se virando para a LANTERNA. É óbvio. É assim que a luz funciona."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Claro. Estou aqui quase toda noite. Pode fazer cara feia pra mim quando quiser."
+  },
+  {
+   "who": "",
+   "text": "À noite, já dá para plantar cultivos noturnos em todo lugar.  ♥ Lumi: 1"
+  }
+ ],
+ "lumi_01.goal_water": [
+  {
+   "who": "",
+   "text": "Repolho-da-Lua tem sede. Regue bem e em seis dias estará pronto."
+  }
+ ]
+}

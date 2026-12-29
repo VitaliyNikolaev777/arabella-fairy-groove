@@ -1,0 +1,267 @@
+{
+ "bramble_09.start": [
+  {
+   "who": "",
+   "text": "Uma semana depois. O portão da Cidadela Subterrânea geme, fissuras escuras rastejando pela tranca gelada. Bramble firma o cajado contra ele, sozinha.",
+   "sting": "mystery"
+  },
+  {
+   "who": "",
+   "text": "Passos ecoam pela escada da guardiã. Bramble ergue o olhar quando Arabella surge à luz das tochas."
+  },
+  {
+   "stage": "enter",
+   "who": "Arabella",
+   "side": "left"
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "Arabella. O selo antigo está rachando. Não devia estar aqui enquanto o portão puxa você.",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Então me diga o que exige um novo selo. Cristal de Geada, latão forjado e o que mais?",
+   "pose": "resolve"
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "...Algo daquela a quem o portão responde. Sem isso, o ferro não cede.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Então acenda seu braseiro. Não desci estas escadas para ver você segurá-lo sozinha."
+  }
+ ],
+ "bramble_09.seal": [
+  {
+   "who": "",
+   "text": "Arabella saca a foice, encosta o fio com firmeza na ponta do próprio chifre e arranca uma lasquinha de obsidiana.",
+   "sting": "shock"
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "Arabella! Você não precisava—",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "É só um talho, não um ferimento. Jogue no cristal e no latão antes que as sombras escapem.",
+   "pose": "resolve"
+  },
+  {
+   "who": "",
+   "text": "A lasca do chifre se funde ao selo de geada e latão num tinido límpido. Diabretes sombrios irrompem das rachaduras."
+  }
+ ],
+ "bramble_09.hold": [
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "Afaste-os do selo! Mais trinta segundos!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "De volta para trás do ferro, seus vermes! Eu não vou a lugar nenhum!"
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "Quase fechado! Não os deixe tocar a tranca!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Termine seu feitiço, guardiã! Nenhum passa por mim!"
+  }
+ ],
+ "bramble_09.after": [
+  {
+   "who": "",
+   "text": "Uma onda de geada azul trava sobre as portas de ferro. Os sussurros cessam. O selo com a lasca do chifre brilha firme na pedra.",
+   "sting": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "Você selou o próprio caminho de volta. Com um pedaço de si mesma. Por quê?",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Quando eu ocupava meu trono, não confiava em ninguém. Nem nos generais, nem nos conselheiros, nem nos guardas à minha porta.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Sempre que alguém recebia ordens para me vigiar, eu o despedaçava até fugir ou quebrar."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Quebrei todos que um dia mandaram me vigiar. Você, eu vou perdoar. Não deixe isso esquisito.",
+   "pose": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "Arabella..."
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Você conquistou a confiança de uma Fada da Geada, Arabella. Isso é mais raro que uma Flor do Solstício.",
+   "pose": "tender",
+   "emote": "snowflake"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "H-hmph. E esse talho no chifre me deixa ainda mais formidável, então considere-nos quites.",
+   "pose": "blush"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Combina com você. Venha lá em cima. Devo a você um bule de chá sem nenhum relatório anexo.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "...Dois bules. Você tem uma semana para compensar.",
+   "pose": "calm"
+  }
+ ],
+ "bramble_09.wait": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "O selo aguenta mais alguns dias. Volte quando passar uma semana e sua mente estiver clara.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Minha mente está clara o bastante. Pois bem — retornarei quando a geada afrouxar.",
+   "pose": "resolve"
+  }
+ ],
+ "bramble_09.brass": [
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Você está com a cara exata de quem vai fazer algo teimoso, perigoso e necessário. Toma — minha Barra de Latão mais pura. Sem perguntas."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "H-hmph. Você lê rostos bem demais, fada ferreira. ...Obrigada, Ember."
+  }
+ ],
+ "bramble_09.crystal": [
+  {
+   "who": "",
+   "text": "Arabella destaca uma lasca limpa de Cristal de Geada azul do santuário da caverna — fria o bastante para arder através da luva."
+  }
+ ],
+ "bramble_09.reward": [
+  {
+   "who": "",
+   "text": "O portão de ferro permanece selado com uma lasca do próprio chifre de Arabella. Bramble volta a caminhar ao seu lado."
+  }
+ ],
+ "bramble_09.part": [
+  {
+   "who": "",
+   "text": "{have} de {need} {item} ({from})"
+  }
+ ],
+ "bramble_09.from_shrine": [
+  {
+   "who": "",
+   "text": "do santuário de cristal"
+  }
+ ],
+ "bramble_09.ask_ember": [
+  {
+   "who": "",
+   "text": "peça à Ember"
+  }
+ ],
+ "bramble_09.goal_parts": [
+  {
+   "who": "",
+   "text": "O que a demônia fez — {parts}. Desça a escada da guardiã até o salão do portão."
+  }
+ ],
+ "bramble_09.note_days": [
+  {
+   "who": "",
+   "text": "Mais {n} dia{s}."
+  }
+ ],
+ "bramble_09.goal_alone": [
+  {
+   "who": "",
+   "text": "Salão do portão. Bramble sustenta a tranca sozinha."
+  }
+ ],
+ "bramble_09.goal_sealed": [
+  {
+   "who": "",
+   "text": "Salão do portão. O selo resiste com geada, latão e uma lasca de chifre."
+  }
+ ],
+ "bramble_09.goal_voices": [
+  {
+   "who": "",
+   "text": "Salão do portão. Vozes atrás do ferro."
+  }
+ ],
+ "bramble_09.goal_hold": [
+  {
+   "who": "",
+   "text": "Defenda o salão enquanto Bramble conjura ({seconds} s)"
+  }
+ ],
+ "bramble_09.done": [
+  {
+   "who": "",
+   "text": "Uma lasca do chifre de Arabella selou o portão. Bramble volta a acompanhá-la. O pequeno entalhe fica para sempre."
+  }
+ ],
+ "bramble_09.plan": [
+  {
+   "who": "Arabella",
+   "text": "(Uma semana inteira desde que Bramble subiu aquela escada da sentinela sem olhar para trás. Ela não desceu à fazenda nenhuma vez.)",
+   "face": "grim"
+  },
+  {
+   "who": "Arabella",
+   "text": "(E o portão de ferro sob a caverna continua gemendo atrás da geada rachada. Tola teimosa — pretende ficar lá embaixo sozinha até ceder, e congelaria inteira antes de pedir ajuda.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Pois bem. Se ela não pede, eu mesma me convido. Cristal de geada azul da caverna, latão da Ember para reforçar a tranca e o que mais aquele portão quiser de mim.)",
+   "face": "determined"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Ninguém faz guarda sozinho diante da minha antiga porta. Não sob meu comando.)",
+   "face": "grim"
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "react.gift.pip": [
+  {
+   "who": "",
+   "tag": "love",
+   "emote": "flower",
+   "over": "Pip",
+   "text": "ピップは贈り物をエプロンに抱きしめ、かかとで二度ぴょんと跳ねた。"
+  },
+  {
+   "who": "",
+   "tag": "like",
+   "emote": "sparkle",
+   "over": "Pip",
+   "text": "ピップはにっこりと顔を輝かせ、包みをかごにきちんとしまった。"
+  },
+  {
+   "who": "",
+   "tag": "dislike",
+   "emote": "sweat-drop",
+   "over": "Pip",
+   "text": "ピップは礼儀正しくほほえみ、贈り物を鉢の後ろにそっと、とてもそっと置いた。"
+  }
+ ],
+ "react.gift.ember": [
+  {
+   "who": "",
+   "tag": "love",
+   "emote": "flame",
+   "over": "Ember",
+   "text": "エンバーは勢いよく拳を突き上げ、すすけたゴーグルが横にずれた。"
+  },
+  {
+   "who": "",
+   "tag": "like",
+   "emote": "lightbulb",
+   "over": "Ember",
+   "text": "エンバーはにかっと笑ってうなずき、作業台に置き場所を空けた。"
+  },
+  {
+   "who": "",
+   "tag": "dislike",
+   "emote": "sweat-drop",
+   "over": "Ember",
+   "text": "エンバーは首をかしげ、うなじをかき、気さくに肩をすくめた。"
+  }
+ ],
+ "react.gift.lumi": [
+  {
+   "who": "",
+   "tag": "love",
+   "emote": "heart",
+   "over": "Lumi",
+   "text": "ルミが贈り物をランタンに寄せて抱くと、その灯りがたちまち温かくなった。"
+  },
+  {
+   "who": "",
+   "tag": "like",
+   "emote": "music-note",
+   "over": "Lumi",
+   "text": "ルミは静かに嬉しそうな鼻歌をもらし、そっとお辞儀をした。"
+  },
+  {
+   "who": "",
+   "tag": "dislike",
+   "emote": "dots",
+   "over": "Lumi",
+   "text": "ルミは贈り物を見つめ、ゆっくりまばたきした。どの棚に置くものか、わからないらしい。"
+  }
+ ],
+ "react.gift.bramble": [
+  {
+   "who": "",
+   "tag": "love",
+   "emote": "snowflake",
+   "over": "Bramble",
+   "text": "ブランブルはわずかにあごを上げ、めったに見せない涼やかな笑みを隠した。"
+  },
+  {
+   "who": "",
+   "tag": "like",
+   "emote": "sparkle",
+   "over": "Bramble",
+   "text": "ブランブルは満足げに一度うなずき、贈り物をティーカップの横に置いた。"
+  },
+  {
+   "who": "",
+   "tag": "dislike",
+   "emote": "storm-cloud",
+   "over": "Bramble",
+   "text": "ブランブルは贈り物を無表情に見つめ、それから風上へ一歩さがった。"
+  }
+ ],
+ "react.pass.pip": [
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "flower",
+   "over": "Pip",
+   "text": "まっすぐ通り過ぎるアラベラに、ピップは両手をぶんぶん振った。"
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "heart",
+   "over": "Pip",
+   "text": "ピップはくすくす笑い、アザミの冠をちょんと叩いておどけた敬礼をした。"
+  }
+ ],
+ "react.pass.ember": [
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "sparkle",
+   "over": "Ember",
+   "text": "大股で通り過ぎるアラベラに、エンバーは金槌を掲げてさっと挨拶した。"
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "flame",
+   "over": "Ember",
+   "text": "エンバーは金床ごしににやりと笑い、二本指でゴーグルを軽く叩いた。"
+  }
+ ],
+ "react.pass.lumi": [
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "dots",
+   "over": "Lumi",
+   "text": "ルミはランタンを少し掲げ、アラベラの黄昏色の気配が通り過ぎるのを見送った。"
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "music-note",
+   "over": "Lumi",
+   "text": "ルミがやわらかな音を口ずさむと、見守りの炎がアラベラのほうへ温かく揺れた。"
+  }
+ ],
+ "react.pass.bramble": [
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "dots",
+   "over": "Bramble",
+   "text": "ブランブルはティーカップごしに、瞬きひとつしない冷ややかな目でアラベラを追った。"
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "snowflake",
+   "over": "Bramble",
+   "text": "ブランブルは一度だけ頭を傾けた。冬が許す、いちばん温かい挨拶である。"
+  }
+ ],
+ "react.arabella": [
+  {
+   "who": "",
+   "tag": "ripe",
+   "emote": "turnip",
+   "over": "Arabella",
+   "text": "アラベラは腕を組み、実った作物を静かな誇りとともに眺めた。"
+  },
+  {
+   "who": "",
+   "tag": "wilted",
+   "emote": "storm-cloud",
+   "over": "Arabella",
+   "text": "アラベラは黒ずんだ畝の前で固まった。肩がいら立ちでこわばっている。"
+  },
+  {
+   "who": "",
+   "tag": "rain",
+   "emote": "sweat-drop",
+   "over": "Arabella",
+   "text": "アラベラはきらきらの羽から、最初の冷たい雨粒を振り払った。"
+  },
+  {
+   "who": "",
+   "tag": "coin",
+   "emote": "sparkle",
+   "over": "Arabella",
+   "text": "アラベラは輝く硬貨をすくい上げ、すっとエプロンのポケットに収めた。"
+  },
+  {
+   "who": "",
+   "tag": "pond",
+   "emote": "shock-lines",
+   "over": "Arabella",
+   "text": "アラベラは足首まで池にばしゃりと踏み込み、すぐさま跳び出した。"
+  },
+  {
+   "who": "",
+   "tag": "slime",
+   "emote": "anger-vein",
+   "over": "Arabella",
+   "text": "丸々としたスライムが無邪気にブーツの横を跳ねていく。アラベラは横目でにらみつけた。"
+  },
+  {
+   "who": "",
+   "tag": "mirror",
+   "emote": "anger-vein",
+   "over": "Arabella",
+   "text": "アラベラはガラスに映ったきらめく羽に気づき、顔をしかめた。"
+  },
+  {
+   "who": "",
+   "tag": "shy-seed",
+   "emote": "heart",
+   "over": "Arabella",
+   "text": "アラベラは窓辺の鉢のそばで足を止めた。誰も見ていないとき、その表情はやわらぐ。"
+  },
+  {
+   "who": "",
+   "tag": "first-snow",
+   "emote": "snowflake",
+   "over": "Arabella",
+   "text": "アラベラは手袋の手のひらに冷たい雪をひとひら受け止め、空を見上げた。"
+  },
+  {
+   "who": "",
+   "tag": "first-canal",
+   "emote": "sparkle",
+   "over": "Arabella",
+   "text": "アラベラは、初めて掘った水路を池の水が勢いよく流れ下るのを見つめた。"
+  },
+  {
+   "who": "",
+   "tag": "pump-running",
+   "emote": "lightbulb",
+   "over": "Arabella",
+   "text": "真鍮のポンプが一定のリズムに落ち着くと、アラベラは一度うなずいた。"
+  },
+  {
+   "who": "",
+   "tag": "sprinkler",
+   "emote": "sparkle",
+   "over": "Arabella",
+   "text": "スプリンクラーが五×五マスの区画すべてに水をまくと、アラベラは誇らしげに腕を組んだ。"
+  },
+  {
+   "who": "",
+   "tag": "level-up",
+   "emote": "flame",
+   "over": "Arabella",
+   "text": "かつての力がまたひとかけら戻り、アラベラの角が一瞬明るく燃え上がった。"
+  },
+  {
+   "who": "",
+   "tag": "new-recipe",
+   "emote": "lightbulb",
+   "over": "Arabella",
+   "text": "アラベラは新しい料理を台所の帳面にきちんと書き留め、ペン先でとんと叩いた。"
+  },
+  {
+   "who": "",
+   "tag": "fainted-yesterday",
+   "emote": "anger-vein",
+   "over": "Arabella",
+   "text": "アラベラは空のお弁当かごをにらんだ。昨日倒れたことに、まだ腹を立てている。"
+  },
+  {
+   "who": "",
+   "tag": "rich",
+   "emote": "sparkle",
+   "over": "Arabella",
+   "text": "アラベラは重い財布の重みを確かめた。静かだが紛れもない、女帝の満足である。"
+  },
+  {
+   "who": "",
+   "tag": "broke",
+   "emote": "storm-cloud",
+   "over": "Arabella",
+   "text": "アラベラは空の財布を逆さに振り、出てきたほこり一粒に顔をしかめた。"
+  },
+  {
+   "who": "",
+   "tag": "gift-given",
+   "emote": "sweat-drop",
+   "over": "Arabella",
+   "text": "アラベラは温かい料理を隣人の手に押しつけると、すぐさま目をそらした。"
+  },
+  {
+   "who": "",
+   "tag": "fairy-joins",
+   "emote": "music-note",
+   "over": "Arabella",
+   "text": "仲間がごく自然に隣へ並ぶと、アラベラは外套を直した。"
+  },
+  {
+   "who": "",
+   "tag": "fairy-leaves",
+   "emote": "dots",
+   "over": "Arabella",
+   "text": "仲間が手を振って別れたあと、アラベラは門のそばでほんの半秒たたずんだ。"
+  }
+ ],
+ "react.villager": [
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "sweat-drop",
+   "over": "Barnaby",
+   "text": "バーナビーはアラベラの角を用心深く見やり、こっそり銭箱を確かめ直す。"
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "sparkle",
+   "over": "Barnaby",
+   "text": "バーナビーは眼鏡越しににっこり笑い、彼女のために取り置いた新しい種箱をぽんと叩く。"
+  },
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "dots",
+   "over": "Saffron",
+   "text": "サフランは通り過ぎる物騒な新顔を見つめている。念のため、木のスプーンを構えたまま。"
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "heart",
+   "over": "Saffron",
+   "text": "サフランはかまどの戸口から温かく手を振り、ハチミツロールを一つ取り分けておく。"
+  },
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "shock-lines",
+   "over": "Nerine",
+   "text": "アラベラが大股で通り過ぎると、ネリネは小川沿いの道を二歩ぶん大きくよけていく。"
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "music-note",
+   "over": "Nerine",
+   "text": "ネリネはにっと笑い、二本指で生意気な敬礼をしながら滑るように通り過ぎる。"
+  },
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "lightbulb",
+   "over": "Vesper",
+   "text": "ヴェスパーはアラベラの羽をじっとのぞき込む。解剖図の値段を頭ではじいているようだ。"
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "sparkle",
+   "over": "Vesper",
+   "text": "アラベラが通りかかると、ヴェスパーはガラスの小瓶を掲げる。そっけないが、本物の敬意だ。"
+  },
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "dots",
+   "over": "Rivet",
+   "text": "リベットは太い腕を組み、まばたきもせずに谷のよそ者をにらみ据える。"
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "flame",
+   "over": "Rivet",
+   "text": "リベットはきっぱりと一度うなずく。彼にしてみれば、ほとんどパレード並みの歓迎だ。"
+  },
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "dots",
+   "over": "Maris",
+   "text": "マリスはクリップボードをわずかに傾け、角のある訪問者を冷静に値踏みする。"
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "sparkle",
+   "over": "Maris",
+   "text": "マリスはコッパーフォールの広場の向こうから、温かく公平な会釈を送る。"
+  },
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "shock-lines",
+   "over": "Chime",
+   "text": "広場で本物の黒曜石の角を目にして、チャイムは全力疾走の途中で固まる。"
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "heart",
+   "over": "Chime",
+   "text": "チャイムはつま先で跳ねながら、両手のレンチをアラベラに向けてぶんぶん振る。"
+  }
+ ],
+ "react.sprocket": [
+  {
+   "who": "",
+   "tag": "watering",
+   "emote": "music-note",
+   "over": "Sprocket",
+   "text": "スプロケットは畝に沿ってきれいに浮かび、軽快なリズムでじょうろを傾けていく。"
+  },
+  {
+   "who": "",
+   "tag": "done",
+   "emote": "sparkle",
+   "over": "Sprocket",
+   "text": "スプロケットは水やりを終えたカブの上で、得意げに勝利の宙返りをひとつ決める。"
+  },
+  {
+   "who": "",
+   "tag": "out-of-water",
+   "emote": "sweat-drop",
+   "over": "Sprocket",
+   "text": "スプロケットは空のじょうろを逆さに振り、不安そうにさえずる。"
+  },
+  {
+   "who": "",
+   "tag": "bumped",
+   "emote": "shock-lines",
+   "over": "Sprocket",
+   "text": "スプロケットはアラベラのブーツにぶつかって宙でよろめき、ばつが悪そうに体勢を立て直す。"
+  },
+  {
+   "who": "",
+   "tag": "praised",
+   "emote": "heart",
+   "over": "Sprocket",
+   "text": "褒められたスプロケットの銅の羽が倍の速さでうなり、ほんのり光る。"
+  },
+  {
+   "who": "",
+   "tag": "ignored",
+   "emote": "dots",
+   "over": "Sprocket",
+   "text": "スプロケットは小さな真鍮の頭をかしげ、そっと一声さえずって仕事に戻る。"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "trailer.cards": [
+  {
+   "who": "",
+   "text": "Once, she ruled ten thousand."
+  },
+  {
+   "who": "",
+   "text": "Now she wakes with wings."
+  },
+  {
+   "who": "",
+   "text": "One farm. Three terraces."
+  },
+  {
+   "who": "",
+   "text": "Bend every canal and pump."
+  },
+  {
+   "who": "",
+   "text": "Reap four deep dungeons."
+  },
+  {
+   "who": "",
+   "text": "Cook, pack, and hold fast."
+  },
+  {
+   "who": "",
+   "text": "Four neighbours who refuse fear."
+  },
+  {
+   "who": "",
+   "text": "Face the Empress you were."
+  },
+  {
+   "who": "",
+   "text": "Exiled to harvest, doomed to care."
+  },
+  {
+   "who": "",
+   "text": "Arabella Fairy Groove."
+  }
+ ],
+ "trailer.voice": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "tag": "intro",
+   "text": "Where are my grand obsidian chambers?! Why do I have glittery WINGS?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "tag": "pip_04.plants",
+   "text": "Listen well, gourd. Grow, or I will have you composted before your entire family."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "tag": "pip_05.shield",
+   "text": "You dare lay a spore on her?! I will burn this cavern down to the bedrock!"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "tag": "lumi_09.true",
+   "text": "I told everyone I was angry that night. I wasn't. I was small, and it was dark."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "ending.good",
+   "text": "Hmph! Let the Council hear this loud and clear: I am staying. Strictly for the harvest!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "pip_06.seed",
+   "text": "D-don't confuse disciplined botanical management with sentimentality, Pip!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "ember_05.confess",
+   "text": "Well, tonight nobody is walking anywhere. Hand me the wrench. We fix it."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "new",
+   "text": "Dig the canals, sharpen the sickle, and do NOT call my horns cute!"
+  }
+ ],
+ "trailer.shots": [
+  {
+   "who": "",
+   "text": "0:00–0:06 (6s) Quiet beat: Arabella wakes in Turnip Manor yard, stares at her glittery wings, and grips her crescent sickle."
+  },
+  {
+   "who": "",
+   "text": "0:06–0:13 (7s) Quiet beat: Wide pan over Turnip Manor at sunrise as water rushes down newly dug canals across three terraces."
+  },
+  {
+   "who": "",
+   "text": "0:13–0:19 (6s) Comic beat: Pip's potting bench — Arabella threatens a wilting Sunwheel Squash and it snaps upright like a soldier."
+  },
+  {
+   "who": "",
+   "text": "0:19–0:25 (6s) Comic beat: Barnaby sweats behind the Moss & Key counter while Arabella stares silently over three pickle jars."
+  },
+  {
+   "who": "",
+   "text": "0:25–0:31 (6s) Comic beat: Sprocket chirps past carrying a watering can while a bewildered Arabella glares after it."
+  },
+  {
+   "who": "",
+   "text": "0:31–0:38 (7s) Fight beat: Rootway action — Arabella lands a perfect Brace stagger, spins Crescent Reap, and triggers Demon Flare."
+  },
+  {
+   "who": "",
+   "text": "0:38–0:44 (6s) Fight beat: Quick cuts of Frost Cavern ice sliding, Ember's hammer shattering armour, and Blightcap's spore slam."
+  },
+  {
+   "who": "",
+   "text": "0:44–0:50 (6s) Fight beat: Underkeep gate hall — the Empress Shadow steps through violet mist as all four fairies arrive."
+  },
+  {
+   "who": "",
+   "text": "0:50–0:57 (7s) Tender beat: Porch at dusk with Lumi's gold-and-violet lantern and two bowls of steaming Starlight Soup."
+  },
+  {
+   "who": "",
+   "text": "0:57–1:03 (6s) Tender beat: Midwinter long table inside Turnip Manor — five bowls, warm hearthlight, all four neighbours laughing."
+  },
+  {
+   "who": "",
+   "text": "1:03–1:09 (6s) Tender beat: Arabella reaches out an open hand to the wavering Shadow, then seals the gate with a violet bloom."
+  },
+  {
+   "who": "",
+   "text": "1:09–1:15 (6s) Title beat: Key art sunrise over the Groove, motto fades in, then the full 'Arabella Fairy Groove' emblem."
+  }
+ ]
+}

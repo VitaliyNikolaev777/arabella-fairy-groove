@@ -1,0 +1,308 @@
+{
+ "item.roast-turnip": [
+  {
+   "who": "",
+   "text": "Golden roots roasted crisp in their skins until the centres turn sweet and steamy. Fortifies the body for the whole day."
+  }
+ ],
+ "item.pea-broth": [
+  {
+   "who": "",
+   "text": "Clear green broth simmered softly from fresh pearl peas. Restores weary arms and lifts flagging vigour at once."
+  }
+ ],
+ "item.onion-soup": [
+  {
+   "who": "",
+   "text": "Rich, deeply browned onion soup seasoned sharp. Steadies the stance so a timed Brace shrugs off every drop of harm."
+  }
+ ],
+ "item.honey-tart": [
+  {
+   "who": "",
+   "text": "Warm golden pastry brimming with sunberries and clover honey. Puts spring in the heels and wins Pip's heart outright."
+  }
+ ],
+ "item.spiced-stew": [
+  {
+   "who": "",
+   "text": "Thick iron-pot stew blazing with firepeppers and sweet root. Fuels heavy swings and wards off winter chill."
+  }
+ ],
+ "item.pepper-jam": [
+  {
+   "who": "",
+   "text": "Smoky scarlet preserve cooked far too hot for eating. Lob the jar to drench foes in clinging flame."
+  }
+ ],
+ "item.star-corn-soup": [
+  {
+   "who": "",
+   "text": "Pale, glowing twilight broth steeped from sweet star corn. Mends bruises gently over time and reveals things hidden in the dark."
+  }
+ ],
+ "item.frosted-tea": [
+  {
+   "who": "",
+   "text": "Clear blue infusion of frostbloom petals and honey, cooled until the steam dies. Keeps vigour flowing and calms summer heat."
+  }
+ ],
+ "item.popcorn": [
+  {
+   "who": "",
+   "text": "Crackling toasted star-corn kernels popped over hot coals. Sparks the blood so Wrath rises swiftly in battle."
+  }
+ ],
+ "item.beet-jam": [
+  {
+   "who": "",
+   "text": "Deep crimson preserve boiled down until it keeps forever. Pulls a fallen fighter back onto her feet when a blow would finish her."
+  }
+ ],
+ "item.cabbage-rolls": [
+  {
+   "who": "",
+   "text": "Tender nocturnal cabbage leaves folded tight round spiced peas. Thickens grit so heavy blows sting far less."
+  }
+ ],
+ "item.squash-pie": [
+  {
+   "who": "",
+   "text": "Flaky golden pie baked from honeyed sunwheel squash. Fills the belly completely and mends both farmer and companion."
+  }
+ ],
+ "item.aubergine-fritters": [
+  {
+   "who": "",
+   "text": "Crisp violet slices fried light and quiet. Hushes footsteps so wolves and Nightcaps notice you far later."
+  }
+ ],
+ "item.pickled-carrots": [
+  {
+   "who": "",
+   "text": "Sharp, crunchy winter roots brined to keep indefinitely. Cools stray burns and travels cleanly in any pack."
+  }
+ ],
+ "item.remedy": [
+  {
+   "who": "",
+   "text": "Bitter wild-dandelion draught brewed in Vesper's fashion. Scours away burns, chills, venom, and sluggishness in one gulp."
+  }
+ ],
+ "item.golden-glow-turnip": [
+  {
+   "who": "",
+   "text": "Plump, luminous root prized across the valley. Ripens quickly and anchors Turnip Manor's larder."
+  }
+ ],
+ "item.firepepper": [
+  {
+   "who": "",
+   "text": "Glossy crimson pod brimming with sharp heat. Needs scarcely any water and wakes up any stew pot."
+  }
+ ],
+ "item.frost-carrot": [
+  {
+   "who": "",
+   "text": "Crisp pale winter root that shrugs off hard frost and turns sweeter once the snow settles."
+  }
+ ],
+ "item.moon-cabbage": [
+  {
+   "who": "",
+   "text": "Silver-veined nocturnal head that wakes only when sown after dark and drinks deeply beside canals."
+  }
+ ],
+ "item.sunwheel-squash": [
+  {
+   "who": "",
+   "text": "Heavy ribbed golden gourd famous at Harvest Fairs. Responds mysteriously well to stern pep talks."
+  }
+ ],
+ "item.heart-beet": [
+  {
+   "who": "",
+   "text": "Rich scarlet taproot full of earthy sweetness. Essential for long-keeping winter preserves."
+  }
+ ],
+ "item.star-corn": [
+  {
+   "who": "",
+   "text": "Pale golden ears that glimmer softly at dusk. Milled for fine batter or simmered into soothing soup."
+  }
+ ],
+ "item.nightbell-aubergine": [
+  {
+   "who": "",
+   "text": "Deep violet fruit thriving under star lanterns. Prized equally in the frying pan and the bookbinder's inkwell."
+  }
+ ],
+ "item.copper-onion": [
+  {
+   "who": "",
+   "text": "Hardy bronze-skinned bulb that endures dry soil and forms the savory backbone of every forge supper."
+  }
+ ],
+ "item.pearl-peas": [
+  {
+   "who": "",
+   "text": "Ivory pods climbing neat vines along wet banks. Tender, thirsty, and briskly restorative in broth."
+  }
+ ],
+ "item.sunberry": [
+  {
+   "who": "",
+   "text": "Warm amber berries bursting with summer syrup. Favourite baking fruit from Sunleaf Farm to the bakery."
+  }
+ ],
+ "item.frostbloom": [
+  {
+   "who": "",
+   "text": "Delicate crystal-blue blossom that opens in snow, wilts near heat, and steeps into Bramble's favourite tea."
+  }
+ ],
+ "item.dandelion": [
+  {
+   "who": "",
+   "text": "Bright wild sun once called a ditch weed, now proudly entered in the Bloom Roll and brewed into sharp tonics.",
+   "after": "pip_09"
+  },
+  {
+   "who": "",
+   "text": "A bright wild sun that sprouts wherever it pleases. Brewed into crisp, bitter tonics.",
+   "until": "pip_09"
+  }
+ ],
+ "item.arabellas-scowl": [
+  {
+   "who": "",
+   "text": "Rare violet-and-gold flower found in no almanac. Unfolds its petals only when nobody is looking straight at it."
+  }
+ ],
+ "item.midwinter-bloom": [
+  {
+   "who": "",
+   "text": "Luminous solstice blossom born once in ten winters. Radiates quiet cold and rare value."
+  }
+ ],
+ "item.wood": [
+  {
+   "who": "",
+   "text": "Stout split valley timber for framing cold beds, bridging creeks, and feeding hungry steam fireboxes."
+  }
+ ],
+ "item.stone": [
+  {
+   "who": "",
+   "text": "Solid fieldstone pried from overgrown terraces. Builds neat footpaths, reservoirs, and lasting masonry."
+  }
+ ],
+ "item.fertiliser": [
+  {
+   "who": "",
+   "text": "Rich black compost churned daily by rescued Sprout Slimes. Feeds a growing bed straight to stronger health."
+  }
+ ],
+ "item.honey": [
+  {
+   "who": "",
+   "text": "Thick golden clover honey spun from orchard hives. Sweetens tarts, steeps tea, and seals winter jam."
+  }
+ ],
+ "item.glowcap": [
+  {
+   "who": "",
+   "text": "Pale luminous mushroom clipped from damp Rootway walls. Ground into starry ink and soothing apothecary brews."
+  }
+ ],
+ "item.frost-lily": [
+  {
+   "who": "",
+   "text": "Translucent snow-petal blossom gathered from the high hollow. Stays crisp to the touch even in spring."
+  }
+ ],
+ "item.brass-ingot": [
+  {
+   "who": "",
+   "text": "Clean-poured bar of guild-grade brass, ready for forging sharper blades, sturdy valves, or ancient gate seals."
+  }
+ ],
+ "item.moonsteel-ore": [
+  {
+   "who": "",
+   "text": "Rare pale silver ore dug from the deepest stone. Tempers into the keenest crescent sickle in two realms."
+  }
+ ],
+ "item.frost-crystal": [
+  {
+   "who": "",
+   "text": "Cold blue shard struck from the Frost Cavern shrine. Hums cleanly with steady winter binding."
+  }
+ ],
+ "item.pressure-heart": [
+  {
+   "who": "",
+   "text": "The single finished brass core recovered from Unfinished No. 99. Beats with flawless hydraulic precision."
+  }
+ ],
+ "item.cinder-core": [
+  {
+   "who": "",
+   "text": "Ever-warm glowing ember dropped by Cinder Slimes. Turns iron cages into far-reaching winter braziers."
+  }
+ ],
+ "item.star-oil": [
+  {
+   "who": "",
+   "text": "Luminous golden oil blended from every friend's harvest. Binds a watch-lantern between two keepers so memory never burns."
+  }
+ ],
+ "item.clay-pot": [
+  {
+   "who": "",
+   "text": "Sturdy kiln-fired terracotta pot turned at the workbench for cuttings and sheltered winter starts."
+  }
+ ],
+ "item.glass-pane": [
+  {
+   "who": "",
+   "text": "Clear hand-cut pane of conservatory glass that traps bright sunlight while shutting out autumn frost."
+  }
+ ],
+ "item.timber-frame": [
+  {
+   "who": "",
+   "text": "True-squared wooden sash joined at the bench to support glass panes above sheltered cold-frame beds."
+  }
+ ],
+ "item.pipe": [
+  {
+   "who": "",
+   "text": "Brazed copper length that carries pumped water cleanly beneath footpaths, across yards, and up terrace cliffs."
+  }
+ ],
+ "item.sprinkler": [
+  {
+   "who": "",
+   "text": "Precision brass spinning outlet tuned to wet a whole square of surrounding soil automatically each morning."
+  }
+ ],
+ "item.reservoir": [
+  {
+   "who": "",
+   "text": "Deep stone catch-basin that hoards rainy-day runoff and feeds your network through dry spells."
+  }
+ ],
+ "item.brazier": [
+  {
+   "who": "",
+   "text": "Cinder-fed iron warming cage that keeps overnight frost off neighbouring beds and keeps winter canals flowing."
+  }
+ ],
+ "item.apple": [
+  {
+   "who": "",
+   "text": "Crisp crimson orchard apple harvested on Orchard Rise. Sweet enough to eat straight off the bough or bake into autumn tarts."
+  }
+ ]
+}

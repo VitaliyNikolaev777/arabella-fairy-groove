@@ -1,0 +1,213 @@
+{
+ "lumi_10.start": [
+  {
+   "who": "",
+   "text": "A huge silver harvest moon hangs low over the wisteria hollow. Lumi lifts the two-toned lantern."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Tonight is the harvest moon. If we carry our shared flame to every lantern in the valley before moonset, no Nightcap will cross these fields again.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Five lanterns across the valley before dawn. Easy. Let us light every last one.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Walk with me, co-keeper. The night is ours."
+  }
+ ],
+ "lumi_10.lanterns": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh!! Purple and gold light!! My seedlings are going to sleep like royalty tonight!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Whoa, look at that flame! Zero flicker, steady burn — you two make a serious team!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "A shared watch-flame. Good. It was long past time someone relieved her."
+  },
+  {
+   "who": "Barnaby",
+   "face": "joy",
+   "text": "Well now, look at that glow over the square! One, two, three shades warmer than yesterday!"
+  },
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Bless you both, sweet peas! That light feels just like a warm kitchen on a frosty night."
+  }
+ ],
+ "lumi_10.journal": [
+  {
+   "who": "",
+   "text": "Back at Turnip Manor, the valley shimmers with gold-and-violet lights. Lumi opens her journal by the porch rail.",
+   "sting": "tender"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "The old memories I burned are still gone. I don't think they will come back.",
+   "pose": "calm"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Listen to tonight's page, though: 'Harvest moon. Arabella shared the watch. Nothing new was lost, and I remembered her laugh without checking.'",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I-I did not laugh! I scoffed triumphantly at the moon!",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Mm. It was a very lovely scoff."
+  }
+ ],
+ "lumi_10.vow": [
+  {
+   "who": "",
+   "text": "Two steaming bowls of Starlight Soup sit on the porch step beneath the Greater Arabella.",
+   "sting": "tender"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "You walked in with such sharp thorns, Arabella, and bloomed into my dearest friend.",
+   "pose": "tender",
+   "emote": "music-note"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "S-stop saying poetic things out of nowhere! ...Fine. Keep your lantern lit, and I'll keep making Starlight Soup.",
+   "pose": "blush",
+   "emote": "heart"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Every autumn, and every dark night in between.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Every night. Now eat before it gets cold, lantern girl.",
+   "pose": "tender"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Ah... how lovely it is, not to sit alone.",
+   "pose": "calm"
+  }
+ ],
+ "lumi_10.reward": [
+  {
+   "who": "",
+   "text": "Shared watch-lanterns ring every lane in gold and violet. No slime or shadow will ever raid Turnip Manor at night again."
+  }
+ ],
+ "lumi_10.lit": [
+  {
+   "who": "",
+   "text": "The Manor lantern catches gold and twilight violet, throwing a steady ring across the turnips."
+  },
+  {
+   "who": "",
+   "text": "Sunleaf Farm's lantern blooms bright over Pip's glasshouse and clover rows."
+  },
+  {
+   "who": "",
+   "text": "Copperwheel Forge's lantern flares clear above the waterwheel, steadier than any hearth spark."
+  },
+  {
+   "who": "",
+   "text": "Frostbloom Chalet's lantern shines pale and warm across the snowbound bridge."
+  },
+  {
+   "who": "",
+   "text": "Twilight Observatory's final lantern catches flame, completing the bright circle across the entire valley."
+  },
+  {
+   "who": "",
+   "text": "The yard lantern outside Moss & Key flares bright gold and violet, lighting the market square from awning to cobbles."
+  }
+ ],
+ "lumi_10.call": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Arabella... look up past the eaves. The harvest moon has cleared the ridge. Tonight is the night."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "You have measured that horizon every dusk for a week. Very well, lamplighter — where do we begin?"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Down at the wisteria hollow. Come with me... and bring our lantern."
+  }
+ ],
+ "lumi_10.ready": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Five lanterns, lamplighter — Pip's, Ember's, Bramble's, Moss & Key's, and your own. Every single post in the valley is burning clear."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "All five... I watched them wake one after another from the ridge, like stars answering back from the earth. I could hardly breathe."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Come up the hill with me, co-keeper. Let us stand together and look at what we lit."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "...Lead the way. I suppose a commander ought to inspect her own lantern lines from the high ground."
+  }
+ ],
+ "lumi_10.goal_lamps": [
+  {
+   "who": "",
+   "text": "Keep the Lantern Lit: carry the shared flame to the lantern at each neighbour's: {n} of {all}. Then talk to Lumi."
+  }
+ ],
+ "lumi_10.too_early": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... the harvest moon rises tonight. Come to me after dark, co-keeper."
+  }
+ ],
+ "lumi_10.not_yet": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "{n} still dark. There is no hurry. The night is ours."
+  }
+ ]
+}

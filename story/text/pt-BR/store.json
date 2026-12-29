@@ -1,0 +1,300 @@
+{
+ "store.short": [
+  {
+   "who": "",
+   "text": "Um JRPG de ação e simulador de fazenda sobre Arabella, uma imperatriz demoníaca condenada a nabos, asas brilhantes e a aprender a fazer amigas de verdade. Exilada para colher, condenada a se importar."
+  }
+ ],
+ "store.about": [
+  {
+   "who": "",
+   "text": "Considerada culpada por falta de empatia, a Imperatriz Demoníaca Arabella perde o trono, recebe asas brilhantes e uma foice crescente, e é exilada no Solar do Nabo até aprender a fazer amigas de verdade."
+  },
+  {
+   "who": "",
+   "text": "Limpe nove zonas tomadas pelo mato em três terraços, cave canais por gravidade e projete redes de canos de latão e bombas para que sua lavoura se regue sozinha enquanto você conquista o vale."
+  },
+  {
+   "who": "",
+   "text": "Conquiste quatro vizinhas que se recusam a temê-la: Pip, a botânica de beira de vala; Ember, a ferreira de engrenagens; Lumi, a guardiã de lanternas esquecida; e Bramble, a imperturbável sentinela do gelo."
+  },
+  {
+   "who": "",
+   "text": "Arrume pratos quentes na cesta de almoço e mergulhe em quatro masmorras subterrâneas — de cavernas de esporos e comportas alagadas até a Cidadela Subterrânea, onde espera o portão de ferro rumo ao seu antigo trono."
+  },
+  {
+   "who": "",
+   "text": "Jogue no seu ritmo, sem limite de tempo ao longo de estações cíclicas, fortaleça laços em quarenta eventos de coração e enfrente sua própria Sombra para decidir qual final Arabella realmente deseja."
+  }
+ ],
+ "store.features": [
+  {
+   "who": "",
+   "text": "40 eventos de coração artesanais com quatro vizinhas fadas inesquecíveis"
+  },
+  {
+   "who": "",
+   "text": "Combate de Foice em tempo real com aparos perfeitos de Guarda, Chama Demoníaca e combos com aliadas"
+  },
+  {
+   "who": "",
+   "text": "Irrigação agrícola profunda: canais cavados à mão, Comportas, Canos de cobre e 8 níveis de bombas"
+  },
+  {
+   "who": "",
+   "text": "Quatro masmorras temáticas repletas de quebra-cabeças, chefes e rotas solo ou em dupla"
+  },
+  {
+   "who": "",
+   "text": "15 pratos e conservas preparáveis com bônus na cesta de almoço para a fazenda e as masmorras"
+  },
+  {
+   "who": "",
+   "text": "Sem prazo, múltiplos finais e jogo completo pós-créditos no PC ou Steam Deck"
+  }
+ ],
+ "store.deck": [
+  {
+   "who": "",
+   "text": "Funciona totalmente no controle e foi desenvolvido desde o primeiro dia para a tela do Steam Deck com leitura nítida."
+  }
+ ],
+ "store.faq": [
+  [
+   {
+    "who": "",
+    "text": "Quanto tempo dura uma partida completa?"
+   },
+   {
+    "who": "",
+    "text": "Chegar ao portão leva cerca de 15 a 20 horas. Concluir todos os quarenta eventos de coração, a irrigação do vale e o final bom leva de 25 a 35 horas."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Há limite de tempo ou condição de derrota?"
+   },
+   {
+    "who": "",
+    "text": "Não. As estações se repetem sem prazo, sem conquistas perdíveis e sem fim de jogo — desmaiar apenas faz Arabella acordar de volta no Solar do Nabo."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Posso terminar o jogo sem fazer amizade com ninguém?"
+   },
+   {
+    "who": "",
+    "text": "Sim. Toda masmorra tem um caminho solo e o chefe final pode ser vencido completamente sozinha — é apenas bem mais difícil e leva a um final diferente."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Funciona bem no Steam Deck e com controles?"
+   },
+   {
+    "who": "",
+    "text": "Sim. O jogo inteiro funciona com controle, tem comandos remapeáveis e foi projetado desde o início para a tela 1280 x 800 do Steam Deck."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Existem opções de romance?"
+   },
+   {
+    "who": "",
+    "text": "Não — a história é estritamente sobre amizade profunda, confiança mútua e quatro vizinhas teimosas ajudando uma ex-tirana a aprender a se importar."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Quais idiomas têm suporte no lançamento?"
+   },
+   {
+    "who": "",
+    "text": "Inglês no lançamento, com um glossário completo preparado para futuras localizações oficiais e da comunidade."
+   }
+  ]
+ ],
+ "store.banners": [
+  {
+   "who": "",
+   "text": "Domine Canais e Bombas"
+  },
+  {
+   "who": "",
+   "text": "Ceife Quatro Masmorras Profundas"
+  },
+  {
+   "who": "",
+   "text": "Conquiste Quatro Fadas Teimosas"
+  },
+  {
+   "who": "",
+   "text": "Cozinhe, Embale e Conquiste"
+  }
+ ],
+ "store.news-launch": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "QUEM autorizou transformar minha humilhante condicional do Conselho em um lançamento jogável?! Que ultraje imperial!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Agora completos desconhecidos podem me ver cavar canais, discutir com bombas de latão e ameaçar Abóboras Roda-Solar murchando por horas a fio!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "E o p-pior de tudo, incluíram todos os quarenta eventos de coração — cada chá, cada sopa e aquela flor horrorosa que a Pip batizou com a minha cara!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Pois bem! Se você insiste em jogar, ao menos mantenha meus canteiros retos, acerte o tempo da Guarda perfeita e não deixe a Ember pular o jantar!"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "...Boas-vindas ao Solar do Nabo. Não torne isso estranho e aproveite a colheita."
+  }
+ ],
+ "store.screens": [
+  {
+   "who": "",
+   "text": "O amanhecer desponta sobre os canais autoirrigáveis em terraços do Solar do Nabo."
+  },
+  {
+   "who": "",
+   "text": "Combate de foice em tempo real e resgate de slimes nas profundezas da Trilha das Raízes."
+  },
+  {
+   "who": "",
+   "text": "Sopa ao cair da noite e observação tranquila das estrelas na varanda do Solar."
+  },
+  {
+   "who": "",
+   "text": "Ceia de solstício de inverno ao redor da Mesa Longa com todos os quatro vizinhos."
+  },
+  {
+   "who": "",
+   "text": "Explore propriedades, Musgo & Chave e a mecânica Copperfall."
+  },
+  {
+   "who": "",
+   "text": "Prepare quinze pratos e conservas na cozinha do Solar."
+  },
+  {
+   "who": "",
+   "text": "Deslize cristais de gelo com cuidado pela congelada Caverna de Geada."
+  },
+  {
+   "who": "",
+   "text": "Enfrente a Sombra da Imperatriz diante do portão selado da Cidadela Subterrânea."
+  }
+ ],
+ "store.tags": [
+  {
+   "who": "",
+   "text": "RPG de Ação, Simulador de Fazenda, JRPG, Aconchegante, Boa Trama, Pintado à Mão, Anime, Exploração de Masmorras, Protagonista Feminina, Controle"
+  }
+ ],
+ "store.mature": [
+  {
+   "who": "",
+   "text": "Combate leve de fantasia estilizada com ferramentas de jardinagem, slimes, lobos e chefes sombrios. Sem sangue ou palavrões, e com um final ruim agridoce opcional."
+  }
+ ],
+ "store.ai": [
+  {
+   "who": "",
+   "text": "Toda a arte, áudio e diálogos foram criados com ferramentas de IA generativa e curados, corrigidos e integrados por um desenvolvedor humano. Nada é gerado durante o jogo."
+  },
+  {
+   "who": "",
+   "text": "Toda a arte, música, som e texto foram criados com ferramentas generativas. Uma pessoa escolheu cada peça. Cada recurso foi revisado e corrigido à mão. Nada é gerado durante o jogo. Todos os arquivos são fixos."
+  }
+ ],
+ "store.reviews.arabella": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "3 de 10. As asas brilhantes continuam irremovíveis e o espantalho carece de imponência imperial. Ainda assim joguei quarenta horas estritamente para inspecionar os canais."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "2 de 10. Calúnia ultrajante — eu NÃO estava sorrindo para os meus brotos! ...Embora a mecânica de encanamento hidráulico seja inegavelmente primorosa."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "1 de 10. Obrigou-me a dizer 'por favor' para desbloquear uma bancada! Humilhação inadmissível. Forjaria a Bomba Lunar novamente na hora."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "4 de 10. Barnaby cede fácil demais ao silêncio estratégico, e ameaçar abóboras realmente funciona. Pois bem, 5 de 10."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "0 de 10. Pip batizou uma flor em homenagem à minha carranca e Lumi escreveu à tinta que sou 'gentil'! NÃO comprem este adorável valezinho!"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Pois bem — 6 de 10, estritamente pela Sopa Luz-Estelar, pelo Chá Gelado de Geada e pela colheita de quarenta fileiras de nabos. Não me citem."
+  }
+ ],
+ "store.news-alpha": [
+  {
+   "who": "",
+   "text": "Boas-vindas ao primeiro alfa jogável de Arabella Fairy Groove! O arco inteiro é jogável, da primeira manhã no Solar do Nabo até todos os quarenta eventos de coração e os três finais."
+  },
+  {
+   "who": "",
+   "text": "O que está incluído: todas as nove zonas da fazenda, canais abertos e oito níveis de bomba, quatro masmorras subterrâneas, quinze pratos cozinháveis, suporte total a controle e a trilha sonora completa."
+  },
+  {
+   "who": "",
+   "text": "O que ainda precisa de ajustes: balanceamento de combate nos andares avançados, preços em Orvalho no fim do jogo, algumas animações de transição e níveis de mixagem entre faixas vizinhas."
+  },
+  {
+   "who": "",
+   "text": "Não há limite de tempo nem rota perdível — fique à vontade para correr direto à Cidadela Subterrânea por conta própria ou passar cinco anos aconchegantes irrigando cada terraço."
+  },
+  {
+   "who": "",
+   "text": "Notou uma comporta travada, uma fala estranha ou um travamento? Publique seu espaço de salvamento, a estação atual e o que estava segurando no fórum da Steam."
+  },
+  {
+   "who": "",
+   "text": "Obrigado por caminhar pelo Groove desde cedo — cada relato de erro nos ajuda a afiar a Foice antes do lançamento completo!"
+  }
+ ],
+ "store.news-patch": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "As seguintes ervas daninhas foram arrancadas do Solar do Nabo:"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Erros de tolerância inadmissíveis foram martelados no eixo na atualização de hoje:"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "A inspeção imperial flagrou diversos defeitos insolentes — todos expurgados abaixo:"
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "bramble_04.start": [
+  {
+   "who": "",
+   "text": "Autumn mist clings to the Manor scullery windows. Glass jars stand lined up along the counter."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Fresh dishes spoil in three days. Winter does not care. Put up preserves now, or eat snow in deep winter.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Pickled Frost Carrots, Copper Onions, and Heart Beet jam. Rations that never spoil — sensible logistics.",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Make three jars. Then bring them to Moss & Key. Barnaby will underbid you out of habit."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Underbid an empress? Let him try.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_04.lesson": [
+  {
+   "who": "",
+   "text": "Outside the warm lantern of Moss & Key, Bramble stops with both hands folded over her staff.",
+   "sting": "comic"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Merchants expect you to feel awkward asking for more. State your price coldly, and let the silence do the work.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "(Staring down a mortal until he breaks? At last, a lesson suited to my royal talents.)",
+   "pose": "joy",
+   "emote": "lightbulb"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Say the number. Say nothing else. Watch me collect what is owed.",
+   "pose": "calm"
+  }
+ ],
+ "bramble_04.haggle": [
+  [
+   {
+    "who": "Barnaby",
+    "face": "neutral",
+    "text": "Pickled Frost Carrots, eh? Nice crunch. One, two, three... I can offer forty Dew for the lot."
+   },
+   {
+    "who": "Barnaby",
+    "face": "worry",
+    "text": "Er... still staring, Miss Arabella? Fine, fine! Fifty-five Dew, and don't tell Saffron I caved that fast!"
+   }
+  ],
+  [
+   {
+    "who": "Barnaby",
+    "face": "smug",
+    "text": "Copper Onion preserve! Keeps till spring, sure, but I've got shelves full. Sixty Dew, take it or leave it."
+   },
+   {
+    "who": "Barnaby",
+    "face": "surprise",
+    "text": "Good grief, not even a blink! Seventy-five Dew! You've been taking lessons from Bramble, haven't you?"
+   }
+  ],
+  [
+   {
+    "who": "Barnaby",
+    "face": "neutral",
+    "text": "Heart Beet jam. Now that's fine work. Let's call it ninety Dew — fair price for an autumn afternoon."
+   },
+   {
+    "who": "Barnaby",
+    "face": "sadness",
+    "text": "One, two, three... oh, mercy! One hundred and twenty Dew! Take my coin purse and let me breathe!"
+   }
+  ]
+ ],
+ "bramble_04.fold": [
+  {
+   "who": "Barnaby",
+   "face": "joy",
+   "text": "Aha! You blinked first! My price stands, fair and square. Pleasure doing business!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "You spoke. Never fill a silence you already won.",
+   "pose": "calm"
+  }
+ ],
+ "bramble_04.end": [
+  {
+   "who": "",
+   "text": "A heavy pouch of Dew clinks onto the counter as they step back out into the crisp autumn air.",
+   "sting": "triumph"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Fifteen percent above market, and you never raised your voice once. Not bad.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Heh. The shopkeeper didn't even flinch. Neither did I.",
+   "pose": "joy",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Pride is a nuisance in a garden. Across a counter, it earns its keep.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Remember that the next time you mock my imperial dignity, Frost Fairy."
+  }
+ ],
+ "bramble_04.end.fold": [
+  {
+   "who": "",
+   "text": "A lighter pouch of Dew than she had named clinks onto the counter. They step back out into the cold air outside Moss & Key."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "He blinked first! I am practically certain his left eyelid twitched — I merely... happened to speak at the exact same instant."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "You spoke. The silence was already yours, Demon, and you handed it straight back across the wood for nothing."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "...It was unbearable. Three slow heartbeats of a shopkeeper staring blankly at me, and my jaw practically begged to fill the gap."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "That itch is what he was selling. Now you know its exact price — most folk trade their whole lives without ever learning that."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hmph. An expensive seminar, Frost Fairy — yet well-learned. Next time Barnaby wants silence, he may stare until his counter rots!"
+  }
+ ],
+ "bramble_04.learned": [
+  {
+   "who": "",
+   "text": "Put up three preserves: Pickled Frost Carrots (2 Frost Carrot), Heart Beet Jam (2 Heart Beet, 1 Honey), Copper Onion Soup (2 Copper Onion). Then find Bramble."
+  }
+ ],
+ "bramble_04.goal_preserves": [
+  {
+   "who": "",
+   "text": "Cook Pickled Frost Carrots, Heart Beet Jam and Copper Onion Soup, then meet Bramble outside Moss & Key by day."
+  }
+ ],
+ "bramble_04.note_missing": [
+  {
+   "who": "",
+   "text": "Still to cook: {dishes}"
+  }
+ ],
+ "bramble_04.stare": [
+  {
+   "who": "",
+   "text": "Arabella names her price coldly. Barnaby stares back. Hold completely still — do not press a thing."
+  }
+ ],
+ "bramble_04.stare_bar": [
+  {
+   "who": "",
+   "text": "Barnaby stares."
+  }
+ ],
+ "bramble_04.sold": [
+  {
+   "who": "",
+   "text": "Sold for {dew} Dew. Every crop and preserve Arabella sells now fetches 15% more."
+  }
+ ],
+ "bramble_04.sold_fold": [
+  {
+   "who": "",
+   "text": "Sold for {dew} Dew. A lesson learned: from now on everything Arabella sells fetches 5% more."
+  }
+ ]
+}

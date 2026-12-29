@@ -1,0 +1,246 @@
+{
+ "lumi_08.start": [
+  {
+   "who": "",
+   "text": "At the lowest sluice of the Sunken Grotto, dark water recedes to reveal a drowned stone staircase.",
+   "sting": "mystery"
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Ah... I didn't know there was another floor below the singing stones. My lantern is pulling toward it.",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Then that is where the first watch-lantern came from. And where we find out how to break its bargain.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Stay in the light, Arabella. The dark down there feels... hungry.",
+   "pose": "sad"
+  }
+ ],
+ "lumi_08.dark": [
+  {
+   "who": "",
+   "text": "Beyond the archway, the drowned chamber lies pitch black. Shapes stir just outside the gold ring of Lumi's lamp."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Nightcaps... you can't see them until they brush your sleeve. Keep to the lit pedestals.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Cowards hiding in the dark. Hold the light high — I will clear the path.",
+   "pose": "resolve"
+  }
+ ],
+ "lumi_08.boss": [
+  {
+   "who": "",
+   "text": "In the drowned shrine hovers a tall, cracked lantern wrapped in black smoke: the Hollow Wick.",
+   "sting": "shock"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Oh... that is what becomes of a watch-lamp when its keeper has nothing left to give.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Then it is not getting one more memory out of you. Ready your lantern!",
+   "pose": "resolve"
+  }
+ ],
+ "lumi_08.steal": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Hey! Give Lumi's light back, you thief!"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "My lunch basket?! Hands off my supper!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "It took my guard! Strike its glass chest!"
+  }
+ ],
+ "lumi_08.wall": [
+  {
+   "who": "",
+   "text": "The Hollow Wick shatters into pale motes. Behind the altar, ancient carving glows cleanly through the damp.",
+   "sting": "mystery"
+  },
+  {
+   "who": "",
+   "text": "A watch-lantern fed by one keeper eats her memories to hold back the dark."
+  },
+  {
+   "who": "",
+   "text": "A watch-lantern shared between two eats nothing at all, for neither keeps the night alone."
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Ah... look at the mark beside the first pledge. That is my handwriting. I took the watch alone on purpose.",
+   "pose": "sad"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "So I chose it. I wonder who I was protecting. I hope they were worth it.",
+   "emote": "tear"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "They were probably an idiot. You have a talent for collecting those. ...We are fixing this lamp.",
+   "pose": "anger"
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Fixing it? Arabella, sharing a watch-flame means binding your own light to mine. Look at the recipe carved below.",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Star Oil. Four valley ingredients and one honest offering. Easy.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "You don't have to carry my night watch for me...",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "I am not carrying it for you. We are splitting it in half. Come upstairs, Lumi.",
+   "pose": "calm"
+  }
+ ],
+ "lumi_08.ask": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Ah... Arabella? My lantern has been pulling downward all week. Toward the Sunken Grotto, and deeper still than the singing stones."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Lower than the Grotto goes? Then that is where the first watch-flame sits — and where we find out how to stop it eating your memories."
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "It feels very dark down there. You truly do not have to come with me..."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Nonsense. Bring your lantern and stay at my heel. We are draining the lowest sluice."
+  }
+ ],
+ "lumi_08.reward": [
+  {
+   "who": "",
+   "text": "You took the Wick Charm from the drowned shrine — warm brass that hums softly whenever shadows gather."
+  }
+ ],
+ "lumi_08.returned": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Lumi's light is back! Now burn, you shadow thief!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "My lunch basket returned! Keep your glass hands off my stew!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "My guard is back! Try swinging at me now!"
+  }
+ ],
+ "lumi_08.after": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Did you read the lower line, Arabella? The carving really gave the recipe — Star Oil. With it, one lantern can be held by two keepers without ever burning out."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "A-a clean alchemical formula, nothing more! Right — hand me the manifest and I will requisition every drop before sundown!"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Not today... my hands are still shaking a little from seeing it. Let me copy the Star Oil recipe neatly into my notes and think it through first."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Keep me company a while longer, Arabella, and come talk to me again in autumn. Once the season turns and my ink is dry, I will tell you what the oil needs."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Fine. Autumn, then. Take your time copying — an Empress refuses to work off smudged supply lists anyway. (...Two keepers. Hold steady, Lumi.)"
+  }
+ ],
+ "lumi_08.goal_sluice": [
+  {
+   "who": "",
+   "text": "The First Lamp: take Lumi to the quiet wing of the Sunken Grotto and turn the sluice wheel."
+  }
+ ],
+ "lumi_08.goal_down": [
+  {
+   "who": "",
+   "text": "The First Lamp: down the drained stair, through the dark."
+  }
+ ],
+ "lumi_08.goal_next": [
+  {
+   "who": "",
+   "text": "The First Lamp is read. Next: Star Oil, when Lumi is ready (autumn). Spend time with her, then talk to her."
+  }
+ ],
+ "lumi_08.carving_name": [
+  {
+   "who": "",
+   "text": "The first pledge"
+  }
+ ],
+ "lumi_08.carving_under": [
+  {
+   "who": "",
+   "text": "Two keepers and one lantern between them. Beside it, a small mark cut later, by another hand."
+  }
+ ],
+ "lumi_08.done": [
+  {
+   "who": "",
+   "text": "Among fading embers rests the Wick Charm — the third sickle strike now burns as light. Equip it under Gear in the menu."
+  }
+ ]
+}

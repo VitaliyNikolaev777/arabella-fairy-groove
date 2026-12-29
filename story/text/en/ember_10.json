@@ -1,0 +1,172 @@
+{
+ "ember_10.start": [
+  {
+   "who": "",
+   "text": "The Moon Pump stands gleaming above the valley spring, linked by fresh copper mains to every neighbour's farm."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Switching-on day! Three trunk valves to crack open: Sunleaf, the Chalet, and the Observatory!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A valley-wide hydraulic grid. At last, nobody here will beg the sky for rain again.",
+   "pose": "joy"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Let's open all three, then head back to your place for the grand finale!"
+  }
+ ],
+ "ember_10.valves": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh!! Fresh clear water right into every seedbed!! You two are actual magicians!!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Clean snowmelt on tap, without warming the orchard. Adequate engineering. ...Thank you."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... listen to it sing through the pipes under the starlight. How lovely."
+  }
+ ],
+ "ember_10.turnip": [
+  {
+   "who": "",
+   "text": "Back at Turnip Manor, the irrigated soil splits open. Together they heave up a Golden Glow Turnip the size of a barrel.",
+   "sting": "triumph"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "WHOA!! That thing's bigger than my anvil!! Did the Moon Pump do THAT?!",
+   "pose": "surprise",
+   "emote": "turnip"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Superior water pressure paired with supreme agricultural oversight. Naturally it grew to imperial scale.",
+   "pose": "joy"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Hah! Hold up — before you brush the dirt off your boots, climb the rise above the Manor with me, Your Majesty! I've got something to show you right here overlooking the whole waterwork!",
+   "pose": "joy"
+  }
+ ],
+ "ember_10.vow": [
+  {
+   "who": "",
+   "text": "Standing high above the valley where the new canals glint in the sun, Ember draws a fresh brass nameplate for the Moon Pump from her satchel and wipes the soot off its face.",
+   "sting": "tender"
+  },
+  {
+   "who": "",
+   "text": "Two names are stamped cleanly side by side: 'Ember & Arabella'."
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "And this is for you. My second-best hammer. Well-balanced, barely chipped. Every co-inventor needs her own.",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Your own forge hammer... Ember, you actually stamped my name beside yours?",
+   "pose": "surprise"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Whenever you swing by the forge, my gears spin twice as smooth. Best friends, right?",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(My pride is supposed to object, so why am I grinning?!) H-hmph! Only because nobody else here can calibrate a hydraulic pump properly!",
+   "pose": "blush",
+   "emote": "heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "...Thank you, Ember. I will keep the hammer sharp.",
+   "pose": "tender"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Heh! Best friends it is! Now let's roast that giant turnip!"
+  }
+ ],
+ "ember_10.reward": [
+  {
+   "who": "",
+   "text": "The valley waterwork hums beneath the hills. Every planted bed on Turnip Manor now wakes fully watered each morning."
+  }
+ ],
+ "ember_10.valve": [
+  {
+   "who": "",
+   "text": "The Sunleaf Farm trunk valve spins wide. Clear spring water rushes straight down Pip's clover beds."
+  },
+  {
+   "who": "",
+   "text": "The Frostbloom Chalet valve clicks open, sending chilled meltwater cleanly beside Bramble's snow orchard."
+  },
+  {
+   "who": "",
+   "text": "The Observatory valve turns smooth and true. Water sings along the stone channels beneath Lumi's dome."
+  }
+ ],
+ "ember_10.valve_pip": [
+  {
+   "who": "",
+   "text": "Sunleaf Farm"
+  }
+ ],
+ "ember_10.valve_bramble": [
+  {
+   "who": "",
+   "text": "the Chalet"
+  }
+ ],
+ "ember_10.valve_lumi": [
+  {
+   "who": "",
+   "text": "the Observatory"
+  }
+ ],
+ "ember_10.valve_open": [
+  {
+   "who": "",
+   "text": " (open)"
+  }
+ ],
+ "ember_10.goal_valves": [
+  {
+   "who": "",
+   "text": "Co-Inventor: open the valley valves: {valves}. Then talk to Ember."
+  }
+ ],
+ "ember_10.not_yet": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Three wheels, three turns! {n} to go, Your Majesty!"
+  }
+ ]
+}

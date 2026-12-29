@@ -1,0 +1,3326 @@
+{
+ "bark.companion.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "ツルさん、つかまえて！じっとしてて！"
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "根っこしばり！だれも動いちゃだめだよ！"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "アラベラ！あぶないよ！タルト食べて！"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "こらー！あたしの相棒をぶたないで！！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "やったー！たおれたよ！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "ナイスだよ、アラベラ！"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "わあ！ここに種がかくれてるよ！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "見て見て！あたしがかぎつけたんだよ！"
+  }
+ ],
+ "bark.companion.ember": [
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "ハンマーの時間だぜ！真鍮をくらいな！"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "その殻、叩き割ってやるから見てな！"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "おっと、構えを崩すなっての！"
+  },
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "おい！やるならアタシのハンマーにしな！"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "ドカン！ガスケットみたいにぺっちゃんこだぜ！"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "へへっ！次のくず鉄の山、こいっての！"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "おーい！こっちにいい鉱石があるぜ！"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "うおっ、見ろよこの掘り出し物！"
+  }
+ ],
+ "bark.companion.lumi": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "ランタンの灯り…彼女をやさしく癒やして…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "ぬくもりの中へどうぞ、アラベラ…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "あっ…！待って、わたしが支えるわ！"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "どうか、わたしの灯りのそばにいて…！"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "ああ…やっと静かになったわ…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "なんてきれいな一撃かしら…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "見て…隠し扉が光っているわ…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "影の中で、何か光ったかしら…。"
+  }
+ ],
+ "bark.companion.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "凍れ。そこで。"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "冬が言っている。座れ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "構えろ。それは受けるな。"
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "彼女から離れろ。今すぐ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "砕けた。次へ行く。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "きれいに片づいた。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "小橋を凍らせた。今渡れ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "霧氷の下に、使えるものがある。"
+  }
+ ],
+ "bark.arabella.farm": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "初収穫、確保ですわ！帝国式農業の成果をご覧なさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "ふっくら、傷ひとつなく、黄金色。当然ですわ、わたくしが育てたのですもの。"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "ちっ！畝がしおれていますわ！水やりを怠ったのは誰…あ。わたくしだった。"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "しおれた！？許しがたいことよ！今すぐじょうろを持ってきなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "雨ですわ！ようやく空が無給で働く気になりましたのね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "羽が湿って…まあいいですわ。畑はしっかり潤ったもの。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "わたくしの水路を水が駆け下りていきますわ！完璧な水利ですこと！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "じょうろひとつ持たずに、畝がすべて潤う。天才ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "あの芽に微笑んでなどいませんわ！風が目に当たっただけですの！"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "いい子ね、カブちゃ…こほん！今のは誰も聞いていませんわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "まっすぐな畝、雑草はゼロ。この農園はわたくしの鎌に従いますの。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "日が昇りましたわ。この段々畑を征服する時間ですことよ。"
+  }
+ ],
+ "bark.arabella.fight": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "ちっ…倒れる前に何か食べなくては！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "ここで倒れはしませんわ！持ちこたえなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "手の内は丸見えですわ！隙あり！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "遅いですわ！完璧な構え！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "魔炎！わたくしの前にひざまずきなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "女帝の憤怒、思い知りなさい！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "もう強くなりましたわ！当然ですこと！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "真の力が目覚めますわ！レベルアップ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "きれいに刈り取りましたわ。次！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "わたくしのダンジョンから出てお行き、害虫！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "鎌を構えて！お手並み拝見ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "エプロンにかすり傷ひとつありませんわ！"
+  }
+ ],
+ "bark.arabella.faint": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "きゃっ！？自分のベッド！？お弁当かごも空ですわ！誰がわたくしを運びましたの！？"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "（なんたる屈辱。女帝がカブの袋のように運ばれるなんて！）ふん！力を温存するための戦略的撤退ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "うう、あばらが痛い…。わかりましたわ。次は目が回る前に、ちゃんとシチューを食べる。"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "許しがたいですわ！あの魔物、不意を突いただけよ！鎌を研ぎなさい、すぐ戻りますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "…まあ、道具も作物も無事ね。一分だけ休んで、また立つ。"
+  }
+ ],
+ "bark.arabella.sleep": [
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "畑は潤い、かごは満杯、災難はゼロ。帝国式経営の勝利ですわ…。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "羽が鉛のよう…。それでも、いい収穫だった。五分だけ、休む…。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "うう、また耳の後ろに土が。明日は昼前に南の段々畑を征服しますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "（今日、あの子たちと本当に笑ってしまった。…考えない。寝る。）"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "地下はきつい一日でしたわ…。明日はタルトを多めに持って、構えを固めること。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "カブ屋敷の静かな夜。…目覚める場所として、最悪じゃない。"
+  }
+ ],
+ "bark.arabella.water": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "ちっ！よどんだ水ですわ！スライムが住みつく前に出口をつけなくては！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "行き止まりの水路？！ずさんな水利ですわ！ただちに環状につなぎますわよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "一晩でかちこちに凍りましたわ！まあ、歩いて渡れるだけましですけれど。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "わたくしの水路に氷が！岸に暖火鉢を据える時ですわね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "貯水槽は満杯！次の日照りよ、かかってきなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "雨の一滴残らず捕らえて蓄えましたわ。壮観ですこと！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "低湿地の水が抜けましたわ！ご覧なさい、この黒々と肥えた土を！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "沼地、征服完了！谷で最高の月の作物の畝ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "水門開放！わたくしの命じるままに流れなさい、水よ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "門を上げましたわ。渇いた段々畑へ給水を回しますわよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "圧が下がっていますわ！蒸気ポンプが最後の薪を食べ尽くしましたのね！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "薪切れですって？！畝が干上がる前にボイラーにくべなくては！"
+  }
+ ],
+ "bark.arabella.skill": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "ぐるりと一周！まとめて刈り取りますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "周りを空けなさい！三日月の刈り取り！"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "連携攻撃ですわ！「チームワーク」ではなくてよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "わたくしの一振りに合わせなさい！あくまで戦術ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "今ですわ！とっておきを見せておやりなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "出番ですわ！遠慮は無用！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "弱点を貫きますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "ふふん！その属性、こたえたでしょう？"
+  }
+ ],
+ "bark.companion.pip.bond": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "野イバラ・バースト！！みんな、動いちゃだめだよ！！"
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "根っこ、出てこーい！部屋じゅうぐるぐる巻きだよ！"
+  },
+  {
+   "who": "Pip",
+   "text": "牧草地満開！！床じゅう絡めちゃえ！！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "茨よ広がれ！！一歩も動かせないよ！！",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "text": "サンリーフ全開！！根っこだらけだよ！！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "大繁殖！！部屋の隅まであたしたちの庭！！",
+   "face": "smug"
+  },
+  {
+   "who": "Pip",
+   "text": "タンポポの嵐！！みんな押さえつけろ！！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "野生の垣根！！部屋ごと封じ込めるよ！！",
+   "face": "anger"
+  }
+ ],
+ "bark.companion.ember.bond": [
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "フルトルク・スラム！！あばよ、鎧！！"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "うおお、下がってな！こいつをこじ開けるぜ！"
+  },
+  {
+   "who": "Ember",
+   "text": "鍛冶場大震動！！装甲ごと粉砕だ！！",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "最大圧力！！金床を落とすぜ！！",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "蒸気大噴射！！フロア丸ごと吹き飛べ！！",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "銅車輪スマッシュ！！殻を全部ぶち割るぜ！！",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "真っ赤な大槌だ！！伏せて見てな！！",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "ボイラー全開！！鎧なんて紙くずだぜ！！",
+   "face": "smug"
+  }
+ ],
+ "bark.companion.lumi.bond": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "星明かりのヴェール…楽に息をして、アラベラ。"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "満ちたランタンで、どの傷も癒やしてあげるわ…。"
+  },
+  {
+   "who": "Lumi",
+   "text": "満月のランタン――隅々まで照らして！",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "星明かりの満ち潮……すべての傷を癒やして。",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "黄昏の聖域！ふたりに温もりを！",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "すべての星よ応えて――癒やしと守りを。",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "最大の灯火！闇を押し返して！",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "金の光のドーム……楽に息をして、アラベラ。",
+   "face": "neutral"
+  }
+ ],
+ "bark.companion.bramble.bond": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "深き真冬。この部屋のものは何も動かない。"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "絶対の霜。きれいに仕留めて。"
+  },
+  {
+   "who": "Bramble",
+   "text": "白銀の嵐。すべての歩みを止める。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "冬至の冷気。部屋ごと凍りつけ。",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "石という石を霜で覆った。斬れ。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "完全凍結。刃ひとつ上げさせない。",
+   "face": "anger"
+  },
+  {
+   "who": "Bramble",
+   "text": "冬がこの広間を奪った。自由に動け。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "止まった風、堅い氷。きれいな仕事だ。",
+   "face": "smug"
+  }
+ ],
+ "bark.companion.pip.link": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "わあ、呼んでくれた！！せーの、で一緒にいくよ！！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "最高のパートナーだね！！ツルと鎌！！"
+  },
+  {
+   "who": "Pip",
+   "text": "牧草地と女帝！！今いっしょに！！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "大収穫の一撃！！いけ、アラベラ！！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "根っこと三日月！！最強タッグだよ！！",
+   "face": "smug"
+  },
+  {
+   "who": "Pip",
+   "text": "せーの――待って、今！！いっしょに！！",
+   "face": "joy"
+  }
+ ],
+ "bark.companion.ember.link": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "へっ！アタシの槌が欲しかったんだろ！ぶっ壊すぜ！！"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "共同発明者コンボ！！容赦ゼロ、火花は最大だぜ！！"
+  },
+  {
+   "who": "Ember",
+   "text": "槌と鎌だ！！全速前進でいくぜ！！",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "二人の技師に容赦なし！！ぶっ潰せ！！",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "合図に合わせろ、ボス！！ドカンとな！！",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "鍛冶場の炎と女帝の怒り！！今だ！！",
+   "face": "anger"
+  }
+ ],
+ "bark.companion.lumi.link": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "ああ…わたしたちの炎がひとつに！なんて素敵かしら！"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "わたしの光を呼んでくれたのね…ひとつになって輝きましょう！"
+  },
+  {
+   "who": "Lumi",
+   "text": "金と紫――ひとつに輝いて！！",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "満天の星の下、肩を並べて！！",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "分かち合う炎がすべての影を砕く！",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "いっしょに、アラベラ――夜を燃やして！",
+   "face": "joy"
+  }
+ ],
+ "bark.companion.bramble.link": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "頼まれた。ほぼ。私の霜に合わせて打って。"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "砕いて、相棒。誰にも言わないで。"
+  },
+  {
+   "who": "Bramble",
+   "text": "霜と鎌。合わせるぞ、アラベラ。",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "お前の合図で氷を砕く。斬れ。",
+   "face": "joy"
+  },
+  {
+   "who": "Bramble",
+   "text": "手加減なしだ。肩を並べろ。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "冬がお前の声に応えた。終わらせろ。",
+   "face": "smug"
+  }
+ ],
+ "bark.boss.blightcap": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "大振りが来ますわ！　構えるか、跳ぶか！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "見え見えですわ！　輪の外へ！"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "灰色の胞子に気をつけて！！　息を止めて！"
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "あたしの根っこを締めつけないでよ、このおばけキノコ！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "ピップに触れましたわね！　切り刻んで堆肥にしてさしあげますわ！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "この部屋から胞子ひとつ生かして帰しませんわ！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "腐れは祓いましたわ。…ピップ、しっかりして！"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "そこで寝ていなさい、化け物。あの子を見てこなくちゃ。"
+  }
+ ],
+ "bark.boss.ninety-nine": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "蒸気の輪ですわ！　格子から離れなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "熱い噴気口に注意…跳んで避けますわよ！"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "くず鉄の山が九十八もあって、よりによってコイツが目を覚ますのかよ！"
+  },
+  {
+   "who": "Ember",
+   "face": "sadness",
+   "text": "あのバルブの音、知ってる…。あの腕はアタシが作ったんだ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "装甲板が吹き飛んでいく…速くなっていますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "半分はくず鉄にしましたわ！　最後の外装を砕きなさい！"
+  },
+  {
+   "who": "Ember",
+   "face": "sadness",
+   "text": "…ちゃんと仕上げてやるべきだったな、九十九号。"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "やっと静かになったな。暗がりに置き去りにして、悪かった。"
+  }
+ ],
+ "bark.boss.hollow-wick": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "部屋が真っ暗になりますわ！　目を凝らしなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "光を飲み干しましたわ…閃光に備えなさい！"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "息を吸いこんだときに、ガラスの胸を打って！"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "わたしの灯りを離さないでね、アラベラ…。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "ガラスにひびが入りましたわ！　攻め続けなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "盗んだものを残らず返しなさい、この泥棒！"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "ああ…もうおやすみ。おなかをすかせた、かわいそうな小さな炎…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "闇がまた静かになったわ…。ありがとう、アラベラ。"
+  }
+ ],
+ "bark.arabella.season": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "また春ですわ。土を解かして、カブ大攻勢を開始なさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "もう花粉だらけ…。まあ、畝の目覚めが早いのは結構ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "夏の日差し！　水路を満たして、日照りに備えますわよ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "灼熱…火唐辛子にはうってつけですわ。わたくしのお気に入りの収穫ですの。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "澄んだ秋の空気。月メロンと保存食と、長い夜の季節ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "もう水路に落ち葉が！　でも…収穫は見事ね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "冬の霜ですわ。暖火鉢に火を入れて、霜ニンジンをまきなさい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "また屋根に雪。…熱い霜のお茶の時間、かしら。"
+  }
+ ],
+ "bark.arabella.pep": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "明日までに育ちなさい、芽。さもなくば堆肥穴行きですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "前を向きなさい、野菜！　一等賞の太さを期待していますわよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "あなた、なかなか…まあまあの出来ですわ。ピップには内緒よ。",
+   "alone": true
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "水を飲んで、背筋を伸ばして、だらけるのはおやめなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "今日は葉っぱが元気ね。…こほん！　戦術査察、完了ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "わたくしは一万のインプを率いた身…予定どおりに実りなさい、必ず！"
+  },
+  {
+   "who": "Arabella",
+   "text": "この畝で猫背は許しませんわ！真っすぐ伸びないとスープ鍋行きですのよ！",
+   "face": "anger"
+  },
+  {
+   "who": "Arabella",
+   "text": "洞窟のスライムのほうがまだ規律がありますわよ。敬礼に値する葉を見せなさい！",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "女帝の水路の水を飲んでいるのですわよ！年貢を納めるつもりで育ちなさい！",
+   "face": "determined"
+  },
+  {
+   "who": "Arabella",
+   "text": "発破をかけるために鎌を持ち出させないでちょうだい。さっさと伸びなさい！",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "隣の畝を見てごらんなさい――あれに負けて悔しくないの？茎に気合を入れなさい！",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "勅令により、この畝は日暮れまでに一段階成長するものとする。解散！",
+   "face": "anger"
+  },
+  {
+   "who": "Arabella",
+   "text": "こほん。今日の葉は良い色ですわね。……ピップにはひと言も漏らすな、白を切りますわよ。",
+   "face": "blush",
+   "alone": true
+  },
+  {
+   "who": "Arabella",
+   "text": "ゆっくりでいいわ、小さな芽――いや待って、背筋を伸ばしなさい！誰も見ていないからって怠けるな！",
+   "face": "worry",
+   "alone": true
+  }
+ ],
+ "bark.arabella.vents": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "床が真っ赤に焼けていますわ！　足を止めないで！"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "立ち止まらないで…玄武岩が焼けついていますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "熱い燃え殻の核を確保！　出ますわよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "燃えているのを取りましたわ！　かごへ一直線！"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "光が弱まっていますわ！　灰色になる前に走りなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "もっと速く！　わたくしの手の中で冷めるなんて許しませんわよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "核を熱いまま据えましたわ！　まだ赤々と燃えていますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "鉄のかごに無事収納！　見事な配達ですわ！"
+  }
+ ],
+ "bark.companion.pip.vents": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "あつ、あつ、あつっ！　ポップコーンみたいに跳ねちゃう！"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "ひゃあ、足の裏が焼けちゃう！　止まらないで！"
+  }
+ ],
+ "bark.companion.ember.vents": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "へへっ！　うちの鍛冶場の床みたいだぜ！"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "いい具合にあったけえ！　でも立ち止まるなよ！"
+  }
+ ],
+ "bark.companion.lumi.vents": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "まあ…石が炭火みたいに光っているわ…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "急いで、アラベラ…羽に気をつけてね。"
+  }
+ ],
+ "bark.companion.bramble.vents": [
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "この部屋は嫌いだ。急げ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "私の霜が音を立てている。長居はよそう。"
+  }
+ ],
+ "bark.arabella.forecast": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "明日は雨。空からのただ働きですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "雨雲が接近中…貯水槽のごちそうですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "明日は晴れて乾燥。水路を確かめなさい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "雲ひとつありませんわ。ポンプの用意を。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "雪が来ますわ。霜花にはいい日ですこと。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "大雪になりますわ。暖火鉢の火を強めなさい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "今夜は厳しい霜ですわ！　弱い畝を守りなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "凍てつく空気が流れ込みますわ。暖火鉢を残らず確かめなさい！"
+  }
+ ],
+ "bark.arabella.frame": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "わたくしのガラスの下で、暦に逆らっていますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "季節外れでもすくすく。技術の勝利ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "外は霜、中は緑。出直してらっしゃい、氷。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "凍った葉は一枚もなし。ピップのガラスの目利きは確かね。"
+  }
+ ],
+ "bark.arabella.keep": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "門がひとつ上がれば、ひとつ下がる。古い城の仕掛けですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "巻き上げ機を固定！　落とし格子をくぐりますわよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "かつてはわたくしに跪いていたくせに、空っぽのブリキ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "虚ろな衛兵…いまだに、もうない持ち場を守って。"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "石の翼が目覚めますわ！　飛びかかりに注意！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "わたくしの像が噛みつくですって？　無礼者！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "おどきなさい、インプ！　お役御免ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "影のインプ？　もっとましに仕込んだはずですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "この敷石…何年もここを歩いた。"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "この広間、覚えていますわ。…前より狭く感じる。"
+  }
+ ],
+ "bark.companion.pip.keep": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "ここ、お花がひとつもない…さびしいね。"
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "アラベラ、こんな冷たい石の下で暮らしてたの？"
+  }
+ ],
+ "bark.companion.ember.keep": [
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "うおっ、この石組みを見ろよ！　でも、ぬくもりはゼロだな。"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "立派な広間だけどさ…アンタにカブ屋敷があってよかったぜ。"
+  }
+ ],
+ "bark.companion.lumi.keep": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "ああ…空がどこにもないわ。石の天井ばかり…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "わたしのランタンの灯りの中にいてね、アラベラ。"
+  }
+ ],
+ "bark.companion.bramble.keep": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "これが昔の砦か。私のと同じくらい冷たい。"
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "じっと座ることを忘れるわけだ。"
+  }
+ ],
+ "bark.arabella.vault": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "くず鉄の像が目覚めますわ！　鎌を構えなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "作りかけのブリキの兵隊…道をお空けなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "うるさい歯車ドローン！　叩き落としますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "回転翼が曲がっていますわ…動きが読みやすいこと！"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "傑作まであとボルト一本。ばかな意地…。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "暗がりに、作りかけの驚異がこんなにたくさん。"
+  }
+ ],
+ "bark.stealth": [
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "いち、にい、さん、上の棚の瓶は…。"
+  },
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "はて、獣脂の布はどこに置きましたかな？"
+  },
+  {
+   "who": "Barnaby",
+   "face": "smug",
+   "text": "向こうのカウンターを磨くにはいい朝ですなあ…。"
+  },
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "し、ご、ろく…ええ、見ておりませんとも。"
+  },
+  {
+   "who": "Barnaby",
+   "face": "surprise",
+   "text": "おや？　小さな靴がきゅっと鳴ったような！"
+  },
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "はて…帳簿台のそばに誰かおりましたかな？"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "瓶だけ見ていなさい、商人。今ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "止まって！　カブの木箱の陰へ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "魔界の女帝が、食料品屋の目を盗んでこそこそと…。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "机までもう少し。落ち着いて。"
+  }
+ ],
+ "bark.hold": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "四分の一を縛った。扉に近づけるな。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "最初のルーンを据えた。瞬きするな。"
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "半分だ。中央を守れ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "封印は半ばまで融けた。倒れるな。"
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "四分の三。押し返せ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "もうすぐ閉じる。あと十呼吸。"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "封印完了。離れろ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "固く閉じた。あれで最後だ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "ちっ、多すぎますわ！　詠唱を続けなさい、ブランブル！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "誰ひとりこの敷居は越えさせませんわ！！"
+  }
+ ],
+ "bark.pip_10.rows": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "星空の下で、ひと畝ずつ…のどかだね！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "わあ、アラベラの畝、まっすぐ！"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "あたしの畝のほうが二分早く芽を出すよ、きっと！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "あたしたち二人の畑！まだ夢みたいだよ。"
+  },
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "名簿にあたしの名前を入れてくれてありがとう、相棒！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "おやすみ、ちっちゃな種たち！ぷんぷん顔に育つんだよ！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "半分おわり！腕、ぜんぜん疲れてないよ！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "この畑がぜんぶ咲いたら、谷のみんなびっくりするよ！"
+  }
+ ],
+ "bark.ember_10.valves": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "お水が歌いながら、あたしの畝に流れてくるよ！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "サンリーフ農園、通水ですわ！残るバルブは二つ！"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "澄んだ雪解け水。熱はゼロ。いい造りだ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "山荘への給水完了！次は天文台ですわ！"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "ああ…聞いて。段々畑をきらきら流れ落ちていくわ…。"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "三つのバルブ、すべて開放！谷に水が巡りますわ！"
+  }
+ ],
+ "bark.lumi_10": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "最初の灯がともったわ…カブ屋敷のすぐそばに。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "わたくしの畑が最初に輝くのですわ。出発なさい！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "わあ、紫と金色！おやすみ、芽っ子たち！"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "サンリーフ農園は安全ですわ。次のランタンへ！"
+  },
+  {
+   "who": "Barnaby",
+   "face": "joy",
+   "text": "広場でいちばん明るい灯りです！お見事でございます！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "市場は確保しましたわ。この調子を保ちなさい！"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "おお、安定した炎だな！鍛冶場のたいまつより上だぜ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "鍛冶場、点灯ですわ！残るは山荘のみ！"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "雪にやさしい灯り。二人とも、ありがとう。"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "ランタンは一つ残らず灯りましたわ！"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "月が低く沈んでいくわ…急いで、アラベラ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "もっと速く！月が沈む前に尾根へ着きますわよ！"
+  }
+ ],
+ "bark.bramble_10.tasks": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "つぼみに雪が重い。そっと。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "払い終えましたわ。花びら一枚曲げていなくてよ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "暖まる前に、火鉢を一歩ずらして。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "動かしましたわ。指示通り、寸分違わぬ間隔ですわ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "いい蒸らし具合。二杯ついで。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "つぎましたわ。まだ熱いうちに…あなたの分よ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "空が白むまで、隣に座っていて。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "静かな夜ですわね。…ここにいるわ。"
+  }
+ ],
+ "bark.sprocket": [
+  {
+   "who": "",
+   "text": "スプロケットは二度さえずって、カブに水をやった。"
+  },
+  {
+   "who": "",
+   "text": "スプロケットは熟れたラディッシュの上で、誇らしげに浮かんでいる。"
+  },
+  {
+   "who": "",
+   "text": "スプロケットは小さな真鍮の羽を磨いている。"
+  },
+  {
+   "who": "",
+   "text": "スプロケットはかかしに敬礼すると、びゅんと飛び去った。"
+  },
+  {
+   "who": "",
+   "text": "スプロケットは一滴もこぼさずに、じょうろを傾けた。"
+  },
+  {
+   "who": "",
+   "text": "スプロケットは小さくさえずって、アラベラのブーツにこつんとぶつかった。"
+  }
+ ],
+ "bark.arabella.seasonal": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "もう屋根に初雪ですの…。暖炉の火を守り、火鉢を焚きつけなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "一晩で軒が真っ白。冬というのは、ノックもせずに越してきますのね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "（サク…サク。）これは片づけですわ。落ち葉を蹴って遊んでなど、おりませんことよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "わたくしの道に枯れ葉が足首まで！…いいわ、このサクサクは悪くない。"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "なんて灼熱！羽が焼いた羊皮紙のようですわ…ポンプを確認なさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "今年最初の本物の猛暑ですわね。雑草までぜいぜい言っていますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "乾いた温かい土を打つ雨…。庭がこんなにすぐ落ち着くなんて、不思議ね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "この雨の匂い！乾いた土がたっぷり飲んで…わたくしのじょうろは出番なしですわ。"
+  }
+ ],
+ "bark.empress.legion": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "弱き者は間引くのじゃ、小さき農婦よ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "小さきものは踏まれるが定めじゃ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "妾の軍団の前にひざまずけ、農婦よ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "情けは帝国を腐らせるのじゃ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "溝の雑草ごときに、そなたは救えぬ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "落伍者は切り捨てよ、小さき農婦よ！"
+  }
+ ],
+ "bark.empress.forge": [
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "女帝は一人で造るものじゃ。村の鍛冶屋などと並ぶな！"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "そのレンチを捨てよ、小さき農婦よ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "妾の炉の炎で焼かれるがよい！"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "煤は王族に似合わぬわ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "仕上げたものは、裁かれるだけじゃ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "そなたが作ったものなど、灰だけであろう！"
+  }
+ ],
+ "bark.empress.night": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "闇が怖いのか、小さき農婦よ？"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "我らの石の下に、星など待ってはおらなんだ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "そのくだらぬランタンを消すのじゃ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "ここには、そなたの名を覚えておる者などおらぬ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "闇の中に、ひとりで座っておれ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "夜は妾ひとりのものじゃ！"
+  }
+ ],
+ "bark.empress.frost": [
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "誰も信じるでない、小さき農婦よ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "前と同じように、番人を打ち砕くのじゃ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "己の氷の上で、ひとり凍えるがよい！"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "友は皆、帳簿をつけておるのじゃ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "孤独はそなたを裏切らぬぞ、農婦よ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "霜を砕き、ひざまずけ！"
+  }
+ ],
+ "bark.empress.crown": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "己の鎌と向き合うがよい、小さき農婦よ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "そなたの太刀筋は、すべて知っておる！"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "エプロンを捨て、君臨せよ！"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "なぜじゃ、なぜ怒り続けぬ！？"
+  },
+  {
+   "who": "Shadow",
+   "face": "wavering",
+   "text": "待て…なぜ恐れぬのじゃ？"
+  },
+  {
+   "who": "Shadow",
+   "face": "wavering",
+   "text": "王冠がなければ…妾は、何者なのじゃ？"
+  }
+ ],
+ "bark.arabella.empress": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "その冷たい口を閉じて、かかってらっしゃい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "わたくしの友を雑草呼ばわりしないでちょうだい！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "過去の自分に指図されるのは、もうたくさんですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "「小さき農婦」の一撃の重さ、とくとご覧なさい！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "あなたが叫んでいる嘘、ひとつ残らず覚えていますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "守りが甘いですわよ——その構え、よく知っていますもの。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "あんな玉座、何か月も前に卒業しましたわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "あなたはひとりで戦っている。わたくしは、もう違う。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "ひとりで見張り続けて…疲れたでしょう。"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "その黒い刃を下ろして。…お願い。"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "闇を怖がらなくていいのよ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "あの夜、わたくしたちがどれほど小さく感じたか…覚えているわ。"
+  }
+ ],
+ "bark.finale.pip": [
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "ツルよ伸びろー！！あたしの畑の相棒をいじめるなー！！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "タンポポはあきらめない！あたしたちもだよ！！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "横はあたしにまかせて、アラベラ！思いっきりやっちゃえ！"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "「最初のひとり」、ただいま参戦だよ！！"
+  }
+ ],
+ "bark.finale.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "ハンマーは熱々だぜ！！本物の職人技ってやつを見せてやろうぜ！！"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "共同発明者が、ちょっとの煙で逃げるかっての！！"
+  },
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "その黒い王冠、かち割ってやれ、相棒！！"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "レンチ二本ありゃ、玉座ひとつなんざ敵じゃねえぜ！！"
+  }
+ ],
+ "bark.finale.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "わたしたちの分け合った灯が輝いているわ…影の隠れる場所なんて、ここにはないの。"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "金色の光の中にいてね、アラベラ。わたし、あなたを覚えているから。"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "ふたりで灯りを持てば、夜はやさしいのよ…！"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "あなたの輝きがどれほど明るくなったか、あの人に見せてあげましょう…。"
+  }
+ ],
+ "bark.finale.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "背中合わせで、友よ。やらせてみればいい。"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "誰かを守るとき、霜は揺るがない。"
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "番人も、檻も、もういらない。打て。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "左は私が持つ。「王冠」を終わらせて。"
+  }
+ ],
+ "bark.arabella.level": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "もう強くなりましたわ！評議会の封印も、わたくしを抑えきれませんわよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "この湧き上がる力！一振りごとに深く食い込みますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "レベルアップ！当然ですわ——帝国の才は小さく収まりませんもの！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "体力は増え、鎌は鋭く。ダンジョンよ、かかってきなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "わたくしの真の力が再び目覚めますわ！震えなさい、害虫ども！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "努力は配当を生みますわ。カブ畑でさえも！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "はっ！王者の戦いぶりが戻ってきましたわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "無敵にまた一歩。足を止めてはなりませんわ！"
+  }
+ ],
+ "bark.arabella.zone": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "アザミ野、制圧！カブ屋敷の最初の征服ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "クローバーの段が開けて片付きましたわ——余水路にうってつけの土地ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "泉の源、確保！これで丘じゅうがわたくしの命令で水を飲みますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "霜の窪地、制圧——一年じゅう雪の畝がわたくしの指揮下ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "低湿地を干上がらせましたわ！ご覧なさい、谷でいちばん肥えた黒土を！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "南の大畑はわたくしのもの！まっすぐな畝の帝国ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "東の放牧地、制圧！果樹園にも水車にも使える、きれいな岸ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "小道の端まで塵ひとつありませんわ——ご近所に見とれさせておきなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "カブ屋敷の隅から隅まで、征服し整えましたわ！"
+  }
+ ],
+ "bark.arabella.pump": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "最初の手押しポンプ、設置！毎朝ひと引きで、じょうろ二十杯に勝りますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "カエルポンプ——ひとりでに動きますのね！これぞ正しい怠け方ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "風車ポンプが段々畑をのぼりますわ！持ち上げるのは風にお任せ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "水車ポンプが小川に食らいつきましたわ！流れは無限、汗はゼロ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "蒸気ポンプ、稼働——ひと吠えで段々畑二段を征服ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "わたくしの水路だけで回るタービンポンプ！水力の天才ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "月ポンプが低くうなって目を覚ます…ふたつの名前が、すべての畝に水を届ける。"
+  }
+ ],
+ "bark.arabella.night": [
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "もう十時過ぎ？ちっ——帝国を治めていると時が飛びますわね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "羽が垂れてきましたわ…あと一畝だけ、そうしたらまっすぐ寝床へ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "もう遅い時間——自分のカブの上で倒れる前に、中へ入りますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "頭上の星、静かな畑…暴君だって、いつかは眠らないと。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "まだ起きているのを見たら、サフランはおたまを振り回しますわね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "この時間のランタンはきれい。…こほん！就寝ですわ、今すぐ。"
+  }
+ ],
+ "bark.arabella.rain": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "雨！雲はわたくしの灌漑要請書を受理したようですわね！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "すべての畝が無料でびしょ濡れ——手柄は全部わたくしがいただきますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "羽は濡れ、水やりはゼロ。受け入れられる取引ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "もっと速く降りなさい、空！わたくしの貯水槽を縁まで満たすのです！"
+  }
+ ],
+ "bark.arabella.snow": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "雪ですわ！暖火鉢を確かめて、霜花を輝かせなさい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "また庭に白い吹きだまり。冬は許可を求めたためしがありませんわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "軒に静かな雪…霜のお茶が飲みたくなる、かも。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "着込みなさい——吹雪でさえカブ屋敷は止められませんわ！"
+  }
+ ],
+ "bark.arabella.still": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "風ひとつない朝！怠け者の風車ポンプがぴくりとも回っていませんわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "無風ですって！？いいですわ——はずみ車を確かめるか、自分でじょうろを運びますわよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "葉一枚そよぎませんわ。上の段々畑が干上がっていないか確かめなさい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "静かな空気、止まった帆。小川の水車とマニホールドに乗り換える時ですわね。"
+  }
+ ],
+ "bark.arabella.low": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "うっ…目がかすむ！お弁当かごを開けなさい、今すぐ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "立っているのがやっと——寝床で目を覚ます前に何か食べなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "ちっ！こんな害虫どもに倒されませんわ！タルトを！"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "あと一撃で終わりですわ！しっかり構えて回復なさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "肋骨が悲鳴を…まず軽食、復讐はその後ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "女帝は気絶など、しませんわ！…わかった、シチューを食べる！"
+  }
+ ],
+ "bark.arabella.rich": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "千デュー！カブ屋敷の最初のまともな軍資金ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "五千デュー！コッパーフォールの通行料など、もはや小銭ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "二万デュー！バーナビーでさえカウンターの奥で冷や汗ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "十万デュー！！ご覧なさい、文句なしのカブの女帝を！！"
+  }
+ ],
+ "bark.arabella.save": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "帝国台帳、更新のうえ封印完了。進捗を運任せにはいたしませんわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "現地報告書、滞りなく提出。続けなさい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "カブも、硬貨も、征服の記録も、すべて黒インクで記帳済みですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "セーブ完了！どこぞのお役所と違って、わたくしの記録は正確ですのよ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "進捗は確保しましたわ。一日の働きを魔物なんかに奪わせるものですか。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "報告書に押印、保管完了。前進ですわ！"
+  }
+ ],
+ "bark.arabella.scowl": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "ちょっと！閉じるんじゃありませんわ！今朝、水をあげたでしょう！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "信じられませんわ！金色に光っているところを見つけたら、後ろめたい小鬼みたいに隠れましたわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "見つめてなど、い・ま・せ・ん！いいですわ、咲くあいだ背を向けていてあげますわよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "頑固で、大げさで、目を合わせない…。ピップは本当に、わたくしにちなんで名づけたのね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "もう一度開きなさい、このすねた雑草！帝国命令ですわよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "近づいた途端に閉じましたわ…。いいわ。秘密は取っておきなさい、花。"
+  }
+ ],
+ "bark.arabella.burning": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "くっ、裾に火が！足を止めてはなりませんわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "炎ですって！？悪魔に向かって！？振り払いますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "熱っ…羽に気をつけなさい！走って消しますわよ！"
+  }
+ ],
+ "bark.arabella.chilled": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "ぶるるっ…鎌を振る腕が石板みたいにこわばりますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "凍傷ごときで鈍るですって！？許しませんわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "寒すぎる…かごから何か温かいものを！"
+  }
+ ],
+ "bark.arabella.frozen": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "凍りついた！？砕きなさい、今すぐ！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "氷ごときに女帝は捕らえられませんわ！割れなさい！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "動けない！この殻を砕くのよ！！"
+  }
+ ],
+ "bark.arabella.rooted": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "足首に蔓ですって！？切り払いますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "無礼な雑草め、わたくしの鎌を味わいなさい！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "足止めされましたわ！鎌で振りほどくのよ！"
+  }
+ ],
+ "bark.arabella.poisoned": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "うっ…いやな胞子が肺に…！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "毒？安い手ですこと…薬を探しなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "ちっ！頭がくらくらしますわ…振り払うのよ！"
+  }
+ ],
+ "bark.arabella.cured": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "すっきりしましたわ！今度はわたくしの番よ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "すっかり振り払いましたわ！こちらへいらっしゃい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "完全復活ですわ。刈り取られる覚悟をなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "ふふん！その程度の小細工では足りませんわよ！"
+  }
+ ],
+ "bark.companion.pip.harm": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "アラベラ！！ふりはらって！横はあたしが守るよ！"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "わわっ、がんばって！！お弁当かごを見てみて！"
+  },
+  {
+   "who": "Pip",
+   "text": "アラベラ！振り払って！そばにいるよ！",
+   "face": "worry"
+  },
+  {
+   "who": "Pip",
+   "text": "ひゃっ、大変！しっかりして、相棒！",
+   "face": "surprise"
+  },
+  {
+   "who": "Pip",
+   "text": "耐えて！早く薬を使って！",
+   "face": "worry"
+  },
+  {
+   "who": "Pip",
+   "text": "こらっ！！立て直すまで近寄らないで！！",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "text": "深呼吸して、アラベラ！あたしが守るよ！",
+   "face": "worry"
+  },
+  {
+   "who": "Pip",
+   "text": "わっ、卑怯な手！倒れないでね！",
+   "face": "surprise"
+  }
+ ],
+ "bark.companion.ember.harm": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "うおっ、きついの食らったな！待ってろ、場所を空けてやるぜ！"
+  },
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "おい！アタシの共同発明者に手ぇ出すんじゃねえっての！！"
+  },
+  {
+   "who": "Ember",
+   "text": "汚え手だな！彼女から離れろ！！",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "うわっ、やばい一撃だ！息を整えろ、ボス！",
+   "face": "worry"
+  },
+  {
+   "who": "Ember",
+   "text": "立て直すまで相棒に指一本触れるな！",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "踏ん張れ、陛下！こいつらは引き受けた！",
+   "face": "worry"
+  },
+  {
+   "who": "Ember",
+   "text": "厄介な状態だ！早く振り払え！",
+   "face": "surprise"
+  },
+  {
+   "who": "Ember",
+   "text": "そいつはアタシのハンマーに試しな！！",
+   "face": "anger"
+  }
+ ],
+ "bark.companion.lumi.harm": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "まあ、大変…わたしのランタンのほうへ来て、アラベラ！"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "そっと息をして…わたしの灯りで、落ち着いて…！"
+  },
+  {
+   "who": "Lumi",
+   "text": "まあ！わたしの炎のそばにいて、アラベラ！",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "しっかり――温かい光に頼って。",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "気をつけて！早くそれを払って！",
+   "face": "surprise"
+  },
+  {
+   "who": "Lumi",
+   "text": "すぐ隣にいるわ――倒れないで。",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "ひどい術……息を整えて！",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "消えるまでわたしの灯りの中へ。",
+   "face": "neutral"
+  }
+ ],
+ "bark.companion.bramble.harm": [
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "耐えろ。三秒稼ぐ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "治るまで、彼女に近づくな。"
+  },
+  {
+   "who": "Bramble",
+   "text": "慌てるな。落ち着いて払え。",
+   "face": "worry"
+  },
+  {
+   "who": "Bramble",
+   "text": "立て直すまで彼女に近づくな。",
+   "face": "anger"
+  },
+  {
+   "who": "Bramble",
+   "text": "前衛は任せて、それを振り払え。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "かごを見ろ。倒れるな。",
+   "face": "worry"
+  },
+  {
+   "who": "Bramble",
+   "text": "卑怯な手だ。連中はここで止める。",
+   "face": "anger"
+  },
+  {
+   "who": "Bramble",
+   "text": "息を整えろ。脇は私が守る。",
+   "face": "neutral"
+  }
+ ],
+ "bark.arabella.true": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "ちっ！この妖精サイズの鍬、今のわたくしの手にはスープ匙同然ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "戸口に注意ですわ。自分の玄関の梁に、この恐るべき角をぶつけるところでしたわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "このラディッシュ、どうしてブーツのあたりまでばかみたいに遠いんですの！？"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "一歩で水路を二本またげますわ！これぞ帝王の歩幅！"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "わ、笑うのをおやめなさい、スプロケット！ええ、じょうろが拳の中で小さく見えますわよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "悪魔の真の背丈で、エプロン姿のカブの世話。諸国よ、存分に見るがいいですわ！"
+  }
+ ],
+ "bark.arabella.chest": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "wood",
+   "text": "質素な木の宝箱。まあ、戦利品は戦利品ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "wood",
+   "text": "木の留め金がきれいに外れましたわ。さて、何が隠れていたのかしら。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "iron",
+   "text": "重々しい鉄の帯！これは大物の予感がしますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "iron",
+   "text": "鉄の錠前ごときが、女帝への貢ぎ物を阻めるものですか！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "gilt",
+   "text": "金張りの宝物箱！！ようやくわたくしの位にふさわしい入れ物ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "gilt",
+   "text": "闇に輝く磨かれた金の蝶番。当然、わたくしのものですわ！"
+  }
+ ],
+ "bark.arabella.mimic": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "お待ちなさい、宝箱は息などしませんわ！！下がって、歯が生えていますわ！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "ミミック！？はした金のために女帝に噛みつこうというの！？"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "蓋は木っ端みじん、歯は粉々！次はおとなしく家具でいなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "ふん！結局お宝は落としましたわね。実にみっともない待ち伏せですこと。"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "痛っ！！この錠前、親指を噛みましたわ！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "収納箱に噛むことを教えたのは誰ですの！？"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "靴紐を放しなさい、この蝶番つきの厄介者！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "この谷の宝箱は、どれもこれも態度が悪すぎますわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "蓋をガチガチ鳴らすのはおやめなさい。お行儀よく開けてなどあげませんわよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "いいですわ！次のダンジョンでは、留め金に触る前にどの箱も二回ずつ蹴りますわ！"
+  }
+ ],
+ "bark.arabella.elite": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "そのふざけた冠を今すぐお取りなさい…この部屋に君主はただ一人ですわ！！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "魔物に王の装いを許したのは誰ですの！？こちらへよこしなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "自称ダンジョンの君主ですって！？なんとも可愛らしい反逆ですこと！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "王位泥棒を発見ですわ！！ひざまずくか、収穫されるか選びなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "まったく、近ごろは脚さえあれば何にでも冠を配りますのね！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "あら、お互い王族の装いというわけ？ならば序列をはっきりさせましょう！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "可愛い輪冠ですこと！じきに床を転がるのが残念ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "威厳を保ったままこの部屋を出る女帝は、ただ一人ですわ！"
+  }
+ ],
+ "bark.arabella.kill.root-grub": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "地の底でおとなしくしていなさい、特大ミミズ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "わたくしの鎌の真下に顔を出すなんて…ひどい方向感覚ですこと！"
+  }
+ ],
+ "bark.arabella.kill.drip-jelly": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "襟には一滴もかかっていませんわ！完璧な仕事ですこと！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "水たまりにお戻りなさい、天井の厄介者！"
+  }
+ ],
+ "bark.arabella.kill.rime-hare": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "足の速さなど、正しい間合いの前では無意味ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "雪蹴りはよそでやりなさい、霜うさぎ！"
+  }
+ ],
+ "bark.arabella.kill.spanner-imp": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "王族に金具を投げるのはおやめなさい！そのボルトはエンバーが使えますのよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "ナットも運も尽きましたわね、くず鉄の小鬼！"
+  }
+ ],
+ "bark.arabella.kill.ash-moth": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "きれいに叩き落としましたわ…マントも焦げ一つなし！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "次はもっと安いランタンの周りを回りなさい！"
+  }
+ ],
+ "bark.arabella.kill.drowned-candle": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "消灯ですわ！消えたままで、ご近所を起こすのはおやめなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "明かりを消す時間ですわ、祠のお節介者！"
+  }
+ ],
+ "bark.arabella.kill.hollow-page": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "給仕はもう結構！盆は取っておきなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "姿勢はまずまず、戦いの足さばきは目も当てられませんわ！"
+  }
+ ],
+ "bark.arabella.hop": [
+  [
+   {
+    "who": "Arabella",
+    "text": "とっ！まったく――自分の水路を蛙みたいに跳び越える羽目になるなんて！あくまで戦術的な地形突破ですわ！",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "銅管を靴底ひとつ擦らずに跳び越えましたわ！女帝の足さばきは今も無敗ですのよ！",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "ひゃっ――だ、誰ですの、近道のど真ん中に水路を掘ったのは！？……ええ、わたくしですわ。明日、小橋を架けますわよ！",
+    "face": "blush"
+   }
+  ]
+ ],
+ "bark.arabella.mimic-fed": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "木箱を弁当で買収など――待って、いい焼き加減ね！？"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "収納箱ごときが女帝より上手く味付けしたですって！？"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "蝶番を開けたまま噛まないで――さっさとそれを寄越しなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "よろしい！一口と引き換えの改良ね。あくまで料理取引ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "待って……噛んで、考え込んで、香辛料を足したの！？"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "どうして噛みつく宝箱が宮廷の料理人より腕がいいの！？"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "な、懐かないでちょうだい！ただの香辛料棚として使っているだけよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "不衛生……なのにいい香り。取引成立よ、この食い意地の張った家具め。"
+  }
+ ],
+ "bark.pip.pep": [
+  {
+   "who": "Pip",
+   "text": "すっごく頑張ってるね、ちび芽ちゃん！その葉っぱ――なんて勇敢な葉っぱなの！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "わあ、今一ミリ伸びたでしょ！？伸びたよ！見ちゃった！もう一回やって！",
+   "face": "surprise"
+  },
+  {
+   "who": "Pip",
+   "text": "しっ――アラベラには内緒だよ、毎朝いちばんにここを見に来るんだ。好きってことだよ！",
+   "face": "blush",
+   "about": "morning"
+  },
+  {
+   "who": "Pip",
+   "text": "大きくなったらパーティーしようね！ちっちゃな紙の帽子つき！君のには羽根をつけるよ！",
+   "face": "joy",
+   "about": "hats"
+  },
+  {
+   "who": "Pip",
+   "text": "根っこでぎゅっと土を掴んでえらいね！この列で一番の土ハグ名人だよ！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "恥ずかしがり屋でもいいんだよ！あたしも溝では恥ずかしがり屋だったけど、こんなに大きくなったもん！",
+   "face": "blush",
+   "after": "pip_08"
+  },
+  {
+   "who": "Pip",
+   "text": "ららら、伸びろ小さな茎よ、らら――あれっ、途中忘れちゃった！でも気持ちは届いたよね！",
+   "face": "joy",
+   "about": "song"
+  },
+  {
+   "who": "Pip",
+   "text": "わっ、先端がピカピカ！誰も見てないうちに自分で磨いたの！？",
+   "face": "surprise"
+  },
+  {
+   "who": "Pip",
+   "text": "急がなくていいよ――準備ができたら、にょきっと一回だけ背伸びしてね！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "二人だけの秘密だよ、段々畑で君が一番かわいいと思うの。しっ、他の子にやきもち焼かれちゃうからね！",
+   "face": "blush"
+  },
+  {
+   "who": "Pip",
+   "text": "お水をちゃんと飲んで偉いね！ひとしずく全部がすてきになる力になるんだよ！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "いち、に、のびーっ！高ーく届いて！もうあたしの鼻に届きそうだよ！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "ねえ、さっきの怖い怒鳴り声は気にしないでね！元気に育ってほしくて言ってるだけなんだから！",
+   "face": "worry"
+  },
+  {
+   "who": "Pip",
+   "text": "なんて真っすぐ立ってるの！姿勢は十点満点、金星あげちゃう、最高の芽だよ！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "あっ！！その葉っぱのくるん、新しいの！？おしゃれ！！あたしに見せてくれてるんでしょ！？",
+   "face": "surprise"
+  },
+  {
+   "who": "Pip",
+   "text": "垣根から褒め言葉を預かってきたよ――タンポポたちが、君すごく上手だって！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "もし虫がかじりに来たら、横にぴょんて避けてピップを呼んでね！あたしが守るから！",
+   "face": "blush"
+  },
+  {
+   "who": "Pip",
+   "text": "伸びろ伸びろ、ぽかぽかの足指――あれ、根っこは足指じゃないか！でもいいよね、すごいすごい！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "あたし、君のことすっごく信じてるよ！ちっちゃなふらふらの部分だって一生懸命なんだもん！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "ねえねえ、ダジャレ聞く？種ちゃんがね、「芽が出た、めでたい！」だって！えへへ、わかった！？",
+   "face": "blush",
+   "about": "song"
+  },
+  {
+   "who": "Pip",
+   "text": "ちっちゃな緑の奇跡にばんざーい！！深呼吸して、にょきっといこう！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "お隣の芽も応援してるよ！この畝みんなで仲良しチームだね！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "後ろのとんがり角は気にしないでね――あの人も内心、君のことかわいいって思ってるんだよ！",
+   "face": "blush",
+   "about": "morning"
+  },
+  {
+   "who": "Pip",
+   "text": "谷で一番すてきな葉っぱ！キラキラ頑張ってね、明日また続きを歌ってあげるから！",
+   "face": "joy"
+  }
+ ],
+ "bark.arabella.pep.pip": [
+  {
+   "who": "Arabella",
+   "text": "まったく非科学的な甘やかしですわ。……どうしてわたくしが脅した芽より大きくなるの！？",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "わ、わたくしの作物に何を吹き込んでいるのですの！？野菜に朝の習慣をばらすのはやめなさい！",
+   "face": "blush",
+   "about": "morning"
+  },
+  {
+   "who": "Arabella",
+   "text": "ちっちゃな紙の帽子ですって。まったく。……いいわ続けなさい、収穫の伸びだけは腹立たしいほど優秀ですもの。",
+   "face": "pout",
+   "about": "hats"
+  },
+  {
+   "who": "Arabella",
+   "text": "今の芽、あなたに尻尾を振りませんでした！？規律知らずの葉っぱですこと――わたくしの前では直立不動なのに！",
+   "face": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "text": "指揮系統が台無しですわ。……隣の列もやっておきなさい。",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "好きだから最初に見ているわけではありませんわ！領地の巡回偵察ですのよ！",
+   "face": "blush",
+   "about": "morning"
+  },
+  {
+   "who": "Arabella",
+   "text": "ちっ、恐怖のほうが早いに決まっていますわ。……もっとも、その妙なおだて方も補助戦術としては悪くありませんことね。",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "途切れ途切れの歌と酷い駄洒落でぐんと伸びるなんて。この谷は統治の法則を無視していますわ。",
+   "face": "pout",
+   "about": "song"
+  }
+ ],
+ "bark.companion.pip.spell": [
+  {
+   "who": "Pip",
+   "text": "根っこよ絡め！じっとして！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "茨の網だよ！みんな捕まえて！",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "text": "芽の罠だよ！そこでストップ！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "つるよ上がれ！逃がさないよ！",
+   "face": "smug"
+  },
+  {
+   "who": "Pip",
+   "text": "つる草、足をぎゅっとして！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "アザミの掴み！しっかり押さえて！",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "text": "緑の結び目！今だよ、アラベラ！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "つるで固定！思いきりいけー！",
+   "face": "smug"
+  },
+  {
+   "who": "Pip",
+   "text": "牧草のハグ！動いちゃだめ！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "深い根っこ！縛りつけちゃえ！",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "ツルさん、つかまえて！じっとしてて！"
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "根っこしばり！だれも動いちゃだめだよ！"
+  }
+ ],
+ "bark.companion.ember.spell": [
+  {
+   "who": "Ember",
+   "text": "金床落とし！守りを砕け！",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "装甲を砕くぜ！がら空きだ！",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "ガツンと！衝撃を味わいな！",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "大槌一発！鎧はオシャカだ！",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "リベット砕き！痺れな！",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "鍛冶場スマッシュ！へこませてやる！",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "鉄の地響き！守りを捨てな！",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "火花が散るぜ！殻は割れた！",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "フルスイング！頭を鳴らしてやる！",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "重い真鍮だ！装甲を粉々にな！",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "ハンマーの時間だぜ！真鍮をくらいな！"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "その殻、叩き割ってやるから見てな！"
+  }
+ ],
+ "bark.companion.lumi.spell": [
+  {
+   "who": "Lumi",
+   "text": "金のベール、彼女を守って。",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "温かい光よ、癒やしと守りを。",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "星明かりの衣、一撃を受けて。",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "柔らかな炎、息を整えて……。",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "灯りの守り！支えていますわ。",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "黄昏の輝き、彼女を包んで。",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "明るいベールをあなたに！",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "優しい光、傷を癒やして……。",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "炎とベール――しっかり立って。",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "次の一撃はわたしの光が受けるわ。",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "ランタンの灯り…彼女をやさしく癒やして…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "ぬくもりの中へどうぞ、アラベラ…。"
+  }
+ ],
+ "bark.companion.bramble.spell": [
+  {
+   "who": "Bramble",
+   "text": "霧氷で止めた。斬れ。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "氷のまま動くな。お前の番だ。",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "霜の錠。動かないで。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "寒波だ。誰も動くな。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "その場で凍れ。きれいだ。",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "静かにしろ。凍っていろ。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "堅い霜だ。動きを止めろ。",
+   "face": "anger"
+  },
+  {
+   "who": "Bramble",
+   "text": "雪に閉じた。片づけろ。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "氷が噛みつく。行け。",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "氷晶に封じた。とどめを刺せ。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "凍れ。そこで。"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "冬が言っている。座れ。"
+  }
+ ],
+ "bark.arabella.veil": [
+  {
+   "who": "Arabella",
+   "text": "ルミのベールが防いだわ！はっ！",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "かすり傷ひとつなし！見事な灯り！",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "星明かりで防いだわ！こちらの番よ！",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "ちっ――使える灯りね！礼を言うわ！",
+   "face": "blush"
+  },
+  {
+   "who": "Arabella",
+   "text": "ベールが弾き返したわ！",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "守りは万全！お返しですわよ！",
+   "face": "determined"
+  }
+ ]
+}

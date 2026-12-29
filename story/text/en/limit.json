@@ -1,0 +1,188 @@
+{
+ "limit.month": [
+  {
+   "who": "Arabella",
+   "text": "(A low hum under the floorboards before dawn. The Council's seal on the iron gate below was only ever meant to hold five years against the far side.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(One month until the latch gives way and the door opens whether anyone is ready or not. Typical sloppy valley wards.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(A month is plenty of time for an Empress to finish her business. More than plenty. I do not know why my hand is still hovering over the kettle.)",
+   "face": "determined"
+  }
+ ],
+ "limit.week": [
+  {
+   "who": "Arabella",
+   "text": "(One week left. The floor feels colder every morning now, like the lock below is counting down in its sleep.)",
+   "face": "grim"
+  },
+  {
+   "who": "Arabella",
+   "text": "(So much still half-done out there — beds I meant to turn, words I put off because there was always another season ahead.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Funny how a year feels endless until there are only seven mornings left to say what you kept putting off.)",
+   "face": "sadness"
+  }
+ ],
+ "limit.two": [
+  {
+   "who": "Arabella",
+   "text": "(The last day of the year, and two mornings left. I caught myself checking whether the porch latch sticks, as if someone else will have to live with it.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Who is going to oil the hinges, or clear the frost off the canal gate, if I walk down there and do not come back up the same way?)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Stop that. It is still my hill today. I will mend the latch because a crooked hinge offends me, and for no other reason.)",
+   "face": "pout"
+  }
+ ],
+ "limit.eve": [
+  {
+   "who": "Arabella",
+   "text": "(New Year's morning. Outside, half the valley is greeting the thaw with warm bread and bright voices — and tomorrow the gate unlatches.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(One ordinary day left before the iron calls. No brooding by the stove, and no pretending I do not care how the morning smells.)",
+   "face": "tearful-smile"
+  },
+  {
+   "who": "Arabella",
+   "text": "(I am going to walk the terraces, greet whoever crosses the lane, and spend every bright hour this hill still has to give me.)",
+   "face": "determined"
+  }
+ ],
+ "limit.morning": [
+  {
+   "who": "",
+   "text": "Before the rooster stirs, the floorboards give one last low hum. Far below the valley, the iron seal slips its latch."
+  },
+  {
+   "who": "Arabella",
+   "text": "(Time.)",
+   "face": "neutral"
+  },
+  {
+   "who": "",
+   "text": "She ties her apron in the grey quiet, lifts her crescent sickle from its peg, and rests her palm on the door."
+  },
+  {
+   "who": "Arabella",
+   "text": "Kettle is off the coals. Boots are laced. Do not turn round at the gatepost, Arabella — if you look at the rows, you will only stall.",
+   "face": "determined"
+  },
+  {
+   "who": "Arabella",
+   "text": "Very well. Let us see what is waiting at the bottom of the stair.",
+   "face": "grim"
+  }
+ ],
+ "limit.month.alone": [
+  {
+   "who": "Arabella",
+   "text": "(That low vibration under the floorboards again. Five years is all the Council's seal on the iron gate was ever made to hold.)",
+   "face": "grim"
+  },
+  {
+   "who": "Arabella",
+   "text": "(A month until the far side pushes it wide. Good. Five years of mud, turnips, and polite strangers is more than enough probation for an Empress.)",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "(...Though the frost does sit cleanly along those fence posts. Not that I will miss a single splinter of it.)",
+   "face": "pout"
+  }
+ ],
+ "limit.week.alone": [
+  {
+   "who": "Arabella",
+   "text": "(One week left. The valley barely knows my name, and I barely know theirs — clean accounts, no debts on either side.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Yet I keep passing the square at dusk and wondering what they laugh about behind those lit windows.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Foolishness. An Empress does not linger outside cottage doors. Seven days, and this little exile is finished.)",
+   "face": "grim"
+  }
+ ],
+ "limit.two.alone": [
+  {
+   "who": "Arabella",
+   "text": "(The last day of the year. Two mornings left, and here I am lining up tools on a rack I will never touch again.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Whoever the Council drops into Turnip Manor next will inherit dry timber, neat furrows, and a roof that no longer leaks.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(...I did not mind being alone up here. It is just annoying to leave a tidy house behind for nobody.)",
+   "face": "sadness"
+  }
+ ],
+ "limit.eve.alone": [
+  {
+   "who": "Arabella",
+   "text": "(New Year's morning. Cheerful voices drifting up the lane from warm houses I never stepped inside. Tomorrow the gate opens.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(One last day on this hillside. I need no farewells — I arrived here alone and I can walk down the stair alone.)",
+   "face": "grim"
+  },
+  {
+   "who": "Arabella",
+   "text": "(...Still, I may walk the road once before dark. Strictly to make sure I am leaving nothing useful behind.)",
+   "face": "worry"
+  }
+ ],
+ "limit.morning.alone": [
+  {
+   "who": "",
+   "text": "Before first light, a cold tremor runs through the stone hearth. Deep beneath the valley, iron yields to iron."
+  },
+  {
+   "who": "Arabella",
+   "text": "(Five years, to the morning. At last.)",
+   "face": "grim"
+  },
+  {
+   "who": "",
+   "text": "She lifts her crescent sickle from the wall, draws her cloak tight against the chill, and pauses one heartbeat with her hand on the latch."
+  },
+  {
+   "who": "Arabella",
+   "text": "Nothing left unpacked. Nobody waiting by the fence. Just as I preferred it.",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(...Quiet hill. Even without company, it was quieter than a throne.) Come on. Down the stair.",
+   "face": "neutral"
+  }
+ ]
+}

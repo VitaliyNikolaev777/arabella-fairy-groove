@@ -1,0 +1,213 @@
+{
+ "lumi_10.start": [
+  {
+   "who": "",
+   "text": "Uma imensa lua prateada da colheita paira baixa sobre a clareira de glicínias. Lumi ergue a lanterna bicolor."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Hoje é a lua da colheita. Se levarmos nossa chama a cada lanterna do vale antes de a lua se pôr, nenhum Gorro-Noturno cruzará estes campos.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Cinco lanternas pelo vale antes do amanhecer. Simples. Vamos acender até a última.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Caminhe comigo, coguardiã. A noite é nossa."
+  }
+ ],
+ "lumi_10.lanterns": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Uau!! Luz roxa e dourada!! Minhas mudinhas vão dormir como realeza hoje à noite!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Opa, olha só essa chama! Nem treme, firme que só — vocês duas mandam bem demais juntas!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Uma chama de vigília dividida. Bom. Já passava da hora de alguém dividir o peso com ela."
+  },
+  {
+   "who": "Barnaby",
+   "face": "joy",
+   "text": "Ora veja só esse brilho na praça! Um, dois, três tons mais quente do que ontem!"
+  },
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Bênçãos para vocês duas, docinhos! Essa luz parece uma cozinha quentinha numa noite gelada."
+  }
+ ],
+ "lumi_10.journal": [
+  {
+   "who": "",
+   "text": "De volta ao Solar do Nabo, o vale cintila em luzes douradas e violetas. Lumi abre o diário junto ao corrimão da varanda.",
+   "sting": "tender"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "As velhas memórias que queimei continuam perdidas. Acho que não vão voltar.",
+   "pose": "calm"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Mas ouça a página de hoje: 'Lua da colheita. Arabella dividiu a vigília. Nada se perdeu, e lembrei da risada dela sem precisar consultar.'",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "E-eu não ri! Eu desdenhei triunfantemente da lua!",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Hum… Foi um desdém muito encantador."
+  }
+ ],
+ "lumi_10.vow": [
+  {
+   "who": "",
+   "text": "Duas tigelas fumegantes de Sopa Luz-Estelar repousam no degrau da varanda sob a Arabella Maior.",
+   "sting": "tender"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Você chegou com espinhos tão afiados, Arabella, e desabrochou na minha amiga mais querida.",
+   "pose": "tender",
+   "emote": "music-note"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "P-pare de dizer coisas poéticas do nada! …Pois bem. Mantenha sua lanterna acesa, e eu continuarei fazendo Sopa Luz-Estelar.",
+   "pose": "blush",
+   "emote": "heart"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Todo outono, e cada noite escura no meio do caminho.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Todas as noites. Agora coma antes que esfrie, garota da lanterna.",
+   "pose": "tender"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Ah… como é bom não ficar sozinha.",
+   "pose": "calm"
+  }
+ ],
+ "lumi_10.reward": [
+  {
+   "who": "",
+   "text": "Lanternas-vigia compartilhadas cercam cada trilha em ouro e violeta. Nenhum slime ou sombra voltará a invadir o Solar do Nabo à noite."
+  }
+ ],
+ "lumi_10.lit": [
+  {
+   "who": "",
+   "text": "A lanterna do Solar acende em ouro e violeta crepuscular, lançando um halo firme sobre os nabos."
+  },
+  {
+   "who": "",
+   "text": "A lanterna da Fazenda Folha-do-Sol brilha forte sobre a estufa e as fileiras de trevo da Pip."
+  },
+  {
+   "who": "",
+   "text": "A lanterna da Forja Roda-de-Cobre fulgura clara acima da roda-d'água, mais firme que qualquer faísca de fornalha."
+  },
+  {
+   "who": "",
+   "text": "A lanterna do Chalé Flor-de-Geada brilha pálida e acolhedora sobre a ponte coberta de neve."
+  },
+  {
+   "who": "",
+   "text": "A última lanterna do Observatório do Crepúsculo se acende, fechando o círculo luminoso por todo o vale."
+  },
+  {
+   "who": "",
+   "text": "A lanterna do pátio de Musgo & Chave irradia ouro e violeta, iluminando a praça do mercado do toldo ao calçamento."
+  }
+ ],
+ "lumi_10.call": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Arabella... olhe acima do telhado. A lua da colheita já subiu sobre a crista. É hoje à noite."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Você mediu aquele horizonte todo entardecer por uma semana. Pois bem, guardiã da luz—por onde começamos?"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Lá no vale das glicínias. Venha comigo... e traga a nossa lanterna."
+  }
+ ],
+ "lumi_10.ready": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Cinco lanternas, guardiã—da Pip, da Ember, da Bramble, do Musgo & Chave e a sua. Cada uma no vale está ardendo firme."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "As cinco... vi todas acordarem uma após a outra lá da encosta, como estrelas respondendo da terra. Mal consegui respirar."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Suba a colina comigo, co-guardiã. Vamos olhar juntas o que acendemos."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "...Vá na frente. Suponho que uma comandante deva inspecionar suas linhas de luz do ponto mais alto."
+  }
+ ],
+ "lumi_10.goal_lamps": [
+  {
+   "who": "",
+   "text": "Mantenha a Lanterna Acesa — leve a chama à lanterna de cada vizinho ({n} de {all}). Depois, fale com Lumi."
+  }
+ ],
+ "lumi_10.too_early": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah… hoje é lua da colheita. Venha depois de escurecer, minha parceira de vigia."
+  }
+ ],
+ "lumi_10.not_yet": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ainda há {n} no escuro. Sem pressa. A noite é nossa."
+  }
+ ]
+}

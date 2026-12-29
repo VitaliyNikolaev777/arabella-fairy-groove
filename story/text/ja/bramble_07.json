@@ -1,0 +1,250 @@
+{
+ "bramble_07.start": [
+  {
+   "who": "",
+   "text": "春の花粉が黄色い埃のように霜花の山荘に降りかかる。ブランブルは布団三枚に埋もれ、涙を流していた。",
+   "sting": "comic"
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "へっくしゅ。…帰れ。春は戦争行為だ。",
+   "pose": "calm",
+   "emote": "storm-cloud"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "あらあら！　何事にも動じない霜の妖精が、野のそよ風とキンポウゲ二輪に討ち取られるなんて！",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "好きなだけ笑え、小さな悪魔。その角にタンポポが乗るまで待っていろ。",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "（本当に辛そうですわ。水晶の杖までしおれている）ちっ。寝ていなさい。この谷で薬を煎じるのは誰ですの？",
+   "pose": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "ヴェスパー…ヒカリ茸と霜ユリ…勝ち誇るなと伝えろ…",
+   "pose": "calm"
+  }
+ ],
+ "bramble_07.vesper": [
+  {
+   "who": "Vesper",
+   "face": "joy",
+   "text": "おや！　冬の精霊に重度の春季鼻炎！　涙目、副鼻腔の炎症、芝居がかったくしゃみ――実に教科書どおりで愉快だねえ。",
+   "sting": "comic"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "人の不幸をずいぶん楽しんでいますのね、薬師。治せますの、治せませんの？",
+   "pose": "blush"
+  },
+  {
+   "who": "Vesper",
+   "face": "smug",
+   "text": "もちろん。根の道のヒカリ茸と、果樹園の霜ユリを一輪。ほんのり後悔の香りがするまで煮込むのさ。"
+  },
+  {
+   "who": "Vesper",
+   "face": "neutral",
+   "text": "しっかり効くまで三日かかるよ。それと、その後は上等な雪の結晶のヴェールで花粉を防げると伝えておくれ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "三日分の薬と、わたくしの作業台で作るヴェール。結構ですわ。フラスコをよこしなさい。",
+   "pose": "resolve"
+  }
+ ],
+ "bramble_07.day1": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "一服目ですわ、霜の陛下。まったく、クローバーのひと吹きで季節まるごと明け渡しますの？",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "くしゅ。…カップを置いて帰れ、暴君。",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "ついでにストーブに薪をくべて、東のよろい戸も閉めておきましたわ。礼は不要ですことよ。",
+   "pose": "calm"
+  }
+ ],
+ "bramble_07.day2": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "二服目。それとスープですわ――香辛料抜き、ただの真珠エンドウのスープ。匙をにらむのはおやめなさい。",
+   "pose": "calm"
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "今日はからかいが少ない。切れ味が鈍ったか。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "病人をあざけるのは武人の誉れに欠けますわ。冷めないうちに飲み干しなさい。",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.day3": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "三日目。熱は下がりましたし、わたくしが戸を開けてから一度もくしゃみをしていませんわね。",
+   "pose": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "毎朝、自分の畑より先に来ていた。やかんの音が聞こえていた。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "山荘はわたくしの巡回路の途中にあるだけですわ！　最後の煎じが済むまで、じっと寝ていなさい。",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.end": [
+  {
+   "who": "",
+   "text": "アラベラは最後の黒い一杯と、薄絹のような雪の結晶のヴェールを茶卓に置いた。",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "飲みなさい。全部ですわ。お上品にすすらせるために、きのこと戦ったのではありませんのよ。",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "苦い。効く。…このヴェールは細工が細かい。自分で作ったのか。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "当然ですわ。これで春じゅう家にこもる言い訳は、ひとつもなくなりましたわね。",
+   "pose": "blush"
+  },
+  {
+   "who": "Bramble",
+   "face": "blush",
+   "text": "へっくしゅ。…誰かに世話をされたのは初めてだ、アラベラ。",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "（顔を見てはだめ。やかんが沸いたふりをするのよ）ふん！　何かおっしゃいまして？　きっと風の音ですわ！",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "そうだろう。ヴェールは私の掛け釘に掛けておけ。明日は歩く。",
+   "pose": "joy"
+  }
+ ],
+ "bramble_07.notyet": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "今日はどこも悪くない。谷が黄色くなったらまた聞け。いや、できれば聞くな。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "相変わらず謎めいたたわごとですこと。結構、季節に裏切られるまで秘密を抱えていなさい。",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.dose-wait": [
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "一日一杯、とヴェスパーが言った。明日より前に二杯目を注いでも、舌が紫になるだけだ。",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "結構！　なら薬師の用量に従いなさい。日の出に次の一杯を持って戻りますわ。",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.herbs": [
+  {
+   "who": "Vesper",
+   "face": "joy",
+   "text": "冬の妖精が春の花粉に倒れたって？　まあ、傑作！　根の道のヒカリ茸を二つ、霜の窪地の霜ユリを一本、持ってきてちょうだい。"
+  },
+  {
+   "who": "Vesper",
+   "face": "smug",
+   "text": "ユリはしゃきっとしたままでね。しおれた花びらじゃ、ひどく退屈な薬になるんだから。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "ヒカリ茸二つ、霜ユリ一本、余計なにやにやはゼロ。大釜のそばで待っていなさい。",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.goal_herbs": [
+  {
+   "who": "",
+   "text": "ヒカリ茸2つ（根の道）と霜ユリ1つ（霜の窪地）をヴェスパーに届ける。彼女は偶数日にモス＆キーにいる。"
+  }
+ ],
+ "bramble_07.done": [
+  {
+   "who": "",
+   "text": "花粉の薬（タンポポ2）を覚えた。雪の結晶のヴェールをまとったブランブルは、春でもアラベラと並んで歩く。"
+  }
+ ],
+ "bramble_07.goal_doses": [
+  {
+   "who": "",
+   "text": "山荘のブランブルに三回ぶん、一日一回。"
+  }
+ ],
+ "bramble_07.goal_next": [
+  {
+   "who": "",
+   "text": "花粉の季節：3回のうち{n}回目を飲ませた。次は明日届けよう。"
+  }
+ ],
+ "bramble_07.note_herbs": [
+  {
+   "who": "",
+   "text": "ヒカリ茸 {glowcaps}／2、霜ユリ {lily}／1"
+  }
+ ]
+}

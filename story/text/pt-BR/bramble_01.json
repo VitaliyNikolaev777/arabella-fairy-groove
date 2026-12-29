@@ -1,0 +1,38 @@
+{
+ "bramble_01.start": [
+  {
+   "who": "",
+   "text": "Geada na soleira. Arabella está ajoelhada junto ao caminho, com as duas mãos em volta de um broto escurecido."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Não é nada. Uma planta. Uma unidade de produção. Já arrasei províncias."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Uma demônia fingindo que não liga para flores. De um jeito torto, até que é sincero."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "NÃO estou fingindo! A lavoura é só um recurso tático para sobreviver a esta liberdade condicional ridícula!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Hum. Cenouras de Geada. Gostam de frio. O resto precisa de um Braseiro a até dois passos. Faça um na bancada da Ember."
+  },
+  {
+   "who": "",
+   "text": "Bramble deu seis sementes de Cenoura de Geada. Geia toda noite do fim do outono ao fim do inverno.  ♥ Bramble: 1"
+  }
+ ],
+ "bramble_01.goal_carrots": [
+  {
+   "who": "",
+   "text": "Plante Cenouras de Geada ou faça um Braseiro na bancada para salvar os outros cultivos."
+  }
+ ]
+}

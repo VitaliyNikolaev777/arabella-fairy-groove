@@ -1,0 +1,53 @@
+{
+ "all_09.summons": [
+  {
+   "who": "Nerine",
+   "face": "neutral",
+   "text": "Correio expresso do Conselho das Fadas, Arabella. Fita dourada desta vez. ...Vou deixar você ler em paz.",
+   "sting": "mystery"
+  },
+  {
+   "who": "",
+   "text": "Nerine sai de mansinho pelo portão. Arabella rompe o pesado lacre dourado."
+  },
+  {
+   "stage": "exit",
+   "who": "Nerine",
+   "side": "right"
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 1: O Conselho avaliou sua conduta ao longo de quatro estações e quatro vizinhas distintas."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Sua reabilitação aproxima-se da conclusão formal. Resta pendente apenas a questão do portão da Cidadela Subterrânea."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: Resolvido o portão, sua pena se encerra e a passagem plena ao seu reino será concedida. Com otimismo moderado, Conselho das Fadas."
+  },
+  {
+   "who": "",
+   "text": "Arabella permanece só no quintal silencioso, o pergaminho tremendo de leve em sua mão."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "(Passagem de volta. Meu trono. Meus salões. Tudo o que jurei reconquistar desde a primeira manhã.)",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "...Então por que meu peito parece que acabaram de me condenar ao exílio outra vez?",
+   "emote": "broken-heart"
+  }
+ ],
+ "all_09.goal_gate": [
+  {
+   "who": "",
+   "text": "Chegou a intimação do Conselho com fita dourada. Só resta o portão de ferro no fundo da Cidadela Subterrânea."
+  }
+ ]
+}

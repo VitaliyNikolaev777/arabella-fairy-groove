@@ -1,0 +1,27 @@
+# Runs both installers on fresh machines. Only when somebody starts it by hand (Actions, Install check, Run workflow).
+name: Install check
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        way: [build, ready]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install (macOS, Linux)
+        if: runner.os != 'Windows'
+        run: ./install.sh ${{ matrix.way == 'ready' && '--ready' || '' }}
+      - name: Install (Windows)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: powershell -ExecutionPolicy Bypass -File install.ps1 ${{ matrix.way == 'ready' && '-Ready' || '' }}
+      - name: The logs
+        if: always()
+        shell: bash
+        run: tail -n 40 build/*.log* || true

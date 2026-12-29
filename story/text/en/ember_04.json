@@ -1,0 +1,280 @@
+{
+ "ember_04.start": [
+  {
+   "who": "",
+   "text": "A loud clang echoes through Copperwheel Forge. Ember slides straight off her stool beside the anvil.",
+   "sting": "shock"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Ember! What in the underworld-- wait. Your hands are freezing and your kettle is bone dry.",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Ember",
+   "face": "sleepy",
+   "text": "Yo... I'm good, I'm good! Just... skipped supper since Tuesday. The gear ratio was THIS close, y'know?",
+   "pose": "calm",
+   "emote": "sleep"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "(Three skipped dinners?! Idiot!) Silence! An engineer running on fumes is a tactical liability!",
+   "pose": "anger"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "You are not touching another wrench until I put hot Spiced Stew in front of you. Stay on that bench. That is an order!",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Heh... alright, alright, Your Majesty. My greenhouse has Firepeppers and Copper Onions if you get back before the forge bell!",
+   "pose": "sad"
+  }
+ ],
+ "ember_04.greenhouse": [
+  {
+   "who": "",
+   "text": "Ember's night greenhouse glows with copper lamps above warm rows of Firepeppers and Copper Onions."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(She built an entire heated glasshouse for spices and still forgets to feed herself.)",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Harvest the peppers and onions, cook the stew, and reach the forge before the bell. Simple logistics.",
+   "pose": "calm"
+  }
+ ],
+ "ember_04.late": [
+  {
+   "who": "",
+   "text": "The forge bell rings out across the dusk. Ember chews grimly on a rock-hard heel of stale bread.",
+   "sting": "awkward"
+  },
+  {
+   "who": "Ember",
+   "face": "sleepy",
+   "text": "Missed the bell, huh? Don't sweat it. Found a crust behind the bellows. Crunchy, like brass shavings!",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Spit that out at once! Tomorrow I am bringing real stew before sundown, and you will wait for it!",
+   "pose": "anger"
+  }
+ ],
+ "ember_04.end": [
+  {
+   "who": "",
+   "text": "Steam curls from a heavy iron bowl on the workbench. Ember lifts the spoon and freezes mid-bite.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "You worked hard on those blueprints, so... take a break and eat properly, alright?",
+   "pose": "sad"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "WHOA!! That's the good stuff!! You really know how to fuel an inventor, Arabella!",
+   "pose": "joy",
+   "emote": "flame"
+  },
+  {
+   "who": "",
+   "text": "Arabella pulls up a crate and folds her arms, watching until the spoon scrapes the bottom of the bowl."
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Heh. You really stayed till I cleaned the bowl? Care to explain that, Your Majesty?"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(She actually has colour back in her cheeks.) Hmph! Strictly maintenance of the chief engineer!",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Every third evening, same hour. If you miss dinner again, I am locking your own workbench."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Deal! Best standing order I ever got!"
+  }
+ ],
+ "ember_04.lead": [
+  {
+   "who": "Ember",
+   "text": "Oh, hey, boss! Perfect timing — hold this gear-clamp steady while I file the tooth? Nearly got the ratio singing, just a tiny hair off!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "Honestly, your bench looks like a brass avalanche. Hand me the wrench before you strip that bolt — you are squinting at the collar like an owl at noon.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Ember passes the wrench across the anvil, grinning a shade too brightly, and her fingers brush Arabella's palm for half a second."
+  },
+  {
+   "who": "Arabella",
+   "text": "(Wait — her hand is cold as creek stone beside a lit hearth. I have kept war engines running three nights through a siege. I know that glassy look...)",
+   "face": "worry"
+  }
+ ],
+ "ember_04.learned": [
+  {
+   "who": "",
+   "text": "Learned Spiced Stew: 1 Firepepper, 1 Golden Glow Turnip, 1 Copper Onion. Bring a bowl to the forge before 18:00."
+  }
+ ],
+ "ember_04.goal_stew": [
+  {
+   "who": "",
+   "text": "Cook Spiced Stew and bring it to Ember before 18:00. Her greenhouse in the forge yard has peppers and onions."
+  }
+ ],
+ "ember_04.shared": [
+  {
+   "who": "",
+   "text": "Ember's greenhouse, in the forge yard, is yours to pick from: two Firepeppers and two Copper Onions a day."
+  }
+ ],
+ "ember_04.note_counted": [
+  {
+   "who": "",
+   "text": "Picked over for today. Ember counts them."
+  }
+ ],
+ "ember_04.note_picked": [
+  {
+   "who": "",
+   "text": "+2 Firepepper, +2 Copper Onion from the greenhouse"
+  }
+ ],
+ "ember_04.plan": [
+  {
+   "who": "Arabella",
+   "text": "(No hammering from the creek road this morning. No soot prints by the gate, no forge-fairy yelling across the fence about brass tolerances.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(She got her blueprint back yesterday. Knowing that stubborn lunatic, she laid it straight on the anvil and has not lifted her nose from it since.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(I know this kind of quiet. I had master smiths go quiet like that before a campaign — and not one of them remembered to stand up until somebody made them.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(I shall march over to Copperwheel Forge today. Strictly an inspection of our shared blueprint. Nobody can call it worrying if I bring a scowl.)",
+   "face": "determined"
+  }
+ ],
+ "ember_04.goal_check": [
+  {
+   "who": "",
+   "text": "Look in on Ember inside Copperwheel Forge."
+  }
+ ],
+ "ember_04.others.pip": [
+  [
+   {
+    "who": "Pip",
+    "text": "Have you seen Ember? Her forge lamp's on when I wake up AND when I go to bed! I left a crunchy carrot on her doorstep and it's still sitting right there!",
+    "face": "worry"
+   },
+   {
+    "who": "Pip",
+    "text": "Even my slowest squash takes a nap at night! She must be building something HUGE in there!",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Ember waved at me through the forge window yesterday, only she was holding a wrench like a spoon! Haha — wait, that's kinda weird, isn't it?",
+    "face": "worry"
+   }
+  ]
+ ],
+ "ember_04.others.lumi": [
+  [
+   {
+    "who": "Lumi",
+    "text": "There is one light in the valley that does not go out anymore... Copperwheel Forge. I count it every night, right after the stars.",
+    "face": "worry"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "I heard her bellows sighing at three in the morning from the ridge. Even a watch-lantern needs to cool its glass now and then...",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "ember_04.others.bramble": [
+  [
+   {
+    "who": "Bramble",
+    "text": "The forge chimney has not cooled in days. Iron rests between heats. So should she.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "I passed her yard at dawn. Hammering inside, untouched bread on the rail. A smith does not last long on sparks.",
+    "face": "worry"
+   }
+  ]
+ ],
+ "ember_04.others.saffron": [
+  {
+   "who": "Saffron",
+   "text": "Sweet pea, have you seen our Ember lately? She hasn't stopped by for her morning scones in days, and she usually smells cinnamon from the bridge.",
+   "face": "worry"
+  },
+  {
+   "who": "Saffron",
+   "text": "Mark my words, when a smith forgets her stomach, trouble isn't far behind. If you pass the forge, see that she's had something warm in her.",
+   "face": "neutral"
+  }
+ ],
+ "ember_04.others.barnaby": [
+  {
+   "who": "Barnaby",
+   "text": "Odd entry in my ledger this week, Miss Arabella. One, two, three days running, and not a single biscuit or tea tin marked to Ember's tab.",
+   "face": "neutral"
+  },
+  {
+   "who": "Barnaby",
+   "text": "Plenty of lamp oil last time she rushed through, mind you — double the usual jug. Keeps a merchant wondering when she sleeps.",
+   "face": "worry"
+  }
+ ]
+}

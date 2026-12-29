@@ -1,0 +1,76 @@
+{
+ "load.greeting": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "Spring",
+   "text": "春の朝、清らかな土、そしてしつけを待ちわびる雑草ども。鎌を構えなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "Spring",
+   "text": "もう窓辺にタンポポの綿毛が。今日はピップが何を巻き起こしたのか、見てあげますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "Spring",
+   "text": "雪解けとともに、畝も新たに。カブ屋敷はひとりでには回りませんわ。仕事に戻りますわよ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "Summer",
+   "text": "燃えるような夏の日差しですわ。水路を確かめ、ポンプを確かめ、エンバーにはちゃんと食べさせること。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "Summer",
+   "text": "火唐辛子に最高の暑さですわ！日が沈むまでに、段々畑を一段残らず輝かせますわよ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "Summer",
+   "text": "外はあまりにまぶしすぎますわ。けれど収穫は女帝すら待ちませんの。出発ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "Autumn",
+   "text": "澄んだ秋の空気に、長い黄昏。保存食づくりと星明かりにうってつけの日和ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "Autumn",
+   "text": "段々畑に金色の葉。まいた種を刈り取り、霜に備える時ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "Autumn",
+   "text": "月メロンは熟れて、かまどにはスープ。…目覚めるには、悪くない季節ね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "Winter",
+   "text": "軒に雪が積もっていますわ。暖火鉢を一つ残らず確かめ、霜花を検分なさい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "Winter",
+   "text": "また洞窟から凍える風が。マントの留め金を締め、やかんは熱いままにしておくこと。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "Winter",
+   "text": "冬は並の農園を止めようとしますわ。カブ屋敷で運試しをしてみるがいいですわ。"
+  }
+ ]
+}

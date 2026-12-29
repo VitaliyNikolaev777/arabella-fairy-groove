@@ -1,0 +1,293 @@
+{
+ "dream": [
+  [
+   {
+    "who": "",
+    "text": "Obsidian stairs stretching up into ash-coloured smoke. Ten thousand helmets bowed so low she cannot see a single face.",
+    "tag": "early"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "(Quiet. Clean. Not one voice speaking out of turn. Just as an empire ought to sound.)",
+    "tag": "early"
+   },
+   {
+    "who": "",
+    "text": "She reaches for the armrest of the throne, and her knuckles scrape rough splintered pine instead of polished basalt.",
+    "tag": "early"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "(Ugh. Even my own dreams are letting damp floorboards sneak into the palace.)",
+    "tag": "early"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "A war table carved from a single slab of iron. Brass pins mark seven burning fortresses along a black river.",
+    "tag": "early"
+   },
+   {
+    "who": "Arabella",
+    "face": "grim",
+    "text": "(Move the third flank before moonrise. Nobody questions the order. Nobody asks if I have eaten.)",
+    "tag": "early"
+   },
+   {
+    "who": "",
+    "text": "The pins slide into place by themselves, cold and obedient. The room stays empty long after the drums stop.",
+    "tag": "early"
+   },
+   {
+    "who": "Arabella",
+    "face": "sadness",
+    "text": "(...Victory never sounded quite this hollow when I was awake.)",
+    "tag": "early"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "A hall of mirrors, each pane reflecting her horns at full span, crowned in violet flame. Servants kneel before she even steps past them.",
+    "tag": "early"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "(Good. Distance keeps a ruler sharp. Let them fear the shadow before they hear the footstep.)",
+    "tag": "early"
+   },
+   {
+    "who": "",
+    "text": "One mirror fogs over with kitchen steam. Through the mist, nobody is kneeling — someone is setting down a cup.",
+    "tag": "early"
+   },
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "(Wipe that glass at once! Wait — why am I waking up with my fists unclenched?)",
+    "tag": "early"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "The night the Council's seal snapped shut. White light, cold chains, and the long fall through a sky with no roof.",
+    "tag": "early"
+   },
+   {
+    "who": "Arabella",
+    "face": "fury",
+    "text": "(I did not beg then and I will not beg in my sleep. Let them count the days until I take the gate back.)",
+    "tag": "early"
+   },
+   {
+    "who": "",
+    "text": "Her boots hit soft clover instead of stone. A cricket chirps three inches from her ear, entirely unimpressed.",
+    "tag": "early"
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "(Insolent insect. When I wake up I am weeding that entire border.)",
+    "tag": "early"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Her old iron war council stands at strict attention round the basalt map table. Every general holds a brass watering can.",
+    "tag": "mid"
+   },
+   {
+    "who": "Arabella",
+    "face": "determined",
+    "text": "(Report, Marshal! Has the southern garrison broken through the frost line yet?!)",
+    "tag": "mid"
+   },
+   {
+    "who": "",
+    "text": "The Marshal salutes smartly and taps the eastern canal on the map. Two Moon Cabbages salute back from the ridge.",
+    "tag": "mid"
+   },
+   {
+    "who": "Arabella",
+    "face": "surprise",
+    "text": "(Wait — why am I nodding?! That actually WOULD fix the runoff gradient on the lower terrace!)",
+    "tag": "mid"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "The Obsidian Throne sits in the middle of a ploughed furrow. Six Sunwheel Squash stand in straight military formation along the carpet.",
+    "tag": "mid"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "(Hmph. At last, subjects with proper spine! You on the end — your vine is two degrees off true!)",
+    "tag": "mid"
+   },
+   {
+    "who": "",
+    "text": "A massive siege ram rolls up the throne-room stairs, manned by three Sprout Slimes wearing tiny copper helmets.",
+    "tag": "mid"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(Who authorised slime cavalry?! ...Actually, their compost supply lines are remarkably disciplined.)",
+    "tag": "mid"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "She sweeps into the Infernal Senate in full battle armour, cloak billowing — except she is carrying a wicker harvest basket over one arm.",
+    "tag": "mid"
+   },
+   {
+    "who": "Arabella",
+    "face": "surprise",
+    "text": "(Silence! Today's decree concerns — wait. Why is there a jar of Smoked Pepper Jam where my sceptre ought to be?)",
+    "tag": "mid"
+   },
+   {
+    "who": "",
+    "text": "The High Chancellor leans forward, removes his iron helm, and asks anxiously whether she remembered to check the cold-frame latch.",
+    "tag": "mid"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(I checked it before dusk!! Honestly, even my subconscious is turning into Barnaby!)",
+    "tag": "mid"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "A great siege engine groans across an ash plain, gears screaming. A small brass automaton scurries up its axle with an oil can and chirps.",
+    "tag": "mid",
+    "after": "ember_07"
+   },
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "(Sprocket, get off the trebuchet! Wait — no, leave that shim in, the torque actually smoothed out.)",
+    "tag": "mid"
+   },
+   {
+    "who": "",
+    "text": "Instead of fireballs, the catapult flings a shimmering arc of Golden Glow Turnips straight into an enemy camp, who immediately sit down to roast them.",
+    "tag": "mid"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "(Tactical demoralisation through superior root vegetables. ...I need to stop eating cheese before bed.)",
+    "tag": "mid"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Late afternoon light across Turnip Manor. The canals run clear without a single leak. Every valve hums in tune.",
+    "tag": "late"
+   },
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "(Hold on. Where is the crisis? A clogged sluice, a frost snap, a stray Nightcap — something!)",
+    "tag": "late"
+   },
+   {
+    "who": "",
+    "text": "Nothing breaks. A breeze lifts the petals on the windowsill, and four chairs wait quietly round the garden table.",
+    "tag": "late"
+   },
+   {
+    "who": "Arabella",
+    "face": "sadness",
+    "text": "(Nobody is plotting anything. Nobody is marching. Why is my heart hammering harder than before a siege?)",
+    "tag": "late"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Market day in the valley square. Nobody ducks out of her path. Barnaby waves from behind his scale without even pausing his count.",
+    "tag": "late"
+   },
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "(Wait. Nobody flinched at my horns. Nobody cleared the lane. Did I forget to glare properly?)",
+    "tag": "late"
+   },
+   {
+    "who": "",
+    "text": "Saffron slides a warm paper parcel across the counter before she even asks. The square smells of honey and cut grass.",
+    "tag": "late"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(Peace is a terrifyingly unguarded flank. ...And yet I do not want to leave the square.)",
+    "tag": "late"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Snow falls slowly over the orchard, each flake catching the warm orange glow from the heat braziers along the rows.",
+    "tag": "late"
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "(All six braziers burning steady. Frost Carrots sweetening underground. Not a single wolf at the fence.)",
+    "tag": "late"
+   },
+   {
+    "who": "",
+    "text": "From the manor window comes the muffled clatter of teacups and four voices arguing cheerfully over whose turn it is to shuffle cards.",
+    "tag": "late"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "(An ambush would be simpler. I know how to fight an ambush. I have no battle plan for a warm room.)",
+    "tag": "late"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "She stands at the edge of the eastern ridge at dawn, watching fog lift off the valley roof by roof, chimney by chimney.",
+    "tag": "late"
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "(Nothing is burning. Nothing is owed. The sky is just blue, and the day has twenty-four hours in it.)",
+    "tag": "late"
+   },
+   {
+    "who": "",
+    "text": "She waits for the old ache of exile to bite, the sharp cold certainty that she belongs somewhere darker and higher.",
+    "tag": "late"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "(...It does not come. That should alarm me far more than it does.)",
+    "tag": "late"
+   }
+  ]
+ ]
+}

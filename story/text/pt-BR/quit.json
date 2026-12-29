@@ -1,0 +1,24 @@
+{
+ "quit.confirm": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Recuando já? Ao menos salvou o registro primeiro?"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Saindo no meio da colheita?! Pois bem — vá descansar, mas apresente-se ao amanhecer!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Hmph. Pois bem, retire-se. Os nabos e eu ainda estaremos aqui quando você voltar."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Uma pausa estratégica, presumo. Salve seu progresso antes de fechar o portão."
+  }
+ ]
+}

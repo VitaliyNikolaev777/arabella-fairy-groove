@@ -1,0 +1,230 @@
+{
+ "pip_07.start": [
+  {
+   "who": "Saffron",
+   "face": "worry",
+   "text": "There you are, sweet pea, just as I hoped! Look — I brought the bin along to prove it's scraped clean, and those windmill sails still haven't budged.",
+   "sting": "comic"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Without flour there's no bread, and no tarts! And the Clover Steps are still bare after winter!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "So the valley's food supply hangs by a broken mill and an empty slope. Honestly, what did you all do before I arrived?",
+   "pose": "joy",
+   "emote": "turnip"
+  },
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Mostly waited for a fierce young lady with a sickle, sweet pea. Can you and Pip get those terraces planted?"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Star Corn and Pearl Peas, plus a windmill pump to lift the water! If we hurry, we can harvest by sunset!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Tch. Fine. Consider the terraces annexed for the day. Move!",
+   "pose": "resolve"
+  }
+ ],
+ "pip_07.midday": [
+  {
+   "who": "",
+   "text": "The windmill sails catch the noon breeze with a deep wooden creak. Water spills down the newly sown steps."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Look at them drink!! Every terrace is greening up already!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Not a single crooked row. Stand back and admire proper agricultural warfare.",
+   "pose": "joy"
+  }
+ ],
+ "pip_07.sunset": [
+  {
+   "who": "",
+   "text": "Baskets of golden Star Corn and Pearl Peas line the mill steps as the sky turns amber.",
+   "sting": "triumph"
+  },
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "My goodness, look at this grain! The stones are singing again! Here, you two: warm honey tarts, straight from my basket."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh!! Honey tarts! Come on, Arabella, let's eat on the top terrace where we can see the whole valley!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I suppose a brief caloric replenishment is operationally sound. Lead on.",
+   "pose": "blush"
+  }
+ ],
+ "pip_07.picnic": [
+  {
+   "who": "",
+   "text": "Sunset fades over the clover. Half a tart sits untouched as Pip's head tips onto Arabella's shoulder.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(My wing has gone numb. If I move she wakes. ...Strictly strategic rest.)",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "sleepy",
+   "text": "Mmh... favourite farming partner...",
+   "pose": "calm",
+   "emote": "sleep"
+  },
+  {
+   "who": "",
+   "text": "Footsteps crunch along the ridge. Nerine stops dead, eyes widening behind her mail satchel."
+  },
+  {
+   "stage": "enter",
+   "who": "Nerine",
+   "side": "right"
+  },
+  {
+   "who": "Nerine",
+   "face": "surprise",
+   "text": "Oh! Well, isn't that the sweetest--",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Not one word, courier. Wake her, or breathe a syllable of this in town, and your mailbag goes in the creek.",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Nerine",
+   "face": "joy",
+   "text": "Lips sealed! Never even walked past here! Night, you two!"
+  },
+  {
+   "stage": "exit",
+   "who": "Nerine",
+   "side": "right"
+  }
+ ],
+ "pip_07.early": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Ooh, it's past eleven already! Windmill Day takes the whole stretch from sunrise to sunset — come grab me first thing tomorrow morning!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tch. A full-day campaign, then. Be awake at dawn, Pip, because I will not wait.",
+   "pose": "blush"
+  }
+ ],
+ "pip_07.saffron": [
+  {
+   "who": "Saffron",
+   "text": "Oh, thank goodness you stopped by, sweet pea. I just scraped the very bottom of my flour bin, and the old windmill on Pip's terraces hasn't turned a lick since the thaw.",
+   "face": "worry"
+  },
+  {
+   "who": "Saffron",
+   "text": "Pip means to sow the Clover Steps and get those sails turning again, only it's a whole day's work for two pairs of hands.",
+   "face": "neutral"
+  },
+  {
+   "who": "Saffron",
+   "text": "Would you go see her at Sunleaf Farm first thing one morning, dear? I'll bring my empty bin up the lane to meet you both.",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "(How does every village grain shortage land straight on my apron?) Tch. Fine. First thing in the morning, then — tell Pip not to oversleep.",
+   "face": "pout"
+  }
+ ],
+ "pip_07.goal_early": [
+  {
+   "who": "",
+   "text": "Windmill Day: talk to Pip at Sunleaf Farm before 11:00."
+  }
+ ],
+ "pip_07.goal_begin": [
+  {
+   "who": "",
+   "text": "Windmill Day, all at Sunleaf Farm and all today: sow Pip's six seed pots on the Clover Steps: 0 of 6"
+  }
+ ],
+ "pip_07.goal_sow": [
+  {
+   "who": "",
+   "text": "Windmill Day: sow Pip's six seed pots on the Clover Steps: {n} of 6"
+  }
+ ],
+ "pip_07.goal_mill": [
+  {
+   "who": "",
+   "text": "Windmill Day: all six are sown. Start the old windmill at the top of the yard."
+  }
+ ],
+ "pip_07.goal_grown": [
+  {
+   "who": "",
+   "text": "Windmill Day: the mill water has brought it all up in an afternoon. Bring in the six steps: 0 of 6"
+  }
+ ],
+ "pip_07.goal_harvest": [
+  {
+   "who": "",
+   "text": "Windmill Day: bring in the harvest: {n} of 6"
+  }
+ ],
+ "pip_07.done": [
+  {
+   "who": "",
+   "text": "The terrace windmill turns cleanly once more. Pip packs 3 Flour, 3 Star Corn, and 3 Pearl Peas, plus weekly flour deliveries that double every cooked dish."
+  }
+ ],
+ "pip_07.note_not_sown": [
+  {
+   "who": "",
+   "text": "The sails will not lift water onto bare ground. Sow Pip's six seed pots first: {n} of 6."
+  }
+ ],
+ "pip_07.note_morning": [
+  {
+   "who": "",
+   "text": "Pip sent 2 Flour from the mill"
+  }
+ ],
+ "pip_07.goal_saffron": [
+  {
+   "who": "",
+   "text": "Windmill Day: talk to Pip at Sunleaf Farm before 11:00."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "map.note_toll": [
+  {
+   "who": "",
+   "text": "O pedágio para Copperfall custa {toll} de Orvalho."
+  }
+ ],
+ "map.note_paid": [
+  {
+   "who": "",
+   "text": "Pagou {toll} de Orvalho. A estrada de Copperfall está livre de vez."
+  }
+ ],
+ "map.here": [
+  {
+   "who": "",
+   "text": "{place} — Arabella está aqui.   {button}  Ficar   ·   {clock}"
+  }
+ ],
+ "map.walk": [
+  {
+   "who": "",
+   "text": "{place} — {minutes} min de estrada.   {button}  Ir a pé   ·   {back}  Ficar   ·   {clock}"
+  }
+ ]
+}

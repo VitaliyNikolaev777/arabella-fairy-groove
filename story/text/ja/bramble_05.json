@@ -1,0 +1,149 @@
+{
+ "bramble_05.start": [
+  {
+   "who": "",
+   "text": "真冬。屋敷の食料庫の扉は砕けてぶら下がり、赤い毛の混じる太い足跡が、強まる吹雪の中へ消えている。",
+   "sting": "shock"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "赤毛オオカミ！　風で掛け金の音が聞こえないうちに、わたくしの冬の蓄えを荒らしましたのね！",
+   "pose": "anger"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "（ブランブルの山荘は東へ十分。…いいえ。無力なひよこのように、助けを求めて戸を叩いて回ったりしませんわ）",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "わたくしの食料庫、わたくしの鎌。蓄えは、この手で取り返しますわ。",
+   "pose": "resolve"
+  }
+ ],
+ "bramble_05.lost": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "（どちらを向いても白。羽は霧氷でこわばって、木立の線すら見えませんわ）",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "（動き続けるの。止まれば凍る。ばかな意地…とにかく足跡を見つけて、歩き続けなさい）",
+   "pose": "resolve"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "（吹きだまりに黄色い目。二つどころではない。…いいわ。かかってらっしゃい）",
+   "pose": "sad"
+  }
+ ],
+ "bramble_05.arrive": [
+  {
+   "who": "",
+   "text": "鋭い鈴の音が烈風を裂いた。アラベラと飛びかかる群れの間に青い結晶が噴き上がり、先頭の狼を宙で凍らせる。",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "吹雪の中、門の掛け金を外したままだった。背中を合わせろ。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "ブランブル！？　こんな中でどうやってわたくしを――いえ、後ですわ！　左を頼みますわよ！",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "任せろ。鎌を振れ。",
+   "pose": "joy"
+  }
+ ],
+ "bramble_05.cave": [
+  {
+   "who": "",
+   "text": "吹雪が氷の洞穴の口をうなりながら過ぎていく。中では小さな暖火鉢がひとつ、青い霜を琥珀色に染めていた。",
+   "sting": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "取り乱さなかった。見事だ。次は、まず私の戸を叩け。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "自分で何とかできていましたわ！　…おおむね。もっと寄りなさい。火鉢が小さいだけで、感傷ではなく、寒いのですわ。",
+   "pose": "blush",
+   "emote": "snowflake"
+  },
+  {
+   "who": "",
+   "text": "ブランブルは何も言わずこぶしひとつ分近づき、重い狼の毛皮の外套をアラベラの肩にかけた。"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "ちょっと――あなたはどうしますの？",
+   "pose": "surprise"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "霜の妖精だ。寒さは私の家具だ。震えているのはそっちだ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "冬は、自分で選んだ静かな季節だった。誰もいない丘。足音もない。声もない。それが好きだった。",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "…だった？　何が変わりましたの？",
+   "pose": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "務めは、静かな家を持ち場に変える。茶を飲め。膜が張る。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "（答えなかった。…それでも、わたくしのために吹雪の中へ来た）…いいわ。カップをよこしなさい。",
+   "pose": "calm"
+  }
+ ],
+ "bramble_05.note_beside": [
+  {
+   "who": "",
+   "text": "ブランブルが隣に並んで陣を組むと、白い闇の冷気がゆるんでいく。"
+  }
+ ],
+ "bramble_05.reward": [
+  {
+   "who": "",
+   "text": "冬の蓄えは無事に地下室へ戻った。ブランブルが戸口に重い狼の毛皮のマントを掛けてくれた——吹雪の寒さで消耗することはもうない。"
+  }
+ ]
+}

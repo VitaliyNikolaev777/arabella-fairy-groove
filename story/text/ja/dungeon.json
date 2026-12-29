@@ -1,0 +1,204 @@
+{
+ "dungeon.steal": [
+  {
+   "who": "",
+   "text": "虚ろの灯芯が{what}を奪った。息を吸い込む瞬間、光るガラスの胸を打て。"
+  }
+ ],
+ "dungeon.steal_what": [
+  {
+   "who": "",
+   "text": "絆スキル"
+  },
+  {
+   "who": "",
+   "text": "お弁当かご"
+  },
+  {
+   "who": "",
+   "text": "構え"
+  }
+ ],
+ "dungeon.returned": [
+  {
+   "who": "",
+   "text": "{what}が、すっとアラベラの手に戻った。"
+  }
+ ],
+ "dungeon.returned_what": [
+  {
+   "who": "",
+   "text": "絆スキル"
+  },
+  {
+   "who": "",
+   "text": "お弁当かご"
+  },
+  {
+   "who": "",
+   "text": "構え"
+  }
+ ],
+ "dungeon.basket_stolen": [
+  {
+   "who": "",
+   "text": "虚ろの灯芯がお弁当かごを握っている。息を吸う瞬間にガラスの胸を打て。"
+  }
+ ],
+ "dungeon.parry": [
+  {
+   "who": "",
+   "text": "完璧な構え！"
+  }
+ ],
+ "dungeon.revived": [
+  {
+   "who": "",
+   "text": "ハートビーツのジャム：立ち直った！"
+  }
+ ],
+ "dungeon.stone_sings": [
+  {
+   "who": "",
+   "text": "石が{note}を響かせる。"
+  }
+ ],
+ "dungeon.stone_notes": [
+  {
+   "who": "",
+   "text": "低くまるい音"
+  },
+  {
+   "who": "",
+   "text": "明るい音"
+  },
+  {
+   "who": "",
+   "text": "やわらかくかすれた音"
+  },
+  {
+   "who": "",
+   "text": "高く澄んだ音"
+  }
+ ],
+ "dungeon.tune": [
+  {
+   "who": "",
+   "text": "水が{n}つの音を奏でる。石をよく見よう。"
+  }
+ ],
+ "dungeon.tune_wrong": [
+  {
+   "who": "",
+   "text": "水が静まった。もう一度聴こう。"
+  }
+ ],
+ "dungeon.tune_longer": [
+  {
+   "who": "",
+   "text": "水が応え、もっと長い旋律を奏ではじめた。"
+  }
+ ],
+ "dungeon.block_stuck": [
+  {
+   "who": "",
+   "text": "そちらには、びくともしない。"
+  }
+ ],
+ "dungeon.door_opens": [
+  {
+   "who": "",
+   "text": "石と石がこすれ合う。道が開いた。"
+  }
+ ],
+ "dungeon.door_shuts": [
+  {
+   "who": "",
+   "text": "扉が滑るように閉じた。"
+  }
+ ],
+ "dungeon.shatter": [
+  {
+   "who": "",
+   "text": "水晶が砕け、どれもこれも元の場所に生え戻った。"
+  }
+ ],
+ "dungeon.valve_swap": [
+  {
+   "who": "",
+   "text": "ハンドルが回る。水盤がひとつ干上がり、次が満ちていく。"
+  }
+ ],
+ "dungeon.valve_fill": [
+  {
+   "who": "",
+   "text": "ハンドルが回る。水が流れ込んでくる。"
+  }
+ ],
+ "dungeon.valve_drain": [
+  {
+   "who": "",
+   "text": "ハンドルが回る。水が引いていく。"
+  }
+ ],
+ "dungeon.mimic_eyes": [
+  {
+   "who": "",
+   "text": "{got}デューを吐き出し、お弁当かごを見つめている。料理を一つ与えると、より良いものを返す。"
+  }
+ ],
+ "dungeon.mimic_sulks": [
+  {
+   "who": "",
+   "text": "{got}デューを吐き出してふてくされた。お弁当かごの何かが欲しかったようだ。"
+  }
+ ],
+ "dungeon.mimic_twice": [
+  {
+   "who": "",
+   "text": "ミミックは{fed}を噛みしめ、考え込んだ末に同じものを二つを返した。"
+  }
+ ],
+ "dungeon.mimic_better": [
+  {
+   "who": "",
+   "text": "ミミックは{fed}を噛みしめ、考え込んだ末により良いもの：{back}を返した。"
+  }
+ ],
+ "dungeon.witchlight_nobody": [
+  {
+   "who": "",
+   "text": "青白い魔女灯がゆらめき、彼女の隣を歩く者を待っている。"
+  }
+ ],
+ "dungeon.witchlight_ask": [
+  {
+   "who": "",
+   "text": "魔女灯  ·  アラベラと歩くのは誰？"
+  }
+ ],
+ "dungeon.witchlight_comes": [
+  {
+   "who": "",
+   "text": "{who}が光の中から歩み出た。"
+  }
+ ],
+ "dungeon.witchlight_alone": [
+  {
+   "who": "",
+   "text": "アラベラはひとりで先へ進む。"
+  }
+ ],
+ "dungeon.take_sickle": [
+  {
+   "who": "",
+   "text": "鍬は武器ではない――まず鎌に持ち替えよう。"
+  }
+ ],
+ "dungeon.cleared": [
+  {
+   "who": "",
+   "text": "部屋を制圧！  +40デュー"
+  }
+ ]
+}

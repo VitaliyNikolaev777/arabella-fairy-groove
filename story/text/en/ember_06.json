@@ -1,0 +1,222 @@
+{
+ "ember_06.start": [
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Yo, Arabella! Feel that nip in the autumn breeze? First frost is right round the corner.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "I have already fortified my seedbeds. Though I could use more Heat Braziers before the snow hits.",
+   "pose": "joy"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "That's the catch! Good braziers need ever-warm cinder cores, and those come from Cinder Slimes in the Rootway ember vents.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Burning rock and fiery slimes? At last, an errand that reminds me of home.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Don't get too cosy! The cores cool down fast once they drop, so leg it back to the witchlight before they go grey!",
+   "pose": "sad"
+  }
+ ],
+ "ember_06.vents": [
+  {
+   "who": "",
+   "text": "Heat shimmers up from cracked basalt vents. The floor underfoot glows a dull, angry orange."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Whoa, toasty! Keep moving on the ember rock, or your boots will start smoking!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Stand still and burn, keep moving and strike. Simple enough.",
+   "pose": "joy"
+  }
+ ],
+ "ember_06.cool": [
+  {
+   "who": "",
+   "text": "The cinder core in Arabella's pack dims to cold grey ash and crumbles."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tch! Too slow! Back into the vents for a hotter one.",
+   "pose": "blush"
+  }
+ ],
+ "ember_06.end": [
+  {
+   "who": "",
+   "text": "Three glowing cinder cores settle into the iron cages at Copperwheel Forge, throwing amber light across the room.",
+   "sting": "tender"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "One Heat Brazier keeps a whole patch toasty. First one I ever made went to Bramble. Nobody should sit in the cold alone, y'know?",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Thoughtful work. ...And who, precisely, built one for your workshop when the creek freezes over?",
+   "pose": "calm"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Huh? Me? Oh, I've got the forge fire when I'm hammering. Nights it goes out, I just pile on extra blankets!",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(She keeps everyone else warm and sleeps in a cold workshop.)",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Hmph. Then the second one is yours. I am not having my engineer freeze.",
+   "emote": "flame"
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "Whoa... hey, you mean it? My very own brazier?",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Cold fingers ruin brass tolerances. Take the iron cage and stop grinning like that.",
+   "pose": "joy"
+  }
+ ],
+ "ember_06.reach": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "WHOA, feel that draw!! With live cinder cores packed in, every Heat Brazier now warms two full tiles out instead of one!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Double thermal coverage from a single cage. Worth every singed boot sole.",
+   "pose": "joy"
+  }
+ ],
+ "ember_06.waiting": [
+  {
+   "who": "Ember",
+   "text": "Well, well — look who marched straight into the Ember Vents without even knocking on my forge door! Good thing I beat you down here.",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "E-Ember?! How long have you been crouching behind that basalt shelf bolting an iron cage together?!",
+   "face": "surprise"
+  },
+  {
+   "who": "Ember",
+   "text": "Long enough to get the latch seated clean! Bring me three warm Cinder Cores and drop 'em right in — I'll hold the lid!",
+   "face": "joy"
+  }
+ ],
+ "ember_06.not-here": [
+  {
+   "who": "Ember",
+   "text": "Whoa, easy with that iron cage, majesty! Three live Cinder Cores aren't something you crack open in the middle of the lane!",
+   "face": "pout"
+  },
+  {
+   "who": "Ember",
+   "text": "Bring it back to Copperwheel Forge — that cage goes straight onto my workbench where the quench-trough is in reach. Meet me there!",
+   "face": "smug"
+  }
+ ],
+ "ember_06.goal_forge": [
+  {
+   "who": "",
+   "text": "Three cores are safe in the cage. Meet Ember at her forge."
+  }
+ ],
+ "ember_06.goal_begin": [
+  {
+   "who": "",
+   "text": "Three warm cinder cores from the ember vents, down the east stair of the Rootway."
+  }
+ ],
+ "ember_06.done": [
+  {
+   "who": "",
+   "text": "The Heat Brazier is finished: it now keeps frost off everything within two tiles, not one. Ember keeps a few in stock at the bench."
+  }
+ ],
+ "ember_06.note_core": [
+  {
+   "who": "",
+   "text": "A blistering cinder core — sixty seconds before it turns grey ash. Sprint it back to the iron cage by the stair."
+  }
+ ],
+ "ember_06.note_cold": [
+  {
+   "who": "",
+   "text": "Too slow — the cinder core dimmed grey and crumbled in her pack."
+  }
+ ],
+ "ember_06.goal_none": [
+  {
+   "who": "",
+   "text": "   ·   cinder slimes carry them"
+  }
+ ],
+ "ember_06.goal_carrying": [
+  {
+   "who": "",
+   "text": "   ·   carrying {n}, coldest in {seconds} s"
+  }
+ ],
+ "ember_06.goal_cores": [
+  {
+   "who": "",
+   "text": "Cinder cores in the cage: {n} of 3{in_hand}"
+  }
+ ],
+ "ember_06.note_cage": [
+  {
+   "who": "",
+   "text": "The iron cage. Warm cores go in here: {n} of 3 so far."
+  }
+ ],
+ "ember_06.note_full": [
+  {
+   "who": "",
+   "text": "Three cores in the cage. Ember will carry it up: meet her at her forge."
+  }
+ ],
+ "ember_06.note_in": [
+  {
+   "who": "",
+   "text": "{n} of 3 in the cage."
+  }
+ ]
+}

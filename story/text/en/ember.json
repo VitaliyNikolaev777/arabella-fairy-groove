@@ -1,0 +1,30 @@
+{
+ "ember.greenhouse.daily": [
+  [
+   {
+    "who": "Ember",
+    "text": "Two Firepeppers, two Copper Onions — one, two, three, four! Clean harvest, majesty. Leave the small buds for tomorrow's flue-heat!",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "You do not need to count over my shoulder like a quartermaster! I took the exact agreed quota!",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Two reds, two bronzes — counted and cleared! Furnace warmth turns out the sharpest peppers in the valley, doesn't it?",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Four in the basket — two peppers, two onions, not a stem bruised. You're getting real neat with those claws, partner!",
+    "face": "smug"
+   }
+  ]
+ ]
+}

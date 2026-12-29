@@ -1,0 +1,50 @@
+{
+ "alone.pip": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "ねえ、待って！あたしを置いて下りちゃうの？ほんとにいいの、アラベラ？"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "地上にいなさい、ピップ。これはわたくし一人の用事ですわ。…必ず戻るわ。"
+  }
+ ],
+ "alone.ember": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "おいおい、待てって。ハンマーを置いてくのか？下で助っ人、ほんとにいらねえのかよ？"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "鍛冶場で待っていなさい、エンバー。一人で開けねばならない扉もありますのよ。"
+  }
+ ],
+ "alone.lumi": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "ああ…暗闇へ、一人で歩いていきたいのね…。どうか気をつけて、アラベラ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "あなたはここでランタンを温めておきなさい、ルミ。長くはかかりませんわ。"
+  }
+ ],
+ "alone.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "一人で行くのか。止めはしない。ただ、日暮れ前には戻ると思っている。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "当然ですわ。片がつくまで、地上で待っていなさい。"
+  }
+ ]
+}

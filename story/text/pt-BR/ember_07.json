@@ -1,0 +1,269 @@
+{
+ "ember_07.start": [
+  {
+   "who": "",
+   "text": "Ember desenrola a planta encerada da Gruta Submersa sobre a mesa da forja na árvore."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "E aí, olha só pra isso! Enfim temos o latão, as molas e a coragem. Bora construir a Fada-Engrenagem nº 1!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Uma serviçal mecânica automática para cuidar das minhas lavouras? Agora sim está falando minha língua.",
+   "pose": "joy"
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Três etapas, um dia cada: fundir as engrenagens, dar corda na mola principal e afinar as asas. Nada de pressa nessa aqui.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Pois acenda a fornalha. Vamos forjar uma serviçal digna do Solar do Nabo.",
+   "pose": "resolve"
+  }
+ ],
+ "ember_07.day1": [
+  {
+   "who": "",
+   "text": "Doze minúsculas engrenagens de latão reluzem na grade de resfriamento, cada dente cortado com precisão impecável."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "UOU!! Olha esse encaixe! Nem uma rebarba! Seu ritmo no martelo é bom de dar medo, Arabella!",
+   "pose": "joy",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Precisão é apenas disciplina com uma ferramenta mais pesada. Amanhã, a mola.",
+   "pose": "joy"
+  }
+ ],
+ "ember_07.day2": [
+  {
+   "who": "",
+   "text": "A mola principal de aço enrolado se encaixa no alojamento de latão com um zumbido tenso e musical."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Ufa! Um clique a mais e essa mola tinha entrado em órbita. Que mãos firmes, hein!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Minhas mãos são sempre firmes. Vamos, só faltam as asas.",
+   "pose": "blush"
+  }
+ ],
+ "ember_07.day3": [
+  {
+   "who": "",
+   "text": "Asas de cobre em filigrana zumbem em pura harmonia. Dois olhinhos de vidro piscam e despertam sobre a bancada.",
+   "sting": "triumph"
+  },
+  {
+   "who": "",
+   "text": "A pequena fada mecânica paira a poucos centímetros da madeira e solta um trinado metálico alegre."
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Ela tá voando... tá voando mesmo! Não erramos uma única medida!",
+   "pose": "surprise"
+  }
+ ],
+ "ember_07.name": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Esforço zero, brilho máximo!",
+   "sting": "comic",
+   "pose": "joy",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Um construto temível de latão e aço exige um nome que imponha respeito. Escolha com sabedoria.",
+   "pose": "joy"
+  },
+  {
+   "choice": [
+    {
+     "text": "Ceifador Terrível Modelo Um.",
+     "tag": "dread",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "Ceifador Terrível Modelo Um. Que as ervas daninhas tremam ao ouvir seu zumbido."
+      },
+      {
+       "who": "Ember",
+       "face": "joy",
+       "text": "Pfft! Sílabas demais! Olha, já gostou bem mais de 'Sprocket'!"
+      }
+     ]
+    },
+    {
+     "text": "Sprocket.",
+     "tag": "sprocket",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "blush",
+       "text": "…Pois bem. Sprocket. É curto e fácil de bradar de um lado ao outro do campo.",
+       "pose": "blush"
+      },
+      {
+       "who": "Ember",
+       "face": "joy",
+       "text": "ISSO AÍ!! Sprocket na cabeça! Nem você resistiu!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "A fada-engrenagem dispara direto para o ombro de Arabella e trina orgulhosa junto ao chifre dela."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Hehe! Sprocket já escolheu a chefe!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Uma máquina sensata reconhece a autoridade de imediato.",
+   "pose": "blush"
+  }
+ ],
+ "ember_07.end": [
+  {
+   "who": "",
+   "text": "Sprocket acompanha Arabella saltitando pelo caminho da horta, trinando baixinho a cada passo.",
+   "sting": "comic"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Está me seguindo. Por que está me seguindo? …Pois bem. Pode carregar o regador.",
+   "pose": "surprise",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "",
+   "text": "Sprocket ergue o regador com um trinado duplo triunfante e dispara rumo aos nabos."
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "…Espera aí. Ficou pronto. Eu terminei uma coisa. É a primeira coisa que termino em anos.",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Ela está com cara de quem viu um milagre.) Hmph. É claro que ficou pronto. Eu estava supervisionando.",
+   "pose": "blush"
+  }
+ ],
+ "ember_07.walk": [
+  [
+   {
+    "who": "",
+    "text": "Ember não admite limalha de latão no meio dos nabos. Ela guia Arabella estrada acima até a Forja Roda-de-Cobre e limpa a bancada antes que Arabella termine de protestar."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Ember mal deixa Arabella terminar a frase antes de apontar morro acima com uma chave inglesa. As duas sobem juntas até a Forja Roda-de-Cobre, com Ember chacoalhando uma almotolia o caminho todo."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Na terceira sessão, Arabella nem finge discutir. Ela acompanha o passo de Ember ladeira acima até a Forja Roda-de-Cobre, onde a lâmpada sobre a bancada já está morna."
+   }
+  ]
+ ],
+ "ember_07.pilot": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Tch—está pesada de bico na subida e puxando para bombordo! Recue o potinho de óleo dois entalhes para trás e ajuste a aleta da cauda!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Há!! Nem piscou antes de corrigir o equilíbrio! Falou como uma verdadeira piloto, parceira!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "...Evidente. Mau equilíbrio ao sair da bancada é um crime contra o bom latão. Agora me passe a chave de fenda antes que ela bata nas vigas."
+  }
+ ],
+ "ember_07.note_tomorrow": [
+  {
+   "who": "",
+   "text": "Deixe o latão esfriar e endurecer à noite. Volte à forja amanhã."
+  }
+ ],
+ "ember_07.goal_unfinished": [
+  {
+   "who": "",
+   "text": "A Fada-Engrenagem nº 1 não está pronta. Encontre Ember para continuar."
+  }
+ ],
+ "ember_07.goal_tomorrow": [
+  {
+   "who": "",
+   "text": "Fada-Engrenagem nº 1: encontre Ember amanhã para a próxima etapa."
+  }
+ ],
+ "ember_07.done": [
+  {
+   "who": "",
+   "text": "Sprocket paira orgulhosa sobre o Solar do Nabo. Toda manhã, rega até 12 canteiros secos e colhe até 12 plantas maduras."
+  }
+ ],
+ "ember_07.cast_title": [
+  {
+   "who": "",
+   "text": "Fundir engrenagens"
+  }
+ ],
+ "ember_07.cast_how": [
+  {
+   "who": "",
+   "text": "Bata o martelo quando a marca passar pelo verde."
+  }
+ ],
+ "ember_07.spring_title": [
+  {
+   "who": "",
+   "text": "Dar corda na mola"
+  }
+ ],
+ "ember_07.spring_how": [
+  {
+   "who": "",
+   "text": "Até zumbir, sem apertar tanto que ela escape."
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "all_03.fair": [
+  {
+   "who": "",
+   "text": "モス＆キーでの初めての収穫祭。アラベラは、輝くカブを山と積んだ小ぎれいな屋台の向こうに立っている。",
+   "sting": "comic"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "アラベラ！！　ほんとに屋台出したんだ！　みんな見て、あたしの大好きな戦術パートナーがカブ売ってるよ！",
+   "pose": "joy"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "ちょっと待った――「戦術パートナー」？　おい！　アタシには「不可欠な産業資産」だって言ったぞ！",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "あら…素敵ね。わたしには、スープの夕べはあくまで「夜間の露の研究」だと言っていたかしら…。",
+   "pose": "calm"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "私の山荘では「水分補給のため」と二時間黙って座っている。どうやら全員、帳簿に載っている。",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "（四人同時に！？　情報を突き合わせていますわ！　これは連携した待ち伏せですわ！）",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "お、お黙りなさい！！　規律ある指揮官は、戦略的同盟を個別に維持するもの！　国政の基本ですわ！",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "stage": "exit",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "へえー！　おわびにハチミツタルトを焼いたり、スライムをかごで運んだりするのも？"
+  },
+  {
+   "stage": "exit",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "待て、スライム運んだのか！？　アタシには、二ミリのガスケットで「はしゃいだり」しないって言ったくせに！",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "真夜中に芽の見回りもしているわ…。とっておきの、戦略的なしかめっ面で。",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "友が四人、全員「兵站」に分類。評議会が喜ぶ。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "わ、わたくしはお客様の前で中傷を受けるつもりはありませんわ！　カブを買うか、店先を空けるかなさい！",
+   "pose": "blush"
+  },
+  {
+   "stage": "exit",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "ひとり三箱ずつください！　さあさあご近所さん、谷いちばんのカブだよ――あたしたちの大好きな暴君が育てたんだ！"
+  },
+  {
+   "who": "",
+   "text": "アラベラが反論を組み立てるより早く、人だかりが押し寄せ、屋台をまるごと買い尽くした。"
+  }
+ ],
+ "all_03.prices": [
+  {
+   "who": "",
+   "text": "収穫祭ボーナス：今日売る作物はすべて一・五倍の値がつく。"
+  }
+ ]
+}

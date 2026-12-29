@@ -1,0 +1,93 @@
+{
+ "bramble_02.again": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "The cave mouth in the snow, top terrace, east. I will bring the tea."
+  }
+ ],
+ "bramble_02.not_winter": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Come back when the snow lies. There is something in the Frost Cavern you might like."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I do not 'like' things. I acquire them."
+  }
+ ],
+ "bramble_02.start": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Frostbloom seeds. They keep them in the Cavern, behind the ice crystals."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Push the ice crystals gently. No rush."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Don't tell me how to push ice! I'll master that cavern with ruthless precision."
+  }
+ ],
+ "bramble_02.way": [
+  {
+   "who": "",
+   "text": "The Frost Cavern is the cave mouth on the top terrace, to the east."
+  }
+ ],
+ "bramble_02.way_in_winter": [
+  {
+   "who": "",
+   "text": "The Frost Cavern is the cave mouth on the top terrace, to the east. It can only be entered in winter."
+  }
+ ],
+ "bramble_02.goal_cavern": [
+  {
+   "who": "",
+   "text": "Fetch Frostbloom seeds from the Frost Cavern, on the top terrace to the east."
+  }
+ ],
+ "bramble_02.note_seeds": [
+  {
+   "who": "",
+   "text": "Five Frostbloom seeds"
+  }
+ ],
+ "bramble_02.found": [
+  {
+   "who": "",
+   "text": "A small chest, rimed shut. Inside, five seeds like chips of blue glass."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "You pushed gently."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "That was my plan from the beginning. The earlier attempts were... calibration."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Of course they were. Frostbloom. It only drinks meltwater and it flowers in the snow. Bring me the petals and I will show you what they are for."
+  },
+  {
+   "who": "",
+   "text": "You got five Frostbloom seeds. Frost Tea is Frostbloom and Honey.  ♥ Bramble: 2"
+  }
+ ],
+ "bramble_02.goal_tea": [
+  {
+   "who": "",
+   "text": "Grow Frostbloom, brew Frost Tea (1 Frostbloom, 1 Honey) and take it to Bramble."
+  }
+ ]
+}

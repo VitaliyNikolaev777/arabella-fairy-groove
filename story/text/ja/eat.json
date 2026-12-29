@@ -1,0 +1,182 @@
+{
+ "eat.roast-turnip": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "皮はぱりっと、中は黄金色。わたくしのローストが帝国級の味なのは当然ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "自ら育てた黄金カブほど、司令官を奮い立たせるものはありませんわ。"
+  }
+ ],
+ "eat.pea-broth": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "澄んでいて熱く、腕がすぐに蘇りますわ。台所仕事としては及第点ですわね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "一杯で気力が元通り——昼までに水路を三本は掘れますわ。"
+  }
+ ],
+ "eat.onion-soup": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "濃厚で鋭い味、今のわたくしの構えは鍛えた黒曜石のようですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "ふん。サフランだって、銅タマネギのスープをここまで鋭く味付けはしませんわ。"
+  }
+ ],
+ "eat.honey-tart": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "（さくさくで温かくて、おいしすぎる…）これは純然たる速度向上のためですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "足取りが軽いですわ——もちろん、今回は唐辛子など一切入っておりませんことよ。"
+  }
+ ],
+ "eat.spiced-stew": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "はっ！これぞ冥界の熱さ！ダンジョンの害虫ども、かかってきなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "これぞ戦士の燃料ですわ。エンバーが皿を空にするのも納得ですわね。"
+  }
+ ],
+ "eat.pepper-jam": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "受け取りなさい、害虫ども！燻製唐辛子ジャム——瓶詰めの帝国の炎ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "炎をお食べなさい！ピップに食べさせるより、魔物に投げる方がずっとましですわ！"
+  }
+ ],
+ "eat.star-corn-soup": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "お腹の底まで温かい…いいですわ、ルミのスープの趣味は認めてあげますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "やさしい輝き、着実な回復。粒は一つ残らず二度量りましたのよ。"
+  }
+ ],
+ "eat.frosted-tea": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "秒単位で正確に淹れましたわ。きりっと静かで、頭が冴えますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "涼やかな後味、新たな気力。ブランブルでさえ、この淹れ方には文句をつけられませんわ。"
+  }
+ ],
+ "eat.popcorn": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "ぱりぱりの小さな火花——憤怒ゲージがうなっているようですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "はっ！星コーンのカリカリ！この角に火をともす時ですわ！"
+  }
+ ],
+ "eat.beet-jam": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "甘くて濃厚、ボスにまぐれ当たりされても立っていられますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "ハートビーツのジャム——わたくしの食料庫でいちばん誇らしい保存食ですわ。"
+  }
+ ],
+ "eat.cabbage-rolls": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "きっちり巻いて、しっかり味付け。鎧をもう一枚食べている気分ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "月キャベツのロール——夜の水やりの一滴一滴が報われましたわ！"
+  }
+ ],
+ "eat.squash-pie": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "（この生地、舌の上でとろける！）…純粋に全力回復のためですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "わたくしが励ましたカボチャが、谷じゅうで最高のパイになりますのよ。"
+  }
+ ],
+ "eat.aubergine-fritters": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "外はさくさく、食べれば足音は静か。闇に潜む女帝の糧食ですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "夜鈴ナスのフリッター——鎌が落ちるまで、オオカミはわたくしに気づきませんわ。"
+  }
+ ],
+ "eat.pickled-carrots": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "鋭い歯ごたえ、火傷を冷まし、決して傷まない。優れた遠征食ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "霜ニンジンのピクルス——バーナビーでさえ、わたくしの漬け汁をうらやみますわ！"
+  }
+ ],
+ "eat.remedy": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "うっ、煮た雑草の味…なのに頭が一瞬で冴えましたわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "ヴェスパーの冗談のように苦く、効き目は倍。仕事に戻りますわよ。"
+  }
+ ]
+}

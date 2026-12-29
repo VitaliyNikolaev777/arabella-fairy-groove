@@ -1,0 +1,104 @@
+{
+ "underkeep.locked": [
+  {
+   "who": "",
+   "text": "Behind the crystal shrine looms a heavy keep door sealed by three dark crests: root, cistern, and frost."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Locked tight. I will have to reach the bottom of all three deep shrines before this iron yields."
+  }
+ ],
+ "underkeep.enter": [
+  {
+   "who": "",
+   "text": "The ancient keep door grinds open onto damp ashlar steps descending into blue torchlight."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Wait... I know the cut of these stairs. Obsidian mortar, iron sconces, seven steps to every landing."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "This isn't a fairy ruin at all. It is the outer wing of my own citadel, buried under the mountain."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Fine. Let us walk down through what I left behind."
+  }
+ ],
+ "underkeep.floor-2": [
+  {
+   "who": "",
+   "text": "Rusted halberds and cracked imperial shields line the silent racks of the second floor."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "My old armoury. I used to inspect these blades once a month and send half the smiths to the pit."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "...Ember would weep at the state of these rivets."
+  }
+ ],
+ "underkeep.floor-3": [
+  {
+   "who": "",
+   "text": "Cold iron hearths and empty soup cauldrons stretch across a cavernous stone kitchen."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "The keep kitchens. I ruled above this room for centuries and never once set foot down here."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Meals just appeared on gold platters. I never even knew who lit the stoves."
+  }
+ ],
+ "underkeep.floor-4": [
+  {
+   "who": "",
+   "text": "A long ashlar hall opens beneath tattered purple banners. At its head stands a raised stone dais, empty."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "My audience hall. Everybody stood twenty paces back so nobody could get close enough to strike."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Quiet, towering, and utterly empty. How did I ever call this victory?"
+  }
+ ],
+ "underkeep.floor-5": [
+  {
+   "who": "",
+   "text": "Cold wind whispers up the final spiral stair. Ahead, violet mist seeps beneath massive iron doors."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "The last stair. The gate hall lies straight ahead — and whatever waits behind it wears my old crown."
+  }
+ ],
+ "underkeep.winch": [
+  {
+   "who": "",
+   "text": "Iron chains groan overhead. One portcullis clanks open while its twin slams down across the side arch."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Linked counterweights. Raise one, drop the other — trivial fortress geometry."
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "bench.pip": [
+  [
+   {
+    "who": "Pip",
+    "face": "sleepy",
+    "text": "見て見て、ドラゴンの形の雲が、風車の真上を流れてくよ…"
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "翼が左右で不ぞろいですわ。…でも、池からの風は悪くない。"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "face": "neutral",
+    "text": "たまにはいいよね、五分だけ草を一本も抜かないで、畝も一本も掘らないの！"
+   },
+   {
+    "who": "Arabella",
+    "face": "sleepy",
+    "text": "賛成したことは誰にも言わないでちょうだい。…いいから座っていなさい。"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "face": "joy",
+    "text": "ここまで聞こえるよ、アラベラの東の水路でお水が歌ってるの！"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "勾配は一定、泥の堆積はゼロですわ。…穏やかな音ね。"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "face": "sleepy",
+    "text": "アラベラと一緒にお水の上で足をぶらぶらしてると、足がすっごく軽いんだよ！"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "好きなだけいなさい、ピップ。カブは五分くらい待てる。"
+   }
+  ]
+ ],
+ "bench.ember": [
+  [
+   {
+    "who": "Ember",
+    "face": "sleepy",
+    "text": "ハンマーの音もボイラーの音もしねえ場所に座ってるなんて、変な感じだぜ…でも、悪くねえな。"
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "座った途端に、肩がすとんと落ちましたわよ。息をつきなさい、エンバー。"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "face": "neutral",
+    "text": "見ろよ、岸に当たるあの波紋。釣り合いの取れたはずみ車と、ほとんど同じリズムだぜ。"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "静かな池をバルブの調整に変えるのは、あなたくらいですわ。じっとしていなさい。"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "face": "sleepy",
+    "text": "なあ…アタシの掛け金を開けるのに、「お願い」も言えなかった頃を覚えてるか？"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "ベンチでは静粛に、共同発明者。水でも見ていなさい。"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "face": "joy",
+    "text": "締めるもんも、直すもんも、証明するもんも、まるまる十分なんにもねえ。谷で最高の休憩だぜ。"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "あなたにはその資格がある。しばらく手を休めなさい。"
+   }
+  ]
+ ],
+ "bench.lumi": [
+  [
+   {
+    "who": "Lumi",
+    "face": "sleepy",
+    "text": "ああ…聞いて。葦が岸にささやいているわ。言葉なんて、ひとつもいらないのね…。"
+   },
+   {
+    "who": "Arabella",
+    "face": "sleepy",
+    "text": "…ええ。ひとつも。"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "face": "neutral",
+    "text": "風がやむと、池は空をとてもきれいに映すのね。あなたの星座の角まで、水の中で光っているわ…。"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "静かに、ランタン娘。水面はそのままにしておきなさい。"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "face": "joy",
+    "text": "この時間は、書き留めなくてもいいの。明日になっても、きっと覚えているって分かるから…。",
+    "after": "lumi_09"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "結構。なら、もたれて一緒に波紋を見ていなさい。"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "face": "sleepy",
+    "text": "池から夕霧が立つと、あなたのマントはなんて温かいのかしら…。"
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "湿気がこたえるなら、もっと寄りなさい。わたくしは、まだ動かない。"
+   }
+  ]
+ ],
+ "bench.bramble": [
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "直す物なし。怒鳴る者なし。いいベンチだ。"
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "まずまずのベンチですわ。静かな午後ね。"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "sleepy",
+    "text": "鎌を確かめるまで、丸四分じっとしていた。新記録だ。"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "カエルの声を聞いていましたの。数えるのはおやめなさい。"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "今日は小川から涼しい風。霜の前の、秋の初めを思い出す。"
+   },
+   {
+    "who": "Arabella",
+    "face": "sleepy",
+    "text": "ええ。予定なしで座るにはいい日和ですわ。"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "joy",
+    "text": "ここは穏やかだ。十分も何もせず潰したこと、誰にも言うな。"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "一言も。…影がスイレンの葉に届くまで、ここにいなさい。"
+   }
+  ]
+ ],
+ "bench.alone": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "（クローバーを渡る風、余水路を落ちる水の音…。ここでは不思議なほど、頭の中が静かになる。）"
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "（命令を待つ将軍は一人もいない。却下すべき嘆願書も一通もない。あるのは池の波紋だけ。）"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "（じっと座るのは、後れを取ることだと思っていましたわ。…今は、肩の力がちゃんと抜ける。）"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "（カエルがまばたきして、カブには水をやって、五分間は誰も助けを必要としていない。）"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "after": "ending_good",
+   "text": "（帝国へ戻る道を、この手で閉ざした。池のベンチと、カブ畑と、頑固な妖精四人のために。…生涯で最高の取引ですわ。）"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "after": "ending_good",
+   "text": "（グルーヴに差す静かな光。わたくしに必要なものは全部、このベンチから歩いて行ける所にある。）"
+  }
+ ]
+}

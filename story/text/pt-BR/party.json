@@ -1,0 +1,134 @@
+{
+ "party.home.pip": [
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Ah!! Acabei de lembrar de uma coisa enorme—não, minúscula! Nem é segredo! Preciso correr para a Fazenda Folha-do-Sol, vai me procurar lá logo, tá?!"
+  },
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Ui! Espera—lembrei de uma coisa super urgente nos meus vasos em casa! Não pergunta o quê! Passa na Fazenda Folha-do-Sol quando puder!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ah, Arabella, preciso voar para casa agora mesmo—não aconteceu nada de ruim, juro! Só aparece lá na Fazenda Folha-do-Sol logo, tá?!"
+  }
+ ],
+ "party.home.ember": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Peraí — deixei uma coisa na minha bancada lá na Forja Roda-de-Cobre. Preciso correr. Passa na forja quando puder. É importante."
+  },
+  {
+   "who": "Ember",
+   "face": "pout",
+   "text": "Tch, minha fornalha vai esfriar se eu ficar parada aqui fora. Estou voltando para a forja—me procura na bancada logo, parceira. Preciso falar com você."
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Escuta, preciso de quatro paredes e das minhas ferramentas antes de falar isso em voz alta. Vou voltar para a Forja Roda-de-Cobre—me procura lá quando der, beleza?"
+  }
+ ],
+ "party.home.lumi": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "...Perdoe-me, Arabella. Preciso voltar para o Observatório. Poderia vir falar comigo lá quando tiver um momento tranquilo?"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "...Ah, desculpe interromper nossa caminhada tão de repente. Preciso voltar ao Observatório—por favor, venha me encontrar lá quando puder."
+  },
+  {
+   "who": "Lumi",
+   "face": "blush",
+   "text": "...Sinto muito deixar a estrada cedo, Arabella. Há algo que prefiro pedir direito no Observatório. Passe lá quando puder."
+  }
+ ],
+ "party.home.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Estou voltando para o Chalé. Não pergunte por quê. ...Suba até lá quando tiver uma hora livre."
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "Tenho assunto na minha porta, não aqui na estrada. Poupe as perguntas—apenas venha ao Chalé quando puder."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Estou indo para casa. Nada a dizer em caminho público. ...Me encontre no Chalé quando estiver pronta."
+  }
+ ],
+ "party.note_waiting": [
+  {
+   "who": "",
+   "text": "{name} foi para casa. Ela está esperando lá pelo que pediu a você."
+  }
+ ],
+ "party.note_asks": [
+  {
+   "who": "",
+   "text": "{name} foi para casa. Ela tem algo para pedir: fale com ela lá."
+  }
+ ],
+ "party.perk.pip": [
+  {
+   "who": "",
+   "text": "Com Pip ao lado: ela faz duas conversas de incentivo por dia por conta própria."
+  }
+ ],
+ "party.perk.ember": [
+  {
+   "who": "",
+   "text": "Com Ember ao lado: o trabalho na fazenda gasta metade do Vigor."
+  }
+ ],
+ "party.perk.lumi": [
+  {
+   "who": "",
+   "text": "Com Lumi ao lado: Arabella pode ficar acordada até duas da manhã."
+  }
+ ],
+ "party.perk.bramble": [
+  {
+   "who": "",
+   "text": "Com Bramble ao lado: tudo nas lojas custa um décimo a menos."
+  }
+ ],
+ "party.note_bramble_price": [
+  {
+   "who": "",
+   "text": "Bramble encara as etiquetas sem piscar. Todos os preços caem um décimo."
+  },
+  {
+   "who": "",
+   "text": "Bramble não diz uma palavra no balcão. Em silêncio, um décimo sai de cada etiqueta."
+  },
+  {
+   "who": "",
+   "text": "Um olhar gelado da Bramble pelas prateleiras, e o vendedor corta um décimo de cada preço."
+  }
+ ],
+ "party.note_lumi_late": [
+  {
+   "who": "",
+   "text": "A meia-noite passa. A lanterna firme da Lumi mantém Arabella de pé até as duas."
+  },
+  {
+   "who": "",
+   "text": "Dão doze horas, mas o sono fica longe — a lanterna da Lumi segura a noite aberta até as duas."
+  },
+  {
+   "who": "",
+   "text": "Passou da meia-noite. Junto ao brilho dourado e morno da Lumi, Arabella ainda tem duas horas calmas."
+  }
+ ]
+}

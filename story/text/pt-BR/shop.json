@@ -1,0 +1,120 @@
+{
+ "shop.basket": [
+  {
+   "who": "Barnaby",
+   "face": "joy",
+   "text": "Belo reforço trançado bem aqui! Um, dois, três, quatro — até bolso lateral para um cantil de Chá Gelado de Geada!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Mais provisões por expedição significam incursões mais fundas sem recuar. Embrulhe, lojista."
+  },
+  {
+   "who": "Barnaby",
+   "face": "smug",
+   "text": "Feito e conferido! Encha bem, senhorita Arabella."
+  }
+ ],
+ "shop.toll": [
+  {
+   "who": "",
+   "text": "Na passagem de pedra para Copperfall há uma robusta caixa de pedágio de latão, com a placa gravada: 'Pedágio da Estrada: 2.000 de Orvalho'."
+  },
+  {
+   "who": "",
+   "text": "Arabella solta o pesado saco de moedas na fenda com um tilintar sonoro. O portão de ferro destrava."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Dois mil de Orvalho, pagos sem pestanejar. Avisem Copperfall que sua nova benfeitora chegou."
+  }
+ ],
+ "shop.barnaby.keeps-one": [
+  [
+   {
+    "who": "Barnaby",
+    "text": "Ah—vendeu o lote e guardou a mais bonita de volta no avental, senhorita Arabella? Separando o jantar ou semente para a próxima safra?",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "Manter uma reserva estratégica de uma unidade é doutrina básica de suprimento, Barnaby! Some o resto e cuide do seu ábaco!",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Barnaby",
+    "text": "Guardou uma de novo! Dá sempre para reconhecer uma boa fazendeira—nunca esvazia a cesta até o vime pelado.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "E-eu não sou uma 'boa fazendeira'! Apenas me recuso a entregar toda raiz premiada às prateleiras!",
+    "face": "blush"
+   }
+  ]
+ ],
+ "shop.tea_ask": [
+  {
+   "who": "",
+   "text": "Chaleira de Cobre  ·  {dew} Orvalho\nUm bule de chá e uma hora à mesa por {cost} de Orvalho. Recupera todo o Vigor e um pouco de Vida."
+  }
+ ],
+ "shop.deed_about": [
+  {
+   "who": "",
+   "text": "A encosta a leste do Solar, fechada com correntes. Há velhas frutíferas atrás da cerca viva. Barnaby guarda a chave há doze anos."
+  }
+ ],
+ "shop.note_deed_poor": [
+  {
+   "who": "",
+   "text": "A escritura custa {cost} de Orvalho. Barnaby a guarda sob o balcão."
+  }
+ ],
+ "shop.note_deed_signed": [
+  {
+   "who": "",
+   "text": "A Encosta do Pomar é sua. O portão da encosta leste se abriu."
+  }
+ ],
+ "shop.note_wagon_empty": [
+  {
+   "who": "",
+   "text": "A carroça está vazia hoje."
+  }
+ ],
+ "shop.note_nothing_to_forge": [
+  {
+   "who": "",
+   "text": "Nada mais a forjar por ora."
+  }
+ ],
+ "shop.note_no_harvest": [
+  {
+   "who": "",
+   "text": "Nenhuma colheita na bolsa."
+  }
+ ],
+ "shop.barnaby_tenth": [
+  {
+   "who": "",
+   "text": "Barnaby paga 10% a mais que o carrinho por tudo que estiver maduro na bolsa."
+  }
+ ],
+ "shop.barnaby_piece": [
+  {
+   "who": "",
+   "text": "Escolha o que vai para a balança e quantos, e guarde o resto."
+  }
+ ],
+ "shop.barnaby_gift": [
+  {
+   "who": "",
+   "text": "Um prato da cesta de almoço, por cima do balcão."
+  }
+ ]
+}

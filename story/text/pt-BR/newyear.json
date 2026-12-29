@@ -1,0 +1,185 @@
+{
+ "newyear": [
+  [
+   {
+    "who": "",
+    "text": "A primeira alvorada do ano novo pousa límpida nos degraus da varanda. O ar frio corta pela fresta sob a porta do solar.",
+    "tag": "1"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Hmph. Mais um ciclo do calendário começa e o Conselho ainda não teve a decência de pedir desculpas. Vamos inspecionar o perímetro.",
+    "tag": "1"
+   },
+   {
+    "who": "",
+    "text": "Ela abre a porta e quase tropeça numa cestinha de vime perfeitamente alinhada na soleira.",
+    "tag": "1"
+   },
+   {
+    "who": "",
+    "text": "Lá dentro: um pão glaceado com mel ainda morno do forno da Saffron, uma escova de botas nova do Barnaby e um dente-de-leão prensado preso sob a aldrava de latão.",
+    "tag": "1"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "M-mas o que é isso?! Tributo não solicitado na minha soleira?! …O pão nem está amanhecido. E amarraram o caule do dente-de-leão com linha verde.",
+    "tag": "1"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "(Um ano neste lamaçal e o vale deixa café da manhã na porta de um demônio. …Pois bem. Vou comer. Estritamente para não congelar.)",
+    "tag": "1"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "O segundo ano amanhece sob geada prateada. Antes mesmo de Arabella alcançar o trinco, algo bate educadamente na parte de baixo da porta.",
+    "tag": "2"
+   },
+   {
+    "who": "",
+    "text": "Sprocket está sentado bem ereto no capacho, com um laço de latão torto numa antena, guardando um pequeno semicírculo de pacotes.",
+    "tag": "2"
+   },
+   {
+    "who": "",
+    "text": "Um cantil de Chá Gelado de Geada com as iniciais da Bramble na tampa. Um mapa estelar da Lumi. Uma guirlanda de Fruta-do-Sol da Pip. E um cartão do Barnaby: Solar do Nabo, Ano Dois.",
+    "tag": "2"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Eu NÃO autorizei desfile matinal na minha porta! Sprocket, pare de prestar continência com uma chave de boca — vai lascar a pintura!",
+    "tag": "2"
+   },
+   {
+    "who": "",
+    "text": "Sprocket solta um pio triunfante, empurra o cantil de chá até a bota dela e sai rodando de volta ao galpão.",
+    "tag": "2"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "(Quatro pacotes, um duende de graxa e nenhuma ordem de despejo à vista. …Este vale tem o hábito alarmante de fincar raízes em pedra.)",
+    "tag": "2"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "O terceiro ano novo nasce em ouro pálido sobre os terraços. Quatro pares distintos de pegadas cruzam a geada fresca da estrada e somem rumo à vila.",
+    "tag": "3"
+   },
+   {
+    "who": "",
+    "text": "Encostada no poste do portão está uma placa de carvalho entalhada, com cantos de latão e verniz fresco: SOLAR DO NABO — NÃO ENTRE, SALVO SE TROUXER CHÁ.",
+    "tag": "3"
+   },
+   {
+    "who": "",
+    "text": "Ao lado da cadeira dela na varanda, alguém enfileirou quatro bancos extras em silêncio, junto a um vasinho com uma Flor do Solstício desabrochada.",
+    "tag": "3"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Q-que audácia!! Vandalizar meu portão com carpintaria insolente! Olhe os cantos de latão — Ember rebitou, Pip pintou as letras e é óbvio que Bramble redigiu a cláusula do chá!",
+    "tag": "3"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "E Lumi ajeitou os bancos para o sol da manhã pegar nos cinco assentos juntos. Francamente, não há mais respeito pela solidão soberana neste reino?!",
+    "tag": "3"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "(…Deixe a placa aí. E ponha a chaleira grande no fogo. Cinco cadeiras pedem muito chá.)",
+    "tag": "3"
+   }
+  ]
+ ],
+ "newyear.note": [
+  {
+   "who": "",
+   "text": "Do embrulho: {dew} Orvalho e dois potes de mel."
+  }
+ ],
+ "newyear.quiet": [
+  [
+   {
+    "who": "",
+    "text": "Manhã de um novo ano. Na soleira espera um pequeno embrulho amarrado com barbante simples, e não há ninguém à vista."
+   },
+   {
+    "who": "Arabella",
+    "text": "Deixado antes do nascer do sol sem nem uma assinatura. Este vale não tem modos nenhum.",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "(...Mas lembraram da minha porta. Suponho que isso vale alguma coisa.)",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Primeira aurora de um ano novo. A neve limpa derrete no beiral, e um pacote bem amarrado com barbante repousa no capacho."
+   },
+   {
+    "who": "Arabella",
+    "text": "Nenhuma pegada no cascalho. Quem deixou isto aqui se move mais rápido que um batedor.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Tsc. Tributo anônimo de Ano-Novo. Muito bem — aceito em nome da tributação soberana.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "(E tem um bom peso. Feliz Ano-Novo, vale.)",
+    "face": "tearful-smile"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Uma manhã fresca de Ano-Novo amanhece sobre o Solar do Nabo. Junto à porta repousa um embrulho modesto atado com barbante, e a estrada segue vazia."
+   },
+   {
+    "who": "Arabella",
+    "text": "Nem uma batida na porta! Só caridade silenciosa na soleira enquanto eu amarrava as botas!",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "(Ainda assim... ar puro, campos abertos pela frente e despensa cheia para começar o ciclo. Já tive manhãs bem piores.)",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Aurora de um novo ano. Antes mesmo de Arabella abrir a veneziana, ela avista um pacote certinho amarrado com barbante bem no degrau da varanda."
+   },
+   {
+    "who": "Arabella",
+    "text": "Há. Mais uma oferenda sem remetente na soleira do Solar do Nabo. Pelo menos o vale sabe onde mora sua soberana.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "(Hora de pôr a chaleira no fogo e planejar os canteiros da primavera. Vamos ver o que este ciclo traz.)",
+    "face": "blush"
+   }
+  ]
+ ]
+}

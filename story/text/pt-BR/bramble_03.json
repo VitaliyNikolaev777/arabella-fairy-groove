@@ -1,0 +1,167 @@
+{
+ "bramble_03.no_tea": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Pétalas de Flor-de-Geada e mel. Deixe em infusão até parar de sair vapor. Depois venha sentar."
+  }
+ ],
+ "bramble_03.start": [
+  {
+   "who": "",
+   "text": "Duas xícaras no banco. Bramble serve o chá, senta e não diz uma palavra."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Diga algo. Qualquer coisa. Por que ela só fica ali SENTADA? ...Por que isso é até agradável?)"
+  }
+ ],
+ "bramble_03.silence_begins": [
+  {
+   "who": "",
+   "text": "O silêncio começa."
+  }
+ ],
+ "bramble_03.silence_goes_on": [
+  {
+   "who": "",
+   "text": "O silêncio continua."
+  }
+ ],
+ "bramble_03.answers_1": [
+  {
+   "who": "",
+   "text": "“Então. Geada. Fria, não?”"
+  },
+  {
+   "who": "",
+   "text": "(Não diga nada. Beba o chá.)"
+  },
+  {
+   "who": "",
+   "text": "“Já congelei um rio inteiro. Por diversão.”"
+  },
+  {
+   "who": "",
+   "text": "“É agora que você me envenena?”"
+  }
+ ],
+ "bramble_03.answers_2": [
+  {
+   "who": "",
+   "text": "“Seu cajado é razoável.”"
+  },
+  {
+   "who": "",
+   "text": "“Não estou incomodada!”"
+  },
+  {
+   "who": "",
+   "text": "(Não diga nada. Beba o chá.)"
+  },
+  {
+   "who": "",
+   "text": "“Diga algo!”"
+  }
+ ],
+ "bramble_03.answers_3": [
+  {
+   "who": "",
+   "text": "“O chá está. Bom. Está bom.”"
+  },
+  {
+   "who": "",
+   "text": "“Acabamos?”"
+  },
+  {
+   "who": "",
+   "text": "“...Faz isso com todo mundo?”"
+  },
+  {
+   "who": "",
+   "text": "(Não diga nada. Beba o chá.)"
+  }
+ ],
+ "bramble_03.quiet": [
+  {
+   "who": "",
+   "text": "A neve tamborila na xícara. Até que... é agradável."
+  }
+ ],
+ "bramble_03.pot_empty": [
+  {
+   "who": "",
+   "text": "O bule está vazio. Ninguém deu ordens. Ninguém bajulou ninguém."
+  }
+ ],
+ "bramble_03.lasted": [
+  {
+   "who": "",
+   "text": "Onze segundos."
+  },
+  {
+   "who": "",
+   "text": "Quatro minutos. Parece que é recorde."
+  },
+  {
+   "who": "",
+   "text": "Quase um bule inteiro."
+  }
+ ],
+ "bramble_03.once_more": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "{lasted} De novo."
+  }
+ ],
+ "bramble_03.second_cup": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Você fala menos do que esperava. Fique pra segunda xícara."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "(Não disse uma única palavra e nem precisei. Qual é o meu PROBLEMA?!) ...Mais uma xícara. Só para me hidratar."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Se for ao subsolo, vou junto. Alguém tem que contar."
+  },
+  {
+   "who": "",
+   "text": "Você aprendeu a ficar quieta. Bramble já pode acompanhar você. O cajado dela congela inimigos de longe.  ♥ Bramble: 3"
+  }
+ ],
+ "bramble_03.plan": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Cinco sementes como lascas de vidro azul e uma única frase sobre pétalas. A fada da geada distribui palavras como se fossem racionadas.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Ela acha que eu só sei empurrar. ...Eu estava calibrando.)"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Como se uma Imperatriz Demônio não soubesse ficar sentada diante de uma mesa de chá sem deixar escapar uma palavra! Claramente foi um desafio.)",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Flores-de-Geada só respondem a água de degelo e terra fria. Assim que eu colher uma boa safra de inverno, vou preparar o precioso Chá de Geada dela à risca.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Então vou marchar até o Chalé Flor-de-Geada, pousar as xícaras e vencer a Fada da Geada no silêncio na própria mesa dela. Pura questão de orgulho imperial.)",
+   "face": "determined"
+  }
+ ]
+}

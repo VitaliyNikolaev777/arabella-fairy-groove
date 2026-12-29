@@ -1,0 +1,762 @@
+{
+ "pip_04.start": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Arabella! Com a Feira da Colheita chegando, minhas Abóboras Roda-Solar estão murchando! Perderam todo o ânimo!",
+   "sting": "comic",
+   "pose": "sad",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(É uma abóbora. Abóboras não têm moral.) Humf. Verifique a umidade do solo e pare de fazer alarde.",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "pout",
+   "text": "Já verifiquei! Água de sobra, sol de sobra! Elas só precisam que alguém converse com elas. Plantinhas escutam, sabia?",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Eu comandei legiões infernais. NÃO vou ficar numa bancada de vasos sussurrando doçuras para legumes!",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ah, não precisa sussurrar! Só diga o que vier naturalmente para você. Vai, tenta com as seis!",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "Seis Abóboras Roda-Solar pendem murchas pela bancada. Observe como cada uma se inclina e escolha o que dizer."
+  }
+ ],
+ "pip_04.plants": [
+  {
+   "choice": [
+    {
+     "text": "Você é uma bela abóbora bem rechonchuda.",
+     "tag": "praise",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "blush",
+       "text": "Aham. Você é... um espécime aceitavelmente roliço. Erga essas folhas. Isso foi um elogio.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "A primeira abóbora ergue uma folha larga rumo ao sol com um leve rangido."
+      }
+     ]
+    },
+    {
+     "text": "Cresça, ou vá para a pilha de composto.",
+     "tag": "threat",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "anger",
+       "text": "Escute bem, abóbora. Cresça, ou mando você para a composteira na frente de toda a sua família.",
+       "pose": "anger",
+       "emote": "anger-vein"
+      },
+      {
+       "who": "",
+       "text": "A primeira abóbora se apruma na hora, enrolando bem firme suas gavinhas."
+      }
+     ]
+    },
+    {
+     "text": "Não dizer nada e encará-la.",
+     "tag": "silence",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "pout",
+       "text": "Recuso-me a conversar com ingredientes de sopa. Resolva-se sozinha.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "A abóbora continua largada contra a borda do vaso."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "choice": [
+    {
+     "text": "Bom trabalho sustentando essa rama.",
+     "tag": "praise",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "neutral",
+       "text": "Sua estrutura de caule é... surpreendentemente disciplinada. Continue assim e ganhará uma faixa.",
+       "pose": "calm"
+      },
+      {
+       "who": "",
+       "text": "A segunda abóbora desenrola um brotinho verde tímido e se firma."
+      }
+     ]
+    },
+    {
+     "text": "Aprume-se ou vai virar torta.",
+     "tag": "threat",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "Endireite essa espinha, ou a tábua de massas da Saffron terá o seu nome antes do pôr do sol.",
+       "pose": "joy"
+      },
+      {
+       "who": "",
+       "text": "A segunda abóbora treme e depois estica a rama, reta como uma lança."
+      }
+     ]
+    },
+    {
+     "text": "Dar um toque no vaso e seguir em frente.",
+     "tag": "silence",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "neutral",
+       "text": "...Humf.",
+       "pose": "calm"
+      },
+      {
+       "who": "",
+       "text": "A abóbora tomba ainda mais sobre a borda."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "choice": [
+    {
+     "text": "Você tem a casca mais reluzente.",
+     "tag": "praise",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "blush",
+       "text": "Tsc. Olhe só essa cor. Parece ouro forjado. Você é claramente o orgulho desta bancada.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "A terceira abóbora brilha com mais vigor e ergue os ombros pesados."
+      }
+     ]
+    },
+    {
+     "text": "Não envergonhe a minha vizinha.",
+     "tag": "threat",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "anger",
+       "text": "Pip paparicou você a Primavera inteira. Se murchar na cara dela agora, eu mesma jogo sal no seu pratinho!",
+       "pose": "anger"
+      },
+      {
+       "who": "",
+       "text": "A terceira abóbora se anima na hora, com as folhas rígidas feito soldados."
+      }
+     ]
+    },
+    {
+     "text": "Fuzilar com o olhar em silêncio.",
+     "tag": "silence",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "pout",
+       "text": "Nem uma palavra. Eu tenho a minha dignidade.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "A abóbora não se abala e murcha ainda mais."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "choice": [
+    {
+     "text": "Vá no seu ritmo, brotinho.",
+     "tag": "praise",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "worry",
+       "text": "Você é menor que as outras, então pare de se curvar. Coisas pequenas também sabem se impor.",
+       "pose": "sad"
+      },
+      {
+       "who": "",
+       "text": "A quarta abóbora se reanima, abrindo bem sua flor pálida."
+      }
+     ]
+    },
+    {
+     "text": "Em forma, recruta!",
+     "tag": "threat",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "Olhar à frente, recruta! Já botei diabretes mais lentos que você para marchar em fila!",
+       "pose": "joy"
+      },
+      {
+       "who": "",
+       "text": "A quarta abóbora salta em sentido, chacoalhando sua estaca de madeira."
+      }
+     ]
+    },
+    {
+     "text": "Cruzar os braços e esperar.",
+     "tag": "silence",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "neutral",
+       "text": "Se quiser crescer, que o faça por iniciativa própria.",
+       "pose": "calm"
+      },
+      {
+       "who": "",
+       "text": "A abóbora não faz nada parecido."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "choice": [
+    {
+     "text": "Você tem cheiro de sol de Verão.",
+     "tag": "praise",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "blush",
+       "text": "B-bem, suas folhas refletem bem a luz. É quase... agradável. Pare de fazer essa cara convencida.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "A quinta abóbora abre as folhas em leque, tomando sol na bancada."
+      }
+     ]
+    },
+    {
+     "text": "Eu trouxe a minha foice.",
+     "tag": "threat",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "Está vendo esta lâmina crescente? Ela poda molengas primeiro e nunca faz perguntas. Escolha bem.",
+       "pose": "joy"
+      },
+      {
+       "who": "",
+       "text": "A quinta abóbora se ergue num tranco tão brusco que uma gota de orvalho sai voando."
+      }
+     ]
+    },
+    {
+     "text": "Ignorá-la completamente.",
+     "tag": "silence",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "pout",
+       "text": "Um jardim silencioso é um jardim digno.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "A quinta abóbora suspira sobre a cobertura seca, mole feito um pano úmido."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "choice": [
+    {
+     "text": "Você vai ofuscar a feira inteira.",
+     "tag": "praise",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "neutral",
+       "text": "Você é a melhor abóbora da Fazenda Folha-do-Sol. Erga a cabeça e deixe os jurados de queixo caído.",
+       "pose": "calm"
+      },
+      {
+       "who": "",
+       "text": "A sexta abóbora estufa com orgulho, os gomos dourados refletindo a luz."
+      }
+     ]
+    },
+    {
+     "text": "Vença a feira. É uma ordem.",
+     "tag": "threat",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "anger",
+       "text": "Você vai ganhar o primeiro prêmio na semana que vem, abóbora. O fracasso não é opção sob a minha supervisão!",
+       "pose": "anger"
+      },
+      {
+       "who": "",
+       "text": "A sexta abóbora se apruma com velocidade alarmante e fica bem altiva."
+      }
+     ]
+    },
+    {
+     "text": "Fingir que nem a viu.",
+     "tag": "silence",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "pout",
+       "text": "Chega desse absurdo. Encerrei por hoje.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "A sexta abóbora continua encolhida na borda do vaso."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pip_04.win": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Viu só?! Ela arrebitou na hora! Você faz os MELHORES discursos motivacionais!",
+   "sting": "triumph",
+   "pose": "joy",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Por que ameaçar um legume funcionou mesmo?!) Humf! É apenas... vibração acústica. Agronomia básica.",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Chame do que quiser, elas estão prontinhas para a Feira da Colheita! Estão quase brilhando!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Naturalmente. Sob o comando devido, até uma abóbora conhece o seu dever.",
+   "pose": "joy"
+  }
+ ],
+ "pip_04.fail": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Ah, elas ainda estão meio acanhadinhas hoje. Não esquenta, abóboras têm dessas!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tsc. Hortaliças insubordinadas. Eu é que peguei leve com elas.",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hehe, vamos deixar elas tirarem uma sonequinha ao sol e tentar amanhã! Elas vão se abrir com você, eu prometo!",
+   "pose": "joy"
+  }
+ ],
+ "pip_04.night": [
+  {
+   "who": "",
+   "text": "Madrugada no Solar do Nabo. Arabella se inclina sobre seu próprio canteiro sob o luar.",
+   "sting": "awkward"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Agora escutem bem, nabos. Fiquem bem gordos até sexta, ou ficam sem composto de slime por uma semana. ...Bons brotos.",
+   "pose": "calm"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Nossa!! Arabella! Você acabou de fazer um discurso motivacional de boa-noite pros seus nabinhos?!",
+   "pose": "joy",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "O-O QUE você está fazendo no meu quintal depois de escurecer?! Eu conduzia um treino noturno antipragas! Retire-se imediatamente!",
+   "pose": "blush",
+   "emote": "anger-vein"
+  }
+ ],
+ "pip_04.end": [
+  {
+   "who": "",
+   "text": "Dia de feira na praça do mercado de Copperfall. A Abóbora Roda-Solar da Pip brilha sob uma fita azul de primeiro lugar.",
+   "sting": "triumph"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "A gente ganhou!! Primeiro lugar!! Fica paradinha, Arabella!",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "Pip desprende a faixa azul e a prende bem na frente do avental de Arabella."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Fica ridícula sobre a lã preta. ...Eu não vou tirar.) E-ei! Isso pertence à sua abóbora!",
+   "pose": "blush",
+   "emote": "heart"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Naninanão! Foi você que fez ela ficar de pé! A melhor parceira de discursos motivacionais de todo o vale!"
+  }
+ ],
+ "pip_04.fair.morning": [
+  [
+   {
+    "who": "Arabella",
+    "text": "A Feira da Colheita é hoje na praça de Copperfall. A Abóbora Roda-Solar da Pip vai a julgamento—não que uma Imperatriz ligue para concursos de legumes!",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "(Ainda assim... se aquela abóbora entortar diante dos juízes depois de todo o meu treinamento, eu mesma rebaixo ela para sopa.)",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Dia de feira em Copperfall. Aquela Abóbora Roda-Solar que trate de manter a coluna reta sob o toldo—não gastei fôlego imperial para segundo lugar.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "pip_04.fair.hurry": [
+  {
+   "who": "Pip",
+   "text": "Arabella!! O julgamento da Feira da Colheita é hoje na praça de Copperfall! Você vai lá ver nossa abóbora ganhar, né?!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "Eu tenho um cronograma agrícola rígido, brotinho! Canais não se inspecionam sozinhos enquanto todo mundo admira legumes gigantes!",
+   "face": "pout"
+  },
+  {
+   "who": "Pip",
+   "text": "Hehe, sei, sei! Vou guardar um lugarzinho para você bem perto da mesa dos prêmios mesmo assim—vai que seu cronograma abre de repente!",
+   "face": "smug"
+  }
+ ],
+ "pip_04.fair.missed": [
+  {
+   "who": "Pip",
+   "text": "Arabella!! Você perdeu a Feira da Colheita—fiquei espiando pelo toldo atrás dos seus chifres! ...Ah, eu sei que a fazenda te segurou, tudo bem!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "E-eu tinha margens críticas de drenagem para verificar! E então?! Fale logo—nossa Abóbora Roda-Solar venceu ou preciso marchar até lá e auditar os juízes?!",
+   "face": "pout"
+  },
+  {
+   "who": "Pip",
+   "text": "Primeiro lugar, por unanimidade!! O juiz chefe disse que nunca viu uma abóbora com postura militar tão orgulhosa! Aqui—fica quietinha, Arabella!",
+   "face": "joy"
+  }
+ ],
+ "pip_04.fair.soon": [
+  [
+   {
+    "who": "Pip",
+    "text": "Olha só! Palha fresca, caixote limpo e lustrei a abóbora até dar para ver meu nariz na casca! Ela quase fica em sentido toda vez que falo o seu nome!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Naturalmente. Disciplina adequada deixa marca duradoura. ...Não lustre uma terceira vez, Pip. Ela vai começar a se achar.",
+    "face": "smug"
+   },
+   {
+    "who": "Pip",
+    "text": "Hehe! Tarde demais, já prometi a ela um laço para a praça de Copperfall!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Segura esta ponta da fita, Arabella! Estou ensaiando o discurso para os jurados e meus joelhos já parecem geleia de nabo!",
+    "face": "worry"
+   },
+   {
+    "who": "Arabella",
+    "text": "Seus joelhos estão ótimos, e essa abóbora é mais larga que o barril do Barnaby. Diga aos jurados para olharem com os olhos em vez dos óculos.",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "(E pare de mexer na gola. Você vai ganhar.)",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Forrei o carrinho inteiro com mantas acolchoadas para a estrada da montanha não machucá-la! Será que o eixo vai chacoalhar o moral dela?",
+    "face": "worry"
+   },
+   {
+    "who": "Arabella",
+    "text": "Treinei aquela abóbora para obediência de ferro. Algumas pedras até Copperfall não vão abalar a espinha dela — mas confira os pinos das rodas mesmo assim.",
+    "face": "smug"
+   }
+  ]
+ ],
+ "pip_04.fair.over": [
+  [
+   {
+    "who": "Pip",
+    "text": "A Feira da Colheita já acabou nesta primavera! Minhas Abóboras Roda-Solar precisavam de uma boa conversa antes do julgamento — me procure na primavera que vem antes da Feira!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Humf. Lembre-me antes da próxima Feira, então. Não vou assistir à Fazenda Folha-do-Sol perder sob minha guarda.",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Tarde demais para a Feira da Colheita deste ano, então minhas abóboras vão folgar na bancada até a primavera que vem! Apareça cedo lá e a gente põe ordem nelas!",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Primavera que vem, antes do julgamento. Anote bem — minha agenda não espera abóbora nenhuma.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "O dia do julgamento em Copperfall já passou nesta primavera! No próximo ano começamos cedo com as minhas Abóboras Roda-Solar — vão brilhar pela praça inteira!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Não conte suas fitas antes que eu inspecione os recrutas, brotinho. Na primavera que vem, então.",
+    "face": "pout"
+   }
+  ]
+ ],
+ "pip_04.fair.lost": [
+  {
+   "who": "Pip",
+   "text": "A Feira da Colheita já passou, Arabella. Minha abóbora ficou lá na mesa dos jurados com as folhas caídas nas orelhas, e a fita azul foi para uma abobrinha de Copperfall.",
+   "face": "sadness"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Uma abobrinha. Ela perdeu para uma abobrinha pálida e mole porque nunca fui gritar com as abóboras dela.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "Humf. Uma abobrinha?! Claramente os jurados de Copperfall têm serragem no lugar do paladar — e à sua abóbora faltou disciplina básica de marcha.",
+   "face": "pout"
+  },
+  {
+   "who": "Pip",
+   "text": "Hehe, talvez um pouquinho! Tudo bem, de verdade — há Feira da Colheita toda primavera, e já estou guardando as sementes mais gordinhas.",
+   "face": "neutral"
+  },
+  {
+   "who": "Pip",
+   "text": "Na primavera que vem, antes do julgamento chegar, passe na minha bancada e a gente dá uma boa bronca nelas juntas, combinado?",
+   "face": "joy"
+  }
+ ],
+ "pip_04.fair.lost.again": [
+  [
+   {
+    "who": "Pip",
+    "text": "Ah, poxa — a Feira da Colheita acabou de novo, Arabella. Minha abóbora murchou bem na mesa, e Copperfall levou a fita azul mais uma vez.",
+    "face": "sadness"
+   },
+   {
+    "who": "Arabella",
+    "text": "DE NOVO?! Aqueles metidos da montanha levaram a fita DE NOVO enquanto a Fazenda Folha-do-Sol saiu de mãos vazias?!",
+    "face": "anger"
+   },
+   {
+    "who": "Arabella",
+    "text": "(Isso não é mais sobre legumes. É um insulto direto ao meu orgulho administrativo.)",
+    "face": "grim"
+   },
+   {
+    "who": "Pip",
+    "text": "Hehe, não encare a estrada da montanha com raiva! Sempre há outra Feira da Colheita — já estou separando sementes gordinhas para a próxima primavera!",
+    "face": "joy"
+   },
+   {
+    "who": "Pip",
+    "text": "Na primavera que vem, me encontre na bancada de vasos ANTES do julgamento e a gente leva uma campeã morro acima juntas!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Bem, a Feira da Colheita veio e foi de novo — minha pobre Abóbora Roda-Solar enrolou feita gatinho sonolento diante dos jurados.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Inaceitável! Derrotadas outra vez por malabaristas de legumes da montanha! Minha honra está praticamente ferida!",
+    "face": "fury"
+   },
+   {
+    "who": "Pip",
+    "text": "Haha, adoro como você leva minhas abóboras a sério, Arabella! Juro que nem estou triste — minha bancada já está pronta para outra tentativa!",
+    "face": "joy"
+   },
+   {
+    "who": "Pip",
+    "text": "Só passe na minha bancada na primavera que vem ANTES do dia do julgamento chegar, combinado? Os jurados nem vão saber o que os atingiu!",
+    "face": "joy"
+   }
+  ]
+ ],
+ "pip_04.fair.today.lost": [
+  {
+   "who": "Pip",
+   "text": "Upa! Para o carrinho, dorminhocas! Ainda estão meio caidinhas, Arabella, mas Feira da Colheita não é Feira se a Fazenda Folha-do-Sol ficar em casa!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Murchas na manhã do julgamento... Tsc. Na primavera que vem eu mesma começo as inspeções.) Mantenha as rodas firmes na subida, Pip.",
+   "face": "worry"
+  }
+ ],
+ "pip_04.fair_in": [
+  {
+   "who": "",
+   "text": "A Feira da Colheita é daqui a {left} dias, na praça do mercado de Copperfall."
+  }
+ ],
+ "pip_04.fair_tomorrow": [
+  {
+   "who": "",
+   "text": "A Feira da Colheita é amanhã, na praça do mercado de Copperfall."
+  }
+ ],
+ "pip_04.goal_again": [
+  {
+   "who": "",
+   "text": "Volte à Fazenda Folha-do-Sol amanhã. Elas reagem a elogios e, pasme, a ameaças."
+  }
+ ],
+ "pip_04.enough_today": [
+  {
+   "who": "",
+   "text": "As seis abóboras já ouviram sermões imperiais suficientes por hoje. Tente amanhã."
+  }
+ ],
+ "pip_04.learned": [
+  {
+   "who": "",
+   "text": "Aprendeu Motivação. Uma vez por dia, fale firme com uma planta para avançar uma fase de crescimento."
+  }
+ ],
+ "pip_04.judged_in": [
+  {
+   "who": "",
+   "text": "A Feira da Colheita julga a abóbora da Pip daqui a {left} dias, no dia {day} da primavera, na praça do mercado de Copperfall. Ir assistir fica a critério dela."
+  }
+ ],
+ "pip_04.judged_tomorrow": [
+  {
+   "who": "",
+   "text": "A Feira da Colheita julga a abóbora da Pip amanhã, na praça do mercado de Copperfall. Ir assistir fica a critério dela."
+  }
+ ],
+ "pip_04.judged_in_a_week": [
+  {
+   "who": "",
+   "text": "A Feira da Colheita julga a abóbora da Pip em sete dias, na praça do mercado de Copperfall. Ir assistir depende dela."
+  }
+ ],
+ "pip_04.goal_fair": [
+  {
+   "who": "",
+   "text": "Feira da Colheita: dia {day} da primavera, na praça do mercado de Copperfall."
+  }
+ ],
+ "pip_04.fair_optional": [
+  {
+   "who": "",
+   "text": "Opcional: vá à praça do mercado de Copperfall antes do anoitecer para ver o julgamento. Se ela ficar em casa, Pip trará a notícia."
+  }
+ ],
+ "pip_04.note_came": [
+  {
+   "who": "",
+   "text": "Ela veio assistir. Pip não vai esquecer."
+  }
+ ]
+}

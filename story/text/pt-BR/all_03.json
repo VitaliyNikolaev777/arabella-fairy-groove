@@ -1,0 +1,172 @@
+{
+ "all_03.fair": [
+  {
+   "who": "",
+   "text": "Feira da Primeira Colheita em Musgo & Chave. Arabella está atrás de uma barraca impecável, empilhada de nabos brilhantes.",
+   "sting": "comic"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Arabella!! Você montou mesmo uma barraquinha! Gente, olhem só, minha parceira tática favorita está vendendo nabos!",
+   "pose": "joy"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Peraí — “parceira tática”? Calma lá! Para MIM ela disse que eu era seu “ativo industrial essencial”!",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ah... que encanto. Ela me informou que nossas noites de sopa eram estritamente “pesquisa noturna de orvalho”.",
+   "pose": "calm"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Ela passa duas horas em silêncio no meu Chalé “para se hidratar”. Pelo visto, estamos todas num livro de registros.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(As quatro juntas?! Estão comparando anotações! Isto é uma emboscada coordenada!)",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "S-silêncio!! Uma comandante disciplinada mantém alianças estratégicas separadas! Isso é política básica!",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "stage": "exit",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "Opa! Até quando ela assa Tortas de Mel para pedir desculpinha e carrega slimes numa cestinha?"
+  },
+  {
+   "stage": "exit",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Peraí, ela carregou slimes?! E para MIM disse que não “pira” numa junta de dois milímetros!",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ela também inspeciona os brotos à meia-noite com sua carranca estratégica mais gentil.",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Quatro amigas, todas arquivadas em logística. O Conselho vai adorar isso.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "E-eu NÃO vou aceitar calúnias na frente de clientes pagantes! Comprem um nabo ou desimpeçam minha barraca!",
+   "pose": "blush"
+  },
+  {
+   "stage": "exit",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Levamos três caixotes cada uma! Venham, vizinhos — os melhores nabos do vale, colhidos pela nossa tirana favorita!"
+  },
+  {
+   "who": "",
+   "text": "Antes que Arabella formule uma réplica, a multidão avança e compra toda a sua barraca."
+  }
+ ],
+ "all_03.prices": [
+  {
+   "who": "",
+   "text": "Bônus da Feira da Colheita! Tudo que colher e vender hoje rende 50% a mais."
+  }
+ ]
+}

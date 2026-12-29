@@ -1,0 +1,86 @@
+{
+ "missed.season.pip": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "ちっ。{season}が過ぎて、ピップの用件も持ち越しになってしまいましたわ。来年、また{season}が巡ってきたらきちんと片づけますわ。"
+   },
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "（来年になっても、あの子はきっと柵のそばで跳ねているはず。それでも……約束を宙ぶらりんにするのは気が重いわ。）"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "{season}が終わってしまいましたわね、ピップの件を先延ばしにしすぎましたわ。よろしい――来年の{season}に持ち越しですわ。女帝は忘れませんことよ。"
+   }
+  ]
+ ],
+ "missed.season.ember": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "ふん、エンバーの計画に顔を出す前に{season}が終わってしまいましたわ。来年、また{season}が来たら相手をしてやりますわよ。"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "（あの油まみれのことだから、どうせ一年じゅう設計図をいじくり回して待っているに違いないわ。）"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "{season}は去り、エンバーの頼み事も来年に持ち越しですわね。次の{season}に備えて、予備のスパナでも用意しておきますわ。"
+   }
+  ]
+ ],
+ "missed.season.lumi": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "ちっ、畑に気を取られている間に{season}が明けて、ルミの件も流れてしまいましたわ。来年の{season}は、決して逃しませんことよ。"
+   },
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "（遅れても文句ひとつ言わない子だからこそ、来年に先送りするのが余計に胸に刺さるわね。）"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "{season}を越してしまい、ルミの静かな用件もまた一年待ちですわ。帳面に記しておきますわ――来年の{season}は迷わずあの子のランタンへ向かうこと。"
+   }
+  ]
+ ],
+ "missed.season.bramble": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "ふん、{season}が終わり、ブランブルの用件も季節とともに去りましたわ。来年また{season}が巡ってきたら、尾根へ上がって話を聞いてやりますわよ。"
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "（石みたいに辛抱強いから、きっと忘れずに待っていて――わたくしの段取りに嫌味をひとこと言うに違いないわ。）"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "ブランブルの件を片づける前に{season}が過ぎてしまいましたわ。よろしい――来年の{season}が来たら、最優先で片づけますわ。"
+   }
+  ]
+ ]
+}

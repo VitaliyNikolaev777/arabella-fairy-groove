@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://edit/maps/keep-2.webp" id="1"]
+[ext_resource type="Script" path="res://events/map_backdrop.gd" id="2"]
+
+[node name="keep-2" type="Node2D"]
+
+[node name="Map (editor only)" type="Sprite2D" parent="."]
+z_index = -100
+scale = Vector2(2, 2)
+texture = ExtResource("1")
+centered = false
+script = ExtResource("2")

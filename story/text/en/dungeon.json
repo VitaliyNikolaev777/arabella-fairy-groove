@@ -1,0 +1,204 @@
+{
+ "dungeon.steal": [
+  {
+   "who": "",
+   "text": "The Hollow Wick stole {what}. Strike its glowing glass chest as it draws breath."
+  }
+ ],
+ "dungeon.steal_what": [
+  {
+   "who": "",
+   "text": "the bond skill"
+  },
+  {
+   "who": "",
+   "text": "the lunch basket"
+  },
+  {
+   "who": "",
+   "text": "her Brace"
+  }
+ ],
+ "dungeon.returned": [
+  {
+   "who": "",
+   "text": "{what} snaps cleanly back into Arabella's grasp."
+  }
+ ],
+ "dungeon.returned_what": [
+  {
+   "who": "",
+   "text": "The bond skill"
+  },
+  {
+   "who": "",
+   "text": "The lunch basket"
+  },
+  {
+   "who": "",
+   "text": "Brace"
+  }
+ ],
+ "dungeon.basket_stolen": [
+  {
+   "who": "",
+   "text": "The Hollow Wick holds the lunch basket. Strike its glass chest when it inhales."
+  }
+ ],
+ "dungeon.parry": [
+  {
+   "who": "",
+   "text": "Perfect brace!"
+  }
+ ],
+ "dungeon.revived": [
+  {
+   "who": "",
+   "text": "Heart Beet Jam: back on her feet!"
+  }
+ ],
+ "dungeon.stone_sings": [
+  {
+   "who": "",
+   "text": "The stone sings {note}."
+  }
+ ],
+ "dungeon.stone_notes": [
+  {
+   "who": "",
+   "text": "a low, round note"
+  },
+  {
+   "who": "",
+   "text": "a bright note"
+  },
+  {
+   "who": "",
+   "text": "a soft, breathy note"
+  },
+  {
+   "who": "",
+   "text": "a high, clear note"
+  }
+ ],
+ "dungeon.tune": [
+  {
+   "who": "",
+   "text": "The water plays {n} notes. Watch the stones."
+  }
+ ],
+ "dungeon.tune_wrong": [
+  {
+   "who": "",
+   "text": "The water falls silent. Listen again."
+  }
+ ],
+ "dungeon.tune_longer": [
+  {
+   "who": "",
+   "text": "The water answers, and begins a longer tune."
+  }
+ ],
+ "dungeon.block_stuck": [
+  {
+   "who": "",
+   "text": "Not a hair of give in that direction."
+  }
+ ],
+ "dungeon.door_opens": [
+  {
+   "who": "",
+   "text": "Stone grinds on stone. The way is open."
+  }
+ ],
+ "dungeon.door_shuts": [
+  {
+   "who": "",
+   "text": "The door slides shut."
+  }
+ ],
+ "dungeon.shatter": [
+  {
+   "who": "",
+   "text": "The crystal shatters, and every one of them grows back where it began."
+  }
+ ],
+ "dungeon.valve_swap": [
+  {
+   "who": "",
+   "text": "The wheel turns. One basin drains and the next one fills."
+  }
+ ],
+ "dungeon.valve_fill": [
+  {
+   "who": "",
+   "text": "The wheel turns. Water rushes in."
+  }
+ ],
+ "dungeon.valve_drain": [
+  {
+   "who": "",
+   "text": "The wheel turns. The water drains away."
+  }
+ ],
+ "dungeon.mimic_eyes": [
+  {
+   "who": "",
+   "text": "It coughs up {got} Dew, and looks at the lunch basket. Feed it a dish and it gives back a better one."
+  }
+ ],
+ "dungeon.mimic_sulks": [
+  {
+   "who": "",
+   "text": "It coughs up {got} Dew and sulks. It would have liked something from a lunch basket."
+  }
+ ],
+ "dungeon.mimic_twice": [
+  {
+   "who": "",
+   "text": "The mimic chews the {fed}, thinks about it, and gives back two of the same."
+  }
+ ],
+ "dungeon.mimic_better": [
+  {
+   "who": "",
+   "text": "The mimic chews the {fed}, thinks about it, and gives back something better: {back}."
+  }
+ ],
+ "dungeon.witchlight_nobody": [
+  {
+   "who": "",
+   "text": "The pale witchlight flickers, waiting for someone to walk beside her."
+  }
+ ],
+ "dungeon.witchlight_ask": [
+  {
+   "who": "",
+   "text": "The witchlight  ·  who walks with Arabella?"
+  }
+ ],
+ "dungeon.witchlight_comes": [
+  {
+   "who": "",
+   "text": "{who} steps out of the light."
+  }
+ ],
+ "dungeon.witchlight_alone": [
+  {
+   "who": "",
+   "text": "Arabella goes on alone."
+  }
+ ],
+ "dungeon.take_sickle": [
+  {
+   "who": "",
+   "text": "A hoe is not a weapon — switch to the Sickle first."
+  }
+ ],
+ "dungeon.cleared": [
+  {
+   "who": "",
+   "text": "Room cleared!  +40 Dew"
+  }
+ ]
+}

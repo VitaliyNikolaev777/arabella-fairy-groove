@@ -1,0 +1,208 @@
+{
+ "pip_05.start": [
+  {
+   "who": "",
+   "text": "Hearing footsteps on the gravel, Pip scrambles upright and pastes a bright smile across her face.",
+   "sting": "mystery"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Oh, hey Arabella! Look, it's probably just a teeny-tiny fungus! Nothing a sunny afternoon can't fix, right? Ha ha!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Her hands are shaking. That cheer is paper-thin.) Stop smiling at dead clover, Pip. Where is it coming from?",
+   "pose": "sad"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "...The Rootway. Deeper than the slime tunnels. If it reaches the main taproots, the whole terrace goes grey.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Tch. A blight is just an enemy that forgot to grow legs. Grab your hoe.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "You're coming down there with me? ...Thank you, Arabella. Let's save them!",
+   "pose": "surprise"
+  }
+ ],
+ "pip_05.descent": [
+  {
+   "who": "",
+   "text": "Halfway down the Rootway. Pale spores drift from a thick grey root. Pip kneels beside it."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Hang in there, old root. Just a little longer, okay? Help's already on the way.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Save your breath for the mushrooms ahead. We cut this rot out at the source, then we come back and mend it.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh! You said 'we'! ...Right! Lead the way, partner!",
+   "pose": "joy"
+  }
+ ],
+ "pip_05.boss": [
+  {
+   "who": "",
+   "text": "In the lowest chamber, a towering grey toadstool pulses above the central taproot.",
+   "sting": "shock"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Gasp!! A Blightcap! Look, there's still one little green seedling right beneath it!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Stay behind me, Pip. I am clearing this root myself.",
+   "pose": "resolve"
+  }
+ ],
+ "pip_05.shield": [
+  {
+   "who": "",
+   "text": "A heavy wave of grey spores crashes down toward the tiny seedling. Pip dives over it and takes the blow.",
+   "sting": "shock"
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "Ugh... gotcha, little sprout... safe...",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "You dare lay a spore on her?! I will burn this cavern down to the bedrock!",
+   "pose": "anger",
+   "emote": "flame"
+  }
+ ],
+ "pip_05.after": [
+  {
+   "who": "",
+   "text": "The Blightcap crumbles into harmless dust. Arabella drops her sickle and hurries to Pip's side.",
+   "sting": "tender"
+  },
+  {
+   "who": "Pip",
+   "face": "sleepy",
+   "text": "Mmh... Arabella? Is the... is the sprout okay?",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "You threw yourself in front of a SPROUT? Of all the idiotic... Don't you dare do that again. That's an order.",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hehe... you were so scary back there. For me.",
+   "pose": "joy",
+   "emote": "heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Shut up and hold on. Your legs are useless right now. Get on my back.",
+   "pose": "sad"
+  },
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Whoa, okay! Careful of your wings... thank you, Arabella.",
+   "pose": "tender"
+  }
+ ],
+ "pip_05.end": [
+  {
+   "who": "",
+   "text": "Evening light meets them at the stump. Arabella carries Pip up the path without setting her down.",
+   "sting": "tender"
+  },
+  {
+   "who": "Pip",
+   "face": "sleepy",
+   "text": "You didn't even say 'tactical extraction' this time...",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Be quiet and rest. The clover is already turning green again. Your ridiculous sprout survived.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "(My hands are still shaking. That wasn't anger down there. ...I was terrified.)"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hehe. Best farming partner in the whole world.",
+   "pose": "tender"
+  }
+ ],
+ "pip_05.lead": [
+  {
+   "who": "",
+   "text": "Sunleaf Farm's clover terraces — bright green from fence to fence only days ago — lie dull beneath a wide wash of ash-grey dust."
+  },
+  {
+   "who": "",
+   "text": "Pip is already crouched on the middle step with her back turned, silent for once, her fingers hovering over a whole strip of withered roots."
+  },
+  {
+   "who": "",
+   "text": "Arabella steps close and touches one dry clover leaf. It crumbles to powder, and the grey vein trails straight downhill toward the hollow stump of the Rootway."
+  },
+  {
+   "who": "Arabella",
+   "text": "(That is no stray surface mould. It is climbing straight up the roots from underneath the whole terrace.)",
+   "face": "grim"
+  }
+ ],
+ "pip_05.goal_roots": [
+  {
+   "who": "",
+   "text": "Follow the grey roots down: the stair at the back of the Rootway, floor 1."
+  }
+ ],
+ "pip_05.note_down": [
+  {
+   "who": "",
+   "text": "Pip is down. Arabella's Wrath blazes unchecked until the Blightcap falls."
+  }
+ ],
+ "pip_05.reward": [
+  {
+   "who": "",
+   "text": "Green shoots return across the clover terraces. Pip sent blight-proof stock: 6 Golden Glow Turnip and 4 Heart Beet seeds."
+  }
+ ]
+}

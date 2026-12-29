@@ -1,0 +1,136 @@
+{
+ "ready.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Bom dia, Arabella! Tenho uma coisa enorme pra pedir — venha me encontrar quando puder!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Psiu! Passe na Fazenda Folha-do-Sol hoje! Preciso da minha parceirinha de colheita favorita!"
+  },
+  {
+   "who": "Pip",
+   "text": "Ah, Arabella! Vem até a Fazenda Folha-do-Sol hoje — tenho algo super importante para te mostrar!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Ei, ei! Não foge para longe — passa na Fazenda Folha-do-Sol quando tiver um minutinho hoje!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Psiu! Hoje é o dia! Me encontra na bancada de vasos quando puder, parceira!",
+   "face": "blush"
+  },
+  {
+   "who": "Pip",
+   "text": "Arabella!! Já dobrei as mangas e está tudo pronto — vem me achar hoje, tá?!",
+   "face": "joy"
+  }
+ ],
+ "ready.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "E aí, Arabella! Passe lá na Forja Roda-de-Cobre hoje — tem um projeto com o seu nome nele!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Ei, Vossa Majestade! Apareça na forja quando tiver uma mão livre!"
+  },
+  {
+   "who": "Ember",
+   "text": "Ei, chefe! Passa na Forja Roda-de-Cobre hoje — limpei a bancada e tenho trabalho para duas!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Boa hora, majestade! Cola na Forja Roda-de-Cobre quando tiver um tempo — vai querer ver isso!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "Beleza, co-inventora — hoje é o dia! Traz seus olhos afiados e me encontra na bigorna!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Opa! Está tudo alinhado e tinindo! Me procura hoje antes que a fornalha esfrie!",
+   "face": "joy"
+  }
+ ],
+ "ready.lumi": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ah... venha me encontrar após o anoitecer, Arabella. Tenho um pedido discreto a lhe fazer."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Minha lanterna andou pensando em você. Venha falar comigo à luz dela, quando estiver pronta."
+  },
+  {
+   "who": "Lumi",
+   "text": "Ah... o céu está no ponto certo hoje, Arabella. Você subiria até o Observatório do Crepúsculo?",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Deixei tudo pronto no Observatório do Crepúsculo. Venha me encontrar lá quando terminar seus afazeres.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Hoje é o dia de que falei... venha me achar sob a lanterna quando tiver uma hora calma.",
+   "face": "blush"
+  },
+  {
+   "who": "Lumi",
+   "text": "Oh, Arabella — enfim está tudo pronto. Venha falar comigo hoje, quando seus passos a trouxerem.",
+   "face": "joy"
+  }
+ ],
+ "ready.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Passe no Chalé hoje. Há um assunto que prefiro tratar pessoalmente."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Quando terminar os canteiros, me encontre. A chaleira está no fogo e há serviço para duas."
+  },
+  {
+   "who": "Bramble",
+   "text": "Suba ao Chalé Flor-de-Geada hoje. Está tudo pronto.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Tenho algo que precisa de dois pares de mãos no Chalé Flor-de-Geada. Hoje.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Hoje é o dia. Não deixe o chá esperando, Arabella.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "Termine seu trabalho da manhã e venha me procurar. Chegou a hora.",
+   "face": "neutral"
+  }
+ ],
+ "ready.note": [
+  {
+   "who": "",
+   "text": "{name} tem algo em mente. Fale com ela na hora certa."
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "ember_01.latched": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Ei, fada-demônio! Aquela bancada à beira da estrada é minha. Bombas de latão, braseiros, o que quiser. Bate no trinco se bater a curiosidade!"
+  }
+ ],
+ "ember_01.goal_ask": [
+  {
+   "who": "",
+   "text": "Pergunte à fada da forja sobre a bancada."
+  }
+ ],
+ "ember_01.start": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "E-ei, fada da forja! A sua bancada. Não que eu não seja capaz de montar uma bomba com as próprias mãos, é claro, mas... preciso das suas ferramentas."
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Hehe, pera aí! Ouvi a temível ex-demônia tentando me pedir um favor? Vai, pede direitinho. Eu não mordo!"
+  }
+ ],
+ "ember_01.question": [
+  {
+   "who": "",
+   "text": "O que Arabella diz?"
+  }
+ ],
+ "ember_01.answers": [
+  {
+   "who": "",
+   "text": "“Ordeno que destranque.”"
+  },
+  {
+   "who": "",
+   "text": "“Diga seu preço. Todos têm um.”"
+  },
+  {
+   "who": "",
+   "text": "“...Seria uma vantagem tática se estivesse aberta.”"
+  },
+  {
+   "who": "",
+   "text": "\"...P-please.\""
+  }
+ ],
+ "ember_01.no_1": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Pff! Ordens não abrem trincos, majestade. De novo!"
+  }
+ ],
+ "ember_01.no_2": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Rá! Não vendo favores. Tenta de novo!"
+  }
+ ],
+ "ember_01.no_3": [
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Quase, já tô sentindo. Uma palavrinha. Vai!"
+  }
+ ],
+ "ember_01.please": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "...P-por favor, Ember. Posso usar sua bancada? Prometo não quebrar uma válvula sequer."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Uau!! ISSO é espírito de artesã! Toma a chave do trinco. Use a bancada quando precisar. Sabe, você é bem mais legal do que dá a entender."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(P-por que meu peito está tão quente?! É só... satisfação por obter equipamento industrial! Isso!) Humf! Obrigada, Ember."
+  },
+  {
+   "who": "",
+   "text": "Já dá para construir na bancada. Ember entrega uma Bomba de Alavanca e seis canos de cobre.  ♥ Ember: 1"
+  }
+ ],
+ "ember_01.goal_pump": [
+  {
+   "who": "",
+   "text": "Ponha a Bomba de Alavanca junto à água, ligue os canos e acione toda manhã. Cave um canal e mostre à Ember."
+  }
+ ]
+}

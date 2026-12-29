@@ -1,0 +1,461 @@
+{
+ "stall.food.skewers": [
+  [
+   {
+    "who": "Skewer seller",
+    "text": "Chegue mais, mocinha! Caldo quente, espeto de nabo chiando, cobertura extra de pimenta... primeiro copo bem servido para rostos novos!"
+   },
+   {
+    "who": "Arabella",
+    "face": "fury",
+    "text": "Me chame de 'mocinha' mais uma vez e eu espeto esse avental no poste do toldo! ...Coloque dois dos bem tostados num prato. Estritamente pela proteína."
+   },
+   {
+    "who": "Skewer seller",
+    "text": "Há! Como mandar, Vossa Ferocidade! Dois espetos bem tostados, molho em dobro e nunca mais um 'mocinha'!"
+   }
+  ],
+  [
+   {
+    "who": "Skewer seller",
+    "text": "Aha! Minha freguesa carrancuda favorita voltou! O caldo fresco de Cebola-de-Cobre acabou de levantar fervura... sinta esse vapor!"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Não sou 'freguesa'! Apenas passo nesta esquina ao tratar da aquisição de latão. Encha bem essa concha e não economize na pimenta."
+   }
+  ],
+  [
+   {
+    "who": "Skewer seller",
+    "text": "Espere, não pague preço cheio por essa ponta, chefe, saiu meio torta! Leve um espeto extra por conta da casa para o peso ficar honesto!"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Não aceito esmola de barraca de rua! ...Fique com o troco mesmo assim. Uma soberana gratifica bem por marcas de brasa aceitáveis."
+   }
+  ],
+  [
+   {
+    "who": "Skewer seller",
+    "text": "Vento gelado descendo do penhasco hoje, hein? Nada supera fumaça de chapa de ferro e um caldo quente capaz de acordar até as botas!"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Hmph. Ração de campanha aceitável. Embora, se assasse raízes do Solar do Nabo nessa grelha em vez dos nabos da passagem, sua fila dobraria."
+   },
+   {
+    "who": "Skewer seller",
+    "text": "Traga uma caixa que eu batizo o especial de terça em homenagem aos seus chifres... digo, ao seu solar!"
+   }
+  ],
+  [
+   {
+    "who": "Skewer seller",
+    "text": "Joguei uma pitada de pó de Pimenta-de-Fogo no molho de hoje! Fiz dois aprendizes da guilda chorarem antes mesmo de chegar ao banco!"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Paladares mortais patéticos. Dê-me o espeto mais picante da grelha... e um guardanapo; NÃO vou pingar molho na lã imperial de novo."
+   }
+  ],
+  [
+   {
+    "who": "Skewer seller",
+    "text": "Sabe que metade da praça perdeu o medo de chifres no dia em que viu você assoprando caldo quente igual a todo mundo?"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Calúnia!! Eu estava aerando a superfície para aferir a densidade térmica! Entregue logo a tigela e cuide das suas brasas!"
+   }
+  ]
+ ],
+ "stall.food.pies": [
+  [
+   {
+    "who": "Pie woman",
+    "text": "Torta de nabo. Torta de cebola. Torta de abóbora. Quentes. Sem discurso."
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "Sou uma Imperatriz Demônio exilada, não uma operária apressada! Nem sequer pergunta o que uma soberana deseja?!"
+   },
+   {
+    "who": "Pie woman",
+    "text": "Perguntei. Nabo, cebola ou abóbora. Escolha antes que a massa murche."
+   }
+  ],
+  [
+   {
+    "who": "Pie woman",
+    "text": "Você de novo. Mesma cara feia. Os mesmos dois cobres?"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Meu olhar fulminante é arma de Estado! ...E sim, a de cebola. O acabamento da sua borda é suspeitosamente competente."
+   },
+   {
+    "who": "Pie woman",
+    "text": "Manteiga. Mãos frias. Próximo."
+   }
+  ],
+  [
+   {
+    "who": "Pie woman",
+    "text": "Um escrivão da guilda ficou dez minutos me dando sermão sobre normas de massa. Vendi uma fria para ele."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Hmph. Enfim uma comerciante nesta cidade com o devido desprezo pela burocracia. Dê-me duas bem quentes."
+   },
+   {
+    "who": "Pie woman",
+    "text": "Você até que é legal. Continua custando quatro cobres."
+   }
+  ],
+  [
+   {
+    "who": "Pie woman",
+    "text": "Vem chuva. A massa encharca se andar devagar. Coma debaixo do toldo."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Não recebo ordens de um rolo de massa! (...Embora ela tenha razão sobre a crosta. Ficarei aqui estritamente para inspecionar o telhado.)"
+   }
+  ],
+  [
+   {
+    "who": "Pie woman",
+    "text": "Alguém lá da rua disse que você comandava dez mil soldados."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Dez mil e quatrocentos, no auge da convocação! Trema como deve!"
+   },
+   {
+    "who": "Pie woman",
+    "text": "Hum. Aposto que nenhum deles sabia folhear massa às quatro da manhã. Nabo ou abóbora?"
+   }
+  ],
+  [
+   {
+    "who": "Pie woman",
+    "text": "Última torta quente de abóbora da bandeja. Guardei sob o pano. Achei que você vinha."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "V-você separou uma para mim?! Não imagine que estou lisonjeada por—"
+   },
+   {
+    "who": "Pie woman",
+    "text": "Estava atrapalhando meu cotovelo. Pegue ou largue."
+   }
+  ]
+ ],
+ "stall.food.sweets": [
+  [
+   {
+    "who": "Confectioner",
+    "text": "Ah! Hum... bom dia, Vossa... Senhorita... Vossa Majestade! Prove uma bala de Fruta-do-Sol! Amostra grátis! Por favor, não fulmine o vidro de açúcar!"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Não tenho intenção alguma de fulminar confeitos! Nem belisco açúcar de rua feito pardal... Pois bem. Entregue logo, só para parar de tremer."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(Argh. Derrete na hora e tem gosto de trevo quente do pomar. Contrabando perigoso.)"
+   }
+  ],
+  [
+   {
+    "who": "Confectioner",
+    "text": "E-eu tentei temperar crocante de mel com uma pitada de menta-geada! Pode provar? Você tem um rosto tão firme que vou saber na hora se ficou horrível!"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Está recrutando uma Imperatriz como inspetora de qualidade sem salário?! ...Hmph. Crocância firme. Equilíbrio aceitável. Por pouco."
+   },
+   {
+    "who": "Confectioner",
+    "text": "Ai, que alívio!! Tome, leve mais dois para o caminho... estritamente como taxa de inspeção!"
+   }
+  ],
+  [
+   {
+    "who": "Confectioner",
+    "text": "Ui! Desculpa, a pinça de açúcar caiu! Não me assustei com seus chifres... bom, só um pouquinho... tome, fique com um quadradinho de caramelo!"
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "Pare de jogar doces em mim toda vez que fica nervoso! Meus bolsos ainda estão grudentos do 'caramelo de desculpas' de terça!"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "(...Na verdade, Pip vai roubar o caramelo no segundo em que eu chegar em casa. Pode mandar mais.)"
+   }
+  ],
+  [
+   {
+    "who": "Confectioner",
+    "text": "Comprei dois potes do mel de trevo de Saffron só para imitar a calda das tortas do seu vale! Cheguei perto? Seja brutalmente sincera!"
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Hmm... um grau doce demais no final, e a borda pede uma pitada a mais de sal. No mais... irritavelmente agradável."
+   },
+   {
+    "who": "Confectioner",
+    "text": "Mais sal! Anotando agora mesmo! Muito obrigado, muito obrigado!"
+   }
+  ],
+  [
+   {
+    "who": "Confectioner",
+    "text": "Esculpi coroinhas de açúcar de cevada, mas entrei em pânico achando que pareceria deboche e derreti metade!"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Derreteu açúcar de cevada perfeitamente bom por medo?! Entregue as sobreviventes agora mesmo! Uma soberana confisca insígnias não autorizadas!"
+   }
+  ],
+  [
+   {
+    "who": "Confectioner",
+    "text": "Ah, você voltou! Digo... claro que não voltou POR causa dos doces, estava só de passagem! Tome uma bala embrulhada mesmo assim!"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Exatamente. Pura coincidência geográfica. ...Embrulhe mais duas em papel limpo. Estritamente para presentes diplomáticos."
+   }
+  ]
+ ],
+ "stall.seeds": [
+  [
+   {
+    "who": "Seed trader",
+    "text": "Chegue perto, fazendeira! Pacotes fora de época, selados em pano encerado... o dobro do preço, metade da espera!"
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "O dobro do preço por sementes?! Assalto à mão armada vestido de lona! Meu tesouro não financia oportunistas ambulantes!"
+   },
+   {
+    "who": "Seed trader",
+    "text": "Três vales a leste, o pessoal paga o triplo para ver uma Fruta-do-Sol brotar na neve. Sem pressa. Meu eixo fica aqui até o pôr do sol."
+   }
+  ],
+  [
+   {
+    "who": "Seed trader",
+    "text": "Terra boa debaixo das suas unhas: solo escuro, um pouco de calcário. Lembra os pomares em terraço depois da Passagem Água-de-Ferro."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Hmph. Ao menos tem olho para terra de qualidade. E o que exatamente traz de três vales de distância que falte no meu?"
+   },
+   {
+    "who": "Seed trader",
+    "text": "O momento certo, quase sempre. Mesmas sementes, mês errado, lucro alto para quem tiver coragem de montar uma estufa de vidro."
+   }
+  ],
+  [
+   {
+    "who": "Seed trader",
+    "text": "Ouvi falar dois condados atrás de uma fazendeira de chifres colhendo nabos brilhantes feito lamparinas de latão. Não esperava vê-la pessoalmente."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Os boatos subestimam minha colheita em pelo menos quinze por cento. Agora mostre o que esconde na gaveta de baixo, não os pacotes para turistas."
+   }
+  ],
+  [
+   {
+    "who": "Seed trader",
+    "text": "A mula perdeu a ferradura na estrada da serra, então fico mais um dia em Copperfall. Sorte sua: meu estoque resistente à geada ainda não descongelou."
+   },
+   {
+    "who": "Arabella",
+    "face": "determined",
+    "text": "Mantenha a mula ferrada e os pacotes secos. Se uma única semente deste saco superfaturado não brotar, rastreio sua carroça por três vales."
+   },
+   {
+    "who": "Seed trader",
+    "text": "Há! Combinado. Nunca tive uma garantia cobrada na ponta dos chifres antes."
+   }
+  ],
+  [
+   {
+    "who": "Seed trader",
+    "text": "Lá em Pântano-Salgado, os fazendeiros cantam para os repolhos para espantar lesmas. Qual é o truque aí no seu vale?"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Medo, espaçamento rigoroso e irrigação disciplinada. Cantoria é para bardos. Hortaliças respondem a ordens claras."
+   },
+   {
+    "who": "Seed trader",
+    "text": "Capaz de eu tentar gritar com meus nabos na próxima primavera para ver o que dá."
+   }
+  ],
+  [
+   {
+    "who": "Seed trader",
+    "text": "Tem alguma semente de Carranca da Arabella sobrando para trocar? Um colecionador do sul ofereceu quarenta pratas só por uma pétala seca."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Nem por quarenta pratas, nem por quatrocentas! Aquela flor insolente fica no meu vale, onde posso vigiar a atitude dela!"
+   }
+  ]
+ ],
+ "stall.tea": [
+  [
+   {
+    "who": "Tea mistress",
+    "text": "Mesa da janela. A chaleira já está no fogo."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Eu não pedi a mesa da janela! Bem... na verdade, a visão da praça é taticamente favorável, então serve. Espere, não vai recitar o cardápio?"
+   },
+   {
+    "who": "Tea mistress",
+    "text": "Verde, tostado ou de geada. Sente-se."
+   }
+  ],
+  [
+   {
+    "who": "Tea mistress",
+    "text": "Hum. A mesma xícara."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Não faça 'hum' como se tivéssemos um acordo tácito! Apenas aprecio um lugar onde ninguém martela latão nem berra sobre tortas... Por que continua só servindo?"
+   },
+   {
+    "who": "Tea mistress",
+    "text": "Vapor vale mais que conversa."
+   }
+  ],
+  [
+   {
+    "who": "Tea mistress",
+    "text": "Chuva forte hoje.",
+    "after": "ember_07"
+   },
+   {
+    "who": "Arabella",
+    "face": "surprise",
+    "text": "Pois é! A comporta de baixo quase entupiu, Sprocket tentou comer uma arruela e Pip disse que a abóbora parecia 'sozinha'... espere. Por que estou contando minha manhã?!"
+   },
+   {
+    "who": "Tea mistress",
+    "text": "Escoou bem. Beba."
+   }
+  ],
+  [
+   {
+    "who": "Tea mistress",
+    "text": "..."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Não vai dizer nada?! Pois bem! Também domino o silêncio estoico! ...Mas, para constar, seu oolong tostado tem aroma bem mais limpo que o do Barnaby. Pronto, falei."
+   },
+   {
+    "who": "Tea mistress",
+    "text": "Bule quente."
+   }
+  ],
+  [
+   {
+    "who": "Tea mistress",
+    "text": "Quatro xícaras? Ou uma?"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Uma! Óbvio! Subi sozinha para ver preços; os outros estavam ocupados, Pip plantando mudas, Ember fixando uma válvula... pare de assentir como se os conhecesse!"
+   },
+   {
+    "who": "Tea mistress",
+    "text": "Uma xícara. Biscoito grande."
+   }
+  ],
+  [
+   {
+    "who": "Tea mistress",
+    "text": "Sente-se um pouco."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Tenho canais para inspecionar, planilhas para fechar e um vale inteiro que só se aquieta sob meu olhar! ...Cinco minutos. Só até o chá esfriar."
+   },
+   {
+    "who": "Tea mistress",
+    "text": "Sem pressa."
+   }
+  ]
+ ],
+ "stall.tea.after": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Não estou relaxando. Estou fazendo reconhecimento em posição sentada."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Uma hora de silêncio absoluto e meus ombros baixaram dois dedos. Claramente uma tática hostil de relaxamento."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Aquela mulher disse quatro palavras a tarde inteira e ainda me convenceu a pedir outro bule. Feitiçaria."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "A chuva parou enquanto eu olhava para a xícara. ...Pois bem. Até uma soberana se beneficia de sessenta minutos de paz."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Minhas botas estão secas, minhas mãos quentes, e ninguém me pediu para mediar brigas de legumes. Lugar perigoso."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Pagarei logo e irei embora antes que eu acabe virando o tipo de pessoa que 'passa lá para um chá'."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "missed.season.pip": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Tch. {season} escapou direto e o assunto da Pip foi junto. Ano que vem, então—quando {season} voltar, resolvo isso direito."
+   },
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "(Ela ainda vai estar saltitando na cerca no ano que vem, claro. Mesmo assim... não gosto de deixar promessa pendurada.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "{season} acabou, e deixei o assunto da Pip esperar demais. Certo—anote para o ano que vem, quando {season} voltar. Uma Imperatriz não esquece."
+   }
+  ]
+ ],
+ "missed.season.ember": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Hmph. {season} terminou antes de eu ir ver o plano da Ember. Ano que vem, então—quando {season} voltar, terminamos o que ela tinha em mente."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "(Conhecendo aquela sujinha de graxa, ela vai passar o ano inteiro mexendo nos desenhos mesmo.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "{season} se foi, e o assunto da Ember terá de esperar até o ano que vem. Melhor guardar uma chave reserva para quando {season} voltar."
+   }
+  ]
+ ],
+ "missed.season.lumi": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Tch. {season} virou enquanto eu estava ocupada, e o assunto da Lumi ficou para trás. Ano que vem, quando {season} voltar, não deixo escapar."
+   },
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "(Ela nunca reclama quando a gente atrasa—o que faz deixar para o ano que vem doer o dobro.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Passou {season}, e o pedido discreto da Lumi espera mais um ano. Anotado a tinta: na próxima temporada de {season}, vou direto à lanterna dela."
+   }
+  ]
+ ],
+ "missed.season.bramble": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Hmph. {season} acabou, e o que Bramble tinha em mente foi junto. Ano que vem, então—quando {season} voltar, eu subo lá para ouvi-la."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "(Ela tem paciência de pedra, ou seja, ainda vai lembrar—e com certeza fará um comentário seco sobre meu atraso.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "{season} passou antes de eu resolver o assunto da Bramble. Pois bem: ano que vem, assim que {season} voltar, isso vai pro topo da minha lista."
+   }
+  ]
+ ]
+}

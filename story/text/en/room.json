@@ -1,0 +1,323 @@
+{
+ "room.rootway-1.goal": [
+  {
+   "who": "",
+   "text": "The Rootway, floor 1. Clear out the slimes."
+  }
+ ],
+ "room.rootway-1.goal_clear": [
+  {
+   "who": "",
+   "text": "The Rootway, floor 1."
+  }
+ ],
+ "room.rootway-1.goal_roots": [
+  {
+   "who": "",
+   "text": "Follow the grey roots down: the stair at the back of floor 1."
+  }
+ ],
+ "room.rootway-1.goal_scoop": [
+  {
+   "who": "",
+   "text": "Weaken each slime, then scoop it into the basket: {caught} / 3"
+  }
+ ],
+ "room.rootway-1.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Gently, gently! Bop them till they go all wobbly, then scoop! You're doing great!"
+  }
+ ],
+ "room.rootway-1.need_down": [
+  {
+   "who": "",
+   "text": "Roots as thick as her arm have knotted the way down shut."
+  }
+ ],
+ "room.rootway-1.need_crack": [
+  {
+   "who": "",
+   "text": "Hot air breathes out of a crack in the east wall. Too narrow, and too hot, to try without a reason."
+  }
+ ],
+ "room.rootway-1.glowcaps": [
+  {
+   "who": "",
+   "text": "+2 Glowcaps. They will have grown back by tomorrow."
+  }
+ ],
+ "room.rootway-2.goal": [
+  {
+   "who": "",
+   "text": "Floor 2. Grey roots choke the stair: a Reap beside them cuts through (hold the swing, then let go)."
+  }
+ ],
+ "room.rootway-2b.goal": [
+  {
+   "who": "",
+   "text": "Floor 2. The roots grow greyer toward the back."
+  }
+ ],
+ "room.rootway-3.need": [
+  {
+   "who": "",
+   "text": "Grey roots choke the way on."
+  }
+ ],
+ "room.rootway-3.goal": [
+  {
+   "who": "",
+   "text": "The Blightcap: watch the rings on the floor and be somewhere else when they land."
+  }
+ ],
+ "room.rootway-3.goal_done": [
+  {
+   "who": "",
+   "text": "The Blightcap's hollow. The roots are green again."
+  }
+ ],
+ "room.hollow-1.goal": [
+  {
+   "who": "",
+   "text": "The wolf run under the Rootway."
+  }
+ ],
+ "room.hollow-1.goal_alone": [
+  {
+   "who": "",
+   "text": "Timber Wolves in the dark. She came this way alone."
+  }
+ ],
+ "room.hollow-2.goal": [
+  {
+   "who": "",
+   "text": "The deep hollow. Pulled weeds, and one shaft of light."
+  }
+ ],
+ "room.hollow-2.goal_pip": [
+  {
+   "who": "",
+   "text": "The lowest hollow of the Rootway, piled with cast-off weeds. Pip sits quiet in the dark."
+  }
+ ],
+ "room.shrine-1.goal": [
+  {
+   "who": "",
+   "text": "The unlit cistern hall — Nightcaps lurk invisible until they brush the lantern edge."
+  }
+ ],
+ "room.shrine-2.goal": [
+  {
+   "who": "",
+   "text": "The Hollow Wick: if its reach lands it takes something. Strike its glass chest while it breathes in to take it back."
+  }
+ ],
+ "room.shrine-2.goal_done": [
+  {
+   "who": "",
+   "text": "The first lamp. The carving on the wall is clear to read."
+  }
+ ],
+ "room.vault-1.goal": [
+  {
+   "who": "",
+   "text": "Rows of half-built brass shells lining the gloom — each automaton wakes the moment Arabella steps past."
+  }
+ ],
+ "room.vault-2.goal": [
+  {
+   "who": "",
+   "text": "The deepest vault bay. Something massive and unfinished hisses steam in the dark ahead."
+  }
+ ],
+ "room.vault-3.goal": [
+  {
+   "who": "",
+   "text": "Unfinished No. 99: the line on the floor is its fist, the ring is steam, the small rings are gears."
+  }
+ ],
+ "room.vault-3.goal_done": [
+  {
+   "who": "",
+   "text": "The last bay. Loose gears, and quiet."
+  }
+ ],
+ "room.snowfield.need": [
+  {
+   "who": "",
+   "text": "The white has closed behind her. There is no way back but through the pack."
+  }
+ ],
+ "room.snowfield.goal": [
+  {
+   "who": "",
+   "text": "Whiteout. Stay near the braziers; the cold bites away from them."
+  }
+ ],
+ "room.snowfield.goal_together": [
+  {
+   "who": "",
+   "text": "Back to back. Finish the pack."
+  }
+ ],
+ "room.snowfield.cold": [
+  {
+   "who": "",
+   "text": "Whiteout frost bites straight through wool. Get near a brazier."
+  }
+ ],
+ "room.grotto-1.need": [
+  {
+   "who": "",
+   "text": "A low door, shut fast. Something hums behind it, like water remembering a tune."
+  }
+ ],
+ "room.grotto-1.goal": [
+  {
+   "who": "",
+   "text": "The Sunken Grotto. The old sluice wheels still move the water."
+  }
+ ],
+ "room.grotto-2.spring": [
+  {
+   "who": "",
+   "text": "Far above, the spring runs twice as strong."
+  }
+ ],
+ "room.grotto-2.goal": [
+  {
+   "who": "",
+   "text": "The sluice gallery. Each wheel moves water from one basin to another."
+  }
+ ],
+ "room.grotto-2.goal_done": [
+  {
+   "who": "",
+   "text": "The sluice gallery. The lowest sluice is open."
+  }
+ ],
+ "room.grotto-3.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Ah... the lantern shows a carving on that one. That is where the tune goes next."
+  }
+ ],
+ "room.grotto-3.goal": [
+  {
+   "who": "",
+   "text": "The quiet wing. Listen to the water, then strike the stones in the same order."
+  }
+ ],
+ "room.grotto-3.goal_done": [
+  {
+   "who": "",
+   "text": "The quiet wing. The stones are still humming."
+  }
+ ],
+ "room.frost-1.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Push the ice crystals gently. No rush."
+  }
+ ],
+ "room.frost-1.bramble_broke": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Strike it and it breaks. Then it grows back where it started. Push. Gently."
+  }
+ ],
+ "room.frost-1.bramble_counts": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "That is {n} crystals. I am counting. The tea is still warm, if you would like to think."
+  }
+ ],
+ "room.frost-1.goal": [
+  {
+   "who": "",
+   "text": "The Frost Cavern. Slide each ice crystal onto a plate. Striking one shatters it and resets the hall."
+  }
+ ],
+ "room.frost-den.chest": [
+  {
+   "who": "",
+   "text": "120 Dew and four Frost Carrot seeds"
+  }
+ ],
+ "room.frost-den.goal": [
+  {
+   "who": "",
+   "text": "A wolf den. Nothing here has to be fought."
+  }
+ ],
+ "room.frost-2.goal": [
+  {
+   "who": "",
+   "text": "The inner hall. Two crystals, two plates."
+  }
+ ],
+ "room.frost-3.shrine": [
+  {
+   "who": "",
+   "text": "The crystal shrine chimes clearly. Behind it, an ancient door of keep masonry stays sealed — for now."
+  }
+ ],
+ "room.frost-3.goal": [
+  {
+   "who": "",
+   "text": "The crystal shrine."
+  }
+ ],
+ "room.warden-1.goal": [
+  {
+   "who": "",
+   "text": "The warden's stair. Neat, swept, and used every day."
+  }
+ ],
+ "room.keep.goal": [
+  {
+   "who": "",
+   "text": "The Underkeep, floor {n}."
+  }
+ ],
+ "room.keep.goal_winch": [
+  {
+   "who": "",
+   "text": "Linked iron chains: every turn of the winch raises one portcullis and drops its twin."
+  }
+ ],
+ "room.keep.box": [
+  {
+   "who": "",
+   "text": "{what}  +{dew} Dew"
+  }
+ ],
+ "room.keep.ask": [
+  {
+   "who": "",
+   "text": "The stair into the Underkeep leads to the end of Arabella's story. Whatever still waits unfinished in the valley — friends, promises, untended beds — will remain as it is once she goes down."
+  }
+ ],
+ "room.keep.ask_answers": [
+  {
+   "who": "",
+   "text": "Not yet"
+  },
+  {
+   "who": "",
+   "text": "Go down"
+  }
+ ],
+ "room.keep.ask_open": [
+  {
+   "who": "",
+   "text": "The way is open. Walk through."
+  }
+ ]
+}

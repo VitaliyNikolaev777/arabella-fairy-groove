@@ -1,0 +1,91 @@
+{
+ "lumi_01.start": [
+  {
+   "who": "Arabella",
+   "text": "(Nobody is watching. I am merely inspecting the sprouts after dark. At this hour. As any responsible tyrant would.)",
+   "face": "pout"
+  },
+  {
+   "who": "Lumi",
+   "text": "Ah... so you are that Arabella. The exiled neighbour from the Manor. Pip has scarcely stopped talking about you all week.",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "Wait — Pip has been broadcasting reports about me?! And who are you, drifting out of the dark like a stray moth?",
+   "face": "anger"
+  },
+  {
+   "who": "Lumi",
+   "text": "I am Lumi. And oh... your aura flickers like twilight embers. Quite lovely, even when you scowl.",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "I-I am NOT scowling! This is my standard strategic thinking face! Stop staring at my aura, it is... distracting!",
+   "face": "blush"
+  },
+  {
+   "who": "Lumi",
+   "text": "Mm. Since you are awake... Moon Cabbage only wakes when it is sown by lantern light. I will hold the lantern. You sow.",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "I do not take gardening orders from a night-light! ...Hand over the seeds.",
+   "face": "pout"
+  }
+ ],
+ "lumi_01.goal_sow": [
+  {
+   "who": "",
+   "text": "Sow Moon Cabbage inside Lumi's lantern light: {n} / 3"
+  }
+ ],
+ "lumi_01.goal_tell": [
+  {
+   "who": "",
+   "text": "Tell Lumi the Moon Cabbage is sown."
+  }
+ ],
+ "lumi_01.count": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Inside the light, please. {n} of three so far. No hurry. The night is long."
+  }
+ ],
+ "lumi_01.note_seeds": [
+  {
+   "who": "",
+   "text": "Lumi hands you a few more seeds."
+  }
+ ],
+ "lumi_01.done": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... look. They are already turning toward you. How lovely."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "They are turning toward the LANTERN. Obviously. That is how light works."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Of course. I am out here most nights. You may scowl at me whenever you like."
+  },
+  {
+   "who": "",
+   "text": "You can now sow night crops anywhere after dark.  ♥ Lumi: 1"
+  }
+ ],
+ "lumi_01.goal_water": [
+  {
+   "who": "",
+   "text": "Moon Cabbage is thirsty. Keep it watered and it will be ready in six days."
+  }
+ ]
+}

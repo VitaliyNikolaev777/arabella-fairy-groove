@@ -1,0 +1,149 @@
+{
+ "bramble_05.start": [
+  {
+   "who": "",
+   "text": "Inverno profundo. A porta da despensa do Solar está estilhaçada, e rastros com pelos ruivos somem na nevasca crescente.",
+   "sting": "shock"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Lobos-Ruivos! Saquearam minhas provisões de inverno enquanto o vento abafava o trinco!",
+   "pose": "anger"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(O Chalé de Bramble fica a dez minutos a leste. …Não. Não saio batendo em portas pedindo socorro como um pintinho indefeso.)",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Minha despensa, minha foice. Vou recuperar essas provisões eu mesma.",
+   "pose": "resolve"
+  }
+ ],
+ "bramble_05.lost": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Branco por todo lado. Minhas asas estão duras de geada, e não enxergo nem a linha das árvores.)",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "(Continue andando. Parar é congelar. Orgulho idiota — ache os rastros e continue andando.)",
+   "pose": "resolve"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Olhos amarelos na neve. Mais de dois. Pois bem. Podem vir.)",
+   "pose": "sad"
+  }
+ ],
+ "bramble_05.arrive": [
+  {
+   "who": "",
+   "text": "Um tilintar agudo corta o vendaval. Cristal azul irrompe entre Arabella e a alcateia, congelando o lobo líder no ar.",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Deixou o portão destrancado na nevasca. Fique de costas comigo.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Bramble?! Como me achou no meio disso — deixa pra lá! Cubra meu flanco esquerdo!",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Está coberto. Use a foice.",
+   "pose": "joy"
+  }
+ ],
+ "bramble_05.cave": [
+  {
+   "who": "",
+   "text": "A nevasca uiva na boca da caverna de gelo. Lá dentro, um pequeno Braseiro pinta o gelo azul de âmbar.",
+   "sting": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Não entrou em pânico. Impressionante. Da próxima vez, bata na minha porta antes.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Eu tinha tudo sob controle! …Quase tudo. Chegue mais perto, o braseiro é pequeno e não estou sentimental, estou com frio.",
+   "pose": "blush",
+   "emote": "snowflake"
+  },
+  {
+   "who": "",
+   "text": "Bramble se aproxima uns centímetros sem dizer nada e envolve os ombros de Arabella com um manto pesado de pele de lobo."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Ei — e você?",
+   "pose": "surprise"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Fada da geada. O frio é minha mobília. Você está tremendo."
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "O inverno costumava ser minha estação quieta por escolha. Colinas vazias, sem passos, sem vozes. Eu gostava assim.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "…Costumava? O que mudou?",
+   "pose": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Deveres transformam uma casa quieta em posto de guarda. Beba seu chá antes que crie nata.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "(Ela não respondeu. …E mesmo assim entrou numa nevasca por mim.) …Pois bem. Passe a xícara.",
+   "pose": "calm"
+  }
+ ],
+ "bramble_05.note_beside": [
+  {
+   "who": "",
+   "text": "Bramble entra em formação ao lado dela. O frio da nevasca perde força."
+  }
+ ],
+ "bramble_05.reward": [
+  {
+   "who": "",
+   "text": "As provisões estão a salvo no porão. Bramble pendurou uma capa grossa de pele de lobo na porta. A nevasca não a enfraquece mais."
+  }
+ ]
+}

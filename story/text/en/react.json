@@ -1,0 +1,444 @@
+{
+ "react.gift.pip": [
+  {
+   "who": "",
+   "tag": "love",
+   "emote": "flower",
+   "over": "Pip",
+   "text": "Pip bounces twice on her heels, clutching the gift to her apron."
+  },
+  {
+   "who": "",
+   "tag": "like",
+   "emote": "sparkle",
+   "over": "Pip",
+   "text": "Pip beams warmly and tucks the parcel neatly into her basket."
+  },
+  {
+   "who": "",
+   "tag": "dislike",
+   "emote": "sweat-drop",
+   "over": "Pip",
+   "text": "Pip smiles politely while setting the gift very gently behind a pot."
+  }
+ ],
+ "react.gift.ember": [
+  {
+   "who": "",
+   "tag": "love",
+   "emote": "flame",
+   "over": "Ember",
+   "text": "Ember pumps her fist so hard her soot-stained goggles slip sideways."
+  },
+  {
+   "who": "",
+   "tag": "like",
+   "emote": "lightbulb",
+   "over": "Ember",
+   "text": "Ember nods with a bright grin and clears space on her workbench."
+  },
+  {
+   "who": "",
+   "tag": "dislike",
+   "emote": "sweat-drop",
+   "over": "Ember",
+   "text": "Ember tilts her head, scratches her neck, and shrugs good-naturedly."
+  }
+ ],
+ "react.gift.lumi": [
+  {
+   "who": "",
+   "tag": "love",
+   "emote": "heart",
+   "over": "Lumi",
+   "text": "Lumi cradles the gift against her lantern, its light warming instantly."
+  },
+  {
+   "who": "",
+   "tag": "like",
+   "emote": "music-note",
+   "over": "Lumi",
+   "text": "Lumi bows softly with a quiet, pleased hum."
+  },
+  {
+   "who": "",
+   "tag": "dislike",
+   "emote": "dots",
+   "over": "Lumi",
+   "text": "Lumi blinks slowly at the offering, unsure which shelf it belongs on."
+  }
+ ],
+ "react.gift.bramble": [
+  {
+   "who": "",
+   "tag": "love",
+   "emote": "snowflake",
+   "over": "Bramble",
+   "text": "Bramble lifts her chin a fraction and hides a rare, crisp smile."
+  },
+  {
+   "who": "",
+   "tag": "like",
+   "emote": "sparkle",
+   "over": "Bramble",
+   "text": "Bramble gives one approving nod and sets the gift beside her teacup."
+  },
+  {
+   "who": "",
+   "tag": "dislike",
+   "emote": "storm-cloud",
+   "over": "Bramble",
+   "text": "Bramble stares flatly at the gift, then steps one pace upwind."
+  }
+ ],
+ "react.pass.pip": [
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "flower",
+   "over": "Pip",
+   "text": "Pip waves frantically with both hands as Arabella marches straight past."
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "heart",
+   "over": "Pip",
+   "text": "Pip giggles softly and taps her Thistle Crown in a playful salute."
+  }
+ ],
+ "react.pass.ember": [
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "sparkle",
+   "over": "Ember",
+   "text": "Ember raises her hammer in a brisk wave as Arabella stalks by."
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "flame",
+   "over": "Ember",
+   "text": "Ember grins over her anvil and taps two fingers to her goggles."
+  }
+ ],
+ "react.pass.lumi": [
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "dots",
+   "over": "Lumi",
+   "text": "Lumi lifts her lantern slightly, watching Arabella's twilight aura pass."
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "music-note",
+   "over": "Lumi",
+   "text": "Lumi hums a soft note as her watch-flame flickers warmly toward Arabella."
+  }
+ ],
+ "react.pass.bramble": [
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "dots",
+   "over": "Bramble",
+   "text": "Bramble follows Arabella with cool, unblinking eyes over her teacup."
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "snowflake",
+   "over": "Bramble",
+   "text": "Bramble inclines her head once — the warmest greeting winter permits."
+  }
+ ],
+ "react.arabella": [
+  {
+   "who": "",
+   "tag": "ripe",
+   "emote": "turnip",
+   "over": "Arabella",
+   "text": "Arabella folds her arms and admires the ripe crop with quiet pride."
+  },
+  {
+   "who": "",
+   "tag": "wilted",
+   "emote": "storm-cloud",
+   "over": "Arabella",
+   "text": "Arabella freezes over the blackened bed, shoulders stiff with annoyance."
+  },
+  {
+   "who": "",
+   "tag": "rain",
+   "emote": "sweat-drop",
+   "over": "Arabella",
+   "text": "Arabella shakes the first cold raindrops off her glittery wings."
+  },
+  {
+   "who": "",
+   "tag": "coin",
+   "emote": "sparkle",
+   "over": "Arabella",
+   "text": "Arabella scoops the gleaming coin cleanly into her apron pocket."
+  },
+  {
+   "who": "",
+   "tag": "pond",
+   "emote": "shock-lines",
+   "over": "Arabella",
+   "text": "Arabella splashes ankle-deep into the pond and hops straight back out."
+  },
+  {
+   "who": "",
+   "tag": "slime",
+   "emote": "anger-vein",
+   "over": "Arabella",
+   "text": "Arabella glares sideways as a plump slime bounces innocently past her boots."
+  },
+  {
+   "who": "",
+   "tag": "mirror",
+   "emote": "anger-vein",
+   "over": "Arabella",
+   "text": "Arabella catches sight of her sparkling wings in the glass and scowls."
+  },
+  {
+   "who": "",
+   "tag": "shy-seed",
+   "emote": "heart",
+   "over": "Arabella",
+   "text": "Arabella pauses beside the windowsill pot, softening when nobody is watching."
+  },
+  {
+   "who": "",
+   "tag": "first-snow",
+   "emote": "snowflake",
+   "over": "Arabella",
+   "text": "Arabella catches a single cold snowflake on her gloved palm and glances up."
+  },
+  {
+   "who": "",
+   "tag": "first-canal",
+   "emote": "sparkle",
+   "over": "Arabella",
+   "text": "Arabella watches fresh pond water rush neatly down the first canal she dug."
+  },
+  {
+   "who": "",
+   "tag": "pump-running",
+   "emote": "lightbulb",
+   "over": "Arabella",
+   "text": "Arabella nods once as the brass pump settles into a steady rhythm."
+  },
+  {
+   "who": "",
+   "tag": "sprinkler",
+   "emote": "sparkle",
+   "over": "Arabella",
+   "text": "Arabella folds her arms proudly as the sprinkler sprays an entire five-by-five plot."
+  },
+  {
+   "who": "",
+   "tag": "level-up",
+   "emote": "flame",
+   "over": "Arabella",
+   "text": "Arabella's horns flare briefly brighter as another trace of old strength returns."
+  },
+  {
+   "who": "",
+   "tag": "new-recipe",
+   "emote": "lightbulb",
+   "over": "Arabella",
+   "text": "Arabella jots the new dish neatly into her scullery ledger with a brisk tap."
+  },
+  {
+   "who": "",
+   "tag": "fainted-yesterday",
+   "emote": "anger-vein",
+   "over": "Arabella",
+   "text": "Arabella glares at her empty lunch basket, still furious about fainting yesterday."
+  },
+  {
+   "who": "",
+   "tag": "rich",
+   "emote": "sparkle",
+   "over": "Arabella",
+   "text": "Arabella weighs her heavy coin pouch with quiet, unmistakable imperial satisfaction."
+  },
+  {
+   "who": "",
+   "tag": "broke",
+   "emote": "storm-cloud",
+   "over": "Arabella",
+   "text": "Arabella shakes her empty purse upside down and scowls at the lone dust mote."
+  },
+  {
+   "who": "",
+   "tag": "gift-given",
+   "emote": "sweat-drop",
+   "over": "Arabella",
+   "text": "Arabella glances away quickly right after pressing a warm dish into a neighbour's hands."
+  },
+  {
+   "who": "",
+   "tag": "fairy-joins",
+   "emote": "music-note",
+   "over": "Arabella",
+   "text": "Arabella adjusts her cloak as a companion falls naturally into step beside her."
+  },
+  {
+   "who": "",
+   "tag": "fairy-leaves",
+   "emote": "dots",
+   "over": "Arabella",
+   "text": "Arabella lingers a half-second at the gate after her companion waves goodbye."
+  }
+ ],
+ "react.villager": [
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "sweat-drop",
+   "over": "Barnaby",
+   "text": "Barnaby eyes Arabella's horns warily and quietly double-checks his coin drawer."
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "sparkle",
+   "over": "Barnaby",
+   "text": "Barnaby beams over his spectacles and taps a fresh seed crate reserved for her."
+  },
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "dots",
+   "over": "Saffron",
+   "text": "Saffron watches the fierce newcomer pass, wooden spoon poised just in case."
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "heart",
+   "over": "Saffron",
+   "text": "Saffron waves warmly from her oven door, setting a spare honey roll aside."
+  },
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "shock-lines",
+   "over": "Nerine",
+   "text": "Nerine swerves two paces wider along the creek path as Arabella marches past."
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "music-note",
+   "over": "Nerine",
+   "text": "Nerine skims past with a bright grin and a cheeky two-finger salute."
+  },
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "lightbulb",
+   "over": "Vesper",
+   "text": "Vesper peers closely at Arabella's wings as if mentally pricing an anatomy sketch."
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "sparkle",
+   "over": "Vesper",
+   "text": "Vesper raises a glass vial in dry, genuine respect as Arabella walks by."
+  },
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "dots",
+   "over": "Rivet",
+   "text": "Rivet folds his heavy arms and stares down the valley stranger without blinking."
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "flame",
+   "over": "Rivet",
+   "text": "Rivet gives one crisp, approving nod — practically a parade by his standards."
+  },
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "dots",
+   "over": "Maris",
+   "text": "Maris tilts her clipboard slightly, measuring the horned visitor with cool precision."
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "sparkle",
+   "over": "Maris",
+   "text": "Maris offers a warm, fair nod of recognition across the Copperfall square."
+  },
+  {
+   "who": "",
+   "tag": "early",
+   "emote": "shock-lines",
+   "over": "Chime",
+   "text": "Chime freezes mid-sprint at the sight of real obsidian horns in the square."
+  },
+  {
+   "who": "",
+   "tag": "late",
+   "emote": "heart",
+   "over": "Chime",
+   "text": "Chime bounces on her toes and waves both wrenches enthusiastically at Arabella."
+  }
+ ],
+ "react.sprocket": [
+  {
+   "who": "",
+   "tag": "watering",
+   "emote": "music-note",
+   "over": "Sprocket",
+   "text": "Sprocket hovers neatly down the furrow, tipping its watering can in bright rhythm."
+  },
+  {
+   "who": "",
+   "tag": "done",
+   "emote": "sparkle",
+   "over": "Sprocket",
+   "text": "Sprocket spins one proud victory loop over the freshly watered turnips."
+  },
+  {
+   "who": "",
+   "tag": "out-of-water",
+   "emote": "sweat-drop",
+   "over": "Sprocket",
+   "text": "Sprocket shakes the empty watering can upside down and chirps anxiously."
+  },
+  {
+   "who": "",
+   "tag": "bumped",
+   "emote": "shock-lines",
+   "over": "Sprocket",
+   "text": "Sprocket wobbles mid-air after bumping Arabella's boot, then rights itself sheepishly."
+  },
+  {
+   "who": "",
+   "tag": "praised",
+   "emote": "heart",
+   "over": "Sprocket",
+   "text": "Sprocket's copper wings buzz twice as fast, glowing faintly at the compliment."
+  },
+  {
+   "who": "",
+   "tag": "ignored",
+   "emote": "dots",
+   "over": "Sprocket",
+   "text": "Sprocket tilts its little brass head, chirps once softly, and goes back to work."
+  }
+ ]
+}

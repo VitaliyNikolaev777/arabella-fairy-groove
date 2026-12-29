@@ -1,0 +1,193 @@
+{
+ "ember_08.start": [
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Ah! Ah! Aqui é a Forja Roda-de-Cobre?! O Mestre Rivet e a Juíza Maris me mandaram com um selo oficial para a Ember!",
+   "sting": "shock"
+  },
+  {
+   "stage": "enter",
+   "who": "Nerine",
+   "side": "right"
+  },
+  {
+   "who": "Nerine",
+   "face": "joy",
+   "text": "Entregue na porta! Convite da Guilda de Copperfall, lacre intacto. Tenho que voar!"
+  },
+  {
+   "stage": "exit",
+   "who": "Nerine",
+   "side": "right"
+  },
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Querem a Ember de volta no salão para apresentar uma obra-prima! Em Copperfall todo mundo ainda fala dos cálculos de válvula dela!"
+  },
+  {
+   "who": "",
+   "text": "O sorriso de Ember desaparece. Ela larga o martelo na bancada, vira-se sem dizer nada e desce pelo alçapão do porão."
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "left"
+  },
+  {
+   "who": "Chime",
+   "face": "surprise",
+   "text": "E-espera! Eu falei alguma besteira?! Ela nem abriu o envelope!",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Você não disse nada de errado, aprendiz. Deixe a carta sobre a bigorna e espere lá fora.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Eu mesma vou descer àquele porão."
+  }
+ ],
+ "ember_08.vault": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "(Fileiras e fileiras de armações de latão. Bombas, autômatos, pássaros mecânicos… noventa e nove máquinas, e nenhuma concluída.)",
+   "sting": "mystery",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Cada placa polida, cada engrenagem talhada com precisão, tudo parado a um parafuso do fim. Por quê?)",
+   "pose": "sad"
+  },
+  {
+   "who": "",
+   "text": "Pelo corredor, autômatos inacabados despertam zumbindo no escuro, com suas lâmpadas de vidro cintilando em vermelho."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "(Sucata guardando um segredo. Saiam da minha frente.)",
+   "pose": "resolve"
+  }
+ ],
+ "ember_08.boss": [
+  {
+   "who": "",
+   "text": "No fundo da galeria ergue-se um colosso de latão com um braço solto e o número '99' rabiscado a giz no peito.",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "Sua caldeira ruge ao despertar, cuspindo vapor furioso pelo chão do cofre."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Inacabado nº 99. Vejamos o que ela deixou pela metade.",
+   "pose": "resolve"
+  }
+ ],
+ "ember_08.after": [
+  {
+   "who": "",
+   "text": "O gigante de latão desaba num estrondo de engrenagens soltas. No alto da escada de pedra, Ember se senta com os cotovelos nos joelhos.",
+   "sting": "sad"
+  },
+  {
+   "who": "Ember",
+   "face": "sadness",
+   "text": "Viu todos eles, né? Noventa e nove começos brilhantes. Cada um encostado aqui embaixo antes do último parafuso.",
+   "pose": "sad"
+  },
+  {
+   "who": "Ember",
+   "face": "sadness",
+   "text": "Se nunca fica pronto, nunca dá errado. Esperto, né? …Não olha pra mim desse jeito.",
+   "emote": "broken-heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Estou olhando para noventa e nove covardes de latão. E para uma engenheira que é melhor do que todos eles.",
+   "pose": "anger",
+   "emote": "flame"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Você não estava naquele salão, Arabella. Quando minha bomba de teste travou, a guilda toda silenciou. Me faltou ar. Eu só fugi."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Eu conheço esse truque, Ember. Nunca deixar ninguém ver você falhar. Manter todos longe demais para poderem julgá-la.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "É um jeito miserável de viver, e você já quebrou esse ciclo quando construímos Sprocket.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "…Você não vai mesmo me deixar escondida aqui embaixo, né?",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Não. Pegue seu giz. Vamos levar essas peças raras lá para cima e responder àquela carta da guilda.",
+   "pose": "calm"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "…Tá bom. Uma última máquina. Dessa vez, até o fim.",
+   "pose": "sad"
+  }
+ ],
+ "ember_08.reward": [
+  {
+   "who": "",
+   "text": "Você recuperou o Coração de Pressão — a única peça concluída no núcleo do Inacabado nº 99."
+  }
+ ],
+ "ember_08.walk": [
+  {
+   "who": "",
+   "text": "Ember balança a cabeça e se recusa a falar em campo aberto. Elas sobem a estrada inteira até a Forja Roda-de-Cobre sem que ela mencione uma única válvula ou engrenagem."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Desculpa, majestade... só precisava de quatro paredes e da minha bancada antes de abrir a boca. Entra aí."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Trezentos metros morro acima e ela não se gabou de uma única caldeira. Há algo muito errado nesta forja.)"
+  }
+ ],
+ "ember_08.goal_follow": [
+  {
+   "who": "",
+   "text": "Ember entrou pelo alçapão da Forja Roda-de-Cobre. Siga-a até o Cofre de Sucata, sozinha."
+  }
+ ],
+ "ember_08.done": [
+  {
+   "who": "",
+   "text": "Entre as placas de latão, reluz o único núcleo completo do nº 99. Um Coração de Pressão, pronto para uma verdadeira obra-prima."
+  }
+ ]
+}

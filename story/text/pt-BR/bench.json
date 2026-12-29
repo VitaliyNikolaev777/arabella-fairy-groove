@@ -1,0 +1,237 @@
+{
+ "bench.pip": [
+  [
+   {
+    "who": "Pip",
+    "face": "sleepy",
+    "text": "Olha só aquela nuvenzinha em formato de dragão passando bem por cima do moinho..."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "As asas estão tortas. ...Ainda assim, boa brisa vinda do lago."
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "face": "neutral",
+    "text": "Às vezes é tão bom não arrancar um matinho nem cavar um único sulco por cinco minutinhos."
+   },
+   {
+    "who": "Arabella",
+    "face": "sleepy",
+    "text": "Não conte a ninguém que eu concordei com isso. Só fique aí."
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "face": "joy",
+    "text": "Dá para ouvir a aguinha cantando no seu canal leste até daqui."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Inclinação firme, zero lodo. ...É mesmo um som tranquilo."
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "face": "sleepy",
+    "text": "Meus pezinhos ficam tão leves quando eu balanço eles perto da água com você."
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "Fique o quanto quiser, Pip. Os nabos podem esperar cinco minutos."
+   }
+  ]
+ ],
+ "bench.ember": [
+  [
+   {
+    "who": "Ember",
+    "face": "sleepy",
+    "text": "Estranho sentar num canto sem martelo batendo nem caldeira chiando... até que é bom, viu."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Seus ombros despencaram dois dedos no instante em que você se sentou. Respire, Ember."
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "face": "neutral",
+    "text": "Olha só essas ondinhas batendo na margem — quase no ritmo certinho de um volante bem calibrado."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Só você mesmo para transformar um lago tranquilo em ajuste de válvula. Sossegue aí."
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "face": "sleepy",
+    "text": "Ei... lembra quando você não conseguia nem dizer \"por favor\" para abrir minha tranca?"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Silêncio no banco, colega de inventos. Olhe para a água e fique na sua."
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "face": "joy",
+    "text": "Nada para parafusar, consertar ou provar por dez minutos inteiros. Melhor pausa do vale."
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "Você mereceu. Descanse um pouco as mãos."
+   }
+  ]
+ ],
+ "bench.lumi": [
+  [
+   {
+    "who": "Lumi",
+    "face": "sleepy",
+    "text": "Ah... ouça os juncos sussurrando na margem. Nem precisa de palavra nenhuma..."
+   },
+   {
+    "who": "Arabella",
+    "face": "sleepy",
+    "text": "...Não. Nenhuma mesmo."
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "face": "neutral",
+    "text": "O lago guarda o céu tão límpido quando o vento repousa... Até os chifres da sua constelação brilham ali."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Quieta, garota da lanterna. Deixe a água parada."
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "face": "joy",
+    "text": "Eu nem preciso anotar este momento... Sei que ainda vou guardá-lo comigo amanhã.",
+    "after": "lumi_09"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "Ótimo. Então recoste-se e observe as ondas na água comigo."
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "face": "sleepy",
+    "text": "Como seu manto é acolhedor quando a névoa da noite sobe do lago..."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Sente-se mais perto se a umidade apertar. Ainda não vou me levantar."
+   }
+  ]
+ ],
+ "bench.bramble": [
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "Nada para consertar. Ninguém gritando. Bom banco."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Banco adequado. Tarde silenciosa."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "sleepy",
+    "text": "Você ficou parada por quatro minutos inteiros antes de conferir a foice. Novo recorde."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Eu estava ouvindo o sapo. Pare de ficar contando."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "Brisa fresca do riacho hoje. Lembra o começo do Outono, antes da geada."
+   },
+   {
+    "who": "Arabella",
+    "face": "sleepy",
+    "text": "Hum. Bom tempo para sentar sem ter hora marcada."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "joy",
+    "text": "Paz por aqui. Não conte a ninguém que perdemos dez minutos inteiros sem fazer nada."
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "Nem uma palavra. Apenas fique até a sombra alcançar a vitória-régia."
+   }
+  ]
+ ],
+ "bench.alone": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "(Vento no trevo, água correndo pelo vertedouro... Estranho como minha cabeça silencia aqui.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "(Nenhum general esperando ordens. Nenhuma petição para indeferir. Só pequenas ondas num lago.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Eu achava que ficar parada era perder terreno. Agora meus ombros realmente relaxam.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(O sapo piscou para mim, os nabos estão regados e ninguém precisa de resgate por cinco minutos.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "after": "ending_good",
+   "text": "(Bati a porta da volta a um império — por um banco no lago, uma horta de nabos e quatro fadas teimosas. Melhor troca que já fiz.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "after": "ending_good",
+   "text": "(Luz mansa sobre o Groove. Tudo de que preciso está a poucos passos deste banco.)"
+  }
+ ]
+}

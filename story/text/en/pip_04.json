@@ -1,0 +1,762 @@
+{
+ "pip_04.start": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Arabella! With the Harvest Fair coming up, my Sunwheel Squash are drooping! They've lost all their pep!",
+   "sting": "comic",
+   "pose": "sad",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(It is a gourd. Gourds do not have morale.) Hmph. Check the soil moisture and stop fussing.",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "pout",
+   "text": "I checked! Plenty of water, plenty of sun! They just need someone to talk to them. Plants listen, you know!",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "I commanded infernal legions. I will NOT stand over a potting bench whispering sweet nothings to vegetables.",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh, you don't have to whisper! Just say whatever feels natural to you. Come on, try all six!",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "Six Sunwheel Squash sag along the bench. Watch how each one droops and choose what to say."
+  }
+ ],
+ "pip_04.plants": [
+  {
+   "choice": [
+    {
+     "text": "You are a fine, plump gourd.",
+     "tag": "praise",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "blush",
+       "text": "Ahem. You are... an acceptably round specimen. Keep your leaves up. That is praise.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "The first squash lifts a broad leaf toward the sun with a faint creak."
+      }
+     ]
+    },
+    {
+     "text": "Grow, or face the compost heap.",
+     "tag": "threat",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "anger",
+       "text": "Listen well, gourd. Grow, or I will have you composted before your entire family.",
+       "pose": "anger",
+       "emote": "anger-vein"
+      },
+      {
+       "who": "",
+       "text": "The first squash snaps upright at once, its tendrils curling tight."
+      }
+     ]
+    },
+    {
+     "text": "Say nothing and stare at it.",
+     "tag": "silence",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "pout",
+       "text": "I refuse to converse with soup ingredients. Sort yourself out.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "The squash remains slumped against the edge of its pot."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "choice": [
+    {
+     "text": "Good work holding that vine.",
+     "tag": "praise",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "neutral",
+       "text": "Your stem structure is... surprisingly disciplined. Continue like that and you will win a ribbon.",
+       "pose": "calm"
+      },
+      {
+       "who": "",
+       "text": "The second squash uncurls a shy green shoot and steadies itself."
+      }
+     ]
+    },
+    {
+     "text": "Stand up or you become pie.",
+     "tag": "threat",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "Straighten that spine, or Saffron's pastry board has your name on it before sundown.",
+       "pose": "joy"
+      },
+      {
+       "who": "",
+       "text": "The second squash trembles, then pulls its vine straight as a spear."
+      }
+     ]
+    },
+    {
+     "text": "Tap the pot and walk past.",
+     "tag": "silence",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "neutral",
+       "text": "...Hmph.",
+       "pose": "calm"
+      },
+      {
+       "who": "",
+       "text": "The squash tilts even further over the rim."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "choice": [
+    {
+     "text": "You have the brightest rind.",
+     "tag": "praise",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "blush",
+       "text": "Tch. Look at that colour. Like forged gold. You are clearly the pride of this bench.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "The third squash gleams brighter and lifts its heavy shoulders."
+      }
+     ]
+    },
+    {
+     "text": "Do not embarrass my neighbour.",
+     "tag": "threat",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "anger",
+       "text": "Pip fussed over you all spring. If you wilt on her now, I will personally salt your saucer!",
+       "pose": "anger"
+      },
+      {
+       "who": "",
+       "text": "The third squash perks up immediately, leaves stiff as soldiers."
+      }
+     ]
+    },
+    {
+     "text": "Glare in total silence.",
+     "tag": "silence",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "pout",
+       "text": "Not a word. I have my dignity.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "The squash seems unimpressed and droops lower."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "choice": [
+    {
+     "text": "Take your time, little sprout.",
+     "tag": "praise",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "worry",
+       "text": "You are smaller than the rest, so stop slouching. Small things can still hold their ground.",
+       "pose": "sad"
+      },
+      {
+       "who": "",
+       "text": "The fourth squash perks up, its pale blossom opening wide."
+      }
+     ]
+    },
+    {
+     "text": "Shape up, recruit!",
+     "tag": "threat",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "Eyes front, recruit! I have whipped slower imps than you into marching order!",
+       "pose": "joy"
+      },
+      {
+       "who": "",
+       "text": "The fourth squash springs upright, rattling its wooden stake."
+      }
+     ]
+    },
+    {
+     "text": "Fold your arms and wait.",
+     "tag": "silence",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "neutral",
+       "text": "If it wants to grow, it can do so on its own initiative.",
+       "pose": "calm"
+      },
+      {
+       "who": "",
+       "text": "The squash does nothing of the sort."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "choice": [
+    {
+     "text": "You smell like summer sun.",
+     "tag": "praise",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "blush",
+       "text": "W-well, your leaves catch the light nicely. Almost... pleasant. Stop looking so smug about it.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "The fifth squash fans its leaves wide, basking on the bench."
+      }
+     ]
+    },
+    {
+     "text": "I brought my sickle.",
+     "tag": "threat",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "See this crescent blade? It trims sluggards first and asks questions never. Choose wisely.",
+       "pose": "joy"
+      },
+      {
+       "who": "",
+       "text": "The fifth squash jerks upright so fast a drop of dew flies off."
+      }
+     ]
+    },
+    {
+     "text": "Ignore it completely.",
+     "tag": "silence",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "pout",
+       "text": "A silent garden is a dignified garden.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "The fifth squash sighs into its mulch, limp as a damp rag."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "choice": [
+    {
+     "text": "You will dazzle the whole fair.",
+     "tag": "praise",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "neutral",
+       "text": "You are the finest gourd on Sunleaf Farm. Hold your head high and let the judges stare.",
+       "pose": "calm"
+      },
+      {
+       "who": "",
+       "text": "The sixth squash swells proudly, its golden ribs catching the light."
+      }
+     ]
+    },
+    {
+     "text": "Win the fair. That is an order.",
+     "tag": "threat",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "anger",
+       "text": "You are winning first prize next week, gourd. Failure is not an option under my supervision!",
+       "pose": "anger"
+      },
+      {
+       "who": "",
+       "text": "The sixth squash straightens with alarming speed and stands tall."
+      }
+     ]
+    },
+    {
+     "text": "Pretend you never saw it.",
+     "tag": "silence",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "pout",
+       "text": "Enough of this nonsense. I am done.",
+       "pose": "blush"
+      },
+      {
+       "who": "",
+       "text": "The sixth squash stays curled over the edge of its pot."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pip_04.win": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "See?! It perked right up! You give the BEST pep talks!",
+   "sting": "triumph",
+   "pose": "joy",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Why did threatening a vegetable actually work?!) Hmph! It is merely... acoustic vibration. Basic agronomy.",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Whatever you call it, they're ready for the Harvest Fair! They're practically glowing!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Naturally. Under proper command, even a squash knows its duty.",
+   "pose": "joy"
+  }
+ ],
+ "pip_04.fail": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Aww, they're still a little shy today. Don't worry, squash can be moody!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tch. Insubordinate produce. I was going easy on them.",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hehe, let's give them a sunny nap and try again tomorrow! They'll warm up to you, I promise!",
+   "pose": "joy"
+  }
+ ],
+ "pip_04.night": [
+  {
+   "who": "",
+   "text": "Late night at Turnip Manor. Arabella leans over her own garden bed in the moonlight.",
+   "sting": "awkward"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Now listen here, turnips. Grow plump by Friday, or no slime compost for a week. ...Good sprouts.",
+   "pose": "calm"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Gasp!! Arabella! Were you just giving your turnips a bedtime pep talk?!",
+   "pose": "joy",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "W-WHAT are you doing in my yard after dark?! I was conducting a nocturnal pest-deterrence drill! Leave at once!",
+   "pose": "blush",
+   "emote": "anger-vein"
+  }
+ ],
+ "pip_04.end": [
+  {
+   "who": "",
+   "text": "Fair day in Copperfall's market square. Pip's Sunwheel Squash gleams under a blue first-prize ribbon.",
+   "sting": "triumph"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "We won!! First prize!! Here, hold still, Arabella!",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "Pip unpins the blue ribbon and fastens it straight onto the front of Arabella's apron."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(It looks ridiculous on black wool. ...I am not taking it off.) H-hey! That belongs on your squash!",
+   "pose": "blush",
+   "emote": "heart"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Uh-uh! You're the one who got it standing tall! Best pep-talk partner in the whole valley!"
+  }
+ ],
+ "pip_04.fair.morning": [
+  [
+   {
+    "who": "Arabella",
+    "text": "The Harvest Fair is in Copperfall Square today. Pip's Sunwheel Squash faces the judges — not that an Empress cares about gourd pageants!",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "(Still... if that squash slouches in front of the judges after all my drilling, I am personally demoting it to soup.)",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Fair day in Copperfall. That Sunwheel Squash had better hold its spine straight under the awning — I did not waste imperial lung capacity for second place.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "pip_04.fair.hurry": [
+  {
+   "who": "Pip",
+   "text": "Arabella!! The Harvest Fair judging starts up in Copperfall Square today! You're coming to watch our squash win, right?!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "I have a rigid agricultural schedule, sprout! Canals do not inspect themselves while everyone gawks at giant vegetables!",
+   "face": "pout"
+  },
+  {
+   "who": "Pip",
+   "text": "Hehe, sure, sure! I'll save you a spot right by the prize table anyway — just in case your schedule suddenly clears up!",
+   "face": "smug"
+  }
+ ],
+ "pip_04.fair.missed": [
+  {
+   "who": "Pip",
+   "text": "Arabella!! You missed the Harvest Fair — I kept peeking past the awning for your horns! ...Aw, I know the farm kept you busy, it's okay!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "I — I had critical drainage margins to verify! Well?! Speak up — did our Sunwheel Squash sweep the bench or must I march up there and audit the judges?!",
+   "face": "pout"
+  },
+  {
+   "who": "Pip",
+   "text": "First prize, unanimously!! The head judge said he'd never seen a gourd with such proud military posture! Here — hold still, Arabella!",
+   "face": "joy"
+  }
+ ],
+ "pip_04.fair.soon": [
+  [
+   {
+    "who": "Pip",
+    "text": "Look! Fresh straw, clean crate, and I polished the squash till you can see my nose in the rind! It practically stands at attention whenever I say your name!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Naturally. Proper discipline leaves a lasting impression. ...Do not polish it a third time, Pip. It will get ideas.",
+    "face": "smug"
+   },
+   {
+    "who": "Pip",
+    "text": "Hehe! Too late, I already promised it a bow for Copperfall Square!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Hold this end of the tape, Arabella! I'm practising my speech for the judges and my knees already feel like turnip jelly!",
+    "face": "worry"
+   },
+   {
+    "who": "Arabella",
+    "text": "Your knees are fine, and that gourd is wider than Barnaby's barrel. Tell the judges to look with their eyes instead of their spectacles.",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "(And stop fidgeting with your collar. You are going to win.)",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "I lined the whole handcart with quilted blankets so the mountain road won't bruise it! Do you think the axle will rattle its morale loose?",
+    "face": "worry"
+   },
+   {
+    "who": "Arabella",
+    "text": "I drilled that squash into ironclad obedience. A few cobblestones up to Copperfall will not shake its spine — though check the wheel pins anyway.",
+    "face": "smug"
+   }
+  ]
+ ],
+ "pip_04.fair.over": [
+  [
+   {
+    "who": "Pip",
+    "text": "The Harvest Fair's already wrapped up for this spring! My Sunwheel Squash could've used a good talking-to before judging day — catch me next spring before the Fair and we'll get them standing tall!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Hmph. Remind me before the next Fair, then. I will not watch Sunleaf Farm lose on my watch.",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Too late for this year's Harvest Fair, so my squash get to loaf on the bench till next spring! Come find me early next spring and we'll whip them into ribbon shape!",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Next spring, before judging day. Mark it down — my schedule waits for no gourd.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Judging day in Copperfall's already passed for this spring! Next year we're getting an early start on my Sunwheel Squash — they'll be shiny enough to dazzle the whole square!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Do not count your ribbons before I inspect the recruits, sprout. Next spring, then.",
+    "face": "pout"
+   }
+  ]
+ ],
+ "pip_04.fair.lost": [
+  {
+   "who": "Pip",
+   "text": "The Harvest Fair's been and gone, Arabella. My squash sat right there on the judging table with its leaves round its ears, and the blue ribbon went to a marrow from Copperfall.",
+   "face": "sadness"
+  },
+  {
+   "who": "Arabella",
+   "text": "(A marrow. She lost to a pale, spineless marrow because I never got round to yelling at her gourds.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "Hmph. A marrow?! Clearly the Copperfall judges have sawdust where their taste buds belong — and your squash lacked basic parade discipline.",
+   "face": "pout"
+  },
+  {
+   "who": "Pip",
+   "text": "Hehe, maybe a little! It's okay, honest — there's a Harvest Fair every spring, and I'm already saving my plumpest seeds.",
+   "face": "neutral"
+  },
+  {
+   "who": "Pip",
+   "text": "Next spring, before judging day rolls round, come by my potting bench and we'll give them a proper talking-to together, okay?",
+   "face": "joy"
+  }
+ ],
+ "pip_04.fair.lost.again": [
+  [
+   {
+    "who": "Pip",
+    "text": "Aw, shucks — the Harvest Fair's over again, Arabella. My squash wilted right on the cloth, and Copperfall took the blue ribbon home one more time.",
+    "face": "sadness"
+   },
+   {
+    "who": "Arabella",
+    "text": "AGAIN?! Those mountain smug-faces walked off with the ribbon AGAIN while Sunleaf Farm stood empty-handed?!",
+    "face": "anger"
+   },
+   {
+    "who": "Arabella",
+    "text": "(This is no longer about vegetables. This is a direct insult to my administrative pride.)",
+    "face": "grim"
+   },
+   {
+    "who": "Pip",
+    "text": "Hehe, don't glare at the mountain road! There's always another Harvest Fair — I'm already saving plump seeds for next spring!",
+    "face": "joy"
+   },
+   {
+    "who": "Pip",
+    "text": "Next spring, catch me at my potting bench BEFORE judging day and we'll march a winner up that hill together!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Well, Harvest Fair came and went again — my poor Sunwheel Squash curled right up like a sleepy cat in front of the judges.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Unacceptable! Beaten again by mountain turnip-jugglers! My honour is practically bruised!",
+    "face": "fury"
+   },
+   {
+    "who": "Pip",
+    "text": "Haha, I love how seriously you take my gourds, Arabella! Honest, I'm not even sad — my bench is already ready for a fresh try!",
+    "face": "joy"
+   },
+   {
+    "who": "Pip",
+    "text": "Just drop by my potting bench next spring BEFORE judging day rolls round, okay? Those judges won't know what hit them!",
+    "face": "joy"
+   }
+  ]
+ ],
+ "pip_04.fair.today.lost": [
+  {
+   "who": "Pip",
+   "text": "Heave-ho! Into the cart you go, sleepyheads! They're still drooping a bit, Arabella, but a Harvest Fair isn't a Fair if Sunleaf Farm stays home!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Drooping on judging morning... Tch. Next spring I am starting inspections myself.) Keep the wheels steady on the hill, Pip.",
+   "face": "worry"
+  }
+ ],
+ "pip_04.fair_in": [
+  {
+   "who": "",
+   "text": "The Harvest Fair is in {left} days, in Copperfall's market square."
+  }
+ ],
+ "pip_04.fair_tomorrow": [
+  {
+   "who": "",
+   "text": "The Harvest Fair is tomorrow, in Copperfall's market square."
+  }
+ ],
+ "pip_04.goal_again": [
+  {
+   "who": "",
+   "text": "Return to Sunleaf Farm tomorrow. The squash respond to praise — and, remarkably, to threats."
+  }
+ ],
+ "pip_04.enough_today": [
+  {
+   "who": "",
+   "text": "Six gourds have endured all the imperial lecturing they can take today. Try again tomorrow."
+  }
+ ],
+ "pip_04.learned": [
+  {
+   "who": "",
+   "text": "Learned Pep Talk: once a day, address a growing crop firmly to push it forward a full growth stage."
+  }
+ ],
+ "pip_04.judged_in": [
+  {
+   "who": "",
+   "text": "The Harvest Fair judges Pip's squash in {left} days, on Spring {day}, in Copperfall's market square. Going to watch is up to her."
+  }
+ ],
+ "pip_04.judged_tomorrow": [
+  {
+   "who": "",
+   "text": "The Harvest Fair judges Pip's squash tomorrow, in Copperfall's market square. Going to watch is up to her."
+  }
+ ],
+ "pip_04.judged_in_a_week": [
+  {
+   "who": "",
+   "text": "The Harvest Fair judges Pip's squash in seven days, in Copperfall's market square. Going to watch is up to her."
+  }
+ ],
+ "pip_04.goal_fair": [
+  {
+   "who": "",
+   "text": "The Harvest Fair: Spring {day}, in Copperfall's market square."
+  }
+ ],
+ "pip_04.fair_optional": [
+  {
+   "who": "",
+   "text": "Optional: go to the market square in Copperfall before evening to see the judging. If she stays home, Pip will bring the news herself."
+  }
+ ],
+ "pip_04.note_came": [
+  {
+   "who": "",
+   "text": "She came to watch. Pip will not forget it."
+  }
+ ]
+}

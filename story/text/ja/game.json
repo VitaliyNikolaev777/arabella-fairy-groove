@@ -1,0 +1,338 @@
+{
+ "game.pip_06": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "win",
+   "text": "わあ、一日じゅうお日さまが当たる！！　あたしの挿し木、ここが大好きになるよ！"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "fail",
+   "text": "あっ、そこは屋根の影がかかっちゃう！　日なたに動かそう！"
+  }
+ ],
+ "game.ember_07.cast": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "win",
+   "text": "うおっ、ど真ん中に決まった！！　見ろよ、この真鍮の歯のキレ！"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "fail",
+   "text": "うわ、型をかすった！　その歯車は溶かして、熱いうちに流し直しだぜ！"
+  }
+ ],
+ "game.ember_07.spring": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "win",
+   "text": "ドンピシャで決まった！！　この澄んだ唸り、聞こえるか？"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "tag": "fail",
+   "text": "うおっ、巻きすぎだ！　伏せろ！！　予備のゼンマイを打っといて助かったぜ！"
+  }
+ ],
+ "game.ember_07.wings": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "win",
+   "text": "完璧なハーモニーだ！！　銅の羽が音叉みたいに歌ってるぜ！"
+  },
+  {
+   "who": "Ember",
+   "face": "pout",
+   "tag": "fail",
+   "text": "げっ、怒ったスズメバチみたいな音だ！　調律ゲージからやり直しだな！"
+  }
+ ],
+ "game.lumi_06": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "win",
+   "text": "ああ…どのページもきれいに揃っているわ。なんて素敵な縫い目かしら…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "tag": "fail",
+   "text": "あらあら、背が少し傾いてしまったわ…。そっと糸を通し直しましょう。"
+  }
+ ],
+ "game.lumi_07": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "win",
+   "text": "見えたわ…どの星も、銀の針みたいにくっきり！"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "fail",
+   "text": "うーん…まだ霞んでぼんやりね。真鍮の輪を、ほんの少しだけ回して…。"
+  }
+ ],
+ "game.bramble_06": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "tag": "win",
+   "text": "弱い畝はすべて暖かい。霜花は一本も焦げていない。いい仕事だ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "fail",
+   "text": "この配置では、何かが春を迎えられない。暖火鉢をひとつ動かせ。"
+  }
+ ],
+ "game.pip_09": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "win",
+   "text": "誰にも見られずカウンターを突破。影の女帝の隠密ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "fail",
+   "text": "ちっ、振り向きましたわ！　何食わぬ顔で、もう一度！"
+  }
+ ],
+ "game.ember_09": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "win",
+   "text": "ぴったりはまった！！この継ぎ目、髪の毛一本ぶんのガタもねえぜ！"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "fail",
+   "text": "つばのとこで引っかかってるぜ！引き戻して、はめ直しだ！"
+  }
+ ],
+ "game.sun_grid.title": [
+  {
+   "who": "",
+   "text": "冷床をどこに置く？"
+  }
+ ],
+ "game.sun_grid.how": [
+  {
+   "who": "",
+   "text": "一日を通して屋根の影を見よう。日が陰らない場所に置くこと。\n{interact} 置く"
+  }
+ ],
+ "game.timing.buttons": [
+  {
+   "who": "",
+   "text": "{how}\n{use} か {interact} で打つ"
+  }
+ ],
+ "game.timing.score": [
+  {
+   "who": "",
+   "text": "{hits}／{need} 完了   ·   残り{left}回"
+  }
+ ],
+ "game.hold.buttons": [
+  {
+   "who": "",
+   "text": "{how}\n{use} を長押しし、緑で離す"
+  }
+ ],
+ "game.hold.tries": [
+  {
+   "who": "",
+   "text": "{tries}回"
+  }
+ ],
+ "game.pitch.title": [
+  {
+   "who": "",
+   "text": "羽の調律"
+  }
+ ],
+ "game.pitch.how": [
+  {
+   "who": "",
+   "text": "音叉の震えが止まるまで音程を動かし、そのまま保とう。\n{up} / {down} またはスティック"
+  }
+ ],
+ "game.pitch.count": [
+  {
+   "who": "",
+   "text": "羽 {n}／2{holding}   ·   {seconds}秒"
+  }
+ ],
+ "game.pitch.holding": [
+  {
+   "who": "",
+   "text": "   ·   保持中"
+  }
+ ],
+ "game.stitch.title": [
+  {
+   "who": "",
+   "text": "背を綴じる"
+  }
+ ],
+ "game.stitch.how": [
+  {
+   "who": "",
+   "text": "糸をたどろう：示された方向を順に押す。"
+  }
+ ],
+ "game.rings.title": [
+  {
+   "who": "",
+   "text": "空にピントを合わせる"
+  }
+ ],
+ "game.rings.how": [
+  {
+   "who": "",
+   "text": "{left} / {right} 外輪を回す   ·   {up} / {down} 内輪を回す"
+  }
+ ],
+ "game.constellation.title": [
+  {
+   "who": "",
+   "text": "星座に名前をつける"
+  }
+ ],
+ "game.constellation.how": [
+  {
+   "who": "",
+   "text": "好きな星を七つ結ぶ   {interact} 選ぶ   ·   {hop} 戻す"
+  }
+ ],
+ "game.orchard.title": [
+  {
+   "who": "",
+   "text": "雪の果樹園を配置する"
+  }
+ ],
+ "game.orchard.how": [
+  {
+   "who": "",
+   "text": "空いたマスに霜花の木を6本、暖火鉢を3つ置く。   {use} 木   ·   {brace} 暖火鉢   ·   {hop} 消す   ·   {interact} 完了\nカブは寒さに弱い畝。どれも暖火鉢の光の輪（2歩以内）に入っていないと凍る。\n木は光の輪の中に置くと焦げる。場所の悪い木は赤く、冷えた畝は青くなる。"
+  }
+ ],
+ "game.orchard.count": [
+  {
+   "who": "",
+   "text": "木 {trees}／6   ·   暖火鉢 {braziers}／3"
+  }
+ ],
+ "game.orchard.ready": [
+  {
+   "who": "",
+   "text": "すべて整った：{interact}を押す。"
+  }
+ ],
+ "game.orchard.wrong": [
+  {
+   "who": "",
+   "text": "冷えた畝：{cold}   ·   焦げる木：{hot}"
+  }
+ ],
+ "game.sneak.title": [
+  {
+   "who": "",
+   "text": "花の名簿を拝借する"
+  }
+ ],
+ "game.sneak.how": [
+  {
+   "who": "",
+   "text": "右を押し続けて屋台沿いに忍び足\nバーナビーが振り向いたら動かない"
+  }
+ ],
+ "game.sneak.looking": [
+  {
+   "who": "",
+   "text": "見られている。息を止めて。"
+  }
+ ],
+ "game.sneak.turning": [
+  {
+   "who": "",
+   "text": "振り向きそうだ…"
+  }
+ ],
+ "game.sneak.away": [
+  {
+   "who": "",
+   "text": "背を向けた。今だ。"
+  }
+ ],
+ "game.sow.title": [
+  {
+   "who": "",
+   "text": "共同の畑"
+  }
+ ],
+ "game.sow.how": [
+  {
+   "who": "",
+   "text": "{use} か {interact} で次のマスに種をまく"
+  }
+ ],
+ "game.sow.count": [
+  {
+   "who": "",
+   "text": "{sown}／{all}"
+  }
+ ],
+ "game.vigil.title": [
+  {
+   "who": "",
+   "text": "冬至の夜番"
+  }
+ ],
+ "game.vigil.how": [
+  {
+   "who": "",
+   "text": "夜が求めることを、示された方向で"
+  }
+ ],
+ "game.vigil.tasks": [
+  {
+   "who": "",
+   "text": "蕾の雪を払う"
+  },
+  {
+   "who": "",
+   "text": "暖火鉢を一歩動かす"
+  },
+  {
+   "who": "",
+   "text": "お茶を注ぐ"
+  },
+  {
+   "who": "",
+   "text": "座る"
+  }
+ ],
+ "game.vigil.count": [
+  {
+   "who": "",
+   "text": "{n}／{rounds}"
+  }
+ ]
+}

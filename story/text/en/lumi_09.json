@@ -1,0 +1,292 @@
+{
+ "lumi_09.start": [
+  {
+   "who": "",
+   "text": "A crystal flask sits on Lumi's observatory table beside the copied shrine formula for Star Oil."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Star Corn, Moon Cabbage, Frostbloom dew, and a cinder core... a little piece from every friend in the valley.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Every ingredient is on the table. Mix the oil, and let us finish this.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "There is one last part, Arabella. To share the flame, the second keeper must offer a memory, given freely.",
+   "pose": "sad"
+  }
+ ],
+ "lumi_09.choice": [
+  {
+   "who": "",
+   "text": "The golden Star Oil shimmers inside the open watch-lantern, waiting for a spark from Arabella's hand."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "It asks for a memory, given freely. Something true, that you have kept locked away.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "A memory? Fine. I have centuries of glorious triumphs to spare. Take your pick.",
+   "pose": "blush"
+  },
+  {
+   "who": "",
+   "text": "Choose which memory Arabella offers to the lantern."
+  },
+  {
+   "choice": [
+    {
+     "text": "The day I took my throne.",
+     "tag": "false-1",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "My coronation! Ten thousand horns raised in the obsidian hall, every banner bowing to my name!",
+       "pose": "joy"
+      },
+      {
+       "who": "",
+       "text": "The oil stays cold and flat. Not even a flicker answers."
+      },
+      {
+       "who": "Lumi",
+       "face": "sadness",
+       "text": "Ah... the flame will not take it, Arabella. That one cost you nothing.",
+       "pose": "sad"
+      }
+     ]
+    },
+    {
+     "text": "My first great conquest.",
+     "tag": "false-2",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "The Siege of Ashen Ridge! Three fortresses broken before midnight, and I never scratched my cloak!",
+       "pose": "joy"
+      },
+      {
+       "who": "",
+       "text": "The lantern remains dim, the golden surface utterly still."
+      },
+      {
+       "who": "Lumi",
+       "face": "sadness",
+       "text": "It won't catch, dear. You are proud of that one. That one cost you nothing.",
+       "pose": "sad"
+      }
+     ]
+    },
+    {
+     "text": "My first night in the meadow.",
+     "tag": "true",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "sadness",
+       "text": "...Wait. Put the proud ones away. There is one night I have never told a soul.",
+       "pose": "sad"
+      },
+      {
+       "who": "",
+       "text": "The Star Oil stirs, answering the quiet in her voice."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "lumi_09.true": [
+  {
+   "who": "",
+   "text": "Arabella rests both hands on the edge of the table and stares into the unlit glass.",
+   "sting": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "My first night in Turnip Manor. After the Council dropped me in the grass with these wings.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "I sat on the bare floorboards with my knees up until sunrise. I didn't even light a candle."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "I told everyone I was angry that night. I wasn't. I was small, and it was dark, and nobody knew my name.",
+   "emote": "tear"
+  },
+  {
+   "who": "",
+   "text": "A soft twilight spark leaps from Arabella's fingertips and meets Lumi's gold flame inside the glass."
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Arabella...",
+   "pose": "surprise"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "I know it now. And this time the lamp may not have it.",
+   "pose": "tender",
+   "emote": "heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "...Good. Because I am never telling anyone else.",
+   "pose": "blush"
+  }
+ ],
+ "lumi_09.end": [
+  {
+   "who": "",
+   "text": "Gold and twilight violet braid together inside the watch-lantern, burning bright without shrinking by a hair.",
+   "sting": "tender"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... it is so light. For the first time in years, it isn't taking anything from me.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Then keep holding your half. I have mine.",
+   "pose": "tender"
+  }
+ ],
+ "lumi_09.again": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ah, you came back. The Star Oil is still waiting quietly inside the glass.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "The proud memory cost me nothing. You were right. Open the lantern — I will tell you the true one.",
+   "pose": "sad"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Whenever you are ready, Arabella. I am listening.",
+   "pose": "joy"
+  }
+ ],
+ "lumi_09.reward-true": [
+  {
+   "who": "",
+   "text": "The shared flame catches steady and bright. Once a day underground, Lumi's lantern will lift Arabella back onto her feet."
+  }
+ ],
+ "lumi_09.reward-proud": [
+  {
+   "who": "",
+   "text": "The Star Oil stays cold and unlit. Speak to Lumi again when Arabella is ready to offer a memory that truly cost her something."
+  }
+ ],
+ "lumi_09.ready": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Two ears of Star Corn, one Moon Cabbage, one Frostbloom, and a live Cinder Core. A piece of every friend in this valley, gathered to your exact formula."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "All four... you truly gathered every single one, Arabella. My hands are scarcely trembling now — we can blend the Star Oil today."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Come up to the observatory table with me. The glass flask is clean and waiting, and so is the lantern."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Lead on, lamplighter. I did not haul a glowing cinder core halfway across the valley just to stand about in a doorway."
+  }
+ ],
+ "lumi_09.part": [
+  {
+   "who": "",
+   "text": "{have} of {need} {item} ({from})"
+  }
+ ],
+ "lumi_09.of_pip": [
+  {
+   "who": "",
+   "text": "Pip's"
+  }
+ ],
+ "lumi_09.of_lumi": [
+  {
+   "who": "",
+   "text": "Lumi's own"
+  }
+ ],
+ "lumi_09.of_bramble": [
+  {
+   "who": "",
+   "text": "Bramble's"
+  }
+ ],
+ "lumi_09.from_vents": [
+  {
+   "who": "",
+   "text": "from the ember vents"
+  }
+ ],
+ "lumi_09.goal_parts": [
+  {
+   "who": "",
+   "text": "Star Oil for Lumi's lantern: {parts}. Star Corn grows in summer and autumn, Moon Cabbage in spring and autumn, Frostbloom in winter, or in any season in the Frost Hollow at the top right of the Manor farm (out-of-season seed comes from the seed wagon); a cinder core drops from a cinder slime in the ember vents, off the Rootway's first floor. With all four in the bag, talk to Lumi."
+  }
+ ],
+ "lumi_09.done_true": [
+  {
+   "who": "",
+   "text": "Gold and violet braid inside the watch-lantern. Once a day underground, the shared flame lifts Arabella back to her feet."
+  }
+ ],
+ "lumi_09.done_proud": [
+  {
+   "who": "",
+   "text": "The lantern burns steadier, but the flame did not take what she offered. Lumi will listen again whenever she is ready to tell the true one."
+  }
+ ],
+ "lumi_09.note_core": [
+  {
+   "who": "",
+   "text": "A cinder core, still glowing. This one is for the Star Oil."
+  }
+ ],
+ "lumi_09.note_flame": [
+  {
+   "who": "",
+   "text": "The shared watch-flame flares warm — lifting Arabella back onto her feet!"
+  }
+ ]
+}

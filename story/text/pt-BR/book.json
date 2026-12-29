@@ -1,0 +1,777 @@
+{
+ "book.creature.sprout-slime": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Um varredor verdinho e macio da Trilha das Raízes que se encolhe num pulinho antes de avançar. Fogo quente o enfraquece bem depressa."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Use Guarda no salto ou torre-o com Geleia de Pimenta Defumada. Pip jura que são 'fofinhos'. São mão de obra para adubo."
+  }
+ ],
+ "book.creature.spring-slime": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Geleia azul-clara nascida em canais parados e cisternas alagadas. Óleo de broto ou as vinhas da Pip bebem sua força num instante."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Parem de deixar canais sem saída e eles param de surgir. Do contrário, enraíze e ceife sem cerimônia."
+  }
+ ],
+ "book.creature.cinder-slime": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Uma brasa acesa envolta em geleia âmbar junto às Fendas de Brasa. Óleo de água fresca apaga sua casca em instantes."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Não fique parada sobre pedra quente ao caçar um desses. Apague-o, pegue o núcleo morno e dispare."
+  }
+ ],
+ "book.creature.redcap": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Um cogumelo escarlate apressado que abaixa o chapéu antes de investir em linha reta. Desviar ou usar Guarda o deixa tontinho."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Telegrafado feito duelista amador. Guarda perfeita na investida e encerre com três cortes limpos."
+  }
+ ],
+ "book.creature.chanterelle": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Um chapéu-sino dourado que sopra anéis lentos de esporos de longe. Salte sobre a nuvem e golpeie antes que torne a inspirar."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Covardes soprando poeira lá da parede. Salte direto pelo anel e corte o talo deles."
+  }
+ ],
+ "book.creature.nightcap": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Um chapéu de sombra aveludada que desliza oculto nas frestas escuras. Luz de lanterna ou óleo de luz estelar o traz à tona…"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Arraste-o para um círculo iluminado ou golpeie com óleo de luz. Sem sombra, dobra feito papel molhado."
+  }
+ ],
+ "book.creature.pond-crab": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Um crustáceo parrudo de pedra-de-rio que guarda rasos de cisternas. A casca frontal repele cortes, mas as costas macias cedem fácil."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Salte para trás das garras ou deixe o martelo da Ember rachar a casca. Ataques frontais só cegam a foice."
+  }
+ ],
+ "book.creature.drip-bat": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Um morador alado das cavernas que mergulha rasante após um gritinho breve. Acerte um corte limpo ou um Ceifar na descida…"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Praguinhas barulhentas. Espere o mergulho, gire o Ceifar Crescente e varra o teto inteiro."
+  }
+ ],
+ "book.creature.rime-wisp": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma faísca pálida de geada que flutua em salões gelados lançando lascas lentas. Óleo de fogo derrete seu frio antes que congele suas botas."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Salte a lasca de gelo e queime-a depressa. Deixar isso rondando transforma o piso inteiro em sabão."
+  }
+ ],
+ "book.creature.timber-wolf": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Um caçador cinzento e magro que só desce em semanas de fome. Agacha-se por um instante antes do bote. Use Guarda nesse salto…"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Observe o agachamento, use Guarda no bote e revide firme. Não deixe a alcateia cercar suas costas."
+  }
+ ],
+ "book.creature.russet-wolf": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Parente invernal mais veloz, de pelo ruivo espesso, que golpeia duas vezes seguidas. Geada retarda suas patas, ou defenda ambas as mordidas."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Ladrões de despensa! Congele as patas com o cajado da Bramble ou segure a Guarda até a segunda mordida."
+  }
+ ],
+ "book.creature.midnight-wolf": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Um cão vestido de sombra que ronda as bordas escuras das lanternas de vigia. Luz forte arde em seus olhos e desfaz a emboscada."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Fique dentro do anel de luz da Lumi ou banhe a foice em luz estelar. Jamais permita que a arraste para o escuro."
+  }
+ ],
+ "book.creature.brass-automaton": [
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Uma das carcaças adormecidas da oficina da Ember, desperta por passos. Placas pesadas de latão protegem a frente, mas o impulso expõe as costas."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Salte para trás do golpe pesado ou amasse o latão com o martelo da Ember. Desajeitado, mas bate feito bigorna."
+  }
+ ],
+ "book.creature.gear-drone": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Um rotor mecânico zumbidor que paira fora de alcance antes de disparar em linha reta. Desvie de lado e acerte enquanto se recompõe."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Rotores tortos entregam cada investida. Desvie, espere falhar o motor e derrube do ar."
+  }
+ ],
+ "book.creature.scrap-crawler": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Um caranguejo agitado de molas tortas e parafusos soltos que se fecha numa roda giratória. Uma Guarda firme trava o giro na hora."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Deixe que ricocheteie direto numa Guarda perfeita e ceife enquanto as molas se desenrolam."
+  }
+ ],
+ "book.creature.hollow-armour": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Armadura imperial vazia ainda marchando sua vigília muda na Cidadela Subterrânea. A alabarda gira devagar — passe atrás do escudo ou atordoe…"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Minha antiga guarda do palácio, ainda teimosamente blindada. Rache a placa com Ember ou contorne o golpe lento."
+  }
+ ],
+ "book.creature.gargoyle": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Pedra da cidadela que desperta com um estrondo áspero e despenca do alto. Salte para fora do anel de sombra e golpeie quando as asas pousarem."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Meus próprios ornamentos de telhado me atacando! Saia do círculo de queda e puna antes que a pedra endureça."
+  }
+ ],
+ "book.creature.shadow-imp": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Sussurros ágeis vindos de além do portão de ferro que atacam em enxames circulares. Um Ceifar Crescente amplo limpa o grupo inteiro."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Ex-recrutas insubordinados. Carregue o Ceifar ou lampeje óleo de luz estelar e dispense todos de uma só vez."
+  }
+ ],
+ "book.creature.blightcap": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Um cogumelo de raiz colossal e cinzento que esmaga o chão e solta nuvens sufocantes. Salte a onda, estoure os esporos e queime quando tombar."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Vigie o anel no chão, guarde a Chama Demoníaca para o atordoamento e reduza isso a mero adubo inofensivo."
+  }
+ ],
+ "book.creature.unfinished-99": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "O maior gigante inacabado da Ember, soltando anéis escaldantes e engrenagens saltitantes. Atordoe para soltar suas três placas e cuide da velocidade…"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Use Guarda no soco reto, salte o anel de vapor e golpeie mais depressa a cada placa de latão que cair."
+  }
+ ],
+ "book.creature.hollow-wick": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Uma lanterna faminta que escurece a sala e rouba técnicas ao tocar. Golpeie seu peito de vidro brilhante quando inspirar luz para recuperá-las…"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Observe o clarão do vidro no escuro, puna cada inspiração para retomar seus poderes e estilhace a armação."
+  }
+ ],
+ "book.crop.golden-glow-turnip": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Uma raiz dourada e rechonchuda que amadurece em quatro dias regados e brilha suave junto à lamparina da copa."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Rápido, lucrativo e o alicerce do Solar do Nabo. Asse dois para elevar sua Vida máxima pelo dia inteiro."
+  }
+ ],
+ "book.crop.firepepper": [
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Uma vagem escarlate viva que bebe quase nada de água, mas arde tanto que assusta até botânicos distraídos."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Pouca sede, ardor feroz — essencial para Ensopado Picante e Geleia de Pimenta Defumada. NÃO dê crua para a Pip."
+  }
+ ],
+ "book.crop.frost-carrot": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma raiz pálida e crocante que ignora as geadas duras do Inverno e fica ainda mais doce depois que a neve assenta."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Seguro de Inverno. Sobrevive à geada sem Braseiro e vira picles que jamais estragam."
+  }
+ ],
+ "book.crop.moon-cabbage": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Folhas de veias prateadas que só despertam semeadas no escuro e bebem fundo sob a luz das lanternas."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Hortaliça noturna e sedenta. Mantenha-a junto a um canal e enrole com Ervilha-Pérola para defesa sólida."
+  }
+ ],
+ "book.crop.sunwheel-squash": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Uma abóbora grandiosa de gomos fundos que leva oito dias para crescer — Pip jura que fica mais retinha quando conversam com ela."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Valor máximo no mercado e cura o grupo inteiro em torta. Ameaçá-la com a composteira comprovadamente melhora a postura."
+  }
+ ],
+ "book.crop.heart-beet": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma raiz carmesim intensa estimada por viajantes. Fervida com mel, conserva-se sem prazo em qualquer prateleira."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Duas Beterrabas-Coração e mel rendem uma conserva que ergue você do chão da masmorra uma vez. Nunca desça sem ela."
+  }
+ ],
+ "book.crop.star-corn": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Grãos dourado-pálidos que cintilam ao crepúsculo e apuram na Sopa Luz-Estelar mais acolhedora do vale."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Lucro alto, cura contínua em sopa, ou estoura em Pipoca Estelar para carregar a Chama Demoníaca duas vezes mais rápido."
+  }
+ ],
+ "book.crop.nightbell-aubergine": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Um fruto violeta lustroso que prospera ao brilho das lanternas estelares e rende uma fina tinta índigo de encadernação…"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Útil para tinta, lucrativa no balcão do Barnaby e frita em bolinhos que ofuscam olhos inimigos no subsolo."
+  }
+ ],
+ "book.crop.copper-onion": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Um bulbo rápido de quatro dias, com casca bronze de papel, que mal pede água mesmo nas semanas secas."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Barata, rápida e vira Sopa de Cebola-de-Cobre para que toda Guarda bloqueie cada gota de dano."
+  }
+ ],
+ "book.crop.pearl-peas": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Vagens redondas de marfim subindo em ramos certinhos. Pedem bastante água, mas uma caneca quente do caldo revigora braços cansados."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Mantenha-as em margens úmidas. Caldo de Ervilha-Pérola recarrega o Vigor para você golpear a tarde inteira."
+  }
+ ],
+ "book.crop.sunberry": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Frutinhas âmbar doces que amadurecem em cinco dias de sol — assadas com mel de trevo, fazem a Pip saltar um metro de altura."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Giro rápido e rende Tortas de Mel que aceleram o passo. Também funciona como um pedido de desculpas bem eficaz."
+  }
+ ],
+ "book.crop.frostbloom": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Uma delicada flor azul de cristal que brota na neve do Inverno, detesta Braseiros quentes e infunde num límpido Chá Gelado de Geada."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Mantenha longe do calor e dê água de degelo limpa. Uma xícara de Chá Gelado de Geada mantém o Vigor fluindo."
+  }
+ ],
+ "book.crop.dandelion": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Um pequeno sol silvestre antes chamado de erva de vala, agora registrado com orgulho no Livro das Flores e cultivado em fileiras.",
+   "after": "pip_09"
+  },
+  {
+   "who": "Lumi",
+   "text": "Um pequeno sol radiante que desabrocha onde o vento o pousa. Não pede nada além de um cantinho de luz.",
+   "face": "joy",
+   "until": "pip_09"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Três dias para florescer, mal precisa de água, cura todo mal em tônico e resiste mais que qualquer esnobe da cidade."
+  }
+ ],
+ "book.crop.arabellas-scowl": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Uma flor violeta-escura de bordas douradas ausente de todo almanaque — só se abre quando ninguém está olhando direto para ela."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Ainda me recuso a aprovar esse nome! …Amadurece mais depressa quando estou longe do campo. Planta ridícula."
+  }
+ ],
+ "book.pump.lever": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A bomba manual robusta de latão da Ember: seis quadrados de alcance plano com um puxão firme na alavanca pela manhã."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Barata, confiável e conquistada ao pronunciar um mísero 'por favor'. Bom equipamento inicial antes da automação."
+  }
+ ],
+ "book.pump.windmill": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Altas velas de pano que elevam a água por um terraço inteiro através de dezesseis canos assim que a brisa do prado desperta."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Empaca nos dias de calmaria total até instalar o coletor balanceado da Ember — depois disso, nada detém meus terraços."
+  }
+ ],
+ "book.pump.waterwheel": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma roda de madeira firme instalada direto no riacho leste, subindo um terraço e levando água por vinte e quatro quadrados."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Zero combustível, correnteza incansável, alcance imenso. Construa a passarela leste cedo só para garantir os pontos no riacho."
+  }
+ ],
+ "book.pump.steam": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Uma caldeira de ferro impetuosa que queima lenha ou Núcleos de Brasa para lançar água dois terraços acima, por trinta canos."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Chamusquei minhas asas provando que funciona, e valeu cada pena. Só não se esqueça de alimentar a fornalha."
+  }
+ ],
+ "book.place.manor": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Uma casinha tranquila sobre três encostas em terraço — antes tomada pelo mato, agora zunindo com canais, lanternas e fileiras perfeitas."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Solar do Nabo. Minha propriedade imperial no exílio. Nove zonas, uma copa e tolerância zero a ervas daninhas."
+  }
+ ],
+ "book.place.pip": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Fazenda Folha-do-Sol: uma estufa ensolarada cheia de mudas, abóboras em vasos e plaquinhas de madeira alegres com letras tortinhas."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Bagunçada, ensolarada e perigosamente cheia de Discursos Motivacionais. Ainda assim, a terra da Pip não tem rival."
+  }
+ ],
+ "book.place.ember": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Forja Roda-de-Cobre: uma oficina sonora movida a roda-d'água, perfumada de latão quente, fumaça de carvão e sopa de cebola pela metade."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A melhor bancada do vale. Apareça na hora do jantar, ou a engenheira-chefe esquece de comer."
+  }
+ ],
+ "book.place.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Observatório do Crepúsculo: meu jardim de lanternas, estantes e cúpula de latão — bem mais aconchegante agora que a chama de vigília é partilhada."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Silencioso de dia, cintilante à noite. Visite após o anoitecer, a menos que goste de acordar uma mariposa sonolenta."
+  }
+ ],
+ "book.place.bramble": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Chalé Flor-de-Geada: um salão de chá branco e sereno ao lado da ponte de pedra, guardando tanto flores de inverno quanto antigas encostas nevadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Ar gelado, Chá Gelado de Geada fumegante, zero conversa fiada. De algum modo, virou meu refúgio favorito para tomar fôlego."
+  }
+ ],
+ "book.place.shop": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Musgo & Chave: a loja de madeira do Barnaby e a praça animada do mercado, perfumada pelo forno da Saffron e repleta de avisos locais."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Sementes, melhorias de cesta e a banca do Livro das Flores. Encare o balcão em silêncio para arrancar quinze por cento a mais."
+  }
+ ],
+ "book.place.copperfall": [
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Uma cidade mecânica agitada acima da passagem da montanha, onde eixos do rio movem ferrarias, guildas e um orgulhoso pato de latão."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Pedágio salgado, bancas mais caras ainda, válvulas impecáveis. Rivet, Maris e Chime mantêm a guilda na linha."
+  }
+ ],
+ "book.place.rootway": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Raízes ancestrais ocas serpenteando sob as fazendas, varridas por slimes e iluminadas por pálidos Cogumelos-Brilho."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Entrada pelo meu toco a oeste. Cuidado com bolsas de esporos, Fendas de Brasa lá embaixo e cavidades de mato fundo."
+  }
+ ],
+ "book.place.grotto": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "A Gruta Submersa: cisternas frescas e pedras cantantes talhadas há muito tempo por Pip e por mim para que as xícaras do vale nunca secassem."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Enigmas de comportas em cima, o Santuário Submerso embaixo. Abrir a comporta mais baixa dobra o suprimento da nascente do Solar do Nabo."
+  }
+ ],
+ "book.place.frost-cavern": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Salões de ardósia iluminados pela geada a leste da encosta superior, onde lobos de inverno se abrigam e cristais de gelo azul esperam um toque suave."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Empurre o gelo com calma — quebrá-lo reinicia a sala inteira. Acessível no inverno ou com um Braseiro aceso."
+  }
+ ],
+ "book.place.scrap-vault": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Um vasto porão de latão escondido sob a Forja Roda-de-Cobre, guardando noventa e nove invenções brilhantes paradas a um parafuso da perfeição."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Observe as carcaças adormecidas ao passar — elas acordam furiosas. Ainda assim, guarda a melhor sucata do vale."
+  }
+ ],
+ "book.place.underkeep": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Cinco andares silenciosos de pedra escura sob a Caverna de Geada, descendo por velhas grades levadiças até um portão de ferro selado."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "A ala externa da minha antiga fortaleza. Guinchos interligados, armaduras ocas e minha Sombra esperando ao pé da descida."
+  }
+ ],
+ "book.place.copper-kettle": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma tranquila casa de chá de madeira junto à praça de Copperfall, cuidada por uma senhora que mede a hospitalidade em água quente e silêncio sem pressa."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Cadeiras suspeitosamente confortáveis. Ela mal pronuncia três sílabas, mas faz você ficar uma hora inteira. Aproxime-se com cautela."
+  }
+ ],
+ "book.place.seed-wagon": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma carroça pintada que estaciona junto à escada da Guilda, trazendo pacotes encerados de sementes fora de época colhidas a três vales dali."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Preço dobrado sem a menor vergonha! Embora o estoque resistente à geada brote irritantemente bem para quem tem uma boa estufa fria."
+  }
+ ],
+ "book.creature.root-grub": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma escavadora pálida e segmentada da Trilha das Raízes que abre túneis velozes sob a terra e emerge bem sob passos apressados."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Emboscadoras subterrâneas covardes! Observe a terra ondular, desvie da irrupção e ceife-a antes que mergulhe de volta."
+  }
+ ],
+ "book.creature.drip-jelly": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma cúpula translúcida de água de gruta que se agarra quieta às estalactites úmidas e despenca sempre que sente calor passar abaixo."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Confira as manchas escuras no piso de pedra antes de passar embaixo! Nada arruína um cabelo imperial como gosma surpresa do teto."
+  }
+ ],
+ "book.creature.rime-hare": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma lebre ligeira de pelo prateado da Caverna de Geada que dispara em arcos largos e chuta nuvens cegantes de neve seca atrás de si."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Ratinha de gelo irritante e ágil! Não a persiga em círculos — corte o caminho e receba-a com um golpe amplo."
+  }
+ ],
+ "book.creature.spanner-imp": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Um diabrete barulhento de pele de latão que faz ninho no Cofre de Sucata, acumula ferragens soltas e atira porcas e parafusos com mira alarmante."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Continue se movendo ou use Guarda contra as ferragens! Francamente, metade das arruelas sumidas da Ember deve estar nos bolsos deles."
+  }
+ ],
+ "book.creature.ash-moth": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma mariposa de asas de fuligem nascida perto das Fendas de Brasa. Atraída sem remédio por lanternas, chamas e lâminas reluzentes no escuro."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Elas orbitam sua luz até dar tontura e despejam brasas quentes no seu colarinho! Abata-as logo antes que formem enxame."
+  }
+ ],
+ "book.creature.drowned-candle": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma chama azul-pálida que vagueia pelo Santuário Submerso, flutuando quieta de arandela em arandela para reacender espíritos apagados."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Priorize-a imediatamente! Deixe uma flutuando ao fundo e ela reviverá metade da sala enquanto você vira as costas."
+  }
+ ],
+ "book.creature.hollow-page": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma libré de veludo vazia que percorre os corredores da Cidadela Subterrânea, equilibrando uma bandeja de prata manchada para mestres há muito idos."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Uniforme vazio, postura impecável, bandeja de prata letal! ...Na verdade, o jogo de pés é irritavelmente formal. Quebre a guarda dele com precisão."
+  }
+ ],
+ "book.creature.elite-sprout-slime": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Um Slime-Broto ancião com uma coroinha trançada de gravetos, comandando os varredores menores da Trilha das Raízes com vigor surpreendente."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "UMA GELEIA COROADA?! Usando gravetos como monarca na MINHA adega de raízes?! Confisque a coroa desse usurpador na hora!"
+  }
+ ],
+ "book.creature.elite-redcap": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Um capitão Gorro-Vermelho veterano com uma tiara amassada de lata, reunindo cada trapaceiro errante da passagem sob seu estandarte."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Um duende de jardim de chapéu de lata fingindo ser realeza! Golpeie forte, quebre-lhe o moral e lembre quem detém o verdadeiro título!"
+  }
+ ],
+ "book.creature.elite-frost-wolf": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Um imponente líder de alcateia coroado por galhadas naturais de geada, comandando a neve da caverna com um único uivo ressonante."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Majestoso, veloz e totalmente sem autorização para usar insígnias de gelo diante de mim! Use Guarda na investida e responda com fogo."
+  }
+ ],
+ "book.creature.elite-gear-drone": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Um autômato mestre pesado equipado com uma crista dourada de engrenagens, coordenando drones menores do cofre com estalos rítmicos."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Parafusaram uma coroa de latão numa chaleira ambulante e a chamaram de comandante! Rache a carcaça e desmonte esse ego!"
+  }
+ ]
+}

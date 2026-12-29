@@ -1,0 +1,1117 @@
+{
+ "gift.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "love",
+   "text": "Ah!! Uma Torta de Mel?! Quentinha e tudo!! Arabella, você é a MELHOR!!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "like",
+   "text": "Oba, pra mim?! Olha como tá fresquinho! Muito obrigada, Arabella!"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "dislike",
+   "text": "Ah! Hum… obrigada! Vou só… guardar isso com muito cuidadinho bem aqui!"
+  }
+ ],
+ "gift.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "love",
+   "text": "UOU!! Ensopado Picante!! Sente o cheiro dessas Pimentas-de-Fogo — ISSO sim é combustível de forja! Valeu, Arabella!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "like",
+   "text": "Opa, show! Bem o que eu precisava na oficina! Valeu mesmo, Vossa Majestade!"
+  },
+  {
+   "who": "Ember",
+   "face": "pout",
+   "tag": "dislike",
+   "text": "Hã… pois é. Não faz muito a minha engrenagem, sabe? Mesmo assim, valeu por lembrar de mim."
+  }
+ ],
+ "gift.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "love",
+   "text": "Ah… Sopa Luz-Estelar. Brilha como uma pequena tigela de crepúsculo. Que carinho você ter se lembrado."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "like",
+   "text": "Oh, que delicadeza… obrigada, Arabella. Vou guardar isto com carinho esta noite."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "dislike",
+   "text": "Ah… que curioso. Perdoe-me, não sei bem onde guardar isto."
+  }
+ ],
+ "gift.bramble": [
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "tag": "love",
+   "text": "Chá Gelado de Geada. Em infusão no segundo exato. …Você lembrou como eu tomo. Obrigada."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "like",
+   "text": "Atencioso. Posso dar bom uso a isso. Não conte a ninguém que sorri."
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "tag": "dislike",
+   "text": "Hum. Escolha ousada. Por favor, deixe a favor do vento, longe do meu nariz."
+  }
+ ],
+ "gift.pip.honey-tart": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Torta de Mel!! E ainda quentinha do forno! Ai, Arabella, a casquinha nem rachou — você usou mesmo a forminha pequena!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Sobrou massa e nutro um desdém imperial por desperdício. Coma antes que a calda esfrie e perca o brilho. (As asas dela quase derrubaram o lampião da mesa.)"
+  }
+ ],
+ "gift.pip.sunberry": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Frutas-do-Sol! Olhe só o rosadinho dessas cascas — parecem até cantarolar! Posso comer uma agorinha, antes de guardar no avental?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Não peça licença para comer uma fruta que acabei de lhe dar. Espere — limpe o caldo do queixo antes. Francamente, parece alimentar um passarinho."
+  }
+ ],
+ "gift.pip.firepepper": [
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Ui! Uma Pimenta-de-Fogo?! Na última vez que só cheirei uma, espirrei tão forte que soprei três pompons de Dente-de-Leão direto pro rio!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Hmph. Constituição botânica frágil. Guarde num pote para espantar besouros-de-raiz, então — não esperei que mastigasse crua!"
+  }
+ ],
+ "gift.pip.pepper-jam": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Ai! Isso tem cheiro de que a forja da Ember pegou fogo dentro do potinho! Meus olhos estão lacrimejando a um metro de distância, Arabella!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "É um condimento tático! Falta disciplina marcial ao seu paladar. Pois bem, passe a alguém de estômago de ferro. (Anotado. Nunca mais para a Pip.)"
+  }
+ ],
+ "gift.pip.dandelion": [
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Um Dente-de-Leão... ainda com a raiz limpinha e as folhas intactas. Você não arrancou como mato, Arabella. Você cavou com cuidado."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Um espécime bem enraizado é um espécime bem enraizado. Não veja poesia numa escavação básica! (Ela já prendeu a flor atrás da orelha.)"
+  }
+ ],
+ "gift.pip.golden-glow-turnip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Olhe o peso desse Nabo Brilho-Dourado! Pesado feito paralelepípedo e brilhante feito lanterninha — você transformou mesmo aquela terra, né?"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Naturalmente. Sob o comando certo, até o barro aprende a ter ambição. Fatie grosso para o jantar ou perde o brilho."
+  }
+ ],
+ "gift.pip.frosted-tea": [
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Brrr! Chá Gelado de Geada! Um golinho e a ponta das minhas antenas congela feito estalactite — mas cheira igual à colina do Bramble depois da neve."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Restaura o Vigor sem incendiar a cozinha. Tome devagar e pare de tremer como um trevo molhado."
+  }
+ ],
+ "gift.pip.spiced-stew": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Uau, isso tem pegada! Minhas orelhas estão zumbindo, Arabella, e nem levantei a colher — tem uma pimenta inteira aí dentro?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Meia pimenta, cozida no ponto. Coma com pão que você sobrevive. (Eu tirei as sementes para ela. Ela não precisa saber.)"
+  }
+ ],
+ "gift.pip.remedy": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Remédio de Pólen! Ei, você fez isso com o meu matinho de vala, né? Tem cheiro de sol da tarde e de chá teimoso!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tem cheiro de competência amarga, como todo remédio decente deve ter. Deixe um frasco perto da bancada de vasos."
+  }
+ ],
+ "gift.pip.arabellas-scowl": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hihi!! Uma Carranca da Arabella! Olhe, fechou na hora que você olhou pra ela! Continua emburradinha por fora e ouro puro por dentro!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Confisco seu direito de nomear plantas retroativamente! Pegue essa flor insolente antes que eu faça adubo dela! (Cortei a haste mais bonita da fileira.)"
+  }
+ ],
+ "gift.pip.midwinter-bloom": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Uma Flor do Solstício... ah, Arabella. Segurar uma dessas nas mãos parece segurar uma promessa que a neve não conseguiu quebrar."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "É uma cultivar resistente criada na pura teimosia. Ponha em água fria na janela para durar a semana. (Ela está radiante demais, chega a doer.)"
+  }
+ ],
+ "gift.ember.spiced-stew": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Ahá! Ensopado Picante! ISSO sim é combustível de fornalha! Só de abrir a tampa já suou a sobrancelha — guarde um pedaço de pão, Majestade!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Coma enquanto fumega, ou vai esquecer perto da bigorna e usar para temperar aço. (Ela matou meia tigela antes mesmo de eu virar as costas.)"
+  }
+ ],
+ "gift.ember.firepepper": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Ô beleza! Veja o brilho dessa Pimenta-de-Fogo — vermelha feito cobre recém-puxado! Uma mordida nisso e nem preciso de fole até meio-dia!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Enfim alguém neste vale que respeita uma colheita com garra. Só lave as mãos antes de mexer nos óculos, sua maluca."
+  }
+ ],
+ "gift.ember.frosted-tea": [
+  {
+   "who": "Ember",
+   "face": "pout",
+   "text": "Urgh — Chá Gelado de Geada?! Quer rachar minha caldeira, Arabella? Um gole disso e as faíscas da forja viram flocos de neve!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Hidratação não se negocia após seis horas sobre brasas! Pois bem, deixe perto da lareira até perder o gelo."
+  }
+ ],
+ "gift.ember.frostbloom": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Brr! Tire essa Flor-de-Geada da minha bancada — o óleo das minhas dobradiças já engrossou de pura pirraça!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Uma forja delicada que treme diante de uma única flor? Patético. Ponha no corrimão da varanda, então, longe das suas latas de graxa."
+  }
+ ],
+ "gift.ember.dandelion": [
+  [
+   {
+    "who": "Ember",
+    "face": "joy",
+    "text": "Um Dente-de-Leão? Há! O Sprocket adora mastigar o talo quando acha que não tô olhando — a fumacinha dele sai amarela por uma hora.",
+    "after": "ember_07"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Não trouxe tributo botânico para o seu diabrete de graxa! ...Mas, se ele quiser o talo, ao menos poupa meus cadarços."
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Um dente-de-leão? Para mim? Há! Vai direto para o meu cinto de ferramentas — toda forja precisa de um pouco de sol!",
+    "face": "joy",
+    "until": "ember_07"
+   },
+   {
+    "who": "Arabella",
+    "text": "Estava no meu caminho, só isso! ...Cuidado com as pétalas quando for pegar o martelo.",
+    "face": "blush"
+   }
+  ]
+ ],
+ "gift.ember.golden-glow-turnip": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Opa, pesadão! Parece um prumo de latão! Tá ficando forte nessa enxada, Imperatriz — assado na brasa, isso brilha até através da casca."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Não asse colheita imperial em carvão de ferreiro! Use uma assadeira como gente civilizada. (...Embora a brasa deixe mesmo a casca crocante.)"
+  }
+ ],
+ "gift.ember.honey-tart": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Torta de Mel? Meio chique pra dedo sujo de fuligem, né? ...Mmm! Tá, retiro o que disse — a casca estala feito folha-de-flandres temperada!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Não compare minha massa a chapa de metal! Limpe a graxa dos dedos antes de pegar a segunda fatia."
+  }
+ ],
+ "gift.ember.remedy": [
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Remédio de Pólen, hein? Tem gosto de grama cozida, mas acorda mais rápido que mola estourando. Negócio justo pra quem virou a noite."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Não precisaria de estimulantes alquímicos de emergência se dormisse antes do amanhecer. Beba o frasco todo e pare de discutir."
+  }
+ ],
+ "gift.ember.arabellas-scowl": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Ha! A Pip não tava brincando — as pétalas dobram mesmo numa carranca certinha de quarenta e cinco graus! A flor mais bem projetada do vale, sem dúvida!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Ela NÃO foi projetada e NÃO se parece comigo! Tire esse paquímetro das pétalas antes que eu solde a sua caixa de ferramentas fechada!"
+  }
+ ],
+ "gift.ember.midwinter-bloom": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Uma Flor do Solstício… caramba, olha o brilho dessas pétalas. Quase igual aço azulado no fogo, só que nasceu do gelo. Mandou bem, parceira."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Hmph. O cultivo de precisão alcança o que marteladas brutas jamais fariam. Ponha-a na janela — não na fornalha — e deixe-a pegar luz."
+  }
+ ],
+ "gift.lumi.star-corn-soup": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah… Sopa Luz-Estelar. Ainda guarda o crepúsculo na tigela, bem como eu me lembrava. Você manteve a concha firme enquanto apurava, não manteve?"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Mas é claro. Sopa queimada é uma falha logística. Tome antes que as estrelas esfriem. (Ela envolveu a tigela com as duas mãos, como uma lanterna.)"
+  }
+ ],
+ "gift.lumi.moon-cabbage": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah, um Repolho-da-Lua… veja como as folhas de dentro guardam o azul-pálido até à luz do dia. Como dobrar um pedacinho de silêncio na despensa."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "É uma brássica crocante de alto rendimento, não um poema. Mantenha longe do sol direto ou murcha. (Ainda assim, colhi a cabeça mais prateada do canteiro.)"
+  }
+ ],
+ "gift.lumi.pepper-jam": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Nossa… Geleia de Pimenta Defumada? Mesmo através do vidro já arde o nariz. Acho que se eu abrisse perto dos mapas, a tinta sairia correndo."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Uma conserva tática potente! Pois bem, entendi o recado — deixe fechada ou troque com a Ember por óleo de lamparina. (Forte demais para ela. Anotado.)"
+  }
+ ],
+ "gift.lumi.copper-onion": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Ah… uma Cebola-de-Cobre. Perdoe-me, Arabella — da última vez que cortei uma antes da vigília, chorei tanto que mapeei três luas onde só havia uma."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "E-então não a corte perto das lentes! Cozinhe inteira com a porta aberta! (Francamente, quem chora por um legume ao mapear constelações?)"
+  }
+ ],
+ "gift.lumi.dandelion": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Um pequeno sol num caule oco. A Pip sempre diz que são mais corajosos que orquídeas, porque ninguém constrói estufa para eles."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "São pragas teimosas com instinto de sobrevivência admirável. Prense entre suas páginas se quiser, só não borre a tinta."
+  }
+ ],
+ "gift.lumi.golden-glow-turnip": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Um Nabo Brilho-Dourado… se eu puser no parapeito, nem preciso de vela para achar meus chinelos. Sua aura crepuscular faz bem ao solo, Arabella."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "É terra rica em fósforo, não a minha aura! Coma no jantar em vez de usar minha colheita como abajur!"
+  }
+ ],
+ "gift.lumi.honey-tart": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Torta de Mel… ah, que gentileza a sua. Um pedacinho disso com o chá da meia-noite corta pela metade o frio da vigília mais longa."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "G-gentileza não tem nada a ver com isso! Açúcar previne a fadiga noturna de plantão no Observatório. É abastecimento básico de vigia!"
+  }
+ ],
+ "gift.lumi.frosted-tea": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Chá Gelado de Geada. Calmo, límpido e um pouco vivo na língua — como sair à sacada do Observatório quando cai a primeira geada."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Mantém a mente lúcida sem o tremor das infusões fortes. Não adormeça antes de terminar a xícara."
+  }
+ ],
+ "gift.lumi.spiced-stew": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah, que quentinho! Um pouco mais picante do que costumo comer, mas meus dedos dos pés já descongelaram. Obrigada, Arabella."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Você passa metade da noite de pé na pedra fria. Caldo simples não basta. Tome colheradas pequenas e deixe o calor fazer efeito."
+  }
+ ],
+ "gift.lumi.remedy": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Remédio de Pólen… ah, tem gosto de um prado me dando bronca por ficar acordada depois que a lua se põe. Tomo uma colherada, prometo."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Nada de uma colherada — a dose inteira! E pare de ler à luz de toco de vela até a vista embaçar!"
+  }
+ ],
+ "gift.lumi.arabellas-scowl": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah… Carranca da Arabella. Veja com que cuidado ela guarda o miolo dourado até o quarto silenciar. Acho que a Pip acertou o nome mais do que imaginava."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Você também não!! É uma mutação fotofóbica, nada mais! Ponha-a na água antes que eu bana toda a espécie do meu solo!"
+  }
+ ],
+ "gift.lumi.midwinter-bloom": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Uma Flor do Solstício… só li sobre ela em anotações antigas, nunca segurei uma. Veja como responde à lamparina. Você ficou mesmo, Arabella."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Fiquei porque o investimento no solo ainda não havia maturado! …Deixe-a na sua escrivaninha. Combina com os mapas estelares."
+  }
+ ],
+ "gift.bramble.frosted-tea": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Em infusão até parar de fumegar, sem uma colher de mel a mais. Hm. Você até escuta quando importa, Demônio."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Infusão precisa é pura química, não obediência! Beba antes que esquente à temperatura ambiente e perca o sentido."
+  }
+ ],
+ "gift.bramble.frost-carrot": [
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Cenoura de Geada. Colhida após geada de verdade, pelo estalo da casca. Bom. A maioria arranca cedo e estranha o gosto de graveto molhado."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Leio o medidor de geada como um comandante lê um mapa de guerra. Naturalmente as minhas são doces. (…Ela a guardou no manto como um tesouro.)"
+  }
+ ],
+ "gift.bramble.frostbloom": [
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Flor-de-Geada, intacta até a última ponta de cristal. Não machucou as pétalas com dedos quentes. Isso exige uma paciência que você jura não ter."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Eu usei luvas! Disciplina não é paciência — espere, não sorria assim! Pegue a flor e deixe-me voltar ao trabalho!"
+  }
+ ],
+ "gift.bramble.firepepper": [
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "Uma Pimenta-de-Fogo. Está tentando derreter minhas botas ou declarar guerra à crista norte?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Trouxe artilharia térmica portátil! Pois bem — está claro que a guardiã da geada não tem paladar à prova de fogo. Devolva antes que caia na neve."
+  }
+ ],
+ "gift.bramble.pepper-jam": [
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "Geleia de Pimenta Defumada. Um pote disso cheira a pomar pegando fogo. Mantenha dois passos contra o vento do meu manto."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "É uma ração de combate eficaz! Francamente, você vive no gelo e reclama de um pouco de fumaça. Pois bem, redirecionarei o suprimento para a Ember."
+  }
+ ],
+ "gift.bramble.dandelion": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Um dente-de-leão. …Praguinha teimosa. Brota em pedra rachada e se recusa a morrer quando mandam. Hm. Me lembra duas pessoas que conheço."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Se está comparando uma soberana imperial a uma erva daninha, saque seu cajado já! (Espere — ela guardou no bolso do casaco em vez de jogar fora?)"
+  }
+ ],
+ "gift.bramble.golden-glow-turnip": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Casca limpa, copa firme, sem queimadura de geada. Aprendeu o que a terra escura quer. Assado com sal, sustenta uma guardiã numa vigília longa."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hmph. Enfim, uma avaliação sem sarcasmo. Guarde-o no seco na adega até precisar."
+  }
+ ],
+ "gift.bramble.honey-tart": [
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "Doce a ponto de doer os dentes. …Mas a massa está boa, e combina com chá amargo melhor do que eu esperava. Nada dessa cara convencida."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "NÃO estou com cara convencida! É apenas a compostura de uma confeiteira superior! (Ela comeu até a última migalha.)"
+  }
+ ],
+ "gift.bramble.spiced-stew": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Pimenta demais pro meu gosto, mas não o bastante pra recusar após seis horas de patrulha no granizo. Deixe a tigela. Devolvo lavada."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Viu só? A calorimetria tática sempre vence o congelamento. Coma os pedaços de nabo também, não deixe no fundo."
+  }
+ ],
+ "gift.bramble.remedy": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Remédio de Pólen. Tem gosto de casca mastigada e otimismo da Pip. Mesmo assim — tira o frio do inverno do peito. Prático."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Prático é o maior elogio que exijo. Tome antes da patrulha, não depois de pegar tosse."
+  }
+ ],
+ "gift.bramble.arabellas-scowl": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Heh. Olhe só — fechou na hora que me viu, toda arrepiada feito um porco-espinho. A Pip acertou em cheio."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Juro pelo Trono de Obsidiana que vou incendiar todo catálogo botânico deste vale! Pegue essa coisa miserável antes que eu mesma a congele!"
+  }
+ ],
+ "gift.bramble.midwinter-bloom": [
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Uma Flor do Solstício. Cultivou em solo aberto, não em caixa de vidro. …Tudo bem, Arabella. A crista não esquece um presente assim."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "B-bem, foi um desafio agronômico interessante! Nada de sentimentalismo! Ponha-a onde o vento não quebre o caule, ouviu bem?"
+  }
+ ],
+ "gift.barnaby": [
+  {
+   "who": "Barnaby",
+   "face": "joy",
+   "text": "Ora, veja só — é a nata do vale, isso sim! Espere até eu pôr na prateleira boa atrás do livro-caixa. Muito obrigado, Arabella!",
+   "tag": "love"
+  },
+  {
+   "who": "Barnaby",
+   "face": "joy",
+   "text": "Ah, mas que capricho! Limpinho, fresco e sem nenhum machucado. Dá pra montar um baita jantar com isso aqui.",
+   "tag": "like"
+  },
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "Pra mim? Ora, muito agradecido. Sempre tem espaço no armazém pra algo honesto.",
+   "tag": "plain"
+  },
+  {
+   "who": "Barnaby",
+   "face": "worry",
+   "text": "Ah… pois é. Isso aí com certeza tem personalidade própria, não tem? Vou deixar bem na janela que pega vento pra… respirar.",
+   "tag": "hate"
+  }
+ ],
+ "gift.saffron": [
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Oh, querida! Olha só essa cor, sente esse cheirinho bom — você tem mão de padeira sob essas garras, quer admita ou não!",
+   "tag": "love"
+  },
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Que carinho, Arabella! Vai direto pra panela de hoje — e nem pense em fugir antes de levar uma fatia com você.",
+   "tag": "like"
+  },
+  {
+   "who": "Saffron",
+   "face": "neutral",
+   "text": "Ora, obrigada, meu bem. Nunca digo não a uma vizinha que traz algo na porta da cozinha.",
+   "tag": "plain"
+  },
+  {
+   "who": "Saffron",
+   "face": "worry",
+   "text": "Nossa… bom, você com certeza não economizou no entusiasmo, né, querida? Vamos deixar isso bem longe da manteiga.",
+   "tag": "hate"
+  }
+ ],
+ "gift.nerine": [
+  {
+   "who": "Nerine",
+   "face": "joy",
+   "text": "Opa! Você trouxe ISSO pra mim?! Espere só minha rota saber — as asas mais rápidas do vale ganharam combustível pra turno duplo!",
+   "tag": "love"
+  },
+  {
+   "who": "Nerine",
+   "face": "joy",
+   "text": "Ei, demais! Cabe certinho no bolso da bolsa sem amassar as cartas. Valeu, Vossa Majestade!",
+   "tag": "like"
+  },
+  {
+   "who": "Nerine",
+   "face": "neutral",
+   "text": "Pra carteira? Ah, valeu! Bem melhor que mais um pacote do Conselho com cheiro de lã úmida.",
+   "tag": "plain"
+  },
+  {
+   "who": "Nerine",
+   "face": "surprise",
+   "text": "Eita — sem chance! Se isso vazar na mala de cartas, as notas do Barnaby derretem! Mas valeu a intenção… eu acho?",
+   "tag": "hate"
+  }
+ ],
+ "gift.vesper": [
+  {
+   "who": "Vesper",
+   "face": "joy",
+   "text": "Minha nossa… pureza extraordinária. Raramente se vê tamanha qualidade fora das antigas boticas. Tem a minha sincera gratidão, Arabella.",
+   "tag": "love"
+  },
+  {
+   "who": "Vesper",
+   "face": "joy",
+   "text": "Que atencioso. Vai harmonizar divinamente com as infusões da noite — e firmar a mão ao rotular os frasquinhos.",
+   "tag": "like"
+  },
+  {
+   "who": "Vesper",
+   "face": "neutral",
+   "text": "Agradeço. Encontrarei um bom lugar para isso no balcão.",
+   "tag": "plain"
+  },
+  {
+   "who": "Vesper",
+   "face": "worry",
+   "text": "Hm. Potente, sem dúvida. Talvez potente demais para um dispensário tranquilo — até minhas rolhas de vidro estão tremendo.",
+   "tag": "hate"
+  }
+ ],
+ "gift.rivet": [
+  {
+   "who": "Rivet",
+   "face": "joy",
+   "text": "Isso sim é serviço bem-feito. Firme, honesto, sem firula. Valeu mesmo — melhor coisa que passou pelo balcão a semana toda.",
+   "tag": "love"
+  },
+  {
+   "who": "Rivet",
+   "face": "neutral",
+   "text": "Tem bom peso. Belo presente. Agradeço muito.",
+   "tag": "like"
+  },
+  {
+   "who": "Rivet",
+   "face": "neutral",
+   "text": "Hm. Bem útil. Acho um prego pra pendurar.",
+   "tag": "plain"
+  },
+  {
+   "who": "Rivet",
+   "face": "pout",
+   "text": "Não é muito o meu tipo. Mesmo assim — gentileza sua trazer. Pode deixar perto da porta.",
+   "tag": "hate"
+  }
+ ],
+ "gift.maris": [
+  {
+   "who": "Maris",
+   "face": "joy",
+   "text": "Ah, veja o acabamento disso! Dava pra pôr na vitrine da Guilda e cobrar uma moeda só pra olhar — agradeço demais, Arabella!",
+   "tag": "love"
+  },
+  {
+   "who": "Maris",
+   "face": "joy",
+   "text": "Ora, você não para de surpreender! Vai alegrar a barraca a tarde inteira. Muita gentileza sua.",
+   "tag": "like"
+  },
+  {
+   "who": "Maris",
+   "face": "neutral",
+   "text": "Ora, agradeço! Sempre bom quando um cliente traz algo em vez de pechinchar até o último centavo.",
+   "tag": "plain"
+  },
+  {
+   "who": "Maris",
+   "face": "worry",
+   "text": "Puxa vida… bom, já vendi coisa mais estranha numa terça chuvosa, não é? Vamos guardar debaixo do toldo, longe do vento.",
+   "tag": "hate"
+  }
+ ],
+ "gift.chime": [
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Ah! Ouviu esse zumbidinho quando pousou? Equilíbrio perfeito — como um escape recém-calibrado! Agradeço, Arabella!",
+   "tag": "love"
+  },
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Que capricho! Perfeito para deixar ao lado da bandeja de joias enquanto ajusto as molas da bancada.",
+   "tag": "like"
+  },
+  {
+   "who": "Chime",
+   "face": "neutral",
+   "text": "Muito gentil da sua parte. É bom pausar o tique-taque por um instante.",
+   "tag": "plain"
+  },
+  {
+   "who": "Chime",
+   "face": "surprise",
+   "text": "Ui — cuidado com as molas principais! Isso é agitado demais para uma bancada de relojoaria, mas aprecio o gesto!",
+   "tag": "hate"
+  }
+ ],
+ "gift.full.pip": [
+  [
+   {
+    "who": "Pip",
+    "face": "joy",
+    "text": "Ah! Não, não, eu não aguento—ainda estou feliz e cheinha de mais cedo! Guarda direitinho e me oferece amanhã, tá?"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Hmph. Como quiser—estava sobrando mesmo! De volta para a cesta."
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "face": "blush",
+    "text": "Hehe, duas vezes no mesmo dia?! Você vai me deixar mal-acostumada, Arabella! Minha barriguinha disse para esperar o amanhecer!"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "E-eu não estou mimando você! Só calculei mal a distribuição de rações! ...Certo, amanhã então."
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "face": "joy",
+    "text": "Ah, você lembrou de mim de novo!! Estou cheia demais para aproveitar direito agora—guarda essa maravilha para amanhã!"
+   }
+  ]
+ ],
+ "gift.full.ember": [
+  [
+   {
+    "who": "Ember",
+    "face": "joy",
+    "text": "Há! Uma boa refeição sua por dia é o meu limite, parceira! Mais que isso e eu caio no sono em cima do fole."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Contenção sensata. Sobra mais provisão na minha cesta—não espere que eu lembre amanhã!"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "face": "smug",
+    "text": "Epa, segura a mão, majestade! Ainda estou a todo vapor com o que você trouxe mais cedo. Guarda pro turno de amanhã!"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Ótimo! Fique de caldeira vazia até o amanhecer por mim! (Ótimo. Assim não preciso acender o fogão de novo hoje.)"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "face": "joy",
+    "text": "Valeu mesmo, chefe—mas se eu comer duas vezes no expediente, o Sprocket termina a bancada sem mim. Amanhã!",
+    "after": "ember_07"
+   }
+  ]
+ ],
+ "gift.full.lumi": [
+  [
+   {
+    "who": "Lumi",
+    "face": "joy",
+    "text": "É muita gentileza sua, Arabella, mas um presente basta para um dia. Guarde—vai ficar ainda mais gostoso amanhã."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Hmph. Pois bem. Eu só ofereci porque estava ocupando espaço na minha cesta mesmo."
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "face": "neutral",
+    "text": "Ah... já estou aquecida e satisfeita de mais cedo. Vamos deixar algo bom para esperar quando o sol nascer de novo."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "E-esperar?! Não transforme sobra de comida em poesia! ...Eu guardo até amanhã."
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "face": "sleepy",
+    "text": "Nossa... se eu aceitar uma segunda gentileza hoje, capaz de dormir antes de as estrelas saírem. Guarda para mim, por favor?"
+   }
+  ]
+ ],
+ "gift.full.bramble": [
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "Não. ...Obrigada. Uma vez basta por hoje."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Ótimo! Não aja como se eu estivesse implorando—era apenas estoque sobrando!"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "blush",
+    "text": "Você já me alimentou hoje, Demônio. Fique para você. ...Tente de novo amanhã."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(Ela acabou de me mandar voltar amanhã?!) Hmph. Veremos se minha agenda permite!"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "Estou satisfeita. ...Agradeço a oferta, Arabella. Amanhã."
+   }
+  ]
+ ],
+ "gift.full.saffron": [
+  [
+   {
+    "who": "Saffron",
+    "face": "joy",
+    "text": "Ah, querida, meu avental já está apertadinho de mais cedo! Guarda na cesta e traz amanhã, tá?"
+   }
+  ],
+  [
+   {
+    "who": "Saffron",
+    "face": "joy",
+    "text": "Duas vezes no mesmo dia? Vai mimar demais esta velha padeira! Guarda esse carinho para amanhã cedo, Arabella."
+   }
+  ]
+ ],
+ "gift.full.vesper": [
+  [
+   {
+    "who": "Vesper",
+    "face": "joy",
+    "text": "Quanta generosidade, Arabella, mas a moderação é o melhor tônico de todos. Guarde para amanhã—vou esperar com gosto."
+   }
+  ],
+  [
+   {
+    "who": "Vesper",
+    "face": "neutral",
+    "text": "Você já cuidou muito bem de mim hoje. Pode guardar na sua cesta até amanhã."
+   }
+  ]
+ ],
+ "gift.full.nerine": [
+  [
+   {
+    "who": "Nerine",
+    "face": "joy",
+    "text": "Uau—se eu comer mais, minhas asas não me levantam sobre a ponte! Guarda para a entrega de amanhã, Vossa Majestade!"
+   }
+  ],
+  [
+   {
+    "who": "Nerine",
+    "face": "blush",
+    "text": "Ah, você é um amor! Um agrado por dia é meu limite de voo, juro—me pega amanhã!"
+   }
+  ]
+ ],
+ "gift.full.rivet": [
+  [
+   {
+    "who": "Rivet",
+    "face": "neutral",
+    "text": "Uma vez por dia basta. Bom da sua parte oferecer, mas fica para amanhã."
+   }
+  ],
+  [
+   {
+    "who": "Rivet",
+    "face": "smug",
+    "text": "Ainda satisfeito de mais cedo—barriga pesada atrasa o martelo. Guarda pro turno de amanhã."
+   }
+  ]
+ ],
+ "gift.full.maris": [
+  [
+   {
+    "who": "Maris",
+    "face": "joy",
+    "text": "Generosa duas vezes na mesma tarde? Meu livro-caixa não aguenta tanto excedente! Guarda para amanhã, Arabella."
+   }
+  ],
+  [
+   {
+    "who": "Maris",
+    "face": "smug",
+    "text": "Já estou bem alimentada hoje, muito obrigada—guarde fresquinho na cesta e tente amanhã cedo."
+   }
+  ]
+ ],
+ "gift.full.chime": [
+  [
+   {
+    "who": "Chime",
+    "face": "joy",
+    "text": "Ah, que gentileza! Um agrado por dia mantém minhas mãos firmes nas molinhas—vamos guardar o próximo para amanhã!"
+   }
+  ],
+  [
+   {
+    "who": "Chime",
+    "face": "joy",
+    "text": "Ainda feliz e satisfeita de mais cedo! Guarda direitinho e dá corda para voltar amanhã, Arabella!"
+   }
+  ]
+ ],
+ "gift.full.villager": [
+  [
+   {
+    "who": "",
+    "text": "É muita gentileza sua, Arabella, mas você já me alimentou muito bem hoje. Guarde para amanhã."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Uma gentileza por dia já basta—guarde na sua cesta até amanhã."
+   }
+  ]
+ ],
+ "gift.pip.pepper-jam.again": [
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Ah, um pote? Pra mim?! ...Espera aí. Eu conheço esse cheiro vermelho defumado. Arabella, DE NOVO NÃO!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Acalme essas asas, brotinho—é brincadeira! O pote é só para os slimes da masmorra. Eu só queria ver suas orelhas abaixarem daquele jeito."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Que maldade!! ...Espera. Peraí—você fez uma piada! Uma piada de verdade, de propósito!! Hehe, faz de novo! Não, não faz! Hihi!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Ela está rindo. Ninguém ficou pálida nem correu pro lago. Brincar é mais difícil que conquistar.) ...Relaxe. O pote fica bem aqui na minha cesta."
+  }
+ ],
+ "gift.hand_over": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Fiz demais. É o único motivo. Tome.",
+   "tag": "love"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tome. Estava sobrando.",
+   "tag": "like"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Segure. Não pergunte o que é.",
+   "tag": "dislike"
+  }
+ ],
+ "gift.note_enough": [
+  {
+   "who": "",
+   "text": "Um presente por dia basta. Nada de mimar a vizinhança."
+  }
+ ],
+ "gift.note_dew": [
+  {
+   "who": "",
+   "text": "Puseram {dew} de Orvalho na mão dela “pelo prato”. Ela aceitou."
+  }
+ ]
+}

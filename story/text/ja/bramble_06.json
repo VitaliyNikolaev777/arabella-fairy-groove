@@ -1,0 +1,148 @@
+{
+ "bramble_06.start": [
+  {
+   "who": "",
+   "text": "石橋のそばの囲われた区画に雪がうっすら積もっている。霜花の苗木が六本、暖火鉢の並ぶ棚の横で待っていた。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "この果樹園は共用だ。霜花の木は熱を嫌う。弱い作物は熱がないと枯れる。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "つまり、弱い畝はすべて火鉢から二マス以内。そして霜花は一本たりとも暖かい輪に触れさせない、ということですわね。",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "そうだ。どちらも互いを駄目にしないよう置け。"
+  }
+ ],
+ "bramble_06.wrong": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "その火鉢が霜花を焦がしている。動かせ。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "ちっ。意図的な負荷試験ですわ。今、並べ直しますわよ。",
+   "pose": "blush"
+  }
+ ],
+ "bramble_06.end": [
+  {
+   "who": "",
+   "text": "淡い冬の夜明けが石橋を越えて広がる。六本の銀の霜花の木が、暖かな畝のそばで澄んだ輝きを放っていた。",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "しおれた花びら一枚なし、凍った芽ひとつなし。整った境界、整った幾何学ですわ。",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "blush",
+   "text": "その小さな角は、雪によく合う。私が褒めたことは誰にも言うな。",
+   "pose": "tender",
+   "emote": "snowflake"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "（「かわいい」とは言われていない。なのになぜ妙に嬉しいんですの！？）ふ、ふん！　秘密は守ってさしあげますわ。",
+   "pose": "blush",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "いい。この木はこれから毎冬、植え直さずに咲く。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "恒久的な収穫、そして白に映える気高いわたくしの角。実りある朝でしたわ。",
+   "pose": "calm"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "そう言うなら。茶が火にかかっている。",
+   "pose": "joy"
+  }
+ ],
+ "bramble_06.call": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "石橋の脇の地面がようやく十分に締まった。今日、あそこに霜花の果樹園を植える。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "苗木を六本、それに寒さに弱い畝を暖火鉢で守る配置だ。もう一組の手が要る。お前の手でいい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "「いい」ですって？この谷で最も優れた配置の軍師が必要だと仰いたいのでしょう。案内なさい、霜の妖精――見事な雪の果樹園にしてみせますわ！"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "それで足が動くなら構わない。来い。"
+  }
+ ],
+ "bramble_06.note_winter": [
+  {
+   "who": "",
+   "text": "雪の果樹園を配置できるのは冬だけだ。"
+  }
+ ],
+ "bramble_06.goal_waiting": [
+  {
+   "who": "",
+   "text": "雪の果樹園が待っている。ブランブルに話そう。"
+  }
+ ],
+ "bramble_06.done": [
+  {
+   "who": "",
+   "text": "雪の果樹園は橋のそばで釣り合いよく整った。冬のあいだ三日ごとの朝、採れたての霜花が三つカブ屋敷に届く。"
+  }
+ ],
+ "bramble_06.wrong_short": [
+  {
+   "who": "",
+   "text": "木を六本、暖火鉢を三つ、すべて置くこと。"
+  }
+ ],
+ "bramble_06.wrong_cold": [
+  {
+   "who": "",
+   "text": "ブランブル：弱い畝がまだ寒さの中だ。"
+  }
+ ],
+ "bramble_06.wrong_scorched": [
+  {
+   "who": "",
+   "text": "ブランブル：{line}"
+  }
+ ],
+ "bramble_06.note_morning": [
+  {
+   "who": "",
+   "text": "雪の果樹園から霜花が3つ届いた"
+  }
+ ]
+}

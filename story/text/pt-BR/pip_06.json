@@ -1,0 +1,128 @@
+{
+ "pip_06.start": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Brrr, o vento de Outono já está geladinho! Arabella, devíamos montar uma estufa fria de vidro bem no seu quintal!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Um abrigo para manter a colheita produzindo na geada? Enfim uma ideia com retorno digno do investimento.",
+   "pose": "joy"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Vamos precisar de vasos de barro, molduras de madeira e vidraças da bancada! Aí eu trago minhas melhores mudinhas para enxertar!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Pois bem. Reúna suas mudas. Eu fabricarei os componentes sob especificação exata.",
+   "pose": "calm"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Eba! Uma estufinha para duas! Espera só ver como os brotinhos vão ficar aconchegantes!"
+  }
+ ],
+ "pip_06.place": [
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "Espera! Antes de parafusar, olha a sombra do telhado do Solar. Ela passeia pelo quintal o dia todo!",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Geometria simples. Coloque onde o sol bate de manhã, ao meio-dia e à tarde, e nada roubará nossa luz.",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "Posicione a estufa fria onde o quintal permanece ensolarado às 9:00, 12:00 e 15:00."
+  }
+ ],
+ "pip_06.seed": [
+  {
+   "who": "",
+   "text": "Pip espreita pela janela do Solar ao pousar sua bandeja de mudas e paralisa com um sorriso largo.",
+   "sting": "awkward"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Nossa!! Arabella! A sementinha tímida! Nasceram duas folhinhas novas, e você mudou ela para o parapeito mais ensolarado!",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Ela bloqueava minha prateleira de temperos. Eu a realoquei por motivos puramente ergonômicos.",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "Eu sabia que você tinha um fraco por brotinhos!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "N-não confunda gestão botânica disciplinada com sentimentalismo, Pip!",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hehe, tá bom, 'gestora botânica disciplinada'! Continue o ótimo trabalho!"
+  }
+ ],
+ "pip_06.end": [
+  {
+   "who": "",
+   "text": "A última vidraça se encaixa com um clique. Pip coloca uma plaquinha de madeira pintada na bancada esquerda: 'Lado da Pip'."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Prontinho! Agora eu tenho uma bancada bem aqui sempre que a geada tentar judiar das minhas mudinhas!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Parece... certo ter dois nomes ali dentro.) Humf. Pode ficar com essa metade. O aluguel é pago em mudas raras.",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Fechado!! Espera só a Primavera chegar, eu te pago em triplo!"
+  }
+ ],
+ "pip_06.goal_build": [
+  {
+   "who": "",
+   "text": "Faça 4 vasos de barro, 1 armação de madeira e 6 vidraças na bancada de Ember. Procure Pip."
+  }
+ ],
+ "pip_06.note_parts": [
+  {
+   "who": "",
+   "text": "Vasos {pots} de 4, armação {frame} de 1, vidraças {panes} de 6"
+  }
+ ],
+ "pip_06.done": [
+  {
+   "who": "",
+   "text": "A estufa de vidro fica junto ao lago do Solar, com entrada à esquerda. O que cresce em seus nove canteiros ignora a estação e a geada."
+  }
+ ]
+}

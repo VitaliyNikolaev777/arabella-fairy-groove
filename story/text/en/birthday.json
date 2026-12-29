@@ -1,0 +1,2383 @@
+{
+ "birthday.pip": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Hold still, sprout! Do not bounce while I am handing over perishable agricultural inventory!"
+  },
+  {
+   "who": "",
+   "text": "Arabella thrusts a linen-wrapped Honey Tart into Pip's hands, followed by a gleaming brass hand-trowel tied with a neat green ribbon."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Whoa — a fresh Honey Tart?! And a brass trowel with a little dandelion etched on the handle?! Arabella, you remembered Spring twelve!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I-I did NOT remember anything! I merely had surplus honey, an idle afternoon, and a trowel that did not fit my own grip! Pure logistical coincidence!"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "Hehe!! A coincidence that happened to press a fresh clover leaf under the wax seal and write 'First of her kind' on the napkin?"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "My pen slipped!! Eat the tart before the glaze cools, you impossible weed! (...Happy birthday, Pip. Do not make me say it aloud.)"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Best birthday in the whole Bloom Roll! Come sit on the bench — I'm cutting you the biggest corner piece!"
+  }
+ ],
+ "birthday.pip.early": [
+  {
+   "who": "Arabella",
+   "text": "You. Sprout. Take this plate. It is sticky, it is warm, and I refuse to carry it one pace further.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Arabella holds out a plain kitchen plate with a Honey Tart at arm's length — no wrapping, no ribbon, nothing else."
+  },
+  {
+   "who": "Pip",
+   "text": "A Honey Tart?! Wait — today's Spring twelve! Arabella, did you find out it's my birthday?!",
+   "face": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "text": "I discovered nothing! My oven ran hot, there was surplus honey, and you happened to stand right in my path!",
+   "face": "blush"
+  },
+  {
+   "who": "Pip",
+   "text": "Hehe!! Then I'm super glad I stood in your path! Hold on — we're splitting it right here, half for you!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "...A small half. Strictly to inspect the glaze. And I expect my plate returned washed.",
+   "face": "pout"
+  }
+ ],
+ "birthday.pip.early.again": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Spring twelve again, and my oven misbehaved again. Take this Honey Tart before I feed it to the crows.",
+    "face": "pout"
+   },
+   {
+    "who": "",
+    "text": "Arabella sets a bare kitchen plate with a warm Honey Tart into Pip's hands."
+   },
+   {
+    "who": "Pip",
+    "text": "Aha! Another accidental Honey Tart right on my birthday! You're awfully reliable for someone who insists she isn't celebrating!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Coincidence has a stubborn streak! Eat it and return my plate!",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Do not look so startled, sprout. You get a warm Honey Tart on Spring twelve. Simple valley upkeep.",
+    "face": "neutral"
+   },
+   {
+    "who": "",
+    "text": "Pip catches the unribboned kitchen plate with both hands, beaming."
+   },
+   {
+    "who": "Pip",
+    "text": "Hehe, you really do keep showing up for me, Arabella! Even when we're both busy! Come share a corner!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "...One corner. Strictly quality control.",
+    "face": "pout"
+   }
+  ]
+ ],
+ "birthday.pip.friend": [
+  {
+   "who": "Arabella",
+   "text": "Stop bouncing, Pip. Hold out both hands before I drop this Honey Tart.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Arabella sets a warm Honey Tart into Pip's palms, alongside a neat wooden spool of waxed garden twine."
+  },
+  {
+   "who": "Pip",
+   "text": "Whoa — a Honey Tart AND waxed garden twine?! Wait... let me sniff the glaze first! Hehe, just kidding — pure clover honey!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "Do NOT bring up the pepper incident on Spring twelve! I checked the pantry twice, and the twine was cluttering my shelf!",
+   "face": "blush"
+  },
+  {
+   "who": "Pip",
+   "text": "Uh-huh! And you just happened to knot the twine in a neat little bow right on my birthday?",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "That is standard imperial cord-storage! Eat your tart, Pip. (...Happy birthday. No pepper anywhere near it.)",
+   "face": "blush"
+  },
+  {
+   "who": "Pip",
+   "text": "Best neighbour in the whole meadow! Come on, take a bite with me before the honey cools!",
+   "face": "joy"
+  }
+ ],
+ "birthday.pip.friend.again": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Spring twelve again. Here — a Honey Tart, and a fresh chalk stick for marking your seed rows.",
+    "face": "pout"
+   },
+   {
+    "who": "Pip",
+    "text": "Ooh!! You even remembered I keep losing my row chalk! This is turning into a real habit, Arabella!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "It is NOT a habit! It is scheduled spring inventory redistribution! ...Happy birthday, Pip.",
+    "face": "blush"
+   },
+   {
+    "who": "Pip",
+    "text": "Hehe! Best spring redistribution ever! Sit down and have a slice with me!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Wait — let me guess what's under that linen cloth! A warm Honey Tart, zero secret pepper, and an excuse about leftover clover honey!",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "Insolent sprout! I was going to say Barnaby over-delivered flour! Here, take it — and a spare pair of pruning shears while you are at it!",
+    "face": "blush"
+   },
+   {
+    "who": "Pip",
+    "text": "Haha!! You're getting way too good at birthdays, Arabella! Thank you!!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Tch. Eat before the crust softens.",
+    "face": "pout"
+   }
+  ]
+ ],
+ "birthday.pip.again": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Spring twelve again, First of Her Kind. Take your Honey Tart before the glaze sticks to my fingers.",
+    "face": "pout"
+   },
+   {
+    "who": "Pip",
+    "text": "Ooh, still warm!! And look — you pressed a tiny dandelion leaf right onto the corner of the parchment again!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "It blew onto the tray! Eat your birthday tart, Pip — you earned the extra honey.",
+    "face": "blush"
+   },
+   {
+    "who": "Pip",
+    "text": "Hehe! Come sit — a Bloom Roll legend never eats tart alone!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Spring twelve! I kept my eyes peeled for a scowling Empress carrying warm pastry — and look, right on time!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Naturally. Here is your Honey Tart, Pip — and a neat ribbon of green twine to tie your crown if the wind gets cheeky.",
+    "face": "smug"
+   },
+   {
+    "who": "Pip",
+    "text": "You always think of the little things, Arabella. Happy Spring twelve to us both!",
+    "face": "blush"
+   },
+   {
+    "who": "Arabella",
+    "text": "Hmph. Happy birthday, Pip. Cut the crust evenly.",
+    "face": "tearful-smile"
+   }
+  ]
+ ],
+ "birthday.pip.best": [
+  {
+   "who": "Arabella",
+   "text": "Pip. Stand still for five seconds and take this Honey Tart — no, wait. Stop trying to make an excuse, Arabella.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Arabella exhales softly and holds out a golden Honey Tart, tucked beside a little carved wooden seed-box painted with a violet-and-gold blossom."
+  },
+  {
+   "who": "Arabella",
+   "text": "I baked it for you on purpose. And I painted the seed-box myself — yes, with your ridiculous flower on the lid. Happy birthday, Pip.",
+   "face": "tearful-smile"
+  },
+  {
+   "who": "Pip",
+   "text": "W-wait... you painted Arabella's Scowl on a seed-box AND said happy birthday right out loud?!",
+   "face": "surprise"
+  },
+  {
+   "who": "Pip",
+   "text": "Oh, Arabella, I'm going to keep my very best dandelion seeds in this forever! First of my kind gets the best friend in the valley!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "Hmph! Do not get teary over a tart or I will confiscate the lid! Now break it in half before we stand here all day.",
+   "face": "blush"
+  },
+  {
+   "who": "Pip",
+   "text": "Hehe!! Deal — biggest piece for you, grumpy gold flower!",
+   "face": "joy"
+  }
+ ],
+ "birthday.pip.usual": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Spring twelve again, Pip. Fresh Honey Tart, warm from the stove. Happy birthday.",
+    "face": "tearful-smile"
+   },
+   {
+    "who": "Pip",
+    "text": "Ooh, smells just like home!! Come on, sit beside me — you get the corner with the most clover honey!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Careful, or I will hold you to that every spring. Eat up, sprout.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Arabella hands over a linen-wrapped Honey Tart without a single bluster, and Pip takes it with a bright laugh."
+   },
+   {
+    "who": "Pip",
+    "text": "Every Spring twelve, right like clockwork! Nobody bakes Honey Tart the way you do, Arabella!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Naturally. Imperial baking standards. Happy birthday, my friend.",
+    "face": "blush"
+   },
+   {
+    "who": "Pip",
+    "text": "Hehe!! Best words of the whole season — now pass a fork!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Happy Spring twelve, Arabella! I knew I smelled warm honey coming my way!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "It is YOUR birthday, you ridiculous dandelion, not mine. Here — take the tart before I eat the glaze myself.",
+    "face": "smug"
+   },
+   {
+    "who": "Pip",
+    "text": "We share it every year anyway! Thank you, Arabella — I'm so glad we're neighbours.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "...Me too, Pip. Happy birthday.",
+    "face": "tearful-smile"
+   }
+  ]
+ ],
+ "birthday.ember": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Clear a space on that cluttered anvil, grease-monkey! I am not holding a cast-iron pot all afternoon!"
+  },
+  {
+   "who": "",
+   "text": "Arabella sets a steaming kettle of Spiced Stew beside the bellows, alongside a mirror-bright ingot of guild-grade brass."
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Hang on — Spiced Stew with the extra-hot red peppers, AND a clean brass bar? Wait a second... Arabella, did you remember it's Summer eight?"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Nonsense! Why would an Empress clutter her mind with mortal hatching dates?! The stew pot boiled over my quota and Barnaby over-shipped brass!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Uh-huh. And Barnaby also hand-filed 'SUM 8 — CO-INVENTOR' along the underside of the ingot in spiky imperial block capitals?"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "C-clearly a foundry stamp error!! Shut up and eat before the turnip chunks go soft! (...And do not spend tonight alone in the cellar. Stay up here where the lamp is warm.)"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Hah! Deal, partner. Grab a spoon — Sprocket already stole two bowls off the shelf!"
+  }
+ ],
+ "birthday.ember.early": [
+  {
+   "who": "Arabella",
+   "text": "Ember. Put the tools down and take this pot before I spill it on your boots.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Arabella holds out a plain cast-iron pot of Spiced Stew — no wrapping, no card, steam rattling the lid."
+  },
+  {
+   "who": "Ember",
+   "text": "Spiced Stew? With the red peppers? Wait a second — it's Summer eight! Did you find out it's my birthday?!",
+   "face": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "text": "I know how to read a calendar! Besides, I made too much stew and nobody else here can stomach Firepeppers!",
+   "face": "blush"
+  },
+  {
+   "who": "Ember",
+   "text": "Hah! A real hot birthday meal! Good thing I keep two spoons on my belt — one of 'em's even clean!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "...I am taking the clean one. Eat before it cools.",
+   "face": "pout"
+  }
+ ],
+ "birthday.ember.early.again": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Summer eight again. My stew pot boiled over quota again. Take it before it scorches my gloves.",
+    "face": "pout"
+   },
+   {
+    "who": "",
+    "text": "Arabella passes over a plain pot of steaming Spiced Stew."
+   },
+   {
+    "who": "Ember",
+    "text": "Haha! Every Summer eight your stew pot mysteriously overflows right at my boots! Thanks for turning up, majesty!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Thermal expansion is predictable! Now eat!",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Here. Spiced Stew, extra Firepepper. You are the only neighbour who does not burst into tears smelling it.",
+    "face": "neutral"
+   },
+   {
+    "who": "Ember",
+    "text": "Right on Summer eight, too! Starting to think you actually like keeping an eye on my birthday, boss.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "I like not wasting good peppers! Grab your clean spoon and dig in.",
+    "face": "pout"
+   }
+  ]
+ ],
+ "birthday.ember.friend": [
+  {
+   "who": "Arabella",
+   "text": "Hold still, grease-monkey. Take this pot of Spiced Stew before my arms go numb.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Arabella hands over the steaming Spiced Stew, plus a slim pair of brass calipers tucked into her sleeve."
+  },
+  {
+   "who": "Ember",
+   "text": "Whoa — extra-hot Spiced Stew AND brass calipers?! Marked down to the half-millimetre?! Arabella, you remembered Summer eight!",
+   "face": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "text": "I simply refuse to watch you eyeball two-millimetre clearances by guesswork! And the stew was surplus!",
+   "face": "blush"
+  },
+  {
+   "who": "Ember",
+   "text": "Uh-huh! Funny how your 'surplus' stew always hits exact Summer eight spice level. And look — you even polished the brass scale!",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "Standard tool upkeep! Eat your stew, Ember. (...Happy birthday. Try not to bend the calipers.)",
+   "face": "blush"
+  },
+  {
+   "who": "Ember",
+   "text": "Hah! Deal! Come grab a bowl — best Summer eight I've had in ages!",
+   "face": "joy"
+  }
+ ],
+ "birthday.ember.friend.again": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Summer eight again. Spiced Stew in the pot, and a tin of clean bearing grease so your wrenches stop shrieking.",
+    "face": "pout"
+   },
+   {
+    "who": "Ember",
+    "text": "Whoa, top-grade grease AND hot stew! Careful, Arabella — keep this up and people will think we're friends!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Baseless valley gossip! Eat before the broth thickens, blacksmith. ...Happy birthday.",
+    "face": "blush"
+   },
+   {
+    "who": "Ember",
+    "text": "Hah! Right back atcha — pull up and grab a spoon!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Smelled Firepeppers from ten paces off and figured I knew what day it was! Happy Summer eight to me, huh?",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "Do not get smug. Take the stew pot — and a fresh soapstone chalk for your blueprints so you stop borrowing mine.",
+    "face": "pout"
+   },
+   {
+    "who": "Ember",
+    "text": "Haha! You really do know how to spoil a smith, majesty! Let's eat!",
+    "face": "joy"
+   }
+  ]
+ ],
+ "birthday.ember.again": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Summer eight again, co-inventor. Spiced Stew, extra heat — and keep Sprocket's little brass claws out of the pot until I pour.",
+    "face": "pout"
+   },
+   {
+    "who": "Ember",
+    "text": "Hah, no promises — he's been chirping at the smell for ten minutes! Thanks for bringing the heat again, Arabella.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Happy birthday, Ember. Stay out of the dark cellar and eat a full bowl.",
+    "face": "tearful-smile"
+   },
+   {
+    "who": "Ember",
+    "text": "Deal! Only if you eat one right beside me!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Summer eight! And right on cue, the best stew-hauling Empress in two realms!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Do NOT call me a stew-hauler! Take the pot — and a pocket brush for Sprocket's gears while you are grinning like that.",
+    "face": "blush"
+   },
+   {
+    "who": "Ember",
+    "text": "Aw, he's gonna love that! Thanks, partner — let's dig in!",
+    "face": "joy"
+   }
+  ]
+ ],
+ "birthday.ember.best": [
+  {
+   "who": "Arabella",
+   "text": "Ember. I was going to invent an excuse about leftover Firepeppers, and frankly we are both past that.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Arabella holds out a brimming pot of Spiced Stew and a heavy oiled leather tool-roll stitched neatly in crimson thread."
+  },
+  {
+   "who": "Arabella",
+   "text": "I cooked it for Summer eight, and I stitched the tool-roll to fit your favourite wrenches — and mine, when we share a bench. Happy birthday, co-inventor.",
+   "face": "tearful-smile"
+  },
+  {
+   "who": "Ember",
+   "text": "Whoa — crimson stitching, oiled leather, AND you said happy birthday straight to my face without blaming Barnaby once?!",
+   "face": "surprise"
+  },
+  {
+   "who": "Ember",
+   "text": "Heh... alright, now my goggles really are fogging up. You're the best thing that ever blew into this valley, boss.",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "Wipe your lenses and pass the ladle before I retract the compliment! ...Let us eat, Ember.",
+   "face": "blush"
+  },
+  {
+   "who": "Ember",
+   "text": "You bet! Two bowls, double pepper — Summer eight done right!",
+   "face": "joy"
+  }
+ ],
+ "birthday.ember.usual": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Summer eight again, Ember. Hot Spiced Stew, exact Firepepper ratio. Happy birthday.",
+    "face": "tearful-smile"
+   },
+   {
+    "who": "Ember",
+    "text": "Hah! Still hits the nose like forge fire! Grab your spoon, co-inventor — you know the drill!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Naturally. Never let good stew cool while a smith is talking.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Arabella sets the steaming pot of Spiced Stew between them, and Ember already has two bowls waiting."
+   },
+   {
+    "who": "Ember",
+    "text": "Best Summer eight tradition in the valley. Zero speech needed — just hot broth and good company.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "For once we agree completely. Happy birthday, Ember.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Happy Summer eight to us both, boss — I know you only cook stew this fierce once a year!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "It is YOUR birthday, lunatic. Eat your fill before I claim the second helping myself.",
+    "face": "blush"
+   },
+   {
+    "who": "Ember",
+    "text": "Haha! Wouldn't trade this day for a mountain of brass. Thanks, Arabella.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "...Eat up, partner.",
+    "face": "tearful-smile"
+   }
+  ]
+ ],
+ "birthday.lumi": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Step away from the eyepiece for five minutes before your nose freezes to the brass, stargazer."
+  },
+  {
+   "who": "",
+   "text": "Arabella places a covered bowl of glowing Starlight Soup on the chart table, right beside a thick leather-bound blank notebook and a bottle of fresh indigo ink."
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Ah... Starlight Soup, still shimmering. And sewn paper with wide margins... Arabella, how on earth did you know it was Autumn twenty?"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I did NOT know! I tripped over a spare notebook at the stationer's, and the soup was an experimental batch that required nocturnal taste-testing!"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Oh, how curious... the stationer must have also ruled the moon-phase columns on page one, and written 'Do not forget to eat' at the top in dark ink."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "T-that is standard ledger formatting!! Eat your soup while it glows, Lumi, and stop smiling like you have solved an ancient riddle!"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Mm... warm all the way through. Thank you, Arabella. I think I shall write tonight down on page one, so I never lose it."
+  }
+ ],
+ "birthday.lumi.early": [
+  {
+   "who": "Arabella",
+   "text": "There you are, stargazer. Hold out both hands — careful, the bowl is hot.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Arabella passes Lumi a plain bowl of Starlight Soup, glowing softly through a folded kitchen cloth."
+  },
+  {
+   "who": "Lumi",
+   "text": "Oh... Starlight Soup. And today is Autumn twenty. Is this for my birthday, Arabella?",
+   "face": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "text": "I cooked too much! It glows in the pantry and ruins my sleep. It had to go somewhere!",
+   "face": "blush"
+  },
+  {
+   "who": "Lumi",
+   "text": "Ah... then how fortunate that it wandered straight to me. Will you stay a minute while it is warm?",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "...One minute. Happy birthday, Lumi. Now eat.",
+   "face": "pout"
+  }
+ ],
+ "birthday.lumi.early.again": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Autumn twenty again, and my pantry is glowing again. Take this Starlight Soup off my hands.",
+    "face": "pout"
+   },
+   {
+    "who": "",
+    "text": "Arabella holds out a plain bowl of Starlight Soup nested in a folded kitchen cloth."
+   },
+   {
+    "who": "Lumi",
+    "text": "Ah... your pantry has the kindest timing every Autumn twenty, Arabella. Thank you for coming all this way.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Pure coincidence! Drink it warm and bring back my bowl.",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Here, stargazer. Starlight Soup, freshly simmered. Somebody has to make sure you eat on Autumn twenty.",
+    "face": "neutral"
+   },
+   {
+    "who": "Lumi",
+    "text": "Oh... how sweet of you to turn up with a warm bowl again. Would you rest a moment while I taste it?",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "...A moment. Happy birthday, Lumi.",
+    "face": "pout"
+   }
+  ]
+ ],
+ "birthday.lumi.friend": [
+  {
+   "who": "Arabella",
+   "text": "Stop drifting into the clouds, Lumi, and take this Starlight Soup before the shimmer fades.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Arabella holds out a warm bowl of Starlight Soup, alongside a small brass wick-trimmer tied with plain string."
+  },
+  {
+   "who": "Lumi",
+   "text": "Oh, Arabella... Starlight Soup, and a brass wick-trimmer! How lovely — and right on Autumn twenty!",
+   "face": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "text": "Your lantern flame was smoking slightly last time I saw it! Unacceptable optical efficiency! And the Star Corn needed using up!",
+   "face": "blush"
+  },
+  {
+   "who": "Lumi",
+   "text": "Hehe... how wonderfully convenient that your efficiency audit landed on my birthday.",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "Do not tease an Empress while holding hot broth! ...Happy birthday, Lumi. Eat every drop.",
+   "face": "blush"
+  },
+  {
+   "who": "Lumi",
+   "text": "Mm... gentle and bright all the way down. Thank you, Arabella.",
+   "face": "joy"
+  }
+ ],
+ "birthday.lumi.friend.again": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Autumn twenty again. Starlight Soup — and a spare wool sleeve-warmer, since you insist on standing out in cold air.",
+    "face": "pout"
+   },
+   {
+    "who": "Lumi",
+    "text": "Oh my... wool sleeves AND glowing soup! This has quietly become my favourite Autumn twenty custom, Arabella.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Do not call it a custom! Just wear the wool and drink your broth. ...Happy birthday.",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Ah... I saw a soft golden glow coming my way and hoped it might be you, Arabella.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "It is Starlight Soup — of course it glows! Here, take it, plus a clean linen lantern cloth. Happy birthday, Lumi.",
+    "face": "blush"
+   },
+   {
+    "who": "Lumi",
+    "text": "Warm soup and gentle company... truly, Autumn twenty could not ask for more.",
+    "face": "joy"
+   }
+  ]
+ ],
+ "birthday.lumi.again": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Autumn twenty again, Lumi. Starlight Soup — and no pretending you did not circle the date in your journal.",
+    "face": "pout"
+   },
+   {
+    "who": "Lumi",
+    "text": "Hehe... I even drew a tiny turnip beside Autumn twenty so I could not possibly miss it. Thank you, Arabella.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "A turnip beside your own birthday. Ridiculous. Happy birthday, Lumi — eat it while it shines.",
+    "face": "tearful-smile"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Oh, Starlight Soup again... you always arrive right when the autumn air turns crispest, Arabella.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Here — and a silk ribbon bookmark so you stop folding down the corners of your bound journals. Happy birthday.",
+    "face": "neutral"
+   },
+   {
+    "who": "Lumi",
+    "text": "Thank you, Arabella. I will tuck it straight into today's page.",
+    "face": "blush"
+   }
+  ]
+ ],
+ "birthday.lumi.best": [
+  {
+   "who": "Arabella",
+   "text": "Lumi. Hold still — I started rehearsing an excuse about leftover Star Corn on the walk over, and it sounded absurd even to me.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Arabella holds out a softly glowing bowl of Starlight Soup, paired with a tiny braided gold-and-violet tassel for Lumi's lantern ring."
+  },
+  {
+   "who": "Arabella",
+   "text": "I simmered it for Autumn twenty, and braided the tassel myself — gold for your flame, violet for mine. Happy birthday, Lumi.",
+   "face": "tearful-smile"
+  },
+  {
+   "who": "Lumi",
+   "text": "Gold and violet... braided by your own hands? Oh, Arabella — it catches the light like a tiny star!",
+   "face": "surprise"
+  },
+  {
+   "who": "Lumi",
+   "text": "Not a single excuse left between us. That may be the finest birthday gift anyone has ever given me.",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "Tch — stop beaming like a harvest moon or I will start blushing! Tie the tassel on and eat your soup while it glows.",
+   "face": "blush"
+  },
+  {
+   "who": "Lumi",
+   "text": "With all my heart. Thank you, co-keeper.",
+   "face": "joy"
+  }
+ ],
+ "birthday.lumi.usual": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Autumn twenty again, Lumi. Fresh Starlight Soup, still shimmering. Happy birthday.",
+    "face": "tearful-smile"
+   },
+   {
+    "who": "Lumi",
+    "text": "Ah... warm in my hands and bright in my eyes. Thank you, Arabella — will you stay and share a spoonful?",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Gladly. Take your time — nowhere else I need to rush off to.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Arabella passes Lumi the glowing bowl of Starlight Soup, and both of them smile before a word is spoken."
+   },
+   {
+    "who": "Lumi",
+    "text": "Every Autumn twenty, the same golden warmth. It feels like a quiet lantern lit just for us.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Happy birthday, Lumi. Eat slowly and keep warm.",
+    "face": "tearful-smile"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Oh, Arabella — I knew Autumn twenty would bring you along with a glowing bowl.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Naturally. Somebody has to uphold valley soup standards. Happy birthday, my friend.",
+    "face": "smug"
+   },
+   {
+    "who": "Lumi",
+    "text": "Thank you, Arabella... every year grows gentler beside you.",
+    "face": "blush"
+   }
+  ]
+ ],
+ "birthday.bramble": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Stop glaring at the treeline for ten seconds and take this before my fingers freeze to the handle."
+  },
+  {
+   "who": "",
+   "text": "Arabella holds out a stoneware flask of perfectly cooled Frosted Tea and a heavy pair of wool-lined winter patrol gloves."
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "Frosted Tea steeped till the steam died. And stitched leather gloves with reinforced palms. ...Winter fourteen. Who told you, Demon?"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Nobody told me anything! I simply noticed your old cuffs were fraying and refused to let a valley warden lose frost-bite efficiency on my watch!"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Hm. Funny how you trimmed the inner thumb seams so they don't catch on a staff — and tied the flask cork with a winter knot."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Basic equipment maintenance! Put the gloves on and drink the tea before I report you to yourself for negligence! (...Stay warm tonight, Bramble.)"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "...They fit. Better than guild leather. Sit down on the log for five minutes, Arabella. I brought two cups."
+  }
+ ],
+ "birthday.bramble.early": [
+  {
+   "who": "Arabella",
+   "text": "Frost Fairy. Take this flask and ask zero questions.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Arabella holds out a plain stoneware flask of Frost Tea — no wrapping, no ribbon, not a wisp of steam rising."
+  },
+  {
+   "who": "Bramble",
+   "text": "...Frost Tea. Steeped cold. On Winter fourteen.",
+   "face": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "text": "I said zero questions! I brewed too much and refused to tip good tea in the ditch!",
+   "face": "blush"
+  },
+  {
+   "who": "Bramble",
+   "text": "I did not ask one.",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "...Happy birthday, Bramble. There. Said once, and never repeated.",
+   "face": "pout"
+  },
+  {
+   "who": "Bramble",
+   "text": "Hm. Clean steep, Demon. I will bring the flask back.",
+   "face": "smug"
+  }
+ ],
+ "birthday.bramble.early.again": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Winter fourteen again. Surplus Frost Tea again. Take the flask before my knuckles turn blue.",
+    "face": "pout"
+   },
+   {
+    "who": "",
+    "text": "Arabella hands Bramble a plain flask of perfectly cooled Frost Tea."
+   },
+   {
+    "who": "Bramble",
+    "text": "Remarkable how often your kettle overflows on Winter fourteen, Demon. Good tea.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "Winter temperatures distort measurements! Drink it and return the stoneware!",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Frost Tea, Frost Fairy. Not a wisp of steam left on it. Happy Winter fourteen.",
+    "face": "neutral"
+   },
+   {
+    "who": "Bramble",
+    "text": "You keep turning up on this day. Even without much to say.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "I keep my calendar in order! Take the flask and enjoy your quiet.",
+    "face": "pout"
+   },
+   {
+    "who": "Bramble",
+    "text": "Hm. I will. Thank you, Arabella.",
+    "face": "smug"
+   }
+  ]
+ ],
+ "birthday.bramble.friend": [
+  {
+   "who": "Arabella",
+   "text": "Hold out your hand, Bramble. Frost Tea, cooled until the last wisp of steam died — and this.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Arabella passes over a stoneware flask of Frost Tea and a small carved cedar tea-scoop."
+  },
+  {
+   "who": "Bramble",
+   "text": "Frost Tea, properly steeped. And a cedar scoop measured to one petal-spoon. ...On Winter fourteen.",
+   "face": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "text": "Your old wooden scoop had a chipped rim! Improper tea measurement offends my sense of order! That is all!",
+   "face": "blush"
+  },
+  {
+   "who": "Bramble",
+   "text": "Of course. Pure order. Funny how you only noticed the chip on Winter fourteen.",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "Drink your tea before I take the scoop back! (...Happy birthday, Bramble.)",
+   "face": "blush"
+  },
+  {
+   "who": "Bramble",
+   "text": "Hm. Smooth cedar. Good tea. Stay five minutes if you have nowhere louder to be, Arabella.",
+   "face": "joy"
+  }
+ ],
+ "birthday.bramble.friend.again": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Winter fourteen again. Frost Tea — and a fresh cork stopper, because your old one was crumbling.",
+    "face": "pout"
+   },
+   {
+    "who": "Bramble",
+    "text": "A cork stopper and cold tea. You are turning Winter fourteen into a routine, Arabella.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "It is basic seasonal logistics! Drink it and stop smirking. ...Happy birthday, Bramble.",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Winter fourteen. And right on schedule, a scowling Empress carrying cold tea.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "I am NOT scowling! Take the flask — and a small linen tea-cloth so your frost petals dry cleanly.",
+    "face": "pout"
+   },
+   {
+    "who": "Bramble",
+    "text": "Useful. Quietly thought out. Sit five minutes and share a cup with me.",
+    "face": "joy"
+   }
+  ]
+ ],
+ "birthday.bramble.again": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Winter fourteen again, Bramble. Frost Tea from our orchard petals — cooled cleanly, zero pollen anywhere within five miles.",
+    "face": "pout"
+   },
+   {
+    "who": "Bramble",
+    "text": "Good steep. And keep your voice down about the pollen. Here — two cups, no small talk.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "My lips are sealed. Happy birthday, Bramble.",
+    "face": "tearful-smile"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Brought the flask again. You are getting harder to chase off my ridge, Arabella.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "You stopped trying to chase me off seasons ago. Take your Frost Tea — and a fresh wool tie for that wolf-pelt cloak.",
+    "face": "smug"
+   },
+   {
+    "who": "Bramble",
+    "text": "Tight weave. Matches the trim. Happy Winter fourteen to us both, Arabella.",
+    "face": "joy"
+   }
+  ]
+ ],
+ "birthday.bramble.best": [
+  {
+   "who": "Arabella",
+   "text": "Bramble. Take this Frost Tea — and no, I am not going to pretend I stumbled into Winter fourteen by accident.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Arabella sets a chilled stoneware flask into Bramble's palm, beside a pale frost-glazed teacup matched neatly to her own."
+  },
+  {
+   "who": "Arabella",
+   "text": "I steeped the petals slow, waited out the steam, and fired a matching cup so we stop trading chipped mugs. Happy birthday, Bramble.",
+   "face": "tearful-smile"
+  },
+  {
+   "who": "Bramble",
+   "text": "...No excuse. Not even a bad one.",
+   "face": "surprise"
+  },
+  {
+   "who": "Bramble",
+   "text": "Thick glaze. Holds the cold well. You have learned patience, Arabella — and you make the best Frost Tea in the valley.",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "Careful, or I will write that testimonial on Barnaby's notice board! Pour both cups, Frost Fairy.",
+   "face": "blush"
+  },
+  {
+   "who": "Bramble",
+   "text": "Already pouring. Good to have you here on Winter fourteen, my friend.",
+   "face": "joy"
+  }
+ ],
+ "birthday.bramble.usual": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Winter fourteen again, Bramble. Frost Tea, steeped until the steam died. Happy birthday.",
+    "face": "tearful-smile"
+   },
+   {
+    "who": "Bramble",
+    "text": "Clean colour. Cold to the lip. Sit a spell, Arabella — neither of us needs to hurry.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Gladly. Pour two.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Arabella holds out the chilled stoneware flask of Frost Tea, and Bramble uncorks it with a quiet nod."
+   },
+   {
+    "who": "Bramble",
+    "text": "Still the finest tea in the valley. No fuss, no ribbons.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Only what belongs on Winter fourteen. Happy birthday, my friend.",
+    "face": "tearful-smile"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Winter fourteen. I kept a cup warm — no, cold — for you.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "Hah! Nearly slipped into hospitality there, Frost Fairy. Take the flask and pour.",
+    "face": "joy"
+   },
+   {
+    "who": "Bramble",
+    "text": "Good tea. Good company. Enough said.",
+    "face": "joy"
+   }
+  ]
+ ],
+ "birthday.arabella": [
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Frost needles creep along the porch rail as the last day of the season ticks down toward winter.",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Twenty-eight days to a season. Honestly, what kind of cut-rate bureaucratic nightmare forgets the twenty-ninth?",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Tomorrow would be the 29th, if this valley could count. I swear the Fairy Council trimmed the calendar out of pure personal spite.",
+   "tag": "none"
+  },
+  {
+   "who": "",
+   "text": "She sets a single steaming mug on the porch rail and watches the first flakes drift across the dark empty lane.",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "(Nobody here knows, of course. Why would they? I never told a soul, and an Empress does not beg for candles.)",
+   "tag": "none"
+  },
+  {
+   "who": "",
+   "text": "Inside the manor, the tall clock strikes twelve. Autumn 28 becomes Winter 1 without so much as a pause.",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Hmph. Fine. Keep your twenty-eight days. I will outlive your calendar too.",
+   "tag": "none"
+  },
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Arabella sits on the porch step with a lone teacup, glaring at the dark lane as midnight nears.",
+   "tag": "some"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tomorrow would be the 29th, if this valley could count. Twenty-eight days to a season — clearly a deliberate Council insult.",
+   "tag": "some"
+  },
+  {
+   "who": "",
+   "text": "Inside, the tall clock begins to chime midnight. Before the twelfth stroke fades, two bobbing lanterns hurry up the frosty path.",
+   "tag": "some"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Wait, wait — don't go inside yet!! We made it before the last bell! Happy Autumn Twenty-Nine, Arabella!!",
+   "tag": "some"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Huff — told you we'd beat the frost! Pip found an old date scratched inside your campaign journal and refused to let Winter start without a cake!",
+   "tag": "some"
+  },
+  {
+   "who": "",
+   "text": "Pip holds up a slightly lopsided honey-spiced tart bristling with one crooked candle. Ember slaps a hand-painted cardboard calendar leaf onto the gatepost: AUTUMN 29.",
+   "tag": "some"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "W-what is the meaning of this nocturnal trespass?! You two went snooping in my margins?! And that calendar page is completely illegal!",
+   "tag": "some"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Too bad! We stayed up past midnight, so Autumn Twenty-Nine is officially real now! Blow out the candle before the wind beats you to it!",
+   "tag": "some"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Go on, Empress. Don't make me fetch a bellows to help you.",
+   "tag": "some"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "I — mph! Fine! Strictly to prevent wax from dripping on my porch! (...Idiots. The pair of you. Thank you.)",
+   "tag": "some"
+  },
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Cold mist gathers along the canals as Arabella leans on the porch rail, watching the sky turn toward winter.",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tomorrow would be the 29th, if this valley could count. Twenty-eight days — leave it to the Fairy Council to legislate an Empress's birthday right off the calendar.",
+   "tag": "all"
+  },
+  {
+   "who": "",
+   "text": "The tall clock inside clears its throat for midnight. Then, down by the bridge, four lanterns lift out of the mist in a steady line.",
+   "tag": "all"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Nobody move! Keep the candle out of the wind! Arabella, stay right where you are — Winter isn't allowed to start yet!",
+   "tag": "all"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Relax, I fixed that part! Look — I brought a pocket escapement and wedged a two-millimetre brass shim between Autumn twenty-eight and Winter one. Time's officially paused for an hour!",
+   "tag": "all"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "And I bound a single extra leaf for the valley almanac. See? 'Autumn 29, observed at Turnip Manor, weather clear and warm.' If it is written down, the calendar cannot forget it.",
+   "tag": "all"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Sit down, Empress. We made you a day. And drink this before it goes warm — I steeped it myself.",
+   "tag": "all"
+  },
+  {
+   "who": "",
+   "text": "On the garden table sit a golden honey-and-spice cake, a pinned brass timepiece stopped squarely on the twenty-ninth, a fresh almanac page, and five cups.",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Y-you — all four of you stayed out past midnight in freezing frost just to — to vandalise horology and forge official almanacs?!",
+   "tag": "all"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hehe!! Of course we did! Nobody gets to skip Arabella's day, not even the Council!",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I am NOT crying!! That is — that is severe frost condensation on my eyelashes! And the candle smoke is blowing straight in my face!",
+   "tag": "all"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Right. Severe frost condensation. Make a wish anyway, Arabella, before Ember's shim slips.",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "(...I already got it. Every ridiculous, stubborn bit of it.) ...Move over, all of you. If we are inventing a twenty-ninth of Autumn, I am cutting the first slice.",
+   "tag": "all"
+  }
+ ],
+ "birthday.remember.pip": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Spring twelve is coming up. Pip's birthday — not that anyone could miss it with her humming about dandelions since the frost broke.",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "(Not that it concerns an Empress. Still... arriving empty-handed would reflect poorly on Turnip Manor's kitchen.)",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Spring twelve. The sprout's birthday approaches. If I do not bake something sweet beforehand, Barnaby will give me That Look all week.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "birthday.remember.ember": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Summer eight is nearly here. Ember's birthday — though she will probably spend it under a boiler with grease in her hair unless someone intervenes.",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "(An Empress keeps her chief engineer properly fuelled. Strictly a maintenance expense.)",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Summer eight. Ember's hatching day. Better simmer something fiery enough to survive her forge before she forgets to eat again.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "birthday.remember.lumi": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Autumn twenty approaches. Lumi's birthday — and knowing her, she will forget her own date unless somebody sets a warm bowl under her nose.",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "(I am NOT being sentimental. Star-watchers require warm rations in autumn mist.)",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Autumn twenty is on the calendar. Lumi's birthday. One glowing pot of soup ought to keep her awake past moonrise.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "birthday.remember.bramble": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Winter fourteen is coming round. Bramble's birthday. She will claim she does not observe such nonsense — which means she definitely expects good tea.",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "(Diplomacy with a frost warden begins with properly cooled leaves and zero fanfare.)",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Winter fourteen. Bramble's day on the ridge. Steep it until the steam dies, or she will critique my brewing for a month.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "birthday.plain.pip": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Hold on, sprout. Before you dash off to lecture a dandelion — it is Spring twelve. Happy... well. Happy birthday, Pip.",
+    "face": "blush"
+   },
+   {
+    "who": "Pip",
+    "text": "Whoa — wait, Arabella, you remembered?! Just out of nowhere?! Even without a calendar pinned to your apron?!",
+    "face": "surprise"
+   },
+   {
+    "who": "Arabella",
+    "text": "An Empress retains vital administrative dates! Do not make a scene — just have an adequately sunny afternoon!",
+    "face": "pout"
+   },
+   {
+    "who": "Pip",
+    "text": "Hehe!! Just hearing you say it makes my wings buzz! Best Spring twelve ever, Arabella!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Pip. Hold still for two seconds — today is Spring twelve. Happy birthday.",
+    "face": "pout"
+   },
+   {
+    "who": "Pip",
+    "text": "Whoa!! You didn't even need a gift in your hands — just hearing you say it makes my day ten times brighter!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Hmph! Do not bounce around over three words! Have a decent rest of your day, sprout.",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Spring twelve. An Empress does not let a neighbour's birthday slip past unacknowledged. Happy birthday, Pip.",
+    "face": "neutral"
+   },
+   {
+    "who": "Pip",
+    "text": "Arabella!! You remembered all on your own! Wait — can I count your smile as my present?!",
+    "face": "surprise"
+   },
+   {
+    "who": "Arabella",
+    "text": "I am NOT smiling! Go tend your sprouts before I rescind the greeting!",
+    "face": "blush"
+   },
+   {
+    "who": "Pip",
+    "text": "Hehe!! Too late, already counted it! Thank you, Arabella!",
+    "face": "joy"
+   }
+  ]
+ ],
+ "birthday.plain.ember": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Put the wrench down for five seconds, grease-monkey. It is Summer eight. ...Happy birthday, Ember.",
+    "face": "pout"
+   },
+   {
+    "who": "Ember",
+    "text": "Hang on — did you just walk all the way over here to tell me happy birthday, majesty? Honest?",
+    "face": "surprise"
+   },
+   {
+    "who": "Arabella",
+    "text": "I was inspecting pipe clearances nearby! The greeting is purely incidental! ...Try not to singe your eyebrows off before dusk.",
+    "face": "blush"
+   },
+   {
+    "who": "Ember",
+    "text": "Hah! Best wrench-break I've had all summer. Thanks for remembering, partner.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Eyes up for three seconds, Ember. It is Summer eight. Happy birthday.",
+    "face": "pout"
+   },
+   {
+    "who": "Ember",
+    "text": "Hah! Didn't expect you to track Summer eight, boss! Best greeting I've had all day — thanks!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Naturally. Now take five minutes off the tools before you scorch your own birthday.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "I came empty-handed, blacksmith, so do not look at my pockets. Still — happy Summer eight, Ember.",
+    "face": "neutral"
+   },
+   {
+    "who": "Ember",
+    "text": "Who needs fancy boxes when the Empress herself drops by to wish me well? That's plenty, Arabella.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "Tch. Keep your sparks under control and have a respectable birthday.",
+    "face": "blush"
+   }
+  ]
+ ],
+ "birthday.plain.lumi": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Lumi. Before you drift off counting dust motes — today is Autumn twenty. Happy birthday.",
+    "face": "pout"
+   },
+   {
+    "who": "Lumi",
+    "text": "Oh my... Autumn twenty already? I completely forgot to circle it in my notebook, and yet you remembered.",
+    "face": "surprise"
+   },
+   {
+    "who": "Arabella",
+    "text": "Somebody around here has to keep track of dates! ...Make sure the sky clears nicely for you tonight, alright?",
+    "face": "blush"
+   },
+   {
+    "who": "Lumi",
+    "text": "Ah... how lovely. Knowing you kept my day in mind is warmer than any lantern, Arabella.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Lumi. Pause your stargazing for one moment — today is Autumn twenty. Happy birthday.",
+    "face": "pout"
+   },
+   {
+    "who": "Lumi",
+    "text": "Oh... Autumn twenty already? How gentle of you to come say so, Arabella. That makes the whole day feel warmer.",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "It is merely basic neighbourly courtesy! ...Have a calm and clear Autumn twenty, Lumi.",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "No parcel in my hands today, stargazer, only a proper greeting. Happy birthday, Lumi.",
+    "face": "neutral"
+   },
+   {
+    "who": "Lumi",
+    "text": "No parcel could be kinder than your voice on my day. Truly — thank you, Arabella.",
+    "face": "blush"
+   },
+   {
+    "who": "Arabella",
+    "text": "Honestly, you are far too easy to please. Take care of yourself on Autumn twenty.",
+    "face": "pout"
+   }
+  ]
+ ],
+ "birthday.plain.bramble": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Winter fourteen, Warden. Do not scowl at me — I am only saying it once. Happy birthday, Bramble.",
+    "face": "pout"
+   },
+   {
+    "who": "Bramble",
+    "text": "...Hmph. Thought nobody down the hill still knew Winter fourteen. Most folk forget in the snow.",
+    "face": "surprise"
+   },
+   {
+    "who": "Arabella",
+    "text": "I have an imperial memory! Now get back to patrol before you catch a chill — and take five minutes off tonight, that is an order.",
+    "face": "blush"
+   },
+   {
+    "who": "Bramble",
+    "text": "Five minutes. Fair enough. ...Good of you to come up here, Arabella.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Winter fourteen, Frost Fairy. I brought nothing to carry, only my words. Happy birthday, Bramble.",
+    "face": "pout"
+   },
+   {
+    "who": "Bramble",
+    "text": "...Empty-handed and straight to the point. Good. I dislike clutter.",
+    "face": "surprise"
+   },
+   {
+    "who": "Bramble",
+    "text": "Thank you, Arabella. That is enough.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Do not scowl — I am only stopping long enough to mark Winter fourteen. Happy birthday, Bramble.",
+    "face": "neutral"
+   },
+   {
+    "who": "Bramble",
+    "text": "Short speech. No ribbons. You are finally learning proper winter manners.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "Naturally. Enjoy a quiet day without anyone bothering you.",
+    "face": "smug"
+   },
+   {
+    "who": "Bramble",
+    "text": "I intend to. Good of you to come by.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "birthday.arabella.2": [
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Frost gathers along the porch rail as the final evening of the season leans toward midnight.",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "text": "Twenty-eight days again. Honestly, you would think a whole valley could spare one extra page of ink.",
+   "face": "pout",
+   "tag": "none"
+  },
+  {
+   "who": "",
+   "text": "She sets a steaming mug of spiced tea beside a lone honey biscuit on the rail and wraps her cloak tighter.",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Nobody else marks it. Fine. An Empress does not wait for clerks to print her permission.)",
+   "face": "neutral",
+   "tag": "none"
+  },
+  {
+   "who": "",
+   "text": "Inside Turnip Manor, the tall clock counts out twelve slow strokes. Snow begins to drift across the dark fields.",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "text": "There. Midnight. Whatever the almanac prints tomorrow, this next hour is Autumn 29 by royal decree.",
+   "face": "smug",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "text": "(...Still, the biscuit would taste better if someone tried to steal half of it.)",
+   "face": "worry",
+   "tag": "none"
+  },
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Arabella stands on the porch rail with a warm mug, watching the frost thicken as midnight approaches.",
+   "tag": "some"
+  },
+  {
+   "who": "Arabella",
+   "text": "Twenty-eight days to a season, as if the twenty-ninth never existed. Stubborn, penny-pinching calendar.",
+   "face": "pout",
+   "tag": "some"
+  },
+  {
+   "who": "",
+   "text": "The tall clock indoors draws breath for twelve. Before the tenth chime fades, two bright lanterns bounce up the frosted lane.",
+   "tag": "some"
+  },
+  {
+   "who": "Pip",
+   "text": "Hold the winter right there!! Look — spiced apple tart, and TWO candles this time! One for you, and one just to annoy the Council!",
+   "face": "joy",
+   "tag": "some"
+  },
+  {
+   "who": "Ember",
+   "text": "And quit glaring at the gatepost, boss. Cardboard warps in the sleet, so I hammered a proper brass frame for the twenty-ninth!",
+   "face": "smug",
+   "tag": "some"
+  },
+  {
+   "who": "",
+   "text": "Ember hooks a gleaming brass-framed plaque onto the porch post — AUTUMN 29, stamped crisp and deep — as the twelfth bell finishes ringing.",
+   "tag": "some"
+  },
+  {
+   "who": "Arabella",
+   "text": "Unlicensed carpentry on my porch at midnight?! I was only out here checking the frost line — I did NOT expect a tart!",
+   "face": "blush",
+   "tag": "some"
+  },
+  {
+   "who": "Pip",
+   "text": "Uh-huh, sure! That's why you didn't lock the porch lantern yet! Make a wish before the wind steals both flames!",
+   "face": "joy",
+   "tag": "some"
+  },
+  {
+   "who": "Ember",
+   "text": "Go on, Empress. Two candles means double the hot air — you're built for it.",
+   "face": "joy",
+   "tag": "some"
+  },
+  {
+   "who": "Arabella",
+   "text": "Insolent blacksmith! ...Fine, stand back while I blow them out. (...Brass framing. Ridiculous fools. Thank you.)",
+   "face": "tearful-smile",
+   "tag": "some"
+  },
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Silver mist curls over the pond as Arabella rests her elbows on the porch rail, waiting for the clock.",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "text": "Minutes to midnight, and the valley still insists autumn stops at twenty-eight. One of these seasons I will rewrite the calendar myself.",
+   "face": "pout",
+   "tag": "all"
+  },
+  {
+   "who": "",
+   "text": "The tall clock begins its twelve strokes. Down the lane, four warm lanterns lift through the mist in neat, unhurried order.",
+   "tag": "all"
+  },
+  {
+   "who": "Pip",
+   "text": "Don't blink, Arabella!! Two candles on the cake this time — one for the day, and one to keep winter parked down by the bridge!",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Ember",
+   "text": "Better yet, listen! I ditched the pocket shim and built a proper brass ratchet-bell. Right after twelve, it strikes a thirteenth for Autumn 29!",
+   "face": "smug",
+   "tag": "all"
+  },
+  {
+   "who": "",
+   "text": "As the Manor clock finishes its twelfth chime, Ember's small brass bell rings a clear, bright thirteenth note into the frosty air.",
+   "tag": "all"
+  },
+  {
+   "who": "Lumi",
+   "text": "And I borrowed Barnaby's little press so the extra almanac leaf is printed in real gold ink. Even a Council clerk would have to squint to tell.",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Bramble",
+   "text": "Your chair is already pulled out, Empress. Sit before the kettle loses its heat.",
+   "face": "neutral",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "text": "A thirteenth bell, gilded forgery, and commandeering my own porch furniture?! You four have escalated from mischief to full sedition!",
+   "face": "surprise",
+   "tag": "all"
+  },
+  {
+   "who": "Pip",
+   "text": "Hehe!! Best kind of sedition — it comes with spiced cake! Come on, sit down before Ember starts winding the bell again!",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "text": "I am NOT sniffling! That is — that is chimney smoke drifting over the eaves! Honestly, the draught up here is dreadful!",
+   "face": "blush",
+   "tag": "all"
+  },
+  {
+   "who": "Bramble",
+   "text": "Chimney smoke. Of course. Blow out both candles anyway, Arabella.",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "text": "(...They printed it in gold. Every impossible one of them.) Very well. Hand me the knife — nobody cuts Autumn 29's cake before its sovereign.",
+   "face": "tearful-smile",
+   "tag": "all"
+  }
+ ],
+ "birthday.arabella.3": [
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Arabella steps onto the porch in her heavy cloak with a warm mug, well ahead of the midnight bell.",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "text": "Twenty-eight days, and the wind already smells of snow. Funny — the missing day does not sting the way it used to.",
+   "face": "neutral",
+   "tag": "none"
+  },
+  {
+   "who": "",
+   "text": "Twelve slow chimes drift through the shuttered windows. Beyond the fence, the valley lies still under the first white breath of winter.",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "text": "Good evening, Autumn 29. Nobody put you in the ledger, so I have the whole quiet hill to myself.",
+   "face": "smug",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Hot tea, clean air, and my own roof overhead. Not a bad kingdom for a night.)",
+   "face": "tearful-smile",
+   "tag": "none"
+  },
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Frost glitters along the porch steps as Arabella watches the dark lane, pretending not to listen for footsteps.",
+   "tag": "some"
+  },
+  {
+   "who": "",
+   "text": "Just as the clock begins to strike twelve, two familiar lanterns swing through the gate at a brisk, businesslike trot.",
+   "tag": "some"
+  },
+  {
+   "who": "Pip",
+   "text": "Official valley tradition coming through!! Honey-pear tart, fresh from the oven, AND an autumn-leaf crown I braided myself!",
+   "face": "joy",
+   "tag": "some"
+  },
+  {
+   "who": "Ember",
+   "text": "And I hung a little copper wind-chime on your rail. Only rings once right after midnight — my official signal for the twenty-ninth!",
+   "face": "smug",
+   "tag": "some"
+  },
+  {
+   "who": "Arabella",
+   "text": "A crown of dried leaves?! Honestly, you two treat midnight like a parade ground — hold still, you are tilting it sideways!",
+   "face": "blush",
+   "tag": "some"
+  },
+  {
+   "who": "Pip",
+   "text": "There! Straight as a ruler! Happy Autumn Twenty-Nine, Arabella — now blow out the candle before Ember eats the crust!",
+   "face": "joy",
+   "tag": "some"
+  },
+  {
+   "who": "Arabella",
+   "text": "Keep your soot off my tart, Ember. ...Thank you, both of you. I mean it — now get inside before your ears freeze.",
+   "face": "tearful-smile",
+   "tag": "some"
+  },
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. A clean cloth is already spread across the garden table on the porch as the midnight hour draws near.",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "text": "(It is purely to keep frost off the timber. If anyone thinks I set the table on purpose, they can take it up with my sickle.)",
+   "face": "pout",
+   "tag": "all"
+  },
+  {
+   "who": "",
+   "text": "The Manor clock strikes twelve. Four lanterns climb the frosty lane in easy step, already talking softly over one another.",
+   "tag": "all"
+  },
+  {
+   "who": "Pip",
+   "text": "Haha, look — clean tablecloth! Autumn Twenty-Nine is a proper meadow custom now! Here, honey-chestnut cake, still warm!",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Ember",
+   "text": "Wound up a pocket chime-gear for the occasion — three brass notes right past twelve, so winter knows to wait its turn.",
+   "face": "smug",
+   "tag": "all"
+  },
+  {
+   "who": "Lumi",
+   "text": "I drew a star-chart for the uncounted hour between the seasons. Every constellation sits just a finger's width gentler tonight.",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Bramble",
+   "text": "Five cups poured. No speeches required, Arabella. Just drink while it is hot.",
+   "face": "neutral",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "text": "I was not going to make a speech! Though — if one were forced to judge, Autumn 29 is easily the finest day in this entire valley.",
+   "face": "blush",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "text": "Ahem! That is the spiced tea talking. Sit down, all four of you — the cake is not cutting itself.",
+   "face": "tearful-smile",
+   "tag": "all"
+  }
+ ],
+ "birthday.arabella.4": [
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Arabella sits on the porch step with a warm mug and a single candle she lit herself against the frost.",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "text": "Midnight soon. Look how still the fields go right before the snow takes them.",
+   "face": "neutral",
+   "tag": "none"
+  },
+  {
+   "who": "",
+   "text": "Twelve calm chimes sound from inside the Manor. The candle flame dips once in the cold breeze, then steadies.",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "text": "To Autumn 29 — unprinted, unbothered, and entirely mine.",
+   "face": "smug",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Quiet porch, steady flame, good harvest in the cellar. That is plenty.)",
+   "face": "joy",
+   "tag": "none"
+  },
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Three cups already stand in a neat row on the porch rail as midnight nears.",
+   "tag": "some"
+  },
+  {
+   "who": "",
+   "text": "Before the tall clock reaches its twelfth chime, Pip and Ember stroll through the gate without even pretending to sneak.",
+   "tag": "some"
+  },
+  {
+   "who": "Pip",
+   "text": "Aha!! Three cups already out! You didn't even try to look surprised this time, Arabella!",
+   "face": "joy",
+   "tag": "some"
+  },
+  {
+   "who": "Arabella",
+   "text": "I was airing out the cupboard! Stop grinning like that — what have you two brought under that napkin?",
+   "face": "pout",
+   "tag": "some"
+  },
+  {
+   "who": "Ember",
+   "text": "Warm plum cake and a little tin lantern with '29' punched right into the shade. Lights up the whole step!",
+   "face": "joy",
+   "tag": "some"
+  },
+  {
+   "who": "Pip",
+   "text": "Happy Autumn Twenty-Nine! Go on, pour — we brought extra spoons so nobody has to fight over the frosting!",
+   "face": "joy",
+   "tag": "some"
+  },
+  {
+   "who": "Arabella",
+   "text": "Sit down before the cake cools, you pair of regulars. ...I am glad you came.",
+   "face": "tearful-smile",
+   "tag": "some"
+  },
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. On the garden table stand five clean cups, a hot teapot, and five neatly folded napkins as midnight approaches.",
+   "tag": "all"
+  },
+  {
+   "who": "",
+   "text": "The tall clock strikes twelve. Four lanterns round the corner of the lane, unhurried, like neighbours coming home.",
+   "tag": "all"
+  },
+  {
+   "who": "Pip",
+   "text": "Five cups!! Even napkins!! Arabella, you waited up for us!",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "text": "I was conducting a crockery inventory! Five happens to be the exact size of the set — it means nothing whatsoever!",
+   "face": "blush",
+   "tag": "all"
+  },
+  {
+   "who": "Ember",
+   "text": "Sure, boss. Here — stamped a little brass token with '29' on both sides. Keeps the table anchored against winter.",
+   "face": "smug",
+   "tag": "all"
+  },
+  {
+   "who": "Lumi",
+   "text": "And a pressed silver leaf to mark the twenty-ninth page of the almanac, so it always opens straight to tonight.",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Bramble",
+   "text": "You already steeped the tea. Saves me the trouble. Happy twenty-ninth, Arabella.",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Nobody is even pretending anymore. Least of all me.) ...Thank you. Every one of you.",
+   "face": "tearful-smile",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "text": "Now stop standing in the frost and pull up your chairs. Autumn 29 does not last forever.",
+   "face": "joy",
+   "tag": "all"
+  }
+ ],
+ "birthday.arabella.usual": [
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Frost settles softly on the porch rail as Arabella sits with a warm mug and watches the dark lane.",
+   "tag": "none"
+  },
+  {
+   "who": "",
+   "text": "Inside the Manor, the tall clock counts twelve calm chimes and slips quietly into winter.",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "text": "Midnight again. Autumn 29 — still unprinted, and still mine.",
+   "face": "neutral",
+   "tag": "none"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Warm mug, quiet hill. Good night, valley.)",
+   "face": "tearful-smile",
+   "tag": "none"
+  },
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Just before midnight, two familiar lanterns bob up the frosty lane toward the Manor porch.",
+   "tag": "some"
+  },
+  {
+   "who": "Pip",
+   "text": "Made it before the last chime! Happy Autumn Twenty-Nine, Arabella — warm tart and a fresh candle, just how it ought to be!",
+   "face": "joy",
+   "tag": "some"
+  },
+  {
+   "who": "Ember",
+   "text": "Here's the spark, boss. Pull up a stool before the snow catches up with us.",
+   "face": "joy",
+   "tag": "some"
+  },
+  {
+   "who": "Arabella",
+   "text": "Right on time, both of you. Come sit — the kettle is already hot.",
+   "face": "tearful-smile",
+   "tag": "some"
+  },
+  {
+   "who": "",
+   "text": "Evening of Autumn 28. Five cups wait on the porch table as four lanterns rise along the lane and the Manor clock counts to twelve.",
+   "tag": "all"
+  },
+  {
+   "who": "Pip",
+   "text": "Happy Autumn Twenty-Nine, Arabella!! Cake's warm and nobody dropped a single crumb on the path!",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Ember",
+   "text": "Candle's lit and the wind's behaving. Couldn't ask for a cleaner midnight.",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Lumi",
+   "text": "The extra page is open in the almanac. Welcome to your day, Arabella.",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Bramble",
+   "text": "Tea is poured. Sit before the frost catches your hem.",
+   "face": "joy",
+   "tag": "all"
+  },
+  {
+   "who": "Arabella",
+   "text": "Thank you — all four of you. Sit close, and let winter wait an hour longer.",
+   "face": "tearful-smile",
+   "tag": "all"
+  }
+ ],
+ "birthday.note.pip": [
+  {
+   "who": "",
+   "text": "Pip's birthday is Spring 12. Have a Honey Tart (honey and a Sunberry) in the basket and talk to her that day. The food stalls at the market are a fair shortcut."
+  }
+ ],
+ "birthday.note.ember": [
+  {
+   "who": "",
+   "text": "Ember's birthday is Summer 8. Have Spiced Stew (a Firepepper, a turnip and an onion) in the basket and talk to her that day. Firepeppers take six days, so plant now. The food stalls at the market are a fair shortcut."
+  }
+ ],
+ "birthday.note.lumi": [
+  {
+   "who": "",
+   "text": "Lumi's birthday is Autumn 20. Have Starlight Soup (two Star Corn) in the basket and talk to her that day. The food stalls at the market are a fair shortcut."
+  }
+ ],
+ "birthday.note.bramble": [
+  {
+   "who": "",
+   "text": "Bramble's birthday is Winter 14. Have Frost Tea (a Frostbloom and honey) in the basket and talk to her that day. The food stalls at the market are a fair shortcut."
+  }
+ ],
+ "birthday.date.pip": [
+  {
+   "who": "",
+   "text": "Pip's birthday is Spring 12."
+  }
+ ],
+ "birthday.date.ember": [
+  {
+   "who": "",
+   "text": "Ember's birthday is Summer 8."
+  }
+ ],
+ "birthday.date.lumi": [
+  {
+   "who": "",
+   "text": "Lumi's birthday is Autumn 20."
+  }
+ ],
+ "birthday.date.bramble": [
+  {
+   "who": "",
+   "text": "Bramble's birthday is Winter 14."
+  }
+ ],
+ "birthday.today.pip": [
+  {
+   "who": "",
+   "text": "Today is Pip's birthday. A Honey Tart in the basket, then talk to her."
+  }
+ ],
+ "birthday.today.ember": [
+  {
+   "who": "",
+   "text": "Today is Ember's birthday. Spiced Stew in the basket, then talk to her."
+  }
+ ],
+ "birthday.today.lumi": [
+  {
+   "who": "",
+   "text": "Today is Lumi's birthday. Starlight Soup in the basket, then talk to her."
+  }
+ ],
+ "birthday.today.bramble": [
+  {
+   "who": "",
+   "text": "Today is Bramble's birthday. Frost Tea in the basket, then talk to her."
+  }
+ ],
+ "birthday.tomorrow": [
+  {
+   "who": "",
+   "text": "Tomorrow is {name}'s birthday. Have her favourite dish in the basket."
+  }
+ ],
+ "birthday.empty.pip": [
+  {
+   "who": "",
+   "text": "Pip's birthday, and no Honey Tart in the basket"
+  }
+ ],
+ "birthday.empty.ember": [
+  {
+   "who": "",
+   "text": "Ember's birthday, and no Spiced Stew in the basket"
+  }
+ ],
+ "birthday.empty.lumi": [
+  {
+   "who": "",
+   "text": "Lumi's birthday, and no Starlight Soup in the basket"
+  }
+ ],
+ "birthday.empty.bramble": [
+  {
+   "who": "",
+   "text": "Bramble's birthday, and no Frost Tea in the basket"
+  }
+ ],
+ "birthday.empty_answers": [
+  {
+   "who": "",
+   "text": "Wish her well empty-handed"
+  },
+  {
+   "who": "",
+   "text": "Come back with the present today"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "need.hollow": [
+  {
+   "who": "",
+   "text": "Raízes grossas e emaranhadas bloqueiam a descida para o Fundo Oco. Nada lá embaixo chama por Arabella hoje."
+  }
+ ],
+ "need.shrine-stair": [
+  {
+   "who": "",
+   "text": "Água escura transborda pelos degraus mais baixos da cisterna. Só a lanterna-vigia da Lumi pode despertar a comporta que drena esta escada."
+  }
+ ],
+ "need.warden-stair": [
+  {
+   "who": "",
+   "text": "Uma escada estreita coberta de geada atrás do Chalé, trancada por um selo do Conselho. Ainda não é hora de trilhá-la."
+  }
+ ],
+ "need.keep-door": [
+  {
+   "who": "",
+   "text": "Uma antiga porta de ferro selada por três brasões sombrios — raiz, cisterna e geada. É preciso alcançar os três santuários profundos antes."
+  }
+ ],
+ "need.vault-trapdoor": [
+  {
+   "who": "",
+   "text": "O alçapão do porão da Ember está trancado por baixo com três trincos de latão. O que quer que ela esconda lá ainda não pode ser aberto."
+  }
+ ],
+ "need.gate": [
+  {
+   "who": "",
+   "text": "O grande portão de ferro para o submundo se ergue silencioso e frio. Sua hora ainda não chegou."
+  }
+ ],
+ "need.orchard-gate": [
+  {
+   "who": "",
+   "text": "Um portão de madeira gasto fecha a encosta leste com uma corrente enferrujada. Árvores frutíferas e colmeias quietas esperam atrás da cerca viva."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Uma encosta de pomar de primeira, acorrentada e ociosa! Alguém na cidade guarda a escritura destas terras — decerto o Barnaby."
+  }
+ ],
+ "need.workbench": [
+  {
+   "who": "Arabella",
+   "text": "Humf. A trava de latão não se mexe, e a morsa está presa com força. Trancada.",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "Há um pequeno brasão de bigorna gravado no latão. Deve pertencer àquela fada de óculos martelando logo ali.",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Normalmente eu derreteria esse fecho com um estalo de fogo imperial. Em vez disso, meu poder está selado e estou presa com asas brilhantes.)",
+   "face": "grim"
+  },
+  {
+   "who": "Arabella",
+   "text": "Inaceitável! Quer dizer que vou mesmo ter de ir até lá e PEDIR para ela abrir?!",
+   "face": "anger"
+  }
+ ]
+}

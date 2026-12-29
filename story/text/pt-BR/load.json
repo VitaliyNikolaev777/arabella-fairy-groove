@@ -1,0 +1,76 @@
+{
+ "load.greeting": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "Spring",
+   "text": "Manhã de primavera, terra boa e ervas daninhas implorando por disciplina. Foice em punho!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "Spring",
+   "text": "Plumas de dente-de-leão já no meu parapeito. Vejamos o que Pip aprontou hoje."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "Spring",
+   "text": "Degelo novo, sulcos novos. O Solar do Nabo não se governa sozinho — de volta ao trabalho."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "Summer",
+   "text": "Sol de verão escaldante. Conferir os canais, conferir as bombas e manter Ember alimentada."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "Summer",
+   "text": "Calor perfeito para Pimenta-de-Fogo! Cada terraço vai brilhar antes do pôr do sol."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "Summer",
+   "text": "Claro demais aqui fora, mas a colheita não espera nem por uma imperatriz. Em marcha!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "Autumn",
+   "text": "Ar fresco de outono e um longo crepúsculo pela frente. Clima ideal para conservas e luz das estrelas."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "Autumn",
+   "text": "Folhas douradas pelos terraços. Hora de ceifar o que plantamos e nos preparar para a geada."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "Autumn",
+   "text": "Melões-da-Lua amadurecendo e sopa no fogão. …Não é a pior estação para despertar."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "Winter",
+   "text": "Neve nos beirais. Conferir cada Braseiro e inspecionar as Flores-de-Geada."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "Winter",
+   "text": "Vento gelado soprando da caverna outra vez. Afivele o manto e mantenha as chaleiras quentes."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "Winter",
+   "text": "O inverno tenta parar fazendas menores. Que tente a sorte no Solar do Nabo."
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "lumi_04.start": [
+  {
+   "who": "",
+   "text": "Dusk settles over Turnip Manor. Tiny gold fireflies drift out from the hedgerow toward the damp earth."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... see how they follow the smell of wet soil? If we water a path to these five jars, they will wander right in.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Catching bugs in glass jars. If my former generals could see me now.) Hmph. And why am I assisting with insect herding?",
+   "pose": "blush"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Star lanterns keep Nightcaps away from your beds, and Nightbell Aubergine loves their light. No hurry, Arabella.",
+   "pose": "calm"
+  },
+  {
+   "who": "",
+   "text": "Water a wet trail across the field to guide the fireflies into all five glass jars."
+  }
+ ],
+ "lumi_04.jars": [
+  {
+   "who": "",
+   "text": "All five glass jars glow softly on the fence post, pulsing like tiny fallen stars."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "How lovely... five quiet little moons. Come, let us set them into brass frames before the dark thickens.",
+   "pose": "joy",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Every last one captured without spilling a drop. Perimeter illumination begins now.",
+   "pose": "joy"
+  }
+ ],
+ "lumi_04.sky": [
+  {
+   "who": "",
+   "text": "Side by side by the fence, they fasten copper caps onto the glowing jars as the first real stars appear overhead.",
+   "sting": "tender"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Fireflies love dancing over watered garden rows at dusk. What did the stars look like, where you came from?",
+   "pose": "calm"
+  },
+  {
+   "who": "",
+   "text": "Arabella pauses with a brass clasp in her fingers and looks up at the wide indigo sky."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "There were none. Just a ceiling. ...It's not as though I missed what I'd never seen.",
+   "pose": "sad"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Ah... no sky at all. Only stone above your head, all that time.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Why did I even say that aloud?!) It was grand obsidian stone! Very dignified! Hand me the next jar.",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Then tonight we shall give your field plenty of stars to make up for it.",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "...Hmph. Only so the Nightcaps stay off my turnips."
+  }
+ ],
+ "lumi_04.end": [
+  {
+   "who": "",
+   "text": "Five star lanterns shine across the dark rows. Arabella does not go inside until the final wick catches steady."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "You stayed for every single one. The night suits you, Arabella.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "A commander inspects the entire perimeter before retiring. Good night, Lumi.",
+   "pose": "calm"
+  }
+ ],
+ "lumi_04.again": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Fireflies drift toward freshly watered soil and gentle footsteps. Guide five of them into the open jars."
+  }
+ ],
+ "lumi_04.goal_jars": [
+  {
+   "who": "",
+   "text": "Lead five fireflies to the jars by Lumi. They follow freshly watered rows, and they follow you."
+  }
+ ],
+ "lumi_04.reward": [
+  {
+   "who": "",
+   "text": "Five star lanterns shine across the beds. Nightcaps can no longer cross a lit field."
+  }
+ ]
+}

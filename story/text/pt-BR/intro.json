@@ -1,0 +1,87 @@
+{
+ "intro.council": [
+  {
+   "who": "",
+   "text": "No alto de um salão gelado de pedra branca, o Conselho das Fadas sentenciou Arabella—conquistadora das Fronteiras de Cinza, Imperatriz Demônio, culpada de não possuir empatia alguma."
+  },
+  {
+   "who": "Council",
+   "text": "Seu poder imperial está selado. Asas de tamanho padrão foram emitidas. Você fica exilada no Solar do Nabo até aprender a fazer amizades verdadeiras."
+  },
+  {
+   "who": "",
+   "text": "Ao lado dela, um escrivão solene deu um passo à frente carregando um único nabo pálido sobre uma almofada de veludo carmesim."
+  },
+  {
+   "who": "Council",
+   "text": "Sua raiz inicial. Assine o recibo da almofada. A almofada deve ser devolvida."
+  },
+  {
+   "who": "",
+   "text": "Nas lajes frias, diminuta e furiosa sob um feixe de luz gelada, a ex-Imperatriz encarou o legume por três segundos inteiros."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Fiquem com essa almofada ridícula e anotem o que digo—vou incendiar este tribunal inteiro com esse nabo!"
+  }
+ ],
+ "intro.wake": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Ugh... minha cabeça... Colcha de retalhos? Vigas de pinho? E por que essas ASAS brilhantes ainda estão presas nas minhas costas?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "O quarto inteiro cheira a terra úmida e nabo cru. Francamente, o gosto do Conselho para punições é deplorável."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "P-pois bem! Se estou presa nesta colina, vou administrar esta fazenda com eficiência demoníaca—não porque me importe com o que essas fadas pensam!"
+  },
+  {
+   "who": "",
+   "text": "Preso bem no poste de madeira da cama há um envelope impecável, fechado com um pesado selo de cera."
+  }
+ ],
+ "intro.valley": [
+  {
+   "who": "",
+   "text": "Ela escancara a porta da cabana para o nascer do sol. Campos em terraços descem a colina em degraus limpos, ligados por um riacho claro e pequenas pontes de madeira."
+  },
+  {
+   "who": "",
+   "text": "Abaixo do Solar, quatro telhados distantes soltam fios finos de fumaça matinal—um moinho, uma forja com roda-d'água, uma cúpula de vidro e um chalé sereno entre os pinheiros."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Repugnante! Sol dourado, passarinhos cantando, encostas suaves—é agressiva e intoleravelmente agradável!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "(...Espera. Olha o desnível daquele riacho. Com duas comportas e um canal por gravidade, dava para irrigar cada terraço antes do meio-dia.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Pare com isso, Arabella!)"
+  }
+ ],
+ "intro.controls": [
+  {
+   "who": "",
+   "text": "Mova-se com o analógico ou WASD. Use a ferramenta com X (J). Fale e abra portas com A (E). Troque de ferramenta com L1 / R1 (Q / Tab)."
+  }
+ ],
+ "intro.goal": [
+  {
+   "who": "",
+   "text": "Explore a fazenda. Alguém acena perto da lagoa."
+  }
+ ]
+}

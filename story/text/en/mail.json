@@ -1,0 +1,720 @@
+{
+ "mail.pip": [
+  {
+   "who": "Letter",
+   "text": "Hi Arabella!! Found these extra Sunberry seeds hiding behind my potting bench and saved the plumpest ones for your beds! Give them a good pep talk for me! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Left a small pot of fresh slime compost and a spare daisy cutting by your door! Don't say it's strictly logistics, just plant them somewhere sunny! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Found a whole patch of shamrocks shaped like little spades behind the mill! Pressed the luckiest one inside so your turnips grow twice as plump. Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "One of my Sunwheel Squash leaned clean over the wall to stare at your roof this morning. I think it misses getting lectured about its posture! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Left three spare clay pots by your shed door because mine multiplied overnight — or maybe I just forgot I bought them. Either way, they're yours now! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "A blue Sprout Slime followed me halfway to the village carrying a single radish like a trophy. Told him to report straight to your compost heap! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Saw the first bees waking up round the clover border today! Tell Saffron I didn't touch the hives, I only wished them a polite good morning! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "If your boots are muddy again, don't scrub them on the front step — Barnaby lent me a spare stiff brush and I tucked it under your porch bench! Pip."
+  }
+ ],
+ "mail.ember": [
+  {
+   "who": "Letter",
+   "text": "Yo, Your Majesty! Cut a few extra brass pipe couplings off today's run and figured your terraces could use 'em before I lose 'em under the anvil! Ember."
+  },
+  {
+   "who": "Letter",
+   "text": "Dropped off a hot tin of forge-roasted Firepeppers and a spare valve gasket! Eat the peppers, fit the gasket — don't mix 'em up! Ember."
+  },
+  {
+   "who": "Letter",
+   "text": "Turned an extra brass coupling on the lathe while waiting for the kettle. Fits a two-inch canal elbow — toss it in your shed before Sprocket eats it. Ember.",
+   "after": "ember_07"
+  },
+  {
+   "who": "Letter",
+   "text": "Warning: if you hear a loud pop from the forge around dusk, nobody blew up. I'm just testing a new spring valve and the wall already forgave me. Ember."
+  },
+  {
+   "who": "Letter",
+   "text": "Sprocket rolled home with a clean ribbon tied round his chassis and refused to let me untie it. If that was your handiwork, nice knot, majesty. Ember.",
+   "after": "ember_07"
+  },
+  {
+   "who": "Letter",
+   "text": "Saved you a pinch of dry graphite dust for stiff sluice hinges. Rub it on the pin and the gate shuts quieter than Bramble on fresh snow. Ember."
+  },
+  {
+   "who": "Letter",
+   "text": "Copperfall guild runner asked who brazed the ridge joints on Turnip Manor. Told him it was a demon with a very short temper and he left fast. Ember."
+  },
+  {
+   "who": "Letter",
+   "text": "Left a spare pair of leather furnace mitts on your gatepost — useful for hauling hot braziers without singing those fancy cuffs of yours. Ember."
+  }
+ ],
+ "mail.lumi": [
+  {
+   "who": "Letter",
+   "text": "Dear Arabella, the night dew lay especially bright on the Moon Cabbage leaves, so I gathered a small packet of seeds for your field before dawn. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "I copied an old star-corn seasoning note onto clean paper and tucked a pinch of dried herbs inside for your scullery shelf. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "The waxing moon cleared the ridge three minutes early tonight, or my clock is slow again. Either way, your canal water caught the silver lovely and bright. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "Found a pressed firefly wing — no, just a bit of mica — stuck to my sleeve after walking your lower terrace. I have put it in the jar with the good pebbles. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "A pair of barn owls nested under the Observatory eaves. They do not care for star-charts, though they seemed quite taken with your glow-turnip lamps. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "I brewed twice as much evening tea as one fairy can drink and fell asleep before the second cup. Please remind me to use the smaller pot next week. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "Wrote your name in the margin of my frost calendar so I would not forget which evenings you prefer the lane quiet. Do come up whenever the sky clears. Lumi.",
+   "after": "lumi_05"
+  },
+  {
+   "who": "Letter",
+   "text": "Left a clean blotter and a trimmed quill by your mailbox. Your handwriting looks much less fierce when the nib does not splutter on the downstrokes. Lumi."
+  }
+ ],
+ "mail.bramble": [
+  {
+   "who": "Letter",
+   "text": "Enclosed: Frost Carrot seeds that survived last night's freeze without flinching. Sow them before the ground hardens, and stop glaring at the weather. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Left a small tin of dried Frostbloom petals on your step. Steep them until the steam stops, and drink both cups slowly. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Checked the north fence before sunrise. Two wolf tracks stopped at your lantern line and turned back toward the pines. Your spacing holds. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "A cold snap is sliding down off the pass tomorrow night. Bank earth round the tender stems before sundown and don't tell me you forgot. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Left a bundle of split birch dry enough to light in a wet gale behind your woodshed. Keep the braziers fed and the canals won't skin over. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Saw a frost-hare sitting square in the middle of your cabbage patch chewing a leaf without a care in the world. Fix the lower latch before dusk. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "My patrol cloak snagged on a briar near the hollow and your spare mend-thread held better than guild twine. Credit where it's due. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "The snow crust along the upper terrace finally softened enough for mice to stir. Wolves will keep to the ridge this week. Sleep easy. Bramble."
+  }
+ ],
+ "mail.barnaby": [
+  {
+   "who": "Letter",
+   "text": "Miss Arabella, counted forty-one seed packets in a forty-packet crate this morning, so the spare belongs to my sharpest customer. One, two, three — enjoy! Barnaby."
+  },
+  {
+   "who": "Letter",
+   "text": "Tucked a coil of good hemp twine and a sample bag of Pearl Peas inside for Turnip Manor. Consider it a neighbourly rebate. Barnaby."
+  },
+  {
+   "who": "Letter",
+   "text": "Miss Arabella, balanced the spring books twice and your turnip yield still sits three rows taller than anybody else's on the page. Remarkable work. Barnaby."
+  },
+  {
+   "who": "Letter",
+   "text": "Set aside two sacks of fine limestone grit at the counter if your lower beds turn sour after the rain. Just tap the bell when you pass. Barnaby."
+  },
+  {
+   "who": "Letter",
+   "text": "Folks from the lower parish keep asking what secret manure Turnip Manor uses. Told them sharp glares and prompt watering. They didn't believe me. Barnaby."
+  }
+ ],
+ "mail.saffron": [
+  {
+   "who": "Letter",
+   "text": "Sweet pea, I had a spare jar of clover honey left after this morning's bake and knew you'd skip lunch if nobody stepped in. Eat properly! Saffron."
+  },
+  {
+   "who": "Letter",
+   "text": "Wrapped two warm sunberry scones in linen for your pocket, along with my old crust recipe so your scullery smells like home. Saffron."
+  },
+  {
+   "who": "Letter",
+   "text": "Sweet pea, pulled a tray of oat scones a shade too crisp for the front window, which means they're perfect for dunking in stew. Left four by your door! Saffron."
+  },
+  {
+   "who": "Letter",
+   "text": "The bees are humming loud round the clover patch since you dug that side canal — best honey run in five summers, and I know who to thank! Saffron."
+  },
+  {
+   "who": "Letter",
+   "text": "If you have any bruised Sunberries that won't make market crate, bring them round the back door. Nothing beats jam made from berries that lived a little! Saffron."
+  }
+ ],
+ "mail.nerine": [
+  {
+   "who": "Letter",
+   "text": "Skimmed past the upper creek and fished out a neat bundle of dry copper pipe somebody dropped off a Copperfall cart! Finders keepers — yours now! Nerine."
+  },
+  {
+   "who": "Letter",
+   "text": "Picked up a fresh sachet of sweet river-mint along the ferry run and popped it in your box before the next tide! Gotta dash! Nerine."
+  },
+  {
+   "who": "Letter",
+   "text": "Dropping off a stray catalogue from Copperfall — no postage owed, the clerk just wanted to know if demons really buy watering cans by the dozen! Nerine."
+  },
+  {
+   "who": "Letter",
+   "text": "Heads up, Your Majesty: the mud near the lower bridge is ankle-deep after last night's rain. Nearly lost a boot skimming over it at dawn! Nerine."
+  },
+  {
+   "who": "Letter",
+   "text": "Pinned a fresh timetable on the square board! If you need a parcel sent up the pass before sundown, wave a red cloth off your porch rail! Nerine."
+  }
+ ],
+ "mail.vesper": [
+  {
+   "who": "Letter",
+   "text": "Enclosed is a small vial of Rootway salve for sickle blisters and minor slime burns. Do report back if it turns your knuckles faintly violet. Vesper."
+  },
+  {
+   "who": "Letter",
+   "text": "I dried an excess batch of harmless glowcap spores for your compost pit. Vigorous fungal growth guaranteed — you are welcome. Vesper."
+  },
+  {
+   "who": "Letter",
+   "text": "Arabella, the dried glowcaps you brought last week distilled into the clearest tonic of the season. I have reserved two labelled phials for your cupboard. Vesper."
+  },
+  {
+   "who": "Letter",
+   "text": "Should the damp chill settle into your knuckles after long hours at the sluice, steep dandelion root with a sliver of ginger before bed. Vesper."
+  },
+  {
+   "who": "Letter",
+   "text": "One of my mortar pestles cracked in the cold, and Ember repaired the collar with brass. This valley mends itself remarkably well lately. Vesper."
+  }
+ ],
+ "mail.rivet": [
+  {
+   "who": "Letter",
+   "text": "Forged one extra whetstone. Fine grit. Keep that sickle edge honest. Rivet."
+  },
+  {
+   "who": "Letter",
+   "text": "Spare brass bolt for your terrace pump. Tested twice. Don't strip it. Rivet."
+  },
+  {
+   "who": "Letter",
+   "text": "Fresh bar stock off the pass wagon this morning. Good clean brass, no slag. Holding two lengths back in case Turnip Manor needs valve work. Rivet."
+  },
+  {
+   "who": "Letter",
+   "text": "Guild assessor stopped by asking whether the valley demon pays fair coin. Told him you pay on the nail and don't waste breath. He moved along. Rivet."
+  },
+  {
+   "who": "Letter",
+   "text": "Sharpened your spare sickle edge on the wet wheel while the forge cooled. Mind your thumbs when you pull it from the canvas wrap. Rivet."
+  }
+ ],
+ "mail.maris": [
+  {
+   "who": "Letter",
+   "text": "Lady Arabella, enclosed is a guild-certified pressure washer from my test bench. A farm with clean accounts deserves clean seals. Maris."
+  },
+  {
+   "who": "Letter",
+   "text": "I compiled a brief table of winter pipe clearances for three-terrace estates and included a spare brass shim for your workbench. Maris."
+  },
+  {
+   "who": "Letter",
+   "text": "Picked up a roll of stout waxed canvas from a passing tinker — keeps rain off seed sacks better than oilcloth. Saved a yard for your shed! Maris."
+  },
+  {
+   "who": "Letter",
+   "text": "Three traders from the high road asked after Golden Glow Turnips this week! Keep growing them like that and Copperfall will have to widen the market stall. Maris."
+  },
+  {
+   "who": "Letter",
+   "text": "Left a tin of beeswax polish by your gate — rub a dab on wooden tool handles before winter and they won't raise a single splinter. Maris."
+  }
+ ],
+ "mail.chime": [
+  {
+   "who": "Letter",
+   "text": "Hi Arabella!! I filed this tiny brass gear-charm during lunch break and didn't chip a single tooth! Put it on your bench or feed it to Sprocket! Chime.",
+   "after": "ember_07"
+  },
+  {
+   "who": "Letter",
+   "text": "Sent down a packet of copper rivets and my sketch of the Copperfall brass duck! Tell Ember I remembered to check the two-millimetre clearance! Chime."
+  },
+  {
+   "who": "Letter",
+   "text": "Timed the valley mill bell against my bench escapement today and we are only two seconds apart! Drop by if your pocket watch needs a trim. Chime."
+  },
+  {
+   "who": "Letter",
+   "text": "Sprocket visited my counter, stared at a pendulum for twenty full minutes, and left me a shiny brass washer as payment. Charming little fellow! Chime.",
+   "after": "ember_07"
+  },
+  {
+   "who": "Letter",
+   "text": "Tucked three tiny cotter pins into this envelope — the exact size that always pings off into the grass when you tighten a sprinkler head. Chime."
+  }
+ ],
+ "mail.pip.groove": [
+  {
+   "who": "Letter",
+   "text": "Weekly farm swap from Sunleaf!! Tucked extra Arabella's Scowl seeds and a warm honey biscuit inside — don't stare at the petals or they'll hide! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Picked the brightest meadow dandelions along our shared ridge and left a basket of fresh compost by your gate! Best partner in the Groove! Pip."
+  }
+ ],
+ "mail.ember.groove": [
+  {
+   "who": "Letter",
+   "text": "Weekly forge drop, co-inventor! Spare brass fittings and a fresh tin of Spiced Stew spices so your stove never goes mild! Ember."
+  },
+  {
+   "who": "Letter",
+   "text": "Tuned up a spare sprocket wheel for our little metal helper and slipped two Copper Onion bulbs in the parcel! See you at supper! Ember."
+  }
+ ],
+ "mail.lumi.groove": [
+  {
+   "who": "Letter",
+   "text": "A quiet weekly parcel from the Observatory: fresh Star Corn kernels and a pressed silver leaf from last night's walk under our shared flame. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "Left a small jar of Nightbell ink and two clean sheets of paper by your door, in case you wish to write your own chapter of the Groove. Lumi."
+  }
+ ],
+ "mail.bramble.groove": [
+  {
+   "who": "Letter",
+   "text": "Weekly chalet delivery: fresh-dried Frostbloom petals and two crisp Frost Carrots from the snow orchard. Steep slowly. Stop hurrying. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Enclosed a small pouch of winter honey and a clean tea cloth. Your chair by the stove remains open whenever you tire of commanding turnips. Bramble."
+  }
+ ],
+ "mail.pip.year2": [
+  {
+   "who": "Letter",
+   "text": "Can you believe it's been a whole year since you yelled at your very first turnip?! Look out your window — even the fence dandelions lean toward the house now! Pip."
+  },
+  {
+   "who": "Letter",
+   "text": "Saved a whole jar of Arabella's Scowl seeds from last season's strongest clump. Next spring we're planting a border all the way to the bridge! Pip.",
+   "after": "pip_10"
+  }
+ ],
+ "mail.ember.year2": [
+  {
+   "who": "Letter",
+   "text": "Second year of the Moon Pump running and not a single gasket blown! Put our nameplate polish on your list — partners have to keep standards up! Ember.",
+   "after": "ember_10"
+  },
+  {
+   "who": "Letter",
+   "text": "Cleaned out the cellar and turned half the old scrap shelves into proper pipe racks. Funny how much brighter a room gets once you actually finish things. Ember.",
+   "after": "ember_08"
+  }
+ ],
+ "mail.lumi.year2": [
+  {
+   "who": "Letter",
+   "text": "I opened a second volume of valley notes this morning and realised your name sits on nearly every page of the first. Thank you for staying in the margin, Arabella. Lumi."
+  },
+  {
+   "who": "Letter",
+   "text": "The shared lantern burned clear through every storm of our first year together. Not one memory lost to the dark — and I still remember your scowl best of all. Lumi.",
+   "after": "lumi_09"
+  }
+ ],
+ "mail.bramble.year2": [
+  {
+   "who": "Letter",
+   "text": "One full winter under our belt and the ridge wolves stayed fed, the orchards stayed green, and nobody froze a single canal. Not bad for an exiled sovereign. Bramble."
+  },
+  {
+   "who": "Letter",
+   "text": "Brewed a double pot of Frost Tea to mark your second year in the valley. Come up the ridge before dusk or I'll drink your share out of principle. Bramble."
+  }
+ ],
+ "mail.barnaby.year2": [
+  {
+   "who": "Letter",
+   "text": "Turnip Manor's second ledger opens clean and well in the black, Miss Arabella. Folks don't even call it the old ruin anymore — just your place. Barnaby."
+  },
+  {
+   "who": "Letter",
+   "text": "Told the valley council we ought to carve a second peg by the market door for your basket. One year makes a neighbour. Two years makes family. Barnaby."
+  }
+ ],
+ "mail.saffron.year2": [
+  {
+   "who": "Letter",
+   "text": "Second year on the hill, sweet pea! Baked a special double-crust honey pie to celebrate — and yes, I already know you'll say you're only taking it for the calories. Saffron."
+  },
+  {
+   "who": "Letter",
+   "text": "My kitchen window smells twice as good since your orchard and herb rows took hold. Here's to another year of pretending you don't like warm scones! Saffron."
+  }
+ ],
+ "mail.nerine.year2": [
+  {
+   "who": "Letter",
+   "text": "Happy Year Two at Turnip Manor! My satchel is three times heavier than last spring because half the valley writes to you now — not complaining! Nerine."
+  },
+  {
+   "who": "Letter",
+   "text": "Remember when I used to drop your post and sprint down the lane? Now I linger for a cup of water and a glare. Progress! Nerine."
+  }
+ ],
+ "mail.vesper.year2": [
+  {
+   "who": "Letter",
+   "text": "A second year of calm seasons and well-tended herbs is no small miracle, Arabella. My shelves have never been fuller, nor my evenings more restful. Vesper."
+  },
+  {
+   "who": "Letter",
+   "text": "Should anyone from Copperfall inquire after the valley's finest grower of medicinal roots, I no longer hesitate before giving them directions up your hill. Vesper."
+  }
+ ],
+ "mail.rivet.year2": [
+  {
+   "who": "Letter",
+   "text": "Second year watching your pipework hold through thaw and freeze. Solid brass, honest joints. You've earned a permanent tab at my forge. Rivet."
+  },
+  {
+   "who": "Letter",
+   "text": "Pass folk used to ask whether the demon would burn the town down. Now they ask whether you'll sell them pump blueprints. Quiet victory. Rivet.",
+   "after": "ember_09"
+  }
+ ],
+ "mail.maris.year2": [
+  {
+   "who": "Letter",
+   "text": "Year two and your crops still clear my market bench before noon! If you ever decide to raise your prices, warn me first so I can brace the shoppers! Maris."
+  },
+  {
+   "who": "Letter",
+   "text": "Put a little brass bell on my stall in honour of Turnip Manor's second harvest — rings every time a customer asks for your Glow Turnips. Maris."
+  }
+ ],
+ "mail.chime.year2": [
+  {
+   "who": "Letter",
+   "text": "Three hundred and sixty-five ticks of the grand calendar since you first walked into Copperfall, give or take our curious twenty-eight-day seasons! Glad you stayed! Chime."
+  },
+  {
+   "who": "Letter",
+   "text": "Your farm pumps keep steadier rhythm than half the clocks in the Guild hall. Any time you need a spare pinion for Year Two, it's on the house! Chime."
+  }
+ ],
+ "mail.council": [
+  {
+   "who": "Letter",
+   "text": "NOTICE 01: Exiled Sovereign Arabella is reminded Turnip Manor is probationary soil. Unauthorized canal digging, magic surges, or menacing local flora is strictly prohibited. Fairy Council."
+  },
+  {
+   "who": "Letter",
+   "text": "NOTICE 02: Our surveyor reports you dug forty yards of masonry canals anyway, improving meadow drainage sixty percent. This is irregular compliance. Cease improving things. Fairy Council."
+  },
+  {
+   "who": "Letter",
+   "text": "NOTICE 03: Why is an uncatalogued ditch dandelion entered in the official Bloom Roll under your countersignature? The archivist has gone to lie down with a cold cloth. Fairy Council.",
+   "after": "pip_09"
+  },
+  {
+   "who": "Letter",
+   "text": "NOTICE 04: The Copperfall Guild forwarded your Moon Pump patent with a compliment. Exiled demons are meant to brood in damp cellars, not solve municipal hydraulics. Fairy Council.",
+   "after": "ember_09"
+  },
+  {
+   "who": "Letter",
+   "text": "NOTICE 05: Three village petitions arrived demanding we stop sending stern letters because you lowered turnip prices. We are opening a committee to feel uneasy. Fairy Council."
+  },
+  {
+   "who": "Letter",
+   "text": "NOTICE 06: Regarding the unauthorized Midwinter Bloom on your sill — our botanist insists it is impossible, yet requests one cutting for the royal conservatory if convenient. Fairy Council.",
+   "after": "bramble_10"
+  },
+  {
+   "who": "Letter",
+   "text": "NOTICE 07: The High Clerk asks privately whether Saffron's Honey Tart recipe truly requires two spoons of clover honey or three. Disregard the seal. This is an unofficial inquiry. Fairy Council Clerk."
+  },
+  {
+   "who": "Letter",
+   "text": "NOTICE 08: File closed. Probation revoked by unanimous exhaustion. Turnip Manor is hereby deeded permanent freehold to Arabella. Please stop outperforming our agricultural ministry. Fairy Council.",
+   "after": "ending_good"
+  }
+ ],
+ "mail.fix.pip": [
+  {
+   "who": "Letter",
+   "text": "Left a small pot of fresh slime compost and a packet of Dandelion seeds by your door! Don't say it's strictly logistics, just plant them somewhere sunny! Pip.",
+   "tag": "Left a small pot of fresh"
+  },
+  {
+   "who": "Letter",
+   "text": "Found the luckiest little clover patch behind the mill, so I tucked extra Golden Glow Turnip seeds inside for your rows! Grow them twice as plump! Pip.",
+   "tag": "Found a whole patch of shamrocks"
+  },
+  {
+   "who": "Letter",
+   "text": "Weekly farm swap from Sunleaf!! Tucked extra Sunberry seeds and a little jar of clover Honey inside — don't pretend you won't bake with them! Pip.",
+   "tag": "Weekly farm swap from Sunleaf!! Tucked"
+  },
+  {
+   "who": "Letter",
+   "text": "Saved a whole pouch of Sunwheel Squash seeds from last season's proudest vine! Next spring we're lining a whole border all the way to the bridge! Pip.",
+   "tag": "Saved a whole jar of Arabella's"
+  }
+ ],
+ "mail.fix.lumi": [
+  {
+   "who": "Letter",
+   "text": "I copied an old star-corn seasoning note onto clean paper and tucked a packet of Star Corn seeds inside for your spring furrow. Lumi.",
+   "tag": "I copied an old star-corn seasoning"
+  }
+ ],
+ "mail.fix.maris": [
+  {
+   "who": "Letter",
+   "text": "Lady Arabella, enclosed is a small Dew rebate from my market ledger. A farm with clean accounts deserves prompt settlement. Maris.",
+   "tag": "Lady Arabella, enclosed is a guild-certified"
+  },
+  {
+   "who": "Letter",
+   "text": "I compiled a brief table of winter pipe clearances for three-terrace estates and sent over a neat stack of seasoned Wood for your workbench. Maris.",
+   "tag": "I compiled a brief table of"
+  },
+  {
+   "who": "Letter",
+   "text": "Picked up a fine sack of milled Flour from a passing pass-trader — keeps dry all winter and bakes like velvet. Saved a portion for your larder! Maris.",
+   "tag": "Picked up a roll of stout"
+  }
+ ],
+ "mail.fix2.chime": [
+  {
+   "tag": "Hi Arabella!! I filed this",
+   "text": "Hi Arabella!! I cut 1 Glass Pane clean off a spare clock face during lunch break without a single chip! Use it on a cold frame or your bench! Chime."
+  },
+  {
+   "tag": "Sent down a packet of",
+   "text": "Sent down 2 Copper pipes cut neat and true on my lathe! Tell Ember I remembered to check the two-millimetre clearance on both ends! Chime."
+  },
+  {
+   "tag": "Tucked three tiny cotter pins",
+   "text": "Left 1 Sprinkler I tuned on my bench so the spinning brass head won't ping loose into the grass when you tighten it! Happy watering! Chime."
+  }
+ ],
+ "mail.fix2.ember": [
+  {
+   "tag": "Saved you a pinch of",
+   "text": "Saved you 1 Ember Oil from my test rack, Your Majesty! Rub it on your sickle blade for fire on the edge all day — beats cold steel by a mile! Ember."
+  },
+  {
+   "tag": "Left a spare pair of",
+   "text": "Left 3 Wood stacked dry by your gatepost, Your Majesty — good seasoned firewood for your steam pump or braziers without singeing those fancy cuffs! Ember."
+  }
+ ],
+ "mail.fix2.lumi": [
+  {
+   "tag": "Left a clean blotter and",
+   "text": "Left 1 Lantern Oil beside your mailbox. Rub a drop along your sickle blade for steady light on the edge all day — and gentler evenings in the dark. Lumi."
+  },
+  {
+   "tag": "Left a small jar of",
+   "text": "Left 2 Nightbell Aubergines by your door — ripe and deep violet, ready to press into ink of your own if you wish to write a chapter of the Groove. Lumi."
+  }
+ ],
+ "mail.fix2.maris": [
+  {
+   "tag": "Left a tin of beeswax",
+   "text": "Left 1 Honey by your gate from a clean orchard batch — good clover weight, sealed tight for winter baking or tea. Fair trade for your last harvest! Maris."
+  }
+ ],
+ "mail.fix2.nerine": [
+  {
+   "tag": "Picked up a fresh sachet",
+   "text": "Snagged 1 River Oil along the ferry run and popped it in your box before the next tide — rub it on your sickle for water on the blade all day! Gotta dash! Nerine."
+  }
+ ],
+ "mail.fix2.pip": [
+  {
+   "tag": "If your boots are muddy",
+   "text": "If your boots are muddy again, put that good dirt to work! Left 2 Slime compost by your porch bench to give your favorite sprouts a whole extra day! Pip."
+  }
+ ],
+ "mail.fix2.rivet": [
+  {
+   "tag": "Forged one extra whetstone. Fine",
+   "text": "Cut 3 Stone from the pass quarry. Clean grain, square edges. Useful for walls or paths. Rivet."
+  },
+  {
+   "tag": "Spare brass bolt for your",
+   "text": "Brazed 2 Copper pipes for your terrace pump. Pressure-tested twice. Don't bend them. Rivet."
+  }
+ ],
+ "mail.fix2.saffron": [
+  {
+   "tag": "Wrapped two warm sunberry scones",
+   "text": "Wrapped 2 Honey Tarts in clean linen for your pocket, sweet pea — fresh honey and Sunberries baked till the crust sings! Saffron."
+  },
+  {
+   "tag": "Sweet pea, pulled a tray",
+   "text": "Sweet pea, milled a fresh batch at dawn and set 2 Flour by your door — fine soft grind, just right for crusts and thickening winter stew! Saffron."
+  },
+  {
+   "tag": "Second year on the hill,",
+   "text": "Second year on the hill, sweet pea! Baked 1 Honey Tart to celebrate — and yes, I already know you'll say you're only taking it for the calories! Saffron."
+  }
+ ],
+ "mail.fix2.vesper": [
+  {
+   "tag": "Enclosed is a small vial",
+   "text": "Enclosed are 2 Glowcaps dried on my upper rack — useful for luminous ink, clear tonics, or reminding you the Rootway has its gentler harvests. Vesper."
+  },
+  {
+   "tag": "Arabella, the dried glowcaps you",
+   "text": "Arabella, your last harvest distilled cleanly into 1 Thorn Oil for your cupboard. Brush it onto your sickle blade for sprout power all day. Vesper."
+  }
+ ],
+ "mail.fix3.chime": [
+  {
+   "tag": "Hi Arabella!! I filed this",
+   "text": "Hi Arabella!! I cut a clear Glass Pane off a spare clock face during lunch break without chipping a single edge! Pop it in a cold frame or save it for your bench! Chime."
+  },
+  {
+   "tag": "Sent down a packet of",
+   "text": "Sent down two lengths of Copper pipe trimmed neat and true on my lathe! Tell Ember I remembered to check the two-millimetre clearance on both ends! Chime."
+  },
+  {
+   "tag": "Tucked three tiny cotter pins",
+   "text": "Left a Sprinkler I tuned on my bench so the spinning brass head won't ping loose into the grass when you tighten it! Happy watering! Chime."
+  }
+ ],
+ "mail.fix3.ember": [
+  {
+   "tag": "Saved you a pinch of",
+   "text": "Saved you a flask of Ember Oil off my test rack, Your Majesty! Rub it on your sickle blade for fire on the edge all day — beats cold steel by a mile! Ember."
+  },
+  {
+   "tag": "Left a spare pair of",
+   "text": "Left three dry bundles of Wood stacked by your gatepost, Your Majesty — good seasoned firewood for your steam pump or braziers without singeing those fancy cuffs! Ember."
+  }
+ ],
+ "mail.fix3.lumi": [
+  {
+   "tag": "Left a clean blotter and",
+   "text": "Left a small flask of Lantern Oil beside your mailbox. Rub a drop along your sickle blade for steady light on the edge all day — and gentler evenings in the dark. Lumi."
+  },
+  {
+   "tag": "Left a small jar of",
+   "text": "Left two ripe Nightbell Aubergines by your door — deep violet and heavy with juice, ready to press into ink of your own if you wish to write a chapter of the Groove. Lumi."
+  }
+ ],
+ "mail.fix3.maris": [
+  {
+   "tag": "Left a tin of beeswax",
+   "text": "Left a jar of Honey by your gate from a clean orchard batch — good clover weight, sealed tight for winter baking or tea. Fair trade for your last harvest! Maris."
+  }
+ ],
+ "mail.fix3.nerine": [
+  {
+   "tag": "Picked up a fresh sachet",
+   "text": "Snagged a flask of River Oil along the ferry run and popped it in your box before the next tide — rub it on your sickle for water on the blade all day! Gotta dash! Nerine."
+  }
+ ],
+ "mail.fix3.pip": [
+  {
+   "tag": "If your boots are muddy",
+   "text": "If your boots are muddy again, put that good dirt to work! Left two pots of Slime compost under your porch bench to give your favorite sprouts a whole extra day! Pip."
+  }
+ ],
+ "mail.fix3.rivet": [
+  {
+   "tag": "Forged one extra whetstone. Fine",
+   "text": "Cut three good Stones from the pass quarry. Clean grain, square edges. Useful for walls or paths. Rivet."
+  },
+  {
+   "tag": "Spare brass bolt for your",
+   "text": "Brazed two lengths of Copper pipe for your terrace pump. Pressure-tested twice. Don't bend them. Rivet."
+  }
+ ],
+ "mail.fix3.saffron": [
+  {
+   "tag": "Wrapped two warm sunberry scones",
+   "text": "Wrapped two warm Honey Tarts in clean linen for your pocket, sweet pea — fresh honey and Sunberries baked till the crust sings! Saffron."
+  },
+  {
+   "tag": "Sweet pea, pulled a tray",
+   "text": "Sweet pea, milled a fresh batch at dawn and set two bags of Flour by your door — fine soft grind, just right for crusts and thickening winter stew! Saffron."
+  },
+  {
+   "tag": "Second year on the hill,",
+   "text": "Second year on the hill, sweet pea! Baked a Honey Tart to celebrate — and yes, I already know you'll say you're only taking it for the calories! Saffron."
+  }
+ ],
+ "mail.fix3.vesper": [
+  {
+   "tag": "Enclosed is a small vial",
+   "text": "Enclosed are two dried Glowcaps from my upper rack — useful for luminous ink, clear tonics, or reminding you the Rootway has its gentler harvests. Vesper."
+  },
+  {
+   "tag": "Arabella, the dried glowcaps you",
+   "text": "Arabella, your last harvest distilled cleanly into a phial of Thorn Oil for your cupboard. Brush it onto your sickle blade for sprout power all day. Vesper."
+  }
+ ],
+ "mail.note_flag": [
+  {
+   "who": "",
+   "text": "The mailbox flag is up."
+  }
+ ],
+ "mail.note_flags": [
+  {
+   "who": "",
+   "text": "The mailbox flag is up: {n} letters."
+  }
+ ]
+}

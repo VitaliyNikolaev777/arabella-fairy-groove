@@ -1,0 +1,173 @@
+{
+ "prompt.move": [
+  {
+   "who": "",
+   "text": "Caminhe pela fazenda e pelas trilhas para explorar o vale."
+  }
+ ],
+ "prompt.tool": [
+  {
+   "who": "",
+   "text": "Pressione {prev} ou {next} para trocar a ferramenta em sua mão."
+  }
+ ],
+ "prompt.hoe": [
+  {
+   "who": "",
+   "text": "Pressione {use} com a Enxada para arar a terra ou arrancar cardos."
+  }
+ ],
+ "prompt.sow": [
+  {
+   "who": "",
+   "text": "Escolha sementes com {prev} ou {next} e pressione {use} na terra arada."
+  }
+ ],
+ "prompt.water": [
+  {
+   "who": "",
+   "text": "Pressione {use} perto da água para encher o Regador e regar o solo."
+  }
+ ],
+ "prompt.harvest": [
+  {
+   "who": "",
+   "text": "Pressione {use} com a Foice nas plantações maduras para colhê-las."
+  }
+ ],
+ "prompt.sickle": [
+  {
+   "who": "",
+   "text": "Pressione {use} para golpear com a Foice. Segure {use} para carregar Ceifar."
+  }
+ ],
+ "prompt.brace": [
+  {
+   "who": "",
+   "text": "Segure {brace} para usar Guarda. Pressione na hora do impacto para atordoar."
+  }
+ ],
+ "prompt.hop": [
+  {
+   "who": "",
+   "text": "Pressione {hop} para saltar sobre canais, fendas e golpes baixos."
+  }
+ ],
+ "prompt.wrath": [
+  {
+   "who": "",
+   "text": "Pressione {wrath} com a Ira cheia para ativar a Chama Demoníaca."
+  }
+ ],
+ "prompt.bond": [
+  {
+   "who": "",
+   "text": "Pressione {bond} para chamar o golpe característico do seu aliado em combate."
+  }
+ ],
+ "prompt.eat": [
+  {
+   "who": "",
+   "text": "Pressione {eat} para comer o prato selecionado na cesta de almoço."
+  }
+ ],
+ "prompt.basket": [
+  {
+   "who": "",
+   "text": "Pressione {basket} para alternar para o próximo prato da cesta."
+  }
+ ],
+ "prompt.talk": [
+  {
+   "who": "",
+   "text": "Pressione {interact} perto de um vizinho para conversar ou dar um presente."
+  }
+ ],
+ "prompt.door": [
+  {
+   "who": "",
+   "text": "Pressione {interact} diante de uma porta para entrar ou sair."
+  }
+ ],
+ "prompt.sleep": [
+  {
+   "who": "",
+   "text": "Pressione {interact} ao lado da cama do Solar para dormir até de manhã."
+  }
+ ],
+ "prompt.menu": [
+  {
+   "who": "",
+   "text": "Pressione {menu} para ver corações, tarefas, bolsa, notas do mapa e ajustes."
+  }
+ ],
+ "prompt.canal": [
+  {
+   "who": "",
+   "text": "Pressione {use} com a Pá de canal para cavar um canal de água."
+  }
+ ],
+ "prompt.pipe": [
+  {
+   "who": "",
+   "text": "Selecione o Cano de cobre e pressione {use} para estender o encanamento."
+  }
+ ],
+ "prompt.pump": [
+  {
+   "who": "",
+   "text": "Coloque uma bomba perto da água com {use} para acionar canos próximos."
+  }
+ ],
+ "prompt.cook": [
+  {
+   "who": "",
+   "text": "Pressione {interact} no fogão da copa para cozinhar suas colheitas."
+  }
+ ],
+ "prompt.map": [
+  {
+   "who": "",
+   "text": "Siga pela estrada a oeste da fazenda para abrir o mapa."
+  }
+ ],
+ "prompt.gift": [
+  {
+   "who": "",
+   "text": "Selecione um prato com {basket} e pressione {interact} para presenteá-lo."
+  }
+ ],
+ "prompt.scoop": [
+  {
+   "who": "",
+   "text": "Enfraqueça um slime até atordoá-lo e pressione {interact} para recolhê-lo."
+  }
+ ],
+ "prompt.harm": [
+  {
+   "who": "",
+   "tag": "burning",
+   "text": "Queimadura drena Vida rápido — continue se movendo ou aperte {hop} para apagar as chamas."
+  },
+  {
+   "who": "",
+   "tag": "chilled",
+   "text": "Frio deixa cada passo e golpe mais lento — coma um prato quente ou chegue perto de um braseiro."
+  },
+  {
+   "who": "",
+   "tag": "frozen",
+   "text": "Congelada, Arabella fica presa no gelo — aperte {use} ou {hop} rápido para se soltar."
+  },
+  {
+   "who": "",
+   "tag": "rooted",
+   "text": "Enraizada, fica presa ao chão — aperte {use} com a Foice para cortar as raízes."
+  },
+  {
+   "who": "",
+   "tag": "poisoned",
+   "text": "Veneno consome Vida aos poucos — tome Remédio de Pólen para curar na hora."
+  }
+ ]
+}

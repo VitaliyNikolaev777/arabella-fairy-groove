@@ -1,0 +1,343 @@
+{
+ "farm.fainted": [
+  {
+   "who": "",
+   "text": "Os joelhos de Arabella cedem… Tudo escurece."
+  }
+ ],
+ "farm.fell_asleep": [
+  {
+   "who": "",
+   "text": "Arabella dormiu de pé…"
+  }
+ ],
+ "farm.goal_first_frost": [
+  {
+   "who": "",
+   "text": "A primeira geada. Algo junto à porta do Solar ficou escuro, e alguém de branco está parado diante disso."
+  }
+ ],
+ "farm.note_visiting": [
+  {
+   "who": "",
+   "text": "A visit to an earlier day: nothing here is kept (Settings, Test: travel back)"
+  }
+ ],
+ "farm.note_dry": [
+  {
+   "who": "",
+   "text": "{n} canteiros secos por falta de água na fonte"
+  }
+ ],
+ "farm.note_snow": [
+  {
+   "who": "",
+   "text": "nevando"
+  }
+ ],
+ "farm.note_rain": [
+  {
+   "who": "",
+   "text": "chuva regou todos os canteiros"
+  }
+ ],
+ "farm.note_still": [
+  {
+   "who": "",
+   "text": "sem vento hoje"
+  }
+ ],
+ "farm.note_wilted": [
+  {
+   "who": "",
+   "text": "{n} plantas murcharam de sede"
+  }
+ ],
+ "farm.note_asleep": [
+  {
+   "who": "",
+   "text": "{n} plantas aguardam sua estação"
+  }
+ ],
+ "farm.note_wood": [
+  {
+   "who": "",
+   "text": "a bomba a vapor queimou {n} Lenha"
+  }
+ ],
+ "farm.note_stagnant": [
+  {
+   "who": "",
+   "text": "água parada num canal sem saída. Feche o circuito ou abra uma saída"
+  }
+ ],
+ "farm.note_drained": [
+  {
+   "who": "",
+   "text": "o Brejo Baixo secou e revelou terra preta e fértil"
+  }
+ ],
+ "farm.note_draining": [
+  {
+   "who": "",
+   "text": "o brejo está secando. Dia {n} de 3"
+  }
+ ],
+ "farm.note_sprocket": [
+  {
+   "who": "",
+   "text": "Sprocket regou {beds} canteiros e colheu {crops} plantas"
+  }
+ ],
+ "farm.note_basket": [
+  {
+   "who": "",
+   "text": "perdeu {n} pratos da cesta"
+  }
+ ],
+ "farm.note_spoiled": [
+  {
+   "who": "",
+   "text": "{n} pratos velhos estragaram"
+  }
+ ],
+ "farm.note_frozen": [
+  {
+   "who": "",
+   "text": "geada matou {n} plantas"
+  }
+ ],
+ "farm.note_frost": [
+  {
+   "who": "",
+   "text": "geada no chão"
+  }
+ ],
+ "farm.note_frost_tonight": [
+  {
+   "who": "",
+   "text": "Bramble avisa que vai gear esta noite"
+  }
+ ],
+ "farm.hop_wide": [
+  {
+   "who": "",
+   "text": "Dois quadrados de água é longe demais para saltar. Uma passarela atravessa."
+  }
+ ],
+ "farm.hop_pipe": [
+  {
+   "who": "",
+   "text": "Canos se saltam, não se atravessam andando: {button}"
+  }
+ ],
+ "farm.hop_canal": [
+  {
+   "who": "",
+   "text": "Canais se saltam, não se atravessam a pé: {button}"
+  }
+ ],
+ "farm.source_spent": [
+  {
+   "who": "",
+   "text": "{source} não tem mais o que dar: {n} canteiros junto à água ficam secos. Uma fonte maior ou um reservatório os alimentaria."
+  }
+ ],
+ "farm.marsh_found": [
+  {
+   "who": "",
+   "text": "O pântano encontrou o riacho. Deixe o canal aberto por três manhãs e ele virará terra seca."
+  }
+ ],
+ "farm.marsh_lost": [
+  {
+   "who": "",
+   "text": "O pântano ficou isolado de novo: {why}"
+  }
+ ],
+ "farm.gully": [
+  {
+   "who": "",
+   "text": "O riacho corre na ravina, bem abaixo deste terraço: um canal aqui em cima não o alcança. Cave no terraço inferior ou eleve a água com bomba e canos."
+  }
+ ],
+ "farm.wall_stays": [
+  {
+   "who": "",
+   "text": "O muro do terraço fica. A água desce de terraço por canos: qualquer bomba ligada empurra para baixo, e canos sobem e descem o muro."
+  }
+ ],
+ "farm.night_seed": [
+  {
+   "who": "",
+   "text": "{crop} não tolera o sol. Semeie ao anoitecer."
+  }
+ ],
+ "farm.lantern_circle": [
+  {
+   "who": "",
+   "text": "Semeie no círculo de luz da lanterna de Lumi."
+  }
+ ],
+ "farm.thistle_hoe": [
+  {
+   "who": "",
+   "text": "Tsc… Pip jamais me deixaria esquecer. Use a enxada para tirar isso."
+  }
+ ],
+ "farm.jar_filled": [
+  {
+   "who": "",
+   "text": "Um vaga-lume pousa no pote. {n} de 5"
+  }
+ ],
+ "farm.wave": [
+  {
+   "who": "",
+   "text": "Onda {n} de {of}"
+  }
+ ],
+ "farm.sprocket_brought": [
+  {
+   "who": "",
+   "text": "Sprocket: {what}"
+  }
+ ],
+ "farm.lily_picked": [
+  {
+   "who": "",
+   "text": "+1 Lírio-de-Geada. A planta volta a florir amanhã."
+  }
+ ],
+ "farm.compost_wait": [
+  {
+   "who": "",
+   "text": "Os slimes ainda mastigam sem parar. Recolha o adubo amanhã."
+  }
+ ],
+ "farm.compost_got": [
+  {
+   "who": "",
+   "text": "+2 Adubo de slime. Um deles balança em saudação estritamente profissional."
+  }
+ ],
+ "farm.honey_wait": [
+  {
+   "who": "",
+   "text": "As colmeias ainda zumbem nos favos novos. Volte amanhã."
+  }
+ ],
+ "farm.frost_shut": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Um sopro gelado congela até os cílios. Só se entra quando o inverno cobre as encostas ou um braseiro aceso mostra o caminho."
+  }
+ ],
+ "farm.pep_grew": [
+  {
+   "who": "",
+   "text": "Cresceu uma fase. Puro terror disciplinado."
+  },
+  {
+   "who": "",
+   "text": "O broto fica reto na hora feito recruta novo e salta um estágio inteiro."
+  },
+  {
+   "who": "",
+   "text": "Assustado até obedecer, o broto cresce um estágio inteiro e finge que já ia fazer isso mesmo."
+  },
+  {
+   "who": "",
+   "text": "O broto treme, alinha as folhas em sentido e avança um estágio inteiro sob ordem."
+  },
+  {
+   "who": "",
+   "text": "Um farfalhar seco, uma continência contrariada, e o broto salta um estágio inteiro."
+  },
+  {
+   "who": "",
+   "text": "O broto dispara um estágio inteiro — e parece suspeitosamente ter gostado da bronca."
+  },
+  {
+   "who": "",
+   "text": "Temendo a panela de sopa, o broto abre um estágio inteiro em tempo recorde de quartel."
+  },
+  {
+   "who": "",
+   "text": "O broto endurece o talo, sobe um estágio inteiro e tenta disfarçar o orgulho."
+  },
+  {
+   "who": "",
+   "text": "Em vez de discutir com uma Imperatriz aos berros, o broto cresce um estágio inteiro na mesma hora."
+  }
+ ],
+ "farm.signpost": [
+  {
+   "who": "",
+   "text": "ESTRADA OESTE. Quintal da Pip, Musgo & Chave, forja, morro do observatório, crista norte e Copperfall. Siga até o fim da rua para abrir o mapa do vale."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Um vale inteiro de vizinhos no fim da minha rua. Maravilha."
+  }
+ ],
+ "farm.orchard_deed_hint": [
+  {
+   "who": "",
+   "text": "Barnaby, no Musgo & Chave, tem a escritura."
+  }
+ ],
+ "farm.apple_eaten": [
+  {
+   "who": "",
+   "text": "Comeu uma maçã na hora. Recuperou um pouco de Vigor."
+  }
+ ],
+ "farm.rootway_first": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Uma escada sob o toco, tomada de raízes e com pequenas trilhas úmidas. Problema meu? Ainda não."
+  }
+ ],
+ "farm.bench_rest": [
+  {
+   "who": "",
+   "text": "Meia hora no banco da lagoa. Ombros soltos, Vigor renovado."
+  }
+ ],
+ "farm.revived": [
+  {
+   "who": "",
+   "text": "Geleia de Beterraba-Coração! De pé de novo!"
+  }
+ ],
+ "farm.pep_grew_pip": [
+  {
+   "who": "",
+   "text": "O broto cresce um estágio inteiro, radiante de tanto elogio."
+  },
+  {
+   "who": "",
+   "text": "O broto abre uma folha nova com um balancinho inconfundível de orgulho."
+  },
+  {
+   "who": "",
+   "text": "O broto salta um estágio inteiro e parece inteiramente satisfeito consigo mesmo."
+  },
+  {
+   "who": "",
+   "text": "Lisonjeado além da conta, o broto cresce um estágio inteiro na mesma hora."
+  },
+  {
+   "who": "",
+   "text": "O broto se inclina na direção da voz da Pip e cresce um estágio inteiro de pura alegria."
+  },
+  {
+   "who": "",
+   "text": "Sem uma única ameaça por perto, o broto dispara um estágio inteiro só para se exibir."
+  }
+ ]
+}

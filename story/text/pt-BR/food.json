@@ -1,0 +1,75 @@
+{
+ "food.note_nothing_known": [
+  {
+   "who": "",
+   "text": "Ela ainda não sabe cozinhar nada. Traga ingredientes e tente."
+  }
+ ],
+ "food.new_dish": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Humf. É óbvio que daria certo. {dish}. Vou anotar. Por eficiência."
+  }
+ ],
+ "food.try_new": [
+  {
+   "who": "",
+   "text": "Algo na bolsa pode combinar. Vale tentar."
+  }
+ ],
+ "food.note_missing": [
+  {
+   "who": "",
+   "text": "Faltam ingredientes."
+  }
+ ],
+ "food.note_cooked": [
+  {
+   "who": "",
+   "text": "Fez {dish}"
+  }
+ ],
+ "food.note_cooked_two": [
+  {
+   "who": "",
+   "text": "Fez {dish}: duas porções, com uma xícara de farinha"
+  }
+ ],
+ "food.note_basket_empty": [
+  {
+   "who": "",
+   "text": "Cesta de almoço vazia. Prepare comida de verdade no Solar do Nabo antes de marchar ao subsolo."
+  }
+ ],
+ "food.note_jar": [
+  {
+   "who": "",
+   "text": "{dish}: {n} em chamas!"
+  }
+ ],
+ "food.note_jar_missed": [
+  {
+   "who": "",
+   "text": "{dish} estourou no chão."
+  }
+ ],
+ "food.note_favourite": [
+  {
+   "who": "",
+   "text": "{who} ganhou o prato favorito!"
+  }
+ ],
+ "food.note_shared": [
+  {
+   "who": "",
+   "text": "Dividiu com {who}."
+  }
+ ],
+ "food.note_on_her_mind": [
+  {
+   "who": "",
+   "text": "Ela anda pensativa."
+  }
+ ]
+}

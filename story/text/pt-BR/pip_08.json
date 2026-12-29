@@ -1,0 +1,225 @@
+{
+ "pip_08.start": [
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "Bom dia, senhorita Arabella. Arrumando o Livro das Flores cedo hoje. Uma, duas, três fitas... a flor natal de cada fada é lida em voz alta.",
+   "sting": "mystery"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Um censo floral. Encantador. Onde está a barulhenta da enxada? A esta hora já devia estar pulando no seu balcão.",
+   "pose": "calm"
+  },
+  {
+   "who": "Saffron",
+   "face": "worry",
+   "text": "É bem isso, querida. A Pip sempre some na manhã do Livro das Flores. Ninguém viu nem sinal dela desde o amanhecer."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Espere. Toda fada diz sua flor natal. E Pip nunca me contou a dela.) ...Para que lado ela foi?",
+   "pose": "sad"
+  },
+  {
+   "who": "Barnaby",
+   "face": "worry",
+   "text": "Vi as pegadas dela indo para o toco oco. Lá para o fundo da Trilha das Raízes, onde jogam as ervas arrancadas."
+  }
+ ],
+ "pip_08.descent": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Abaixo das cavernas de esporos. Onde ninguém olha. Por que ela viria para cá numa manhã de festival?)",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "(Lobos da Mata no escuro, e ela veio sozinha. Sempre sorrindo. Sempre cuidando para não incomodar ninguém.)",
+   "pose": "resolve"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "(Se ela estiver sentada sozinha no escuro, eu a arrasto de lá pelo chapéu.)"
+  }
+ ],
+ "pip_08.hollow": [
+  {
+   "who": "",
+   "text": "No fundo da Trilha das Raízes, ervas arrancadas se amontoam em pilhas pálidas. Pip está sentada entre elas, abraçando os joelhos, sem sorrir.",
+   "sting": "sad"
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "Ah. Oi, Arabella. Você não devia estar aqui embaixo. O festival já vai começar.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Por que está sentada num monte de composto em vez de estar na praça?",
+   "pose": "sad"
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "Porque meu nome não está no Livro das Flores. Toda fada de verdade brota de uma flor de jardim, de um lírio do prado ou de uma Flor-de-Geada."
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "Eu brotei de um Dente-de-Leão numa vala de escoamento. Ninguém assistiu ao meu desabrochar. Ninguém anotou meu nome."
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "Ninguém planta um dente-de-leão, Arabella. As pessoas só... aturam. Então eu faço de tudo para ser bem facinha de aturar.",
+   "emote": "tear"
+  },
+  {
+   "who": "",
+   "text": "Arabella abre a boca e, pela primeira vez, não encontra nenhuma resposta afiada nem desculpa para preencher o silêncio."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Fui expulsa de um reino inteiro. Não venha me dar lição sobre não ser bem-vinda. ...Agora levante-se. Você vem para casa."
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Arabella... você nem está me chamando de bobinha.",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Você não é boba. É a erva mais teimosa deste vale, e mantém metade das lavouras de pé."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Levante-se, Pip. Ninguém vai deixar você numa vala.",
+   "pose": "tender"
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "...Tá bom. Vai devagarinho comigo?",
+   "pose": "sad"
+  }
+ ],
+ "pip_08.end": [
+  {
+   "who": "",
+   "text": "A brisa fresca da Primavera as recebe na superfície. Pip tira do avental um caderno gasto, cheio de flores prensadas."
+  },
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "Aqui. Meu almanaque de ervas. Cada raiz silvestre e cantinho de coleta que já mapeei. Quero que fique com você.",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Vou guardá-lo bem. Vá descansar, Pip. Tenho trabalho a fazer.",
+   "pose": "calm"
+  }
+ ],
+ "pip_08.gone": [
+  {
+   "who": "",
+   "text": "A Fazenda Folha-do-Sol está em silêncio na manhã do Livro das Flores. A enxada da Pip sumiu do gancho e a chaleira esfriou. Barnaby abre cedo — talvez a tenha visto."
+  },
+  {
+   "who": "",
+   "text": "O quintal segue vazio, salvo por um leve rastro de plumas de dente-de-leão flutuando a oeste, rumo ao toco oco."
+  }
+ ],
+ "pip_08.reward": [
+  {
+   "who": "",
+   "text": "Pip entregou a você seu almanaque de ervas. Plantas silvestres cavadas na fazenda agora rendem o dobro."
+  }
+ ],
+ "pip_08.morning": [
+  {
+   "who": "",
+   "text": "A cerca de madeira ao lado dos nabos está estranhamente silenciosa. Nenhum chapéu de palha na sebe, nenhum cantarolar, ninguém dando bom-dia aos brotos."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Hmph. Atrasada. Aquela ervinha nunca se atrasa—ela chega irritantemente cedo, fazendo barulho enquanto eu ainda amarro as botas!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Espera. Hoje é manhã do Livro das Flores. Ela passou metade da semana tagarelando sobre prensar trevos frescos—por que a estrada está muda?)"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "A Fazenda Folha-do-Sol fica a cinco minutos pela estrada. Vou estritamente inspecionar a cerca dela—não porque esteja preocupada!"
+  }
+ ],
+ "pip_08.missing": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Pip? ...Pip! Saia de trás da estufa fria agora mesmo—esta não é manhã para brincar de esconde-esconde!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(A enxada saiu do gancho, mas nenhum sulco foi tocado—e a chaleira está fria feito pedra. Ela saiu antes do amanhecer, e não para lavrar.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "(Para onde diabos ela levaria uma enxada antes do sol nascer sem nem ferver chá? Meu estômago despencou dois andares.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Barnaby abre o Musgo & Chave antes do sol nascer na manhã do Livro das Flores. Se alguém viu para onde essa brotinho tola foi, foi ele. Para a praça—já!"
+  }
+ ],
+ "pip_08.goal_look": [
+  {
+   "who": "",
+   "text": "Pip não apareceu esta manhã. Procure-a na Fazenda Folha-do-Sol."
+  }
+ ],
+ "pip_08.goal_ask": [
+  {
+   "who": "",
+   "text": "Pip sumiu da Fazenda Folha-do-Sol. Pergunte a Barnaby no Musgo & Chave, na praça do mercado."
+  }
+ ],
+ "pip_08.goal_find": [
+  {
+   "who": "",
+   "text": "Siga o rastro de Pip pela Trilha das Raízes, além da sala do Chapéu-Praga. Sozinha."
+  }
+ ],
+ "pip_08.carried": [
+  {
+   "who": "",
+   "text": "Pip aguenta até a terceira raiz. Dali em diante Arabella a carrega até lá em cima, e não diz uma palavra sobre isso."
+  }
+ ],
+ "pip_08.done": [
+  {
+   "who": "",
+   "text": "Pip lhe deu o almanaque das ervas daninhas. Agora, ao arrancar plantas silvestres na fazenda, você leva duas."
+  }
+ ]
+}

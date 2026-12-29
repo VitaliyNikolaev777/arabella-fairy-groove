@@ -1,0 +1,90 @@
+{
+ "deed.offer": [
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "Ah, senhorita Arabella — já que você limpou aquele Chapéu-Praga das raízes, guardo um pergaminho amarelado há doze anos."
+  },
+  {
+   "who": "Barnaby",
+   "face": "smug",
+   "text": "A escritura da Encosta do Pomar, junto à sua cerca leste. Terra boa de maçã, duas colmeias firmes e ninguém no vale tem coragem de tocá-la."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Doze anos juntando poeira atrás do seu balcão? Então o solo praticamente implora por anexação imperial. Diga o preço, mercador."
+  },
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "Um, dois, três… mil e quinhentos de Orvalho, selo e chave da corrente inclusos. E nada de encarar feito Bramble — foi o Conselho quem fixou o preço."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Mil e quinhentos de Orvalho por um pomar inteiro na encosta, frutíferas e mel fresco? Francamente, está dado.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hmph! Salgado para madeira tomada pelo mato — mas suponho que o Solar do Nabo precise de uma província oriental."
+  },
+  {
+   "choice": [
+    {
+     "text": "Pagar 1.500 de Orvalho e levar a escritura.",
+     "tag": "pay",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "Conte bem, Barnaby. Mil e quinhentos de Orvalho, troco exato. Passe para cá a chave e o pergaminho."
+      },
+      {
+       "who": "Barnaby",
+       "face": "joy",
+       "text": "Pago até o último pingo! A Encosta do Pomar é oficialmente sua, Lady Arabella!"
+      }
+     ]
+    },
+    {
+     "text": "Ainda não — guarde o pergaminho.",
+     "tag": "wait",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "pout",
+       "text": "Guarde esse pergaminho sob o balcão até eu organizar meu tesouro. E nem ouse vendê-lo a mais ninguém."
+      },
+      {
+       "who": "Barnaby",
+       "face": "smug",
+       "text": "Nem em sonho, senhorita Arabella. Esperou doze anos — uns dias a mais não fazem mal."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "deed.signed": [
+  {
+   "who": "",
+   "text": "A chave de latão de Barnaby gira com um estalo limpo no cadeado. A corrente enferrujada desliza e o portão leste do pomar se abre de par em par."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Enfim — a Encosta do Pomar está anexada sob o estandarte do Solar do Nabo!"
+  },
+  {
+   "who": "",
+   "text": "Luz morna do sol se derrama pelos galhos musgosos de macieira e pelas colmeias de madeira que zumbem na encosta."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Árvores frutíferas, mel fresco de trevo e boa terra ao leste. Venham — inspecionemos minha nova província!"
+  }
+ ]
+}

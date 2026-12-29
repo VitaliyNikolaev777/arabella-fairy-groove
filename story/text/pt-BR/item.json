@@ -1,0 +1,308 @@
+{
+ "item.roast-turnip": [
+  {
+   "who": "",
+   "text": "Raízes douradas assadas com casca crocante até o miolo ficar doce e fumegante. Fortalece o corpo pelo dia inteiro."
+  }
+ ],
+ "item.pea-broth": [
+  {
+   "who": "",
+   "text": "Caldo verde e límpido de Ervilha-Pérola fresca cozida devagar. Descansa os braços e reergue o Vigor na hora."
+  }
+ ],
+ "item.onion-soup": [
+  {
+   "who": "",
+   "text": "Sopa encorpada de cebola bem dourada e tempero firme. Firma a postura para a Guarda certeira anular qualquer dano."
+  }
+ ],
+ "item.honey-tart": [
+  {
+   "who": "",
+   "text": "Massa dourada e quente recheada de Fruta-do-Sol e mel de trevo. Dá leveza aos passos e conquista o coração da Pip."
+  }
+ ],
+ "item.spiced-stew": [
+  {
+   "who": "",
+   "text": "Ensopado grosso de panela de ferro, ardido de Pimenta-de-Fogo e raízes doces. Dá força aos golpes e espanta o frio de Inverno."
+  }
+ ],
+ "item.pepper-jam": [
+  {
+   "who": "",
+   "text": "Geleia escarlate defumada, quente demais para comer. Arremesse o pote para envolver inimigos em chamas persistentes."
+  }
+ ],
+ "item.star-corn-soup": [
+  {
+   "who": "",
+   "text": "Caldo pálido e luminoso de Milho-Estelar doce. Cura ferimentos aos poucos e revela o que se esconde no escuro."
+  }
+ ],
+ "item.frosted-tea": [
+  {
+   "who": "",
+   "text": "Infusão azul-clara de pétalas de Flor-de-Geada com mel, servida fria. Mantém o Vigor fluindo e ameniza o calor do Verão."
+  }
+ ],
+ "item.popcorn": [
+  {
+   "who": "",
+   "text": "Grãos estalados de Milho-Estelar estourados na brasa. Acendem o sangue para a Ira subir depressa em combate."
+  }
+ ],
+ "item.beet-jam": [
+  {
+   "who": "",
+   "text": "Geleia carmesim apurada até durar para sempre. Põe de pé quem cairia diante de um golpe fatal."
+  }
+ ],
+ "item.cabbage-rolls": [
+  {
+   "who": "",
+   "text": "Folhas tenras de Repolho-da-Lua enroladas em ervilhas temperadas. Endurece o fôlego e reduz o impacto de golpes pesados."
+  }
+ ],
+ "item.squash-pie": [
+  {
+   "who": "",
+   "text": "Torta folhada dourada de Abóbora Roda-Solar com mel. Enche a barriga e restaura fazendeira e companhia."
+  }
+ ],
+ "item.aubergine-fritters": [
+  {
+   "who": "",
+   "text": "Fatias roxas crocantes, leves e sequinhas. Abafam os passos para lobos e Gorros-Noturnos demorarem a notar você."
+  }
+ ],
+ "item.pickled-carrots": [
+  {
+   "who": "",
+   "text": "Raízes de Inverno crocantes em conserva que duram sem fim. Aliviam queimaduras e cabem limpas em qualquer mochila."
+  }
+ ],
+ "item.remedy": [
+  {
+   "who": "",
+   "text": "Infusão amarga de Dente-de-Leão à moda da Vesper. Varre queimadura, frio, veneno e lentidão num único gole."
+  }
+ ],
+ "item.golden-glow-turnip": [
+  {
+   "who": "",
+   "text": "Raiz graúda e luminosa cobiçada em todo o vale. Amadurece depressa e sustenta a despensa do Solar do Nabo."
+  }
+ ],
+ "item.firepepper": [
+  {
+   "who": "",
+   "text": "Pimenta carmesim lustrosa cheia de ardor afiado. Quase não exige água e desperta qualquer panela de ensopado."
+  }
+ ],
+ "item.frost-carrot": [
+  {
+   "who": "",
+   "text": "Raiz pálida e crocante de Inverno que ignora geadas fortes e fica ainda mais doce sob a neve."
+  }
+ ],
+ "item.moon-cabbage": [
+  {
+   "who": "",
+   "text": "Repolho noturno de veias prateadas que só brota semeado à noite e bebe à vontade junto aos canais."
+  }
+ ],
+ "item.sunwheel-squash": [
+  {
+   "who": "",
+   "text": "Abóbora dourada de gomos pesados, famosa nas Feiras da Colheita. Reage misteriosamente bem a discursos motivacionais severos."
+  }
+ ],
+ "item.heart-beet": [
+  {
+   "who": "",
+   "text": "Raiz escarlate rica e adocicada com gosto de terra boa. Essencial para geleias de Inverno de longa duração."
+  }
+ ],
+ "item.star-corn": [
+  {
+   "who": "",
+   "text": "Espigas dourado-pálidas que cintilam ao anoitecer. Viram farinha fina ou uma sopa reconfortante."
+  }
+ ],
+ "item.nightbell-aubergine": [
+  {
+   "who": "",
+   "text": "Fruto roxo-profundo que prospera sob lanternas estelares. Cobiçado tanto na frigideira quanto no tinteiro do encadernador."
+  }
+ ],
+ "item.copper-onion": [
+  {
+   "who": "",
+   "text": "Bulbo rústico de casca bronzeada que resiste à seca e dá base saborosa a toda ceia de forja."
+  }
+ ],
+ "item.pearl-peas": [
+  {
+   "who": "",
+   "text": "Vagens marfim que sobem por margens úmidas. Tenras, sedentas e revigorantes num bom caldo."
+  }
+ ],
+ "item.sunberry": [
+  {
+   "who": "",
+   "text": "Frutinhas âmbar repletas de calda de Verão. Preferidas nos fornos da Fazenda Folha-do-Sol até a padaria."
+  }
+ ],
+ "item.frostbloom": [
+  {
+   "who": "",
+   "text": "Flor azul-cristal delicada que desabrocha na neve, murcha no calor e rende o chá favorito de Bramble."
+  }
+ ],
+ "item.dandelion": [
+  {
+   "who": "",
+   "text": "Sol silvestre antes chamado de mato de vala, hoje listado com orgulho no Livro das Flores e usado em tônicos fortes.",
+   "after": "pip_09"
+  },
+  {
+   "who": "",
+   "text": "Um pequeno sol silvestre que brota onde bem entende. Usado em tônicos amargos e eficazes.",
+   "until": "pip_09"
+  }
+ ],
+ "item.arabellas-scowl": [
+  {
+   "who": "",
+   "text": "Flor rara de violeta e ouro ausente nos almanaques. Só abre as pétalas quando ninguém está olhando direto."
+  }
+ ],
+ "item.midwinter-bloom": [
+  {
+   "who": "",
+   "text": "Flor luminosa de solstício que nasce a cada dez invernos. Irradia frio sereno e valor raríssimo."
+  }
+ ],
+ "item.wood": [
+  {
+   "who": "",
+   "text": "Madeira firme do vale para montar estufas frias, cruzar riachos e alimentar fornalhas a vapor famintas."
+  }
+ ],
+ "item.stone": [
+  {
+   "who": "",
+   "text": "Pedra bruta arrancada de terraços tomados pelo mato. Ergue trilhas limpas, reservatórios e alvenaria duradoura."
+  }
+ ],
+ "item.fertiliser": [
+  {
+   "who": "",
+   "text": "Composto negro e fértil revirado todo dia por Slimes-Broto resgatados. Nutre o canteiro com vigor dobrado."
+  }
+ ],
+ "item.honey": [
+  {
+   "who": "",
+   "text": "Mel espesso e dourado de trevo das colmeias do pomar. Adoça tortas, perfuma chás e sela geleias de Inverno."
+  }
+ ],
+ "item.glowcap": [
+  {
+   "who": "",
+   "text": "Cogumelo pálido e luminoso colhido nas paredes úmidas da Trilha das Raízes. Rende tinta estelar e poções calmantes."
+  }
+ ],
+ "item.frost-lily": [
+  {
+   "who": "",
+   "text": "Flor translúcida de pétalas de neve colhida na gruta alta. Mantém-se gelada ao toque até na Primavera."
+  }
+ ],
+ "item.brass-ingot": [
+  {
+   "who": "",
+   "text": "Barra limpa de latão da guilda, pronta para forjar lâminas afiadas, válvulas firmes ou selos de portões antigos."
+  }
+ ],
+ "item.moonsteel-ore": [
+  {
+   "who": "",
+   "text": "Minério raro branco-prateado extraído da pedra mais funda. Tempera a foice crescente mais afiada de dois reinos."
+  }
+ ],
+ "item.frost-crystal": [
+  {
+   "who": "",
+   "text": "Estilhaço azul gelado tirado do santuário da Caverna de Geada. Vibra limpo com um selo firme de Inverno."
+  }
+ ],
+ "item.pressure-heart": [
+  {
+   "who": "",
+   "text": "O único núcleo de latão acabado recuperado do Inacabado nº 99. Pulsa com precisão hidráulica impecável."
+  }
+ ],
+ "item.cinder-core": [
+  {
+   "who": "",
+   "text": "Brasa sempre viva deixada por Slimes-Brasa. Transforma gaiolas de ferro em braseiros de Inverno de longo alcance."
+  }
+ ],
+ "item.star-oil": [
+  {
+   "who": "",
+   "text": "Óleo dourado luminoso feito da colheita de cada amigo. Une uma lanterna de vigília entre dois guardiões para a memória não queimar."
+  }
+ ],
+ "item.clay-pot": [
+  {
+   "who": "",
+   "text": "Vaso de Barro resistente queimado no forno, moldado na bancada para mudas e brotos protegidos no Inverno."
+  }
+ ],
+ "item.glass-pane": [
+  {
+   "who": "",
+   "text": "Vidraça límpida cortada à mão que retém o sol brilhante e barra a geada de Outono."
+  }
+ ],
+ "item.timber-frame": [
+  {
+   "who": "",
+   "text": "Moldura de Madeira no esquadro feita na bancada para sustentar vidraças sobre canteiros de estufa fria."
+  }
+ ],
+ "item.pipe": [
+  {
+   "who": "",
+   "text": "Cano de cobre soldado que leva água bombeada por baixo de trilhas, quintais e encostas de terraços."
+  }
+ ],
+ "item.sprinkler": [
+  {
+   "who": "",
+   "text": "Bico giratório de latão calibrado para molhar um quadrado inteiro de terra ao redor automaticamente toda manhã."
+  }
+ ],
+ "item.reservoir": [
+  {
+   "who": "",
+   "text": "Reservatório fundo de pedra que guarda a água da chuva e abastece sua rede nos períodos de seca."
+  }
+ ],
+ "item.brazier": [
+  {
+   "who": "",
+   "text": "Gaiola de ferro aquecida por brasas que afasta a geada noturna dos canteiros vizinhos e mantém os canais correndo no Inverno."
+  }
+ ],
+ "item.apple": [
+  {
+   "who": "",
+   "text": "Maçã vermelha e crocante colhida na Encosta do Pomar. Doce para morder direto do galho ou assar em tortas de Outono."
+  }
+ ]
+}

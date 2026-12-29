@@ -1,0 +1,172 @@
+{
+ "ember_10.start": [
+  {
+   "who": "",
+   "text": "A Bomba Lunar reluz sobre a nascente do vale, ligada por novos canos de cobre às fazendas de todos os vizinhos."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Dia de inauguração! Três válvulas principais pra abrir: Folha-do-Sol, o Chalé e o Observatório!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Uma rede hidráulica para o vale inteiro. Enfim, ninguém aqui voltará a implorar chuva aos céus.",
+   "pose": "joy"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Bora abrir as três e depois voltar pro seu canto pro grande final!"
+  }
+ ],
+ "ember_10.valves": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Uau!! Água fresquinha e cristalina direto em cada canteirinho!! Vocês duas são verdadeiras mágicas!!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Água de degelo limpa à vontade, sem aquecer o pomar. Engenharia adequada. …Obrigado."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah… ouça como ela canta pelos canos sob a luz das estrelas. Que encanto."
+  }
+ ],
+ "ember_10.turnip": [
+  {
+   "who": "",
+   "text": "De volta ao Solar do Nabo, a terra irrigada se fende. Juntas, elas arrancam um Nabo Brilho-Dourado do tamanho de um barril.",
+   "sting": "triumph"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "UAU!! Esse troço é maior que a minha bigorna!! Foi a Bomba Lunar que fez ISSO?!",
+   "pose": "surprise",
+   "emote": "turnip"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Pressão hidráulica superior aliada a uma supervisão agrícola suprema. Naturalmente cresceu em escala imperial.",
+   "pose": "joy"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Hehe! Bora voltar pra forja, Vossa Majestade. Quero mostrar uma coisa pra você.",
+   "pose": "joy"
+  }
+ ],
+ "ember_10.vow": [
+  {
+   "who": "",
+   "text": "Na Forja Roda-de-Cobre, Ember limpa a fuligem de uma placa de latão novinha parafusada na irmã gêmea da Bomba Lunar.",
+   "sting": "tender"
+  },
+  {
+   "who": "",
+   "text": "Dois nomes estão gravados lado a lado com nitidez: 'Ember & Arabella'."
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "E isso é pra você. Meu segundo melhor martelo. Bem equilibrado, mal tem lasca. Toda coinventora precisa do seu.",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "O seu próprio martelo de forja… Ember, você gravou mesmo o meu nome ao lado do seu?",
+   "pose": "surprise"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Sempre que você dá as caras na forja, minhas engrenagens giram o dobro mais liso. Melhores amigas, né?",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Meu orgulho devia protestar, então por que estou sorrindo?!) H-hmph! Só porque ninguém mais aqui sabe calibrar uma bomba hidráulica direito!",
+   "pose": "blush",
+   "emote": "heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "…Obrigada, Ember. Vou manter o martelo afiado.",
+   "pose": "tender"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Hehe! Fechado, melhores amigas! Agora bora assar aquele nabo gigante!"
+  }
+ ],
+ "ember_10.reward": [
+  {
+   "who": "",
+   "text": "A obra hidráulica do vale vibra sob as colinas. Todo canteiro plantado no Solar do Nabo agora amanhece totalmente regado."
+  }
+ ],
+ "ember_10.valve": [
+  {
+   "who": "",
+   "text": "A válvula principal da Fazenda Folha-do-Sol gira por inteiro. Água límpida de nascente corre direto pelos canteiros de trevo da Pip."
+  },
+  {
+   "who": "",
+   "text": "A válvula do Chalé Flor-de-Geada abre com um clique, levando água fresca de degelo ao lado do pomar nevado da Bramble."
+  },
+  {
+   "who": "",
+   "text": "A válvula do Observatório gira suave e precisa. A água canta pelos canais de pedra sob a cúpula da Lumi."
+  }
+ ],
+ "ember_10.valve_pip": [
+  {
+   "who": "",
+   "text": "Faz. Folha-do-Sol"
+  }
+ ],
+ "ember_10.valve_bramble": [
+  {
+   "who": "",
+   "text": "o Chalé"
+  }
+ ],
+ "ember_10.valve_lumi": [
+  {
+   "who": "",
+   "text": "o Observatório"
+  }
+ ],
+ "ember_10.valve_open": [
+  {
+   "who": "",
+   "text": " (aberto)"
+  }
+ ],
+ "ember_10.goal_valves": [
+  {
+   "who": "",
+   "text": "Coinventora — abra as válvulas do vale ({valves}) e fale com Ember."
+  }
+ ],
+ "ember_10.not_yet": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Três rodas, três voltas! Faltam {n}, Majestade!"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "bramble_09.start": [
+  {
+   "who": "",
+   "text": "A week later. The Underkeep gate groans, dark fissures crawling across its frost-bound lock. Bramble braces her staff against it alone.",
+   "sting": "mystery"
+  },
+  {
+   "who": "",
+   "text": "Footsteps echo down the warden's stair. Bramble looks up as Arabella steps into the torchlight."
+  },
+  {
+   "stage": "enter",
+   "who": "Arabella",
+   "side": "left"
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "Arabella. The old seal is cracking. You shouldn't be down here while the gate is pulling.",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Then tell me what a new seal takes. Frost crystal, forged brass, and what else?",
+   "pose": "resolve"
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "...Something from the one the gate answers to. Otherwise the iron won't obey.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Then get your brazier lit. I did not walk down these stairs to watch you hold it alone."
+  }
+ ],
+ "bramble_09.seal": [
+  {
+   "who": "",
+   "text": "Arabella draws her sickle, sets the edge cleanly to the tip of her own horn, and strikes off a tiny obsidian chip.",
+   "sting": "shock"
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "Arabella! You didn't have to--",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "It is a notch, not a wound. Drop it into the crystal and brass before the shadows crawl through.",
+   "pose": "resolve"
+  },
+  {
+   "who": "",
+   "text": "The horn chip fuses into the frost-and-brass sigil with a clear ring. Shadow imps surge out of the cracks."
+  }
+ ],
+ "bramble_09.hold": [
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "Keep them off the seal! Thirty seconds more!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Back behind the iron, you vermin! I am not going anywhere!"
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "Almost bound! Don't let them touch the lock!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Finish your spell, warden! None of them get past me!"
+  }
+ ],
+ "bramble_09.after": [
+  {
+   "who": "",
+   "text": "A wave of blue frost snaps across the iron doors. The whispering stops. The horn-chip seal gleams solid in the stone.",
+   "sting": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "You sealed your own road home. With a piece of yourself. Why?",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "When I sat on my throne, I trusted no one. Not my generals, not my counsellors, not the guards outside my door.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Whenever anyone was ordered to keep watch over me, I tore them down until they fled or snapped."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I broke everyone who was ever told to watch me. You, I am going to forgive. Don't make it strange.",
+   "pose": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "surprise",
+   "text": "Arabella..."
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "You've earned a Frost Fairy's trust, Arabella. That's rarer than a midwinter bloom.",
+   "pose": "tender",
+   "emote": "snowflake"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "H-hmph. And this notch on my horn makes me look even more formidable, so consider us even.",
+   "pose": "blush"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "It suits you. Come upstairs. I owe you a pot of tea with no reports attached.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "...Two pots. You have a week to make up for.",
+   "pose": "calm"
+  }
+ ],
+ "bramble_09.wait": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "The seal holds a few days longer. Come back when a week has passed and your mind is clear.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "My mind is clear enough. Very well — I will return when the frost thins.",
+   "pose": "resolve"
+  }
+ ],
+ "bramble_09.brass": [
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "You've got the exact face of someone about to do something stubborn, dangerous, and necessary. Here — my cleanest brass ingot. No questions."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "H-hmph. You read faces far too well, forge-fairy. ...Thank you, Ember."
+  }
+ ],
+ "bramble_09.crystal": [
+  {
+   "who": "",
+   "text": "Arabella strikes a clean shard of blue frost crystal from the cavern shrine — cold enough to sting through her glove."
+  }
+ ],
+ "bramble_09.reward": [
+  {
+   "who": "",
+   "text": "The iron gate stands sealed with a notch of Arabella's own horn. Bramble walks beside her once more."
+  }
+ ],
+ "bramble_09.part": [
+  {
+   "who": "",
+   "text": "{have} of {need} {item} ({from})"
+  }
+ ],
+ "bramble_09.from_shrine": [
+  {
+   "who": "",
+   "text": "from the crystal shrine"
+  }
+ ],
+ "bramble_09.ask_ember": [
+  {
+   "who": "",
+   "text": "ask Ember"
+  }
+ ],
+ "bramble_09.goal_parts": [
+  {
+   "who": "",
+   "text": "What the Demon Did: {parts}. Then go down the warden's stair to the gate hall."
+  }
+ ],
+ "bramble_09.note_days": [
+  {
+   "who": "",
+   "text": "{n} more day{s}."
+  }
+ ],
+ "bramble_09.goal_alone": [
+  {
+   "who": "",
+   "text": "The gate hall. Bramble is holding the lock alone."
+  }
+ ],
+ "bramble_09.goal_sealed": [
+  {
+   "who": "",
+   "text": "The gate hall. The seal holds: frost, brass and a chip of horn."
+  }
+ ],
+ "bramble_09.goal_voices": [
+  {
+   "who": "",
+   "text": "The gate hall. Voices behind the iron."
+  }
+ ],
+ "bramble_09.goal_hold": [
+  {
+   "who": "",
+   "text": "Hold the gate hall while Bramble casts: {seconds} s"
+  }
+ ],
+ "bramble_09.done": [
+  {
+   "who": "",
+   "text": "Sealed with a chip of Arabella's own horn. Bramble walks beside her again, and the small notch stays on her horn for good."
+  }
+ ],
+ "bramble_09.plan": [
+  {
+   "who": "Arabella",
+   "text": "(A full week since Bramble climbed that warden's stair without looking back. She has not come down to the farm once.)",
+   "face": "grim"
+  },
+  {
+   "who": "Arabella",
+   "text": "(And the iron gate under the cavern is still groaning behind its cracked frost. Stubborn fool — she means to stand down there alone until it breaks, and she would freeze solid before asking for help.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Fine. If she will not ask, I will invite myself. Blue frost crystal from the cavern, Ember's brass to brace the lock, and whatever else that gate wants from me.)",
+   "face": "determined"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Nobody stands guard on my old door alone. Not on my watch.)",
+   "face": "grim"
+  }
+ ]
+}

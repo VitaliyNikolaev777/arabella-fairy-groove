@@ -1,0 +1,148 @@
+{
+ "bramble_06.start": [
+  {
+   "who": "",
+   "text": "A neve polvilha o canteiro abrigado junto à ponte de pedra. Seis mudas de Flor-de-Geada esperam ao lado dos braseiros."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Dividimos este pomar. Árvores de Flor-de-Geada odeiam calor. Plantações sensíveis morrem sem ele.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Então cada canteiro sensível fica a até dois espaços de um braseiro, e nenhuma Flor-de-Geada toca o círculo quente.",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Exato. Posicione-os para que nenhum estrague o outro."
+  }
+ ],
+ "bramble_06.wrong": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Esse braseiro está queimando uma Flor-de-Geada. Mova-o.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tsc. Um teste de resistência deliberado. Reorganizando agora.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_06.end": [
+  {
+   "who": "",
+   "text": "A alvorada pálida de inverno desponta sobre a ponte de pedra. Seis árvores de Flor-de-Geada brilham ao lado dos canteiros aquecidos.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Nem uma pétala murcha, nem um broto congelado. Limites limpos, geometria impecável.",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "blush",
+   "text": "Seus chifrinhos até combinam com a neve. Não diga a ninguém que eu a elogiei.",
+   "pose": "tender",
+   "emote": "snowflake"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Ela não disse 'fofos'. Por que estou estranhamente lisonjeada?!) H-humph! Seu segredo está seguro comigo.",
+   "pose": "blush",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Bom. Estas árvores vão florescer todo inverno agora, sem replantio.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Colheita permanente, e meus chifres ficam régios contra o branco. Uma manhã produtiva.",
+   "pose": "calm"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Se você diz. O chá está no fogão.",
+   "pose": "joy"
+  }
+ ],
+ "bramble_06.call": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "O chão junto à minha ponte de pedra enfim firmou no gelo. Vou plantar um pomar de Flor-de-Geada lá hoje."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Seis mudas, e canteiros delicados ao lado que precisam de braseiros para vencer o frio. Preciso de outro par de mãos. As suas servem."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "'Servem'? Você quer dizer que precisa da estrategista mais afiada deste vale. Vá na frente, Fada da Geada—vou deixar seu pomar de neve impecável!"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Se isso faz suas botas andarem. Venha."
+  }
+ ],
+ "bramble_06.note_winter": [
+  {
+   "who": "",
+   "text": "Só dá para montar o pomar de neve no inverno."
+  }
+ ],
+ "bramble_06.goal_waiting": [
+  {
+   "who": "",
+   "text": "O pomar de neve espera. Fale com Bramble."
+  }
+ ],
+ "bramble_06.done": [
+  {
+   "who": "",
+   "text": "O pomar de neve está em equilíbrio junto à ponte. A cada três manhãs de inverno, manda três Flores-de-Geada ao Solar do Nabo."
+  }
+ ],
+ "bramble_06.wrong_short": [
+  {
+   "who": "",
+   "text": "Seis árvores e três braseiros. Todos."
+  }
+ ],
+ "bramble_06.wrong_cold": [
+  {
+   "who": "",
+   "text": "Bramble — Ainda há um canteiro frágil no frio."
+  }
+ ],
+ "bramble_06.wrong_scorched": [
+  {
+   "who": "",
+   "text": "Bramble — {line}"
+  }
+ ],
+ "bramble_06.note_morning": [
+  {
+   "who": "",
+   "text": "o pomar de neve enviou 3 Flores-de-Geada"
+  }
+ ]
+}

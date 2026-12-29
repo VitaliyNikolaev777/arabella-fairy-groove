@@ -1,0 +1,53 @@
+{
+ "all_09.summons": [
+  {
+   "who": "Nerine",
+   "face": "neutral",
+   "text": "Express post from the Fairy Council, Arabella. Gold ribbon this time. ...I'll leave you to read it in peace.",
+   "sting": "mystery"
+  },
+  {
+   "who": "",
+   "text": "Nerine slips gently out the gate. Arabella breaks the heavy gold seal."
+  },
+  {
+   "stage": "exit",
+   "who": "Nerine",
+   "side": "right"
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 1: The Council has reviewed your conduct across four seasons and four distinct neighbours."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: Your rehabilitation is nearing formal completion. Only the matter of the Underkeep gate remains unresolved."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: Once the gate is settled, your sentence concludes, and full passage back to your realm shall be granted. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "",
+   "text": "Arabella stands alone in the quiet yard, the parchment trembling slightly in her hand."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "(Passage home. My throne. My halls. Everything I swore I was fighting to get back since the very first morning.)",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "...Then why does my chest feel like someone just ordered me exiled all over again?",
+   "emote": "broken-heart"
+  }
+ ],
+ "all_09.goal_gate": [
+  {
+   "who": "",
+   "text": "The Council's gold-ribbon summons has arrived. Only the iron gate at the foot of the Underkeep remains."
+  }
+ ]
+}

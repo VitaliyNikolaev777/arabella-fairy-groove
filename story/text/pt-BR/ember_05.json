@@ -1,0 +1,380 @@
+{
+ "ember_05.start": [
+  {
+   "who": "",
+   "text": "Noite na oficina da roda-d'água. Lá fora, o solo rachado de Verão está seco. Lá dentro, a Bomba a Vapor treme violentamente.",
+   "sting": "shock"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "A pressão tá passando do vermelho! Se a Bomba a Vapor explodir, o vale inteiro fica seco mais uma semana!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Então ela não vai explodir. Diga quais válvulas aliviam a caldeira e onde ficam as vedações extras.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Você vai ficar aqui dentro com uma caldeira prestes a estourar?! Sai de perto se o ponteiro travar no pino!",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Já enfrentei fogo de dragão, fada da forja. Abra a bandeja de peças e cante as falhas!",
+   "pose": "joy"
+  }
+ ],
+ "ember_05.barks": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "A pressão tá disparando! Alivia a válvula da esquerda!"
+  },
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "O flange do cano dois rachou! Joga uma vedação!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Mandou bem! O ponteiro tá caindo!"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "O vapor tá rugindo! Cuidado com as asas!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Válvula aliviada! Diga a próxima falha!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Fique firme, sua fera teimosa de latão!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Vedação encaixada! Esse medidor obedece a MIM agora!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Tire as mãos do coletor!"
+  }
+ ],
+ "ember_05.burst": [
+  {
+   "who": "",
+   "text": "Uma emenda de cobre se rompe com um chiado agudo. Vapor escaldante dispara direto no rosto de Ember.",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "Arabella se coloca no meio e abre as asas de golpe, recebendo a nuvem branca em cheio sobre as penas."
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Arabella!! Suas asas... por que você entrou na frente disso?!",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Porque é você quem está com a chave! Pare de olhar e aperte a junta!",
+   "pose": "anger"
+  }
+ ],
+ "ember_05.confess": [
+  {
+   "who": "",
+   "text": "O ponteiro de latão treme, sai da faixa vermelha e estaciona bem no centro. O silêncio toma a oficina.",
+   "sting": "tender"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Arabella... as pontas das suas asas ficaram chamuscadas. Você nem piscou.",
+   "pose": "sad"
+  },
+  {
+   "who": "Ember",
+   "face": "sadness",
+   "text": "Da última vez que um medidor fez isso, eu só... fui embora. Abandonei tudo, com a guilda inteira olhando."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Pois esta noite ninguém vai a lugar nenhum. Passe a chave. Nós vamos consertar.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "...'Nós'?",
+   "pose": "surprise",
+   "emote": "lightbulb"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Eu disse passe a chave! O anel secundário ainda precisa de meia volta antes do amanhecer!",
+   "pose": "blush"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Heh. É. Pra já, parceira.",
+   "pose": "tender"
+  },
+  {
+   "who": "",
+   "text": "Ember entrega a chave, sorrindo de leve pela palavra que Arabella nem percebeu ter usado."
+  }
+ ],
+ "ember_05.fail": [
+  {
+   "who": "",
+   "text": "A trava de alívio estoura num rugido de vapor branco inofensivo. A caldeira silencia e esfria."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Droga... estourou o pino de segurança. Os campos ficam secos hoje, mas ninguém se machucou.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Tsc. Contratempo menor. Troque as juntas. Amanhã à noite dobraremos aquele medidor na marra.",
+   "pose": "resolve"
+  }
+ ],
+ "ember_05.end": [
+  {
+   "who": "",
+   "text": "O dia amanhece ao som firme da água fresca correndo por todos os canais do vale.",
+   "sting": "triumph"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "A água tá correndo por todo lado! ...Ei, deixa eu passar uma pomada nessas asas chamuscadas, tá?",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Ardem feito fogo e ela fica me paparicando.) NÃO estão chamuscadas! Isso é apenas... pátina de lareira!",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Sei, Vossa Majestade. Fica quietinha enquanto eu lustro a sua pátina.",
+   "pose": "joy"
+  }
+ ],
+ "ember_05.boom": [
+  [
+   {
+    "who": "Ember",
+    "text": "COF—UAU!! Bom, o medidor de pressão com certeza funciona! ...Espera, não se mexe, majestade—você ficou com olheiras de fuligem feito um guaxinim!",
+    "face": "surprise"
+   },
+   {
+    "who": "Arabella",
+    "text": "NÃO ria enquanto minha capa solta fumaça!! Nada quebrou—zere a primeira válvula e vamos domar essa chaleira maldita do começo!",
+    "face": "fury"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "BUM—ufa! Os rebites de segurança aguentaram! Todo mundo ainda tem os dez dedos? Ótimo! De volta à falha número um, mais rápido agora!",
+    "face": "worry"
+   },
+   {
+    "who": "Arabella",
+    "text": "Minha dignidade imperial está coberta de cinza! Afaste-se—desta vez vou puxar cada alavanca antes mesmo de o ponteiro pensar em tremer!",
+    "face": "anger"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Há! Soprou a fuligem direto da chaminé — limpeza grátis! Sem estrago, parceira. Toma fôlego e vamos recomeçar as válvulas!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "Entrou cinza na curva do meu chifre esquerdo. Essa caldeira acabou de tornar isto pessoal. Volte ao primeiro medidor agora mesmo!",
+    "face": "pout"
+   }
+  ]
+ ],
+ "ember_05.pilot": [
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Peraí—para tudo! Minhas mãos ainda estão tremendo e você identificou três válvulas de alívio só pelo som! Como diabos uma Imperatriz entende de caldeiras assim?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Antes de o Conselho cortar meu poder, eu não era apenas uma soberana, sujinha de graxa. Eu era piloto. Guiava minha própria armadura de guerra—do tamanho da sua forja, sentada no peito dela."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Cada manômetro, cada tubo de alimentação, cada junta—eu mantinha tudo funcionando com minhas próprias mãos. Nunca deixei nenhum mecânico da corte encostar uma chave na minha máquina."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "O QUÊ?! Você ia DENTRO de uma armadura do tamanho de uma forja e VOAVA nela?! Qual era a altura?! O que o núcleo queimava?! Carvão? Molas de latão? Me conta tudo!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Três andares até o ombro, dois queimadores alimentados com óleo de cinza refinado, e o som caía meio tom quando o registro esquerdo emperrava—cof! Chega!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Isso é passado antigo e irrelevante para nabos! Limpe essa fuligem da bochecha e guarde as ferramentas! (...Ela está sorrindo como se eu tivesse lhe dado o sol.)"
+  }
+ ],
+ "ember_05.goal_evening": [
+  {
+   "who": "",
+   "text": "Procure Ember depois das 19h para testar a Bomba a Vapor."
+  }
+ ],
+ "ember_05.game": [
+  {
+   "who": "",
+   "text": "Noite da Caldeira  ·  falha {n} de 4{red}\nEncaixe a peça que resolve a falha. Peça errada dispara a pressão; purgar alivia. Em 100 ela estoura.\n\n{fault}"
+  }
+ ],
+ "ember_05.game_red": [
+  {
+   "who": "",
+   "text": "  ·  VERM."
+  }
+ ],
+ "ember_05.game_faults": [
+  {
+   "who": "",
+   "text": "Uma costura na junta do cotovelo vaza vapor. Pede algo deslizado por cima."
+  },
+  {
+   "who": "",
+   "text": "A linha de alimentação chacoalha: o acoplamento afrouxou e pede um anel chato para assentar."
+  },
+  {
+   "who": "",
+   "text": "A válvula de segurança bate. A mola perdeu a tensão."
+  },
+  {
+   "who": "",
+   "text": "O vidro do medidor rachou de ponta a ponta."
+  }
+ ],
+ "ember_05.game_fit": [
+  {
+   "who": "",
+   "text": "Encaixar {part}"
+  }
+ ],
+ "ember_05.game_washer": [
+  {
+   "who": "",
+   "text": "Arruela de latão"
+  }
+ ],
+ "ember_05.game_sleeve": [
+  {
+   "who": "",
+   "text": "Luva de cobre"
+  }
+ ],
+ "ember_05.game_coil": [
+  {
+   "who": "",
+   "text": "Mola espiral"
+  }
+ ],
+ "ember_05.game_glass": [
+  {
+   "who": "",
+   "text": "Visor"
+  }
+ ],
+ "ember_05.game_vent": [
+  {
+   "who": "",
+   "text": "Aliviar pressão (restam {n})"
+  }
+ ],
+ "ember_05.game_gauge": [
+  {
+   "who": "",
+   "text": "Pressão da caldeira"
+  }
+ ],
+ "ember_05.game_vented": [
+  {
+   "who": "",
+   "text": "Pssshh!  Pressão −18"
+  }
+ ],
+ "ember_05.game_no_vents": [
+  {
+   "who": "",
+   "text": "Todas as válvulas já estão abertas."
+  }
+ ],
+ "ember_05.game_right": [
+  {
+   "who": "",
+   "text": "Encaixado. Aguenta."
+  }
+ ],
+ "ember_05.game_last": [
+  {
+   "who": "",
+   "text": "Encaixado. Ela está aguentando!"
+  }
+ ],
+ "ember_05.game_wrong": [
+  {
+   "who": "",
+   "text": "TSSS!  Peça errada: pressão +14"
+  }
+ ],
+ "ember_05.game_boom": [
+  {
+   "who": "",
+   "text": "CABUM"
+  }
+ ],
+ "ember_05.reward": [
+  {
+   "who": "",
+   "text": "A Bomba a Vapor está firme. Você ganhou uma! A bancada já faz bombas a vapor, de turbina e de volante."
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "pip_05.start": [
+  {
+   "who": "",
+   "text": "Ouvindo passos no cascalho, Pip se levanta depressa e cola um sorriso aberto no rosto.",
+   "sting": "mystery"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ah, oi, Arabella! Olha, deve ser só um fungozinho à toa! Nada que uma tarde de sol não resolva, né? Ha ha!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(As mãos dela estão tremendo. Esse sorriso não engana ninguém.) Pare de sorrir para trevos mortos, Pip. De onde isso vem?",
+   "pose": "sad"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "...Da Trilha das Raízes. Mais fundo que os túneis de slime. Se alcançar as raízes principais, o terraço inteiro fica cinza.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Tsc. Uma praga é só um inimigo que esqueceu de criar pernas. Pegue sua enxada.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Você vai descer lá comigo? ...Obrigada, Arabella. Vamos salvar tudo!",
+   "pose": "surprise"
+  }
+ ],
+ "pip_05.descent": [
+  {
+   "who": "",
+   "text": "Na metade da Trilha das Raízes. Esporos pálidos flutuam de uma raiz grossa e acinzentada. Pip se ajoelha ao lado."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Aguenta firme, velha raizinha. Só mais um pouquinho, tá? A ajuda já está a caminho.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Poupe o fôlego para os cogumelos adiante. Nós cortamos essa podridão na fonte e depois voltamos para curá-la.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ah! Você disse 'nós'! ...Certo! Pode puxar a fila, parceira!",
+   "pose": "joy"
+  }
+ ],
+ "pip_05.boss": [
+  {
+   "who": "",
+   "text": "Na câmara mais profunda, um cogumelo cinzento colossal pulsa sobre a raiz central.",
+   "sting": "shock"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Ah!! Um Chapéu-Praga! Olha, ainda tem uma mudinha verde bem debaixo dele!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Fique atrás de mim, Pip. Eu mesma vou limpar esta raiz.",
+   "pose": "resolve"
+  }
+ ],
+ "pip_05.shield": [
+  {
+   "who": "",
+   "text": "Uma onda densa de esporos cinzentos desaba sobre a pequena muda. Pip se joga por cima dela e recebe o impacto.",
+   "sting": "shock"
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "Ugh... te peguei, brotinho... a salvo...",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Você ousa encostar um esporo sequer nela?! Vou reduzir esta caverna a cinzas até a rocha viva!",
+   "pose": "anger",
+   "emote": "flame"
+  }
+ ],
+ "pip_05.after": [
+  {
+   "who": "",
+   "text": "O Chapéu-Praga se desfaz em pó inofensivo. Arabella larga a foice e corre até Pip.",
+   "sting": "tender"
+  },
+  {
+   "who": "Pip",
+   "face": "sleepy",
+   "text": "Hum... Arabella? O... o brotinho está bem?",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Você se jogou na frente de um BROTO? Que ideia mais idiota... Nunca mais ouse fazer isso. É uma ordem.",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hehe... você ficou tão assustadora lá atrás. Por minha causa.",
+   "pose": "joy",
+   "emote": "heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Fique quieta e se segure. Suas pernas não prestam para nada agora. Suba nas minhas costas.",
+   "pose": "sad"
+  },
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Opa, tá bom! Cuidado com suas asinhas... obrigada, Arabella.",
+   "pose": "tender"
+  }
+ ],
+ "pip_05.end": [
+  {
+   "who": "",
+   "text": "A luz do entardecer as recebe no toco. Arabella carrega Pip trilha acima sem colocá-la no chão.",
+   "sting": "tender"
+  },
+  {
+   "who": "Pip",
+   "face": "sleepy",
+   "text": "Você nem disse 'extração tática' dessa vez...",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Silêncio e descanse. O trevo já está ficando verde de novo. Seu broto ridículo sobreviveu.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "(Minhas mãos ainda tremem. Aquilo lá embaixo não foi raiva. ...Eu fiquei apavorada.)"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hehe. A melhor parceira de plantação do mundo inteiro.",
+   "pose": "tender"
+  }
+ ],
+ "pip_05.lead": [
+  {
+   "who": "",
+   "text": "Os terraços de trevo da Fazenda Folha-do-Sol — verde-vivos de cerca a cerca há poucos dias — jazem opacos sob uma larga mancha de pó cinza."
+  },
+  {
+   "who": "",
+   "text": "Pip já está agachada no degrau do meio de costas, quieta pela primeira vez, com os dedos pairando sobre uma faixa inteira de raízes murchas."
+  },
+  {
+   "who": "",
+   "text": "Arabella se aproxima e toca uma folha seca de trevo. Ela se esfarela em pó, e o veio cinzento segue ladeira abaixo direto para o toco oco da Trilha das Raízes."
+  },
+  {
+   "who": "Arabella",
+   "text": "(Isso não é mofo bobo de superfície. Está subindo direto pelas raízes por baixo do terraço inteiro.)",
+   "face": "grim"
+  }
+ ],
+ "pip_05.goal_roots": [
+  {
+   "who": "",
+   "text": "Siga as raízes cinzentas até a escada no fundo do piso 1 da Trilha das Raízes."
+  }
+ ],
+ "pip_05.note_down": [
+  {
+   "who": "",
+   "text": "Pip caiu. A Ira de Arabella arde sem limites até o Chapéu-Praga tombar."
+  }
+ ],
+ "pip_05.reward": [
+  {
+   "who": "",
+   "text": "Os terraços de trevo voltam a brotar. Pip mandou sementes resistentes à praga, 6 de Nabo Brilho-Dourado e 4 de Beterraba-Coração."
+  }
+ ]
+}

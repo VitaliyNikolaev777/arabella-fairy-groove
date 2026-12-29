@@ -1,0 +1,225 @@
+{
+ "pip_08.start": [
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "Morning, Miss Arabella. Setting out the Bloom Roll early today. One, two, three ribbons... every fairy's birth flower gets read aloud.",
+   "sting": "mystery"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "A floral census. Charming. Where is the loud one with the hoe? She should be bouncing off your counter by now.",
+   "pose": "calm"
+  },
+  {
+   "who": "Saffron",
+   "face": "worry",
+   "text": "That's just it, sweet pea. Pip always disappears on Bloom Roll morning. Nobody's seen hide nor hair of her since dawn."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Wait. Every fairy names her birth flower. And Pip never once told me hers.) ...Which way did she go?",
+   "pose": "sad"
+  },
+  {
+   "who": "Barnaby",
+   "face": "worry",
+   "text": "Saw her footprints heading toward the hollow stump. Down the deep Rootway, where the pulled weeds go."
+  }
+ ],
+ "pip_08.descent": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Down past the spore caves. Down where nobody looks. Why would she come here on a festival morning?)",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "(Timber Wolves in the dark, and she came alone. Always smiling. Always making sure nobody minds her.)",
+   "pose": "resolve"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "(If she is sitting in the dark by herself, I am dragging her out by her hat.)"
+  }
+ ],
+ "pip_08.hollow": [
+  {
+   "who": "",
+   "text": "At the bottom of the Rootway, discarded weeds lie in pale heaps. Pip sits among them, knees drawn up, not smiling.",
+   "sting": "sad"
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "Oh. Hey, Arabella. You shouldn't be down here. The festival's about to start.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Why are you sitting in a compost dump instead of the square?",
+   "pose": "sad"
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "Because my name isn't in the Bloom Roll. Every proper fairy blooms from a garden flower, or a meadow lily, or a frostbloom."
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "I sprouted from a dandelion in a drainage ditch. Nobody attended my bloom. Nobody wrote me down."
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "Nobody plants a dandelion, Arabella. They just... put up with it. So I make sure I'm really easy to put up with.",
+   "emote": "tear"
+  },
+  {
+   "who": "",
+   "text": "Arabella opens her mouth, and for once has no sharp remark or excuse to fill the air."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "I was thrown out of an entire realm. Do not lecture me about being unwanted. ...Now get up. You're coming home."
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Arabella... you're not even calling me silly.",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "You are not silly. You are the stubbornest weed in this valley, and you keep half its fields alive."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Stand up, Pip. Nobody is leaving you in a ditch.",
+   "pose": "tender"
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "...Okay. Walk slow with me?",
+   "pose": "sad"
+  }
+ ],
+ "pip_08.end": [
+  {
+   "who": "",
+   "text": "Cool spring air greets them above ground. Pip takes a worn, flower-pressed notebook from her apron."
+  },
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "Here. My weed almanac. Every wild root and forage patch I ever mapped. I want you to have it.",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "I will keep it safe. Go rest, Pip. I have work to do.",
+   "pose": "calm"
+  }
+ ],
+ "pip_08.gone": [
+  {
+   "who": "",
+   "text": "Sunleaf Farm stands silent on Bloom Roll morning. Pip's hoe is missing from its peg, and her kettle is cold. Barnaby opens early — he may have seen her."
+  },
+  {
+   "who": "",
+   "text": "The yard is still empty, save for a faint trail of dandelion fluff drifting west toward the hollow stump."
+  }
+ ],
+ "pip_08.reward": [
+  {
+   "who": "",
+   "text": "Pip gave you her weed almanac. Wild plants dug up on the farm now come away two at a time."
+  }
+ ],
+ "pip_08.morning": [
+  {
+   "who": "",
+   "text": "The wooden fence beside the turnip rows stands unusually quiet. No straw hat bobbing past the hedge, no humming, nobody wishing the sprouts good morning."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Hmph. Late. That weed is never late — she is obnoxiously early, loudly, usually while I am still lacing my boots!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Wait. Today is Bloom Roll morning. She spent half the week chattering about pressing fresh clover for it — so why is the lane dead silent?)"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Sunleaf Farm is five minutes down the road. I am strictly going to inspect her fence — not because I am worried!"
+  }
+ ],
+ "pip_08.missing": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Pip? ...Pip! Come out from behind the cold frame at once — this is no morning to play hide-and-seek!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(The hoe is off its peg, yet not a single furrow has been touched — and the hearth kettle is stone-cold. She left before first light, and not to farm.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "(Where on earth would she carry a hoe before dawn without even boiling tea? My stomach just dropped two floors.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Barnaby sets up at Moss & Key before sunrise on Bloom Roll morning. If anyone saw which way that foolish sprout walked, it is him. To the square — now!"
+  }
+ ],
+ "pip_08.goal_look": [
+  {
+   "who": "",
+   "text": "Pip did not come this morning. Look for her at Sunleaf Farm."
+  }
+ ],
+ "pip_08.goal_ask": [
+  {
+   "who": "",
+   "text": "Pip is missing from Sunleaf Farm. Ask Barnaby at Moss & Key, on the market square."
+  }
+ ],
+ "pip_08.goal_find": [
+  {
+   "who": "",
+   "text": "Follow Pip's trail down the Rootway past the Blightcap's chamber — alone."
+  }
+ ],
+ "pip_08.carried": [
+  {
+   "who": "",
+   "text": "Pip gets as far as the third root. After that Arabella carries her, the whole way up, and says nothing about it."
+  }
+ ],
+ "pip_08.done": [
+  {
+   "who": "",
+   "text": "Pip gave her the weed almanac. Wild plants dug up on the farm now come away two at a time."
+  }
+ ]
+}

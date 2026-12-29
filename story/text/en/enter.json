@@ -1,0 +1,556 @@
+{
+ "enter.rootway-1": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Damp roots and slime tracks. Lovely."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "Smells like rich loam down here! Remember — gentle scoops!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "Watch your boots, slimes love chewing leather!"
+  }
+ ],
+ "enter.rootway-2": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Grey spores everywhere. Hold your breath."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "pip",
+   "text": "Poor roots... stay clear of the puffing caps!"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "tag": "lumi",
+   "text": "My lantern light catches the spore clouds — step carefully."
+  }
+ ],
+ "enter.rootway-2b": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A root maze? Trivial. Follow my sickle."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "Ooh, tangled briars! Give me a nod and I'll clear 'em!"
+  }
+ ],
+ "enter.hollow-1": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Wolf prints this deep. Stay sharp."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "Timber Wolves hunt quiet down here. Watch the turns."
+  }
+ ],
+ "enter.hollow-2": [
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Heaps of pulled weeds... in the dark."
+  }
+ ],
+ "enter.vents-1": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Smells like home. Hot basalt underfoot."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "ember",
+   "text": "WHOA, now THIS is proper forge heat! Keep hopping!"
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "tag": "bramble",
+   "text": "Too warm already. Let us finish quickly."
+  }
+ ],
+ "enter.vents-2": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "The deep crack — cinder slimes ahead!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "Grab three hot cores and sprint like your tail's smoking!"
+  }
+ ],
+ "enter.grotto-1": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Flooded stone hall. Where are the sluices?"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "ember",
+   "text": "Look at that old stonework — real hydraulic poetry!"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "lumi",
+   "text": "Ah... the water echoes so gently in here."
+  }
+ ],
+ "enter.grotto-2": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Sluice gallery. Time to boss water around."
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "Turn the wheels in order and watch those pools drop!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "Ooh, I remember tying a green thread to these rails!"
+  }
+ ],
+ "enter.grotto-3": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "No traps — just water and singing stones."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "lumi",
+   "text": "Listen closely... the spring still remembers the tune."
+  }
+ ],
+ "enter.shrine-1": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Pitch dark below the cisterns. Lantern high."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "tag": "lumi",
+   "text": "Nightcaps hide right at the edge of my light."
+  }
+ ],
+ "enter.shrine-2": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "The drowned altar. The first watch-lamp."
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "tag": "lumi",
+   "text": "Ah... it has waited down here so very long."
+  }
+ ],
+ "enter.frost-1": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Ice slick enough to bruise royal dignity."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "tag": "bramble",
+   "text": "Short steps, steady knees. Try not to slide past me."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "ember",
+   "text": "Brrr! Good thing I brought a hot hammer!"
+  }
+ ],
+ "enter.frost-den": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Wolf den. Quiet — we can slip past."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "They only bite if cornered. Keep to the far wall."
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "tag": "lumi",
+   "text": "Ah... seven sets of paws, keeping warm together."
+  }
+ ],
+ "enter.frost-2": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Crystal blocks. Push gently, not hard."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "Shatter one and we start over. Patience."
+  }
+ ],
+ "enter.frost-3": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "The crystal shrine — and iron behind it."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "Coldest stone in the mountain. Mind your step."
+  }
+ ],
+ "enter.vault-1": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Endless brass racks under her own forge."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "ember",
+   "text": "Yeah... welcome to my cellar of bad excuses."
+  }
+ ],
+ "enter.vault-2": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Sleeping shells — watch them wake behind us."
+  },
+  {
+   "who": "Ember",
+   "face": "anger",
+   "tag": "ember",
+   "text": "Hey, those weren't supposed to power up on their own!"
+  }
+ ],
+ "enter.vault-3": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Deepest bay. Something huge is humming ahead."
+  },
+  {
+   "who": "Ember",
+   "face": "sadness",
+   "tag": "ember",
+   "text": "That's Ninety-Nine... Stay sharp, Arabella."
+  }
+ ],
+ "enter.keep-1": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "My old guard room. Still smelling cold."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "pip",
+   "text": "Whoa, everything's black stone... stick close, okay?"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "Solid masonry. Built to keep everybody out."
+  }
+ ],
+ "enter.keep-2": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "The armoury. Rusted blades and hollow mail."
+  },
+  {
+   "who": "Ember",
+   "face": "pout",
+   "tag": "ember",
+   "text": "Sheesh, nobody oiled a single hinge down here in centuries!"
+  }
+ ],
+ "enter.keep-3": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "The long kitchen. Never stepped here once."
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "tag": "pip",
+   "text": "Sixty seats and zero flowers on the table... how sad."
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "tag": "lumi",
+   "text": "So many hearths, yet not a spark of warmth."
+  }
+ ],
+ "enter.keep-4": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "My old war map room. Feels smaller."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "tag": "bramble",
+   "text": "Even your map called this valley worthless. Good joke."
+  }
+ ],
+ "enter.keep-5": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "The last stair. Cold mist rising below."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "pip",
+   "text": "We're right behind you, Arabella!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "Whatever's down there, we're not letting you face it alone."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "tag": "lumi",
+   "text": "My lantern will not flicker on this stair."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "One last flight. Ready your sickle."
+  }
+ ],
+ "enter.gate-hall": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "The iron gate. Home — and my past."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "My old post. It looks different with you standing beside me."
+  }
+ ],
+ "enter.orchard-rise": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "My new orchard. Smells like sweet apples."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "Ooh!! Look at that grand old apple tree and all those happy bees!!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "Nice slope! Run one pipe up here and you'll have the slickest orchard in the valley!"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "lumi",
+   "text": "Ah... how softly the blossoms drift over the grass up here."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "Good high ground. The wind keeps the boughs healthy."
+  }
+ ],
+ "enter.home.saffron": [
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Well, look who finally asked to step past the counter! Come right in, sweet pea — mind the flour drift by the mat!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I did NOT ask out of idle curiosity! I am conducting a municipal oven-safety audit on behalf of my honey supplier!"
+  },
+  {
+   "who": "Saffron",
+   "face": "smug",
+   "text": "Of course you are, dear. Funny how your 'audit' happens to line up with the afternoon honey loaves coming out."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Pure scheduling efficiency! ...Hmph. It really is ridiculously warm in here. Stand aside while I inspect the premises."
+  }
+ ],
+ "enter.home.vesper": [
+  {
+   "who": "Vesper",
+   "face": "joy",
+   "text": "Please, step inside, Arabella. Few visitors ask to see the back room — most are frightened off by the glass tubing."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Glassware does not intimidate an Empress! I simply requested access to verify where my medicinal herbs end up."
+  },
+  {
+   "who": "Vesper",
+   "face": "neutral",
+   "text": "A prudent precaution. Walk softly past the cooling coils. The evening batch is settling nicely."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hmph. Clean shelves, labelled stoppers, zero clutter. Finally, a neighbour who respects basic alchemical discipline."
+  }
+ ],
+ "enter.home.nerine": [
+  {
+   "who": "Nerine",
+   "face": "surprise",
+   "text": "Whoa — wait, let me kick those spare mail sacks behind the stool! I didn't think you'd actually want to see the sorting room!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I do NOT 'want' to see it! I am inspecting postal logistics because my dispatches deserve professional handling!"
+  },
+  {
+   "who": "Nerine",
+   "face": "joy",
+   "text": "Sure, sure! Welcome to Nerine's Command Centre — mind your horns on the hanging twine!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Do not mention my horns in a room with ceilings this low! ...Wait. Is that wall sorted alphabetically by valley lane?"
+  }
+ ],
+ "enter.home.rivet": [
+  {
+   "who": "Rivet",
+   "face": "neutral",
+   "text": "You asked to see the Guildhall floor. Step in. Watch the hot slag by the left trough."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "I asked solely to evaluate Copperfall's metallurgical standards! An Empress inspects her suppliers firsthand."
+  },
+  {
+   "who": "Rivet",
+   "face": "smug",
+   "text": "Fair enough. Look all you want. Touch the calibrated gauges and I'll charge you guild dues."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Hmph. Proper iron, proper heat, zero unnecessary chatter. I could tolerate this workshop."
+  }
+ ],
+ "enter.home.maris": [
+  {
+   "who": "Maris",
+   "face": "joy",
+   "text": "Well now — Turnip Manor's mistress asking to see my back office! Come in, come in, pull the latch against the pass draft!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Do not get sentimental! I am merely verifying trade-record accuracy and — and checking why your window overlooks the whole square!"
+  },
+  {
+   "who": "Maris",
+   "face": "smug",
+   "text": "Good view of every cart coming down the road, that's why. Poke round all you like — just don't spill the ink!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "I have signed imperial treaties without a single blot. Stand back and let me examine your files."
+  }
+ ],
+ "enter.home.chime": [
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Oh! Come up the stairs — careful on the third tread, it squeaks a B-flat! Nobody ever asks to see the loft!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I requested entry purely to investigate what makes that relentless ticking noise audible from the street!"
+  },
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Half of them are repairs, half of them are company! Sit anywhere that doesn't have tiny screws on it!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Every flat surface here has tiny screws on it! (...Why does the whole loft feel like stepping inside a warm pocket watch?)"
+  }
+ ]
+}

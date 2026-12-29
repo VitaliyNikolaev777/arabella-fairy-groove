@@ -1,0 +1,188 @@
+{
+ "limit.month": [
+  {
+   "who": "Arabella",
+   "text": "(Um zumbido grave sob o assoalho antes da aurora. O selo do Conselho no portão de ferro lá embaixo só foi feito para aguentar cinco anos contra o outro lado.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Um mês até a tranca ceder e a porta se abrir, esteja alguém pronto ou não. Típica proteção desleixada deste vale.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Um mês é tempo de sobra para uma Imperatriz encerrar seus assuntos. Mais que suficiente. Nem sei por que minha mão ainda paira sobre a chaleira.)",
+   "face": "determined"
+  }
+ ],
+ "limit.week": [
+  {
+   "who": "Arabella",
+   "text": "(Falta uma semana. O chão parece mais frio a cada manhã agora, como se a tranca lá embaixo contasse os dias dormindo.)",
+   "face": "grim"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Tanta coisa ainda pela metade lá fora — canteiros que eu pretendia virar, palavras que adiei porque sempre havia outra estação pela frente.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Engraçado como um ano parece sem fim até restarem apenas sete manhãs para dizer o que se deixou para depois.)",
+   "face": "sadness"
+  }
+ ],
+ "limit.two": [
+  {
+   "who": "Arabella",
+   "text": "(Último dia do ano, e restam duas manhãs. Me peguei conferindo se a tranca da varanda emperra, como se outra pessoa fosse ter de conviver com ela.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Quem vai passar óleo nas dobradiças, ou tirar a geada da comporta do canal, se eu descer lá e não voltar do mesmo jeito?)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Pare com isso. Hoje a colina ainda é minha. Vou consertar a tranca porque dobradiça torta me ofende, e por nenhum outro motivo.)",
+   "face": "pout"
+  }
+ ],
+ "limit.eve": [
+  {
+   "who": "Arabella",
+   "text": "(Manhã de Ano-Novo. Lá fora, metade do vale recebe o degelo com pão quente e vozes alegres — e amanhã o portão se destranca.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Um único dia comum antes de o ferro chamar. Sem remoer junto ao fogão, nem fingir que não me importo com o cheiro da manhã.)",
+   "face": "tearful-smile"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Vou caminhar pelos terraços, cumprimentar quem cruzar a estrada e aproveitar cada hora clara que esta colina ainda tem para me dar.)",
+   "face": "determined"
+  }
+ ],
+ "limit.morning": [
+  {
+   "who": "",
+   "text": "Antes de o galo se mexer, o assoalho emite um último zumbido grave. Bem abaixo do vale, o selo de ferro solta a tranca."
+  },
+  {
+   "who": "Arabella",
+   "text": "(Chegou a hora.)",
+   "face": "neutral"
+  },
+  {
+   "who": "",
+   "text": "Ela amarra o avental na quietude cinzenta, tira a foice crescente do gancho e pousa a palma na porta."
+  },
+  {
+   "who": "Arabella",
+   "text": "Chaleira fora das brasas. Botas amarradas. Não olhe para trás no portão, Arabella — se encarar os canteiros, só vai atrasar o passo.",
+   "face": "determined"
+  },
+  {
+   "who": "Arabella",
+   "text": "Muito bem. Vamos ver o que está esperando ao pé da escada.",
+   "face": "grim"
+  }
+ ],
+ "limit.month.alone": [
+  {
+   "who": "Arabella",
+   "text": "(Essa vibração grave sob o assoalho outra vez. Cinco anos é tudo o que o selo do Conselho no portão de ferro foi feito para aguentar.)",
+   "face": "grim"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Um mês até o outro lado escancará-lo. Ótimo. Cinco anos de lama, nabos e estranhos educados já são punição mais que bastante para uma Imperatriz.)",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "(...Embora a geada realmente pouse limpa sobre essas estacas da cerca. Não que eu vá sentir falta de uma lasca sequer.)",
+   "face": "pout"
+  }
+ ],
+ "limit.week.alone": [
+  {
+   "who": "Arabella",
+   "text": "(Falta uma semana. O vale mal sabe meu nome, e eu mal sei o deles — contas limpas, sem dívidas de nenhum lado.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Mesmo assim, continuo passando pela praça ao anoitecer me perguntando do que riem atrás daquelas janelas acesas.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Bobagem. Uma Imperatriz não ronda portas de chalés. Sete dias, e este pequeno exílio acaba.)",
+   "face": "grim"
+  }
+ ],
+ "limit.two.alone": [
+  {
+   "who": "Arabella",
+   "text": "(Último dia do ano. Restam duas manhãs, e aqui estou alinhando ferramentas num suporte que nunca mais vou tocar.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Quem quer que o Conselho jogue no Solar do Nabo depois herdará madeira seca, sulcos retos e um telhado que não pinga mais.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(...Não me importei de ficar sozinha aqui em cima. Só irrita deixar uma casa arrumada para ninguém.)",
+   "face": "sadness"
+  }
+ ],
+ "limit.eve.alone": [
+  {
+   "who": "Arabella",
+   "text": "(Manhã de Ano-Novo. Vozes alegres subindo a estrada de casas quentes onde nunca pus os pés. Amanhã o portão se abre.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Um último dia nesta encosta. Não preciso de despedidas — cheguei aqui sozinha e posso descer a escada sozinha.)",
+   "face": "grim"
+  },
+  {
+   "who": "Arabella",
+   "text": "(...Ainda assim, talvez eu dê uma volta pela estrada antes de escurecer. Estritamente para conferir se não deixei nada útil para trás.)",
+   "face": "worry"
+  }
+ ],
+ "limit.morning.alone": [
+  {
+   "who": "",
+   "text": "Antes do primeiro clarão, um tremor frio percorre a lareira de pedra. Bem abaixo do vale, ferro cede a ferro."
+  },
+  {
+   "who": "Arabella",
+   "text": "(Cinco anos, na manhã exata. Enfim.)",
+   "face": "grim"
+  },
+  {
+   "who": "",
+   "text": "Ela tira a foice crescente da parede, fecha bem a capa contra o frio e hesita por um instante com a mão na tranca."
+  },
+  {
+   "who": "Arabella",
+   "text": "Nada fora do lugar. Ninguém esperando junto à cerca. Exatamente como eu preferia.",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(...Colina quieta. Mesmo sem companhia, era mais tranquila que um trono.) Vamos. Escada abaixo.",
+   "face": "neutral"
+  }
+ ]
+}

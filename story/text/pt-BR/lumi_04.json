@@ -1,0 +1,133 @@
+{
+ "lumi_04.start": [
+  {
+   "who": "",
+   "text": "O crepúsculo cai sobre o Solar do Nabo. Pequenos vaga-lumes dourados flutuam da sebe em direção à terra úmida."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah… veja como eles seguem o cheiro de terra molhada. Se regarmos um caminho até estes cinco potes, eles entrarão sozinhos.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Caçando insetos em potes de vidro. Se meus antigos generais me vissem agora.) Hmph. E por que estou ajudando a pastorear insetos?",
+   "pose": "blush"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Lanternas estelares afastam os Gorros-Noturnos dos seus canteiros, e a Berinjela Sino-Noturno adora essa luz. Sem pressa, Arabella.",
+   "pose": "calm"
+  },
+  {
+   "who": "",
+   "text": "Regue uma trilha úmida pelo campo para guiar os vaga-lumes até os cinco potes de vidro."
+  }
+ ],
+ "lumi_04.jars": [
+  {
+   "who": "",
+   "text": "Os cinco potes de vidro brilham suavemente no mourão da cerca, pulsando como pequenas estrelas caídas."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Que encanto… cinco luazinhas serenas. Venha, vamos encaixá-las nas armações de latão antes que a noite escureça.",
+   "pose": "joy",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Cada um capturado sem derramar uma gota. A iluminação do perímetro começa agora.",
+   "pose": "joy"
+  }
+ ],
+ "lumi_04.sky": [
+  {
+   "who": "",
+   "text": "Lado a lado junto à cerca, elas prendem tampas de cobre nos potes luminosos enquanto as primeiras estrelas de verdade surgem no céu.",
+   "sting": "tender"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Vaga-lumes adoram dançar sobre canteiros regados ao anoitecer. Como eram as estrelas no lugar de onde você veio?",
+   "pose": "calm"
+  },
+  {
+   "who": "",
+   "text": "Arabella para com um fecho de latão nos dedos e ergue o olhar para o vasto céu índigo."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Não havia nenhuma. Só um teto. …Não é como se eu sentisse falta do que nunca vi.",
+   "pose": "sad"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Ah… céu nenhum. Só pedra sobre a sua cabeça, todo aquele tempo.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Por que eu fui falar isso em voz alta?!) Era uma pedra de obsidiana majestosa! Muito digna! Passe-me o próximo pote.",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Então hoje à noite daremos ao seu campo estrelas de sobra para compensar.",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "…Hmph. Só para os Gorros-Noturnos ficarem longe dos meus nabos."
+  }
+ ],
+ "lumi_04.end": [
+  {
+   "who": "",
+   "text": "Cinco lanternas estelares brilham sobre os canteiros escuros. Arabella não entra até o último pavio firmar a chama."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Você ficou por cada uma delas. A noite combina com você, Arabella.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Uma comandante inspeciona todo o perímetro antes de se recolher. Boa noite, Lumi.",
+   "pose": "calm"
+  }
+ ],
+ "lumi_04.again": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Vaga-lumes seguem passos leves e terra recém-regada. Guie cinco até os potes abertos."
+  }
+ ],
+ "lumi_04.goal_jars": [
+  {
+   "who": "",
+   "text": "Guie cinco vaga-lumes aos potes perto de Lumi. Eles seguem fileiras recém-regadas e você."
+  }
+ ],
+ "lumi_04.reward": [
+  {
+   "who": "",
+   "text": "Cinco lanternas estelares brilham nos canteiros. Gorros-Noturnos não atravessam campos iluminados."
+  }
+ ]
+}

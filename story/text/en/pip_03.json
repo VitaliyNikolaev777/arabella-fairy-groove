@@ -1,0 +1,374 @@
+{
+ "pip_03.prank": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Pip. As sovereign of this hillside, I present you with a... rare crimson berry preserve. Consume a full spoonful at once."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Wait — for ME?! You made something in your own kitchen and brought it all the way over here?! Oh, Arabella, nobody's ever —"
+  },
+  {
+   "who": "",
+   "text": "Pip dips the spoon deep before Arabella can even enjoy the suspense, and takes the whole heap in one trusting mouthful."
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Mmf — sweet at first, and then — HAAH!! HOT!! Arabella, it's — it's smoke and fire —!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Hah! Ahahaha!! A full heaped spoonful!! Magnificent! My old generals used to dare each other with Firepepper paste before a siege!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Go on, cough it out — you earned a medal for bravery, sprout! ...Wait. Sprout?"
+  },
+  {
+   "who": "",
+   "text": "Pip is not running for the pond. Her wings have dropped flat against her back, and all the colour has drained out of her cheeks.",
+   "sting": "hush"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Arabella... my head's spinning funny. The ground keeps tilting sideways. I think — I need to sit down."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "H-hey! Stop going pale like that! It is just pepper — wait, do not wobble! Where do I put — here, sit on the bench!"
+  },
+  {
+   "who": "",
+   "text": "Arabella hovers stiffly over her, hands frozen an inch from Pip's shoulders as if afraid her own claws might bruise her."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "I'm sorry... I didn't mean to spoil your joke. My tummy just feels awful. Thank you for bringing a jar anyway... I'll go lie down."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(She thanked me. She is swaying on her feet and she still thanked me.)"
+  },
+  {
+   "who": "",
+   "text": "Pip walks slowly back toward her cottage, steadying herself against the fence posts. Arabella stands alone in the lane, holding the jar."
+  }
+ ],
+ "pip_03.after": [
+  {
+   "who": "",
+   "text": "Pip is curled under a patchwork quilt beside the kettle, a cool damp cloth folded over her forehead."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Oh, hi Arabella! Don't look so worried, honest — I'm already lots better! My knees just went a bit wobbly, that's all."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "I am NOT worried. I am... checking the damage. Drink your water. Stop trying to sit up when I walk in."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(She is still pale as milk. And I have not a single clever thing to say.)"
+  }
+ ],
+ "pip_03.after.2": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Morning, Arabella! See? Right as rain! Back on my feet and checking the seedlings!"
+  },
+  {
+   "who": "",
+   "text": "Arabella shifts her satchel to check her pockets — and Pip's smile hitches for half a heartbeat as she takes one tiny step back."
+  },
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Eep — sorry! Reflex! I know you're only reaching for your hoe! Hehe, silly me!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(She flinched. She never flinched at my horns, or my sickle, or my shouting. She flinched at my hand.)"
+  }
+ ],
+ "pip_03.night": [
+  {
+   "who": "",
+   "text": "The embers in the hearth have died to grey ash. Outside, the lane is quiet. Inside, Arabella lies staring straight up at the rafters."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(In the Ash Marches, a prank meant slipping a fire-beetle into a captain's gauntlet. If he swore and threw a chair, everyone drank.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Everything I ever ruled had thick scales, iron ribs, and sharp teeth. You could hit it with your full weight and it laughed back.)"
+  },
+  {
+   "who": "",
+   "text": "She turns onto her side and looks at the small terracotta pot on the windowsill — the shy seed Pip trusted her to keep safe."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(This valley is not built out of basalt. Things here bruise. Things here trust you with both hands open, and if you strike for a laugh, they break.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(My strength is not a joke to them. I should have known that before I unscrewed the lid.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "(Saffron left clover honey and Sunberries by the door. Tomorrow morning I am lighting the oven before dawn — and not a single pepper goes near that kitchen.)"
+  }
+ ],
+ "pip_03.morning": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Dawn already. Good. No use lying around rehearsing excuses."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Honey, Sunberries, clean tin. Let us fix what I broke.)"
+  }
+ ],
+ "pip_03.apology": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Pip. Stand still and take this tin before the crust loses its heat."
+  },
+  {
+   "who": "",
+   "text": "Arabella holds out a warm golden Honey Tart wrapped in clean linen. Pip lifts both hands — then pauses an inch from the plate."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Oh... it smells lovely. Really sweet. Um... Arabella? It's a real one, right? Not... secret pepper underneath?"
+  },
+  {
+   "who": "",
+   "text": "Pip leans close to sniff the glaze, then lets out a small, bright laugh to cover the hesitation."
+  },
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Hehe, sorry! Just checking! You're awfully good at keeping a straight face!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(That hurt worse than any Council blade.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "It is real. Honey, Sunberries, butter, nothing else. I — I did not bake it by logistical coincidence! No — stop. Do not say that."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I am... I am sorry, Pip. Truly. I am not saying it twice — no, wait, I will say it twice if you need me to. I am sorry."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Where I came from, everyone was armoured. You tested someone by hitting them hard and seeing if they laughed. I forgot... you are not a demon soldier."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "My assessment of local fragility was — was criminally negligent. You trusted me, and I used that to make you sick. It will not happen again."
+  },
+  {
+   "who": "",
+   "text": "Pip does not laugh it off this time. She looks up at Arabella's stiff shoulders, takes one quiet breath, and really listens."
+  },
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "...You stood at the stove before sunrise just to make sure there wasn't a speck of pepper in it, didn't you?"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Okay. I forgive you, Arabella. Not just to be polite — I really mean it."
+  },
+  {
+   "who": "",
+   "text": "Pip takes a big, unhesitating bite of the Honey Tart, beaming as the warm honey shines on her chin."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Mmm!! Best tart in the whole meadow! And since you're still learning how delicate valley folk work, I'm coming along with you from now on — strictly to keep an eye on you!"
+  }
+ ],
+ "pip_03.others.ember": [
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "Me? I'd have eaten the whole jar with a ladle and asked for crusty bread! Pepper doesn't even tickle my throat."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Pip's not built like us, majesty — she's a spring blossom, not forge iron. Go fix it properly, yeah?"
+  }
+ ],
+ "pip_03.others.lumi": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Oh, I doubt a spoonful of pepper would knock me off my feet — I would mostly just sneeze out my lantern."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Pip is much gentler than the rest of us, Arabella. She takes every gift straight to heart... and straight to her stomach."
+  }
+ ],
+ "pip_03.others.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Give me that jar and I'd toss it in the snow, not swallow it whole. The rest of us have thicker skins."
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "Pip doesn't. She trusted your hand before she looked in the spoon. Make it right."
+  }
+ ],
+ "pip_03.gifts": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Oh! And Arabella? Next time you want to say something nice, you don't even need a whole speech — just bring a Sunberry! That's how we do it in the valley: everybody has a favourite!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Aha! A structured tribute system! At last, a valley custom that makes proper imperial sense. ...Though how am I supposed to guess what everyone wants?"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Easy — ask Saffron at the bakery! Nobody cooks for this whole valley without learning every single favourite by heart!"
+  },
+  {
+   "who": "",
+   "text": "Neighbours warm to Arabella far faster when she brings them something they like. Speak with one and choose to give a present. Saffron at the bakery knows everybody's favourites."
+  }
+ ],
+ "pip_03.plan": [
+  {
+   "who": "Arabella",
+   "text": "(Firepepper seeds. The little sprout hands a Demon Empress the fiercest pod in the valley and calls it a reward for being gentle.)",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Useless to me in spring dirt, of course. Pods like these demand proper Summer heat before they will even think of sprouting.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Very well. Come Summer, I shall raise a blazing crop, smoke them down into crimson jam, and present a certain cheerful gardener with a generous spoonful.)",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "(A jest worthy of a throne. Until Summer, then. I can wait. An Empress is magnificent at waiting.)",
+   "face": "smug"
+  }
+ ],
+ "pip_03.ask_jam": [
+  {
+   "who": "",
+   "text": "A jar of Smoked Pepper Jam is in reach."
+  }
+ ],
+ "pip_03.answers_jam": [
+  {
+   "who": "",
+   "text": "Leave it"
+  },
+  {
+   "who": "",
+   "text": "Offer Pip a \"sweet berry preserve\""
+  }
+ ],
+ "pip_03.goal_bed": [
+  {
+   "who": "",
+   "text": "A fine day of mischief. Go to bed."
+  }
+ ],
+ "pip_03.saffron_knocks": [
+  {
+   "who": "",
+   "text": "Morning. Arabella has been awake for some time."
+  }
+ ],
+ "pip_03.saffron": [
+  {
+   "who": "Saffron",
+   "face": "worry",
+   "text": "Knock knock! Honey delivery! ...Oh, sugar. I know that face. That's a did-something-and-can't-undo-it face."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I have no such face! ...Hypothetically. If one had fed a friend-- an ACQUAINTANCE-- a jar of fire. What is the customary reparation?"
+  },
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "A Honey Tart and two words, sweet pea. Honey and Sunberries, baked till it smells like sorry. I'll leave you a jar, and a punnet from my own bushes: yours won't be ripe for weeks."
+  },
+  {
+   "who": "",
+   "text": "Saffron taught you the Honey Tart (1 Honey, 1 Sunberry) and left two jars of Honey and two Sunberries."
+  }
+ ],
+ "pip_03.goal_tart": [
+  {
+   "who": "",
+   "text": "Bake a Honey Tart in the scullery and take it to Pip."
+  }
+ ],
+ "pip_03.joins": [
+  {
+   "who": "",
+   "text": "Pip can now walk with you: talk to her and ask her along. She roots enemies in place with vines.  ♥ Pip: 3"
+  }
+ ],
+ "pip_03.goal_along": [
+  {
+   "who": "",
+   "text": "Ask Pip to come along, then try the Rootway together."
+  }
+ ]
+}

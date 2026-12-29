@@ -1,0 +1,649 @@
+{
+ "finale.gate": [
+  {
+   "who": "",
+   "text": "The great iron gate of the Underkeep groans wide from the far side. Cold violet smoke spills across the flagstones.",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "A chorus of bowing voices rises from the abyss: 'Hail the Empress! Your obsidian hall stands empty. Take back your throne!'"
+  },
+  {
+   "who": "",
+   "text": "Through the smoke steps a tall figure in dark imperial silk, her horns unnotched and her eyes cold as slate."
+  },
+  {
+   "stage": "enter",
+   "who": "Shadow",
+   "side": "right"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Look at you. Dirt under your nails, glitter on your back, and a garden tool in your hand."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "You... that is my voice. My old cloak. What are you?",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Everything you threw away to please four soft-headed neighbours, little farmer. I am the Empress you used to be."
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "The legions still kneel. The gate is open. Drop the sickle, leave your weeds behind, and step back where you belong."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "My sickle stays in my hand. And I am not letting you take one step into this valley.",
+   "pose": "resolve"
+  }
+ ],
+ "finale.offer": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Wait, little farmer. Look behind you. Not a single fairy came down these stairs for you.",
+   "sting": "mystery"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Why bleed for a meadow that barely knows your name? Take my hand, and the obsidian throne is yours tonight."
+  },
+  {
+   "who": "",
+   "text": "The Empress Shadow extends a gloved hand across the threshold."
+  },
+  {
+   "choice": [
+    {
+     "text": "Raise your sickle and fight.",
+     "tag": "fight",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "determined",
+       "text": "Keep your hand. I am not done here yet.",
+       "pose": "resolve"
+      }
+     ]
+    },
+    {
+     "text": "Take her hand.",
+     "tag": "hand",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "sadness",
+       "text": "...Fine. Take me back.",
+       "pose": "sad"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "finale.legion": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Remember how we weeded the legion, little farmer? Anyone small, anyone weak — cast out! Let my imps remind you!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "I remember every one of them. Raise your rings — I will cut through them alone!",
+   "pose": "resolve"
+  }
+ ],
+ "finale.forge": [
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "You built a war engine to crush empires, not farm pumps beside a soot-faced fairy! Burn beneath it!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Then watch what these hands learned to hold!",
+   "pose": "anger"
+  }
+ ],
+ "finale.night": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "The Empress was never afraid of the dark! Step back into the ceilingless void where nobody knows your name!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Darkness does not own me anymore! Come out and fight!",
+   "pose": "resolve"
+  }
+ ],
+ "finale.frost": [
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Trust no one. Break every warden. Stand alone on the ice, where nobody can reach you!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "I broke out of that cage once already! Your ice won't hold me!",
+   "pose": "resolve"
+  }
+ ],
+ "finale.pip": [
+  {
+   "who": "",
+   "text": "Vines burst cleanly through the summoning ring, tangling the shadow imps into harmless leaves. Pip lands in her Thistle Crown.",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "left"
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "Hey!! Nobody calls my friends weeds, and nobody throws away the small ones! Not on my watch!",
+   "pose": "anger",
+   "emote": "flower"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "A ditch dandelion dares interrupt an imperial muster?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "First of her kind, actually. Nice timing, Pip!",
+   "pose": "joy"
+  }
+ ],
+ "finale.ember": [
+  {
+   "who": "",
+   "text": "A bronze forge hammer slams straight into the floor, shattering the wall of fire pillars into harmless sparks.",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "left"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Yo, knock it off with the cheap fireworks! Arabella built a Moon Pump with her own two hands — bet YOU can't even seat a gasket!",
+   "pose": "joy",
+   "emote": "flame"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "A soot-stained mechanic... you let THAT teach you?"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Best engineer in two realms. Take a breather, Shadow — your forge phase is scrap!",
+   "pose": "joy"
+  }
+ ],
+ "finale.lumi": [
+  {
+   "who": "",
+   "text": "Gold and twilight violet bloom across the dark hall, driving every shadow back into the corners as Lumi floats down.",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "left"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ah... no one is sitting in the dark alone tonight. I know her name, and my lantern will never let it go.",
+   "pose": "calm",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Put out that ridiculous lamp! She belongs in the dark!"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Keep the lantern high, Lumi. I can see her clearly now.",
+   "pose": "blush"
+  }
+ ],
+ "finale.bramble": [
+  {
+   "who": "",
+   "text": "A ring of clean blue crystal erupts across the slick floor, locking the Shadow's ice spikes mid-air. Bramble steps forward.",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "left"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Your winter is just a locked door. She sealed this gate with her own horn, and she chose to stay. Stand down.",
+   "pose": "calm",
+   "emote": "snowflake"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "The little jailer defends her prisoner. How touching."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "She resigned, Shadow. She is here as my friend.",
+   "pose": "resolve"
+  }
+ ],
+ "finale.crown": [
+  {
+   "who": "",
+   "text": "The outer rings shatter. The Empress Shadow raises a twin crescent blade of black glass, stepping into the centre alone.",
+   "sting": "shock"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Fine. Send your weeds to the sidelines. Now it is just you and the Crown."
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "'Friends are resources.' 'Crops are strictly a tactical asset.' 'I commanded legions!'"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Those were YOUR words, little farmer! Let us see which of us swings harder!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "They were my words. Not anymore. Come on!",
+   "pose": "resolve"
+  }
+ ],
+ "finale.barks": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Too slow, little farmer!"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "You softened in the clover!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Drop that toy and kneel!"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "I know every swing you own!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Empathy is a leash! Break it!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "I learned better moves since then!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Watch how hard a farmer hits!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "You are only what I outgrew!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Nobody touches this valley!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Stand still and listen to me!"
+  }
+ ],
+ "finale.reach": [
+  {
+   "who": "",
+   "text": "The black sickle shatters. The Empress Shadow drops to one knee, glaring up for the killing blow.",
+   "sting": "tender"
+  },
+  {
+   "who": "",
+   "text": "Arabella lowers her own sickle, steps close, and reaches out an open hand instead."
+  },
+  {
+   "who": "Shadow",
+   "face": "wavering",
+   "text": "What are you doing? Strike. Finish it. You won."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "I know why you were screaming behind all that armour. You were terrified that if you stopped commanding, nobody would stay.",
+   "pose": "sad"
+  },
+  {
+   "who": "Shadow",
+   "face": "wavering",
+   "text": "...Stop talking. If I lay down the crown, I am small. And it is dark. And nobody wants me.",
+   "emote": "tear"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Look behind me. Four idiots walked into an ancient keep just to pull me out of the dark. You don't have to stand watch alone anymore.",
+   "pose": "tender",
+   "emote": "heart"
+  },
+  {
+   "who": "",
+   "text": "The Shadow hesitates, then places her cold hand into Arabella's. Warm twilight floods the hall as the two halves become one."
+  },
+  {
+   "stage": "exit",
+   "who": "Shadow",
+   "side": "right"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Come home. We have a farm to tend.",
+   "pose": "calm"
+  }
+ ],
+ "finale.retreat": [
+  {
+   "who": "",
+   "text": "The Empress Shadow staggers back toward the cracked iron doors, smoke curling off her mantle.",
+   "sting": "mystery"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Stubborn little farmer. You beat me back, yet the lock still hangs loose."
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "The gate stays cracked. When your meadow grows quiet and cold, remember who waits behind the iron."
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "You will ask for me."
+  },
+  {
+   "who": "",
+   "text": "She slips back into the violet mist. The gate shudders half-shut, waiting for the day Arabella returns stronger."
+  },
+  {
+   "stage": "exit",
+   "who": "Shadow",
+   "side": "right"
+  }
+ ],
+ "finale.again": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Back at the threshold, little farmer? Testing whether your sickle is still sharp enough to match my crown?"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Every commander spars against her own reflection to keep an edge. Step out and see how much faster I am now.",
+   "pose": "joy"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Amusing. Raise your blade — let us time this bout."
+  }
+ ],
+ "finale.stage": [
+  {
+   "who": "",
+   "text": "Shadow imps gather in tight rings around the Empress."
+  },
+  {
+   "who": "",
+   "text": "Pillars of dark fire march across the cold stone."
+  },
+  {
+   "who": "",
+   "text": "Darkness swallows the hall save for two watching eyes."
+  },
+  {
+   "who": "",
+   "text": "Black frost claims the floor beneath rising crystal spikes."
+  },
+  {
+   "who": "",
+   "text": "Only the Crown remains: her own sickle turned back on her."
+  }
+ ],
+ "finale.fainted": [
+  [
+   {
+    "who": "",
+    "text": "Morning light cuts across the Manor quilt. Arabella bolts upright, clutching her ribs."
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "Tch! Beaten back by my own Shadow! Pack hotter stew, sharpen the sickle — I am going straight back down!"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "A folded cloak rests over the foot of the bed beside a warm cup of tea — somebody hauled her all the way up from the gate hall."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(Carried home again... and they didn't even wait to gloat.) ...Thank you. Next time, I finish it."
+   }
+  ]
+ ],
+ "finale.locked": [
+  {
+   "who": "",
+   "text": "The iron doors shudder faintly, yet the Council's final summons has not arrived. The valley still has work waiting above."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Not yet. Whatever waits behind this lock can wait until I am good and ready."
+  }
+ ],
+ "finale.two": [
+  {
+   "who": "",
+   "text": "For one breathless moment there are two of her in the gate hall — iron crown and glittery wings, palm pressed to palm."
+  },
+  {
+   "who": "",
+   "text": "Then the shadow folds gently into the light, leaving only one fairy standing where two had fought, holding her own hand."
+  }
+ ],
+ "finale.help.pip": [
+  {
+   "who": "Pip",
+   "text": "Roots up!! Hold her right there, sprouts!!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Grab her boots, vines! Don't let go!!",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "text": "Pinned her down!! Swing now, Arabella!!",
+   "face": "smug"
+  },
+  {
+   "who": "Pip",
+   "text": "Thistles and runners — tie her fast!!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "She's tangled!! Hit her while she's stuck!!",
+   "face": "joy"
+  }
+ ],
+ "finale.help.ember": [
+  {
+   "who": "Ember",
+   "text": "EAT IRON!! Drop that swing, Shadow!!",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "Hammer down!! Knocked it right out of her hands!!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "CLANG!! Watch your fingers, majesty!!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "My turn on the anvil! Strike's broken, boss!!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Not on my watch!! Take a taste of forge iron!!",
+   "face": "anger"
+  }
+ ],
+ "finale.help.lumi": [
+  {
+   "who": "Lumi",
+   "text": "Let the warm light mend that cut, Arabella.",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Breathe in the lantern glow... I have you.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Soft gold for your bruises. Keep standing.",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Hold still a breath — let the flame heal you.",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "My lantern shines for you. Feel your strength.",
+   "face": "joy"
+  }
+ ],
+ "finale.help.bramble": [
+  {
+   "who": "Bramble",
+   "text": "Frozen solid. That blow will not land.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Ice stops her blade cold. Step forward.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "Frost claims the floor. Keep moving, Arabella.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Stopped in rime. She gets no strike here.",
+   "face": "anger"
+  },
+  {
+   "who": "Bramble",
+   "text": "Locked in frost. Take your opening.",
+   "face": "neutral"
+  }
+ ],
+ "finale.ask": [
+  {
+   "who": "",
+   "text": "Beyond this gate lies the end of Arabella's story. Everything still left undone in the valley will stay as she left it."
+  }
+ ],
+ "finale.answers": [
+  {
+   "who": "",
+   "text": "Not yet"
+  },
+  {
+   "who": "",
+   "text": "Stand before the gate"
+  }
+ ],
+ "finale.goal_after": [
+  {
+   "who": "",
+   "text": "The gate hall, after."
+  }
+ ],
+ "finale.goal_fight": [
+  {
+   "who": "",
+   "text": "The Empress Shadow. Everything she does, Arabella used to do."
+  }
+ ]
+}

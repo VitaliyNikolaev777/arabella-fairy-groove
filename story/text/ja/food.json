@@ -1,0 +1,75 @@
+{
+ "food.note_nothing_known": [
+  {
+   "who": "",
+   "text": "まだ作れる料理がない。材料を持って試そう。"
+  }
+ ],
+ "food.new_dish": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "ふん。うまくいくに決まっていますわ。{dish}。書き留めておきましょう。効率のためよ。"
+  }
+ ],
+ "food.try_new": [
+  {
+   "who": "",
+   "text": "かばんの何かが合うかもしれない。試す価値はある。"
+  }
+ ],
+ "food.note_missing": [
+  {
+   "who": "",
+   "text": "材料が足りない。"
+  }
+ ],
+ "food.note_cooked": [
+  {
+   "who": "",
+   "text": "{dish}を作った"
+  }
+ ],
+ "food.note_cooked_two": [
+  {
+   "who": "",
+   "text": "{dish}を作った：小麦粉1カップで2人前"
+  }
+ ],
+ "food.note_basket_empty": [
+  {
+   "who": "",
+   "text": "お弁当かごが空だ。地下へ進軍する前に、カブ屋敷でちゃんとした糧食を作ろう。"
+  }
+ ],
+ "food.note_jar": [
+  {
+   "who": "",
+   "text": "{dish}：{n}体に着火！"
+  }
+ ],
+ "food.note_jar_missed": [
+  {
+   "who": "",
+   "text": "{dish}が地面ではじけた。"
+  }
+ ],
+ "food.note_favourite": [
+  {
+   "who": "",
+   "text": "{who}の大好物だった！"
+  }
+ ],
+ "food.note_shared": [
+  {
+   "who": "",
+   "text": "{who}と分け合った。"
+  }
+ ],
+ "food.note_on_her_mind": [
+  {
+   "who": "",
+   "text": "彼女は何か考えごとがあるようだ。"
+  }
+ ]
+}

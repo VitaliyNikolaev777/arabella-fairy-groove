@@ -1,0 +1,217 @@
+{
+ "ember_02.start": [
+  {
+   "who": "Ember",
+   "text": "Yo! Perfect timing — I had a whole masterclass lined up to show you how a real farm canal is dug!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Wait... hang on. You already dug one?! Straight banks, clean flow, not a single puddle wasted?!",
+   "face": "surprise"
+  },
+  {
+   "who": "Ember",
+   "text": "Tch — stole my big teacher moment right out from under me! Fine, hold this a sec. My sprinkler head keeps losing pressure and I can't see why.",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "W-wait, move over! Your intake gasket is two millimetres off. ...Not that I am geeking out or anything!",
+   "face": "surprise"
+  },
+  {
+   "who": "Ember",
+   "text": "Two milli — no way. Okay, hotshot, show me.",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Three things to set: the valve, the nozzle, the gasket. Gauge has to hold in the green.",
+   "face": "joy"
+  }
+ ],
+ "ember_02.read": [
+  {
+   "who": "Arabella",
+   "text": "(A small brass head like this wants a steady, measured feed. Open it wide and the surge hammers the casing. Pinch it nearly shut and the flow starves.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(A wide fan dumps all the pressure at once, and a single jet bottles it right back up. A sprinkler wants a fine, even spray.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Hah — just as I called it. Her gasket sits two millimetres proud of the collar. Leave it alone and it hisses. Double it and nothing seats.)",
+   "face": "smug"
+  }
+ ],
+ "ember_02.end": [
+  {
+   "who": "Ember",
+   "text": "Whoa — dead centre in the green!! You actually read my schematics! Most fairies just stare at the cogs and sneeze.",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "Read them? Please. I did not need ink on paper to spot sloppy valve clearances.",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "I rode and kept my own great war engine back home — a machine that would have killed me for a loose seal. You learn to hear a bad gasket in your sleep. ...The linkage is clever, though. I suppose.",
+   "face": "neutral"
+  },
+  {
+   "who": "Ember",
+   "text": "Hold everything — you actually KNOW craftwork?! Real tolerances, seals, pressure, the whole lot?! Nobody else in this whole valley even knows which end of a wrench to swing!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "...And nobody ever checks my work, either. Not really. Would you — I mean, do it again sometime?",
+   "face": "worry"
+  },
+  {
+   "who": "Ember",
+   "text": "Here, take these two Sprinklers for your fields. Need any more, and I'll build them for you at cost.",
+   "face": "smug"
+  }
+ ],
+ "ember_02.valve": [
+  {
+   "who": "",
+   "text": "The intake valve"
+  }
+ ],
+ "ember_02.valve_answers": [
+  {
+   "who": "",
+   "text": "Wide open"
+  },
+  {
+   "who": "",
+   "text": "Half a turn back"
+  },
+  {
+   "who": "",
+   "text": "Nearly shut"
+  }
+ ],
+ "ember_02.valve_gauge": [
+  {
+   "who": "",
+   "text": "The needle slams into the red and the pipe shudders."
+  },
+  {
+   "who": "",
+   "text": "The needle settles a little nearer the green."
+  },
+  {
+   "who": "",
+   "text": "The needle barely lifts. Starved."
+  }
+ ],
+ "ember_02.nozzle": [
+  {
+   "who": "",
+   "text": "The nozzle"
+  }
+ ],
+ "ember_02.nozzle_answers": [
+  {
+   "who": "",
+   "text": "The wide fan"
+  },
+  {
+   "who": "",
+   "text": "The fine rose"
+  },
+  {
+   "who": "",
+   "text": "The single jet"
+  }
+ ],
+ "ember_02.nozzle_gauge": [
+  {
+   "who": "",
+   "text": "Pressure bleeds away as fast as it builds."
+  },
+  {
+   "who": "",
+   "text": "The needle settles a little nearer the green."
+  },
+  {
+   "who": "",
+   "text": "The needle climbs, and keeps climbing. Too tight."
+  }
+ ],
+ "ember_02.gasket": [
+  {
+   "who": "",
+   "text": "The gasket"
+  }
+ ],
+ "ember_02.gasket_answers": [
+  {
+   "who": "",
+   "text": "Leave it where Ember set it"
+  },
+  {
+   "who": "",
+   "text": "Seat it two millimetres deeper"
+  },
+  {
+   "who": "",
+   "text": "Double it up"
+  }
+ ],
+ "ember_02.gasket_gauge": [
+  {
+   "who": "",
+   "text": "A thin hiss. The needle sags, exactly as before."
+  },
+  {
+   "who": "",
+   "text": "The needle settles a little nearer the green."
+  },
+  {
+   "who": "",
+   "text": "It will not close at all now."
+  }
+ ],
+ "ember_02.no_first": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Heh. Not that one."
+  }
+ ],
+ "ember_02.no_last": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Nope! Try again, your majesty."
+  }
+ ],
+ "ember_02.tuned": [
+  {
+   "who": "",
+   "text": "The gauge holds dead centre. The sprinkler head spins up without a rattle."
+  }
+ ],
+ "ember_02.reward": [
+  {
+   "who": "",
+   "text": "Ember gave you two Sprinklers. Sprinklers now cost 40 Dew at the workbench.  ♥ Ember: 2"
+  }
+ ],
+ "ember_02.goal_sprinkler": [
+  {
+   "who": "",
+   "text": "Stand a Sprinkler beside a canal or a live pipe, and till the ground around it."
+  }
+ ]
+}

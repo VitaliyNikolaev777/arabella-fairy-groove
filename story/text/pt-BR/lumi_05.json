@@ -1,0 +1,198 @@
+{
+ "lumi_05.start": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Arabella... ah, perdoe eu aparecer sem convite. Minha lanterna virou só uma faísca, e o que vive nas cercas me seguiu assim que meu quintal escureceu."
+  },
+  {
+   "who": "Lumi",
+   "face": "blush",
+   "text": "Não quis trazer problema para o seu portão—só o seu campo ainda tinha nossas lanternas estelares acesas, e eu não tinha onde ficar."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Seu pavio mal respira—e você desceu até aqui no escuro sozinha?! Entre agora mesmo no círculo das lanternas!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Fique atrás do meu ombro e proteja esse vidro! O que quer que tenha saído das cercas vai conhecer minha foice no portão!"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Cuidado, Arabella... se eles cercarem a chama, ela vai se apagar de vez."
+  },
+  {
+   "who": "",
+   "text": "Segure o campo do Solar e proteja Lumi durante três ondas de criaturas."
+  }
+ ],
+ "lumi_05.waves": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Aguente firme… mais olhos na sebe. Fique perto da minha luz, Arabella."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Para trás, sombras crescidas demais! Este campo está sob minha guarda!"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Só falta mais uma onda… já quase sinto o pavio acendendo…"
+  }
+ ],
+ "lumi_05.hollow": [
+  {
+   "who": "",
+   "text": "O quintal do Observatório está silencioso e escuro como breu—um lugar que nunca fica no escuro. Em cada um dos quatro cantos, um poste de ferro com vidro violeta espera frio."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Todos os cantos apagados... nunca vi meu próprio quintal assim. Firme o passo, Arabella."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Fique bem atrás de mim. Quatro postes, quatro cantos—começando pelo mais próximo agora mesmo."
+  }
+ ],
+ "lumi_05.forgot": [
+  {
+   "who": "",
+   "text": "O quarto poste de vigia se acende. A lanterna de Lumi irrompe em ouro brilhante, enxotando as últimas sombras de volta às árvores.",
+   "sting": "sad"
+  },
+  {
+   "who": "",
+   "text": "Lumi se volta para Arabella, piscando devagar, com uma expressão polida e completamente vazia."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Obrigada, hum… perdoe-me. Arabella. É claro. Arabella.",
+   "pose": "sad",
+   "emote": "dots"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "(Ela me esqueceu. Por que isso dói mais que uma espada?) …Nem ouse fazer isso de novo, garota da lanterna.",
+   "pose": "surprise",
+   "emote": "broken-heart"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah… perdoe minha cabeça avoada. Luas novas sempre me deixam meio enevoada. Já estou perfeitamente bem.",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "Lumi sorri com a doçura de sempre, pondo uma mecha de cabelo atrás da orelha. Arabella não retribui o sorriso."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Não desconverse. Volte comigo para casa. Hoje à noite quem vigia a lanterna sou eu.",
+   "pose": "resolve"
+  }
+ ],
+ "lumi_05.dome": [
+  {
+   "who": "",
+   "text": "Lua nova. No alto da cúpula do Observatório do Crepúsculo, a grande lanterna de vigília enfraquece até virar um único fio trêmulo de chama."
+  },
+  {
+   "who": "",
+   "text": "Toda luz que Lumi mantém acende-se nela: a lanterna em sua mão e os quatro postes de vigília nos cantos do quintal. Um a um, os postes se apagam."
+  },
+  {
+   "who": "",
+   "text": "Ladeira abaixo, o único chão iluminado que resta no vale é o campo do Solar, com suas lanternas estelares. Protegendo o pavio fraco, ela caminha até lá."
+  }
+ ],
+ "lumi_05.wave2": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Espere... mais olhos na cerca. Eles estão dando a volta para chegar à luz."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Para trás, sombras metidas! Este campo está guardado—podem vir, segunda onda!"
+  }
+ ],
+ "lumi_05.wave3": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Só falta mais uma onda... aguente firme, Arabella—já quase sinto o pavio pegando fogo de novo!"
+  }
+ ],
+ "lumi_05.after": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Ainda bem... o pavio acendeu de novo, por um fio. Mas uma lanterna de mão sozinha não segura a noite inteira."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Então pare de falar por enigmas e diga logo o que vai segurar. Dê o alvo."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Os quatro postes de vigília no meu quintal, lá no Observatório—um poste de ferro em cada canto—apagaram hoje. Cada um precisa de uma chama levada à mão para reavivar."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Quatro postes de ferro no seu quintal? Simples. Eu faço o acendimento. Você protege o vidro do vento. Vamos andar."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "...Obrigada, Arabella. Fique perto—fica muito escuro lá no Observatório sem eles."
+  }
+ ],
+ "lumi_05.goal_road": [
+  {
+   "who": "",
+   "text": "Acenda os quatro postes de vigília apagados no quintal do Observatório. Pegue a estrada oeste até o Observatório do Crepúsculo."
+  }
+ ],
+ "lumi_05.not_here": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Ah… minha lanterna está falhando. Fique perto da roça esta noite, Arabella. Por favor."
+  }
+ ],
+ "lumi_05.goal_waves": [
+  {
+   "who": "",
+   "text": "Três ondas vindas da escuridão. Proteja a lanterna de Lumi."
+  }
+ ],
+ "lumi_05.goal_posts": [
+  {
+   "who": "",
+   "text": "Acenda os quatro postes de vigília apagados no quintal do Observatório: {n} de 4"
+  }
+ ],
+ "lumi_05.reward": [
+  {
+   "who": "",
+   "text": "Os quatro postos brilham. Viajar pelas estradas do vale à noite leva um quarto do tempo."
+  }
+ ]
+}

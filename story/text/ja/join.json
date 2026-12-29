@@ -1,0 +1,132 @@
+{
+ "join.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "わあ、探検！？　鍬はぴかぴか、おやつも詰めたよ！　先に行って、アラベラ！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "あたしも行く！　アラベラが鎌でシュバッてやってる間、わるい子たちをツルでぐるぐるにしとくね！"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "やったー！！　農家コンビのパトロールだよ！　気をつけてね、ダンジョンさん、いま行くよ！"
+  }
+ ],
+ "join.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "よう、やっとか！　ハンマーが退屈しはじめてたとこだぜ！　ぶっ壊すもんを教えてくれ！"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "すぐ後ろにいるぜ、共同発明者！　ひび割れた壁も鎧の害虫も、ひとたまりもねえっての！"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "へへ、みなまで言うな！　火花を散らしに行こうぜ！"
+  }
+ ],
+ "join.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "ああ…一緒に歩けるなら嬉しいわ。暗いところでは、わたしのランタンが守ってくれるから…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "先に行って、アラベラ。影が集まるところには、わたしたちの光が応えるわ…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "素敵ね…二人で静かなお散歩。疲れたら、わたしの輪の中にいてね…。"
+  }
+ ],
+ "join.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "よかろう。私の霜の射線に入るな。遅れずについてこい。"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "杖は用意できた。冬を越せるつもりのものを、見せてもらおう。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "側面は私が見る。前を確かめず突っ込むな。"
+  }
+ ],
+ "join.ask.pip": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "わたくしには…そ、その、採集係が必要ですの。偵察のために。あなたでよろしくてよ。"
+  }
+ ],
+ "join.ask.ember": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "何かを派手に壊す必要がありますの。あなた、ハンマーをお持ちでしょう。"
+  }
+ ],
+ "join.ask.lumi": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "下は暗くて、あなたはランタンを持っている。理由はそれだけですわ。"
+  }
+ ],
+ "join.ask.bramble": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "一緒に歩きなさい。嫌なら結構。二度は頼みませんわよ。"
+  }
+ ],
+ "join.leave.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "わかった！苗の様子を見てくるね。いつでも呼んでよ！"
+  }
+ ],
+ "join.leave.ember": [
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "んじゃ鍛冶場に戻るぜ。アタシ抜きで何も壊すなよ！"
+  }
+ ],
+ "join.leave.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "それなら畑から見守っているわ。おやすみなさい、アラベラ。"
+  }
+ ],
+ "join.leave.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "好きにして。茶は温めておく。"
+  }
+ ],
+ "join.note": [
+  {
+   "who": "",
+   "text": "{button}：どこからでも彼女に話しかける"
+  }
+ ]
+}

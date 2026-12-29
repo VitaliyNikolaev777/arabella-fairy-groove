@@ -1,0 +1,77 @@
+{
+ "lumi_03.no_soup": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Milho-Estelar e paciência. A sopa fica melhor logo depois do anoitecer."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Não estou cozinhando para você. Estou testando uma receita. Pode assistir ao teste."
+  }
+ ],
+ "lumi_03.porch": [
+  {
+   "who": "",
+   "text": "Duas tigelas no degrau da varanda. As primeiras estrelas surgem sobre os nabos."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Coma. Está razoável. Medi tudo duas vezes."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Hum... tem o sabor que eu esperava. Obrigada por se lembrar por mim."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Minha lanterna brilha um pouco mais quente quando você vem. Anda olhando as estrelas da varanda?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Eu NÃO estava olhando as estrelas! Estava verificando a condensação noturna de orvalho nos Melões-da-Lua!"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Claro. Então, se me permitir, vou ao seu lado. Aonde for depois de escurecer, leve a lanterna... e a mim."
+  },
+  {
+   "who": "",
+   "text": "Lumi já pode acompanhar você. A lanterna dela cura Arabella aos poucos.  ♥ Lumi: 3"
+  }
+ ],
+ "lumi_03.plan": [
+  {
+   "who": "Arabella",
+   "text": "(Lumi ficou naquelas lajes frias até as mangas endurecerem de orvalho, e não reclamou nem pediu coisa alguma uma única vez.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Francamente, fazer vigília por um vale inteiro de estômago vazio e capa fina é uma logística deplorável.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Milho-Estelar amadurece no outono. Cozido do jeito certo, rende um caldo luminoso que tira o frio da noite dos dedos.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "(Milho-Estelar, então. Uma tigela quente, depois do anoitecer, sob as estrelas do Outono. Estou testando uma receita. É só isso.)"
+  }
+ ],
+ "lumi_03.goal_soup": [
+  {
+   "who": "",
+   "text": "Prepare Sopa Luz-Estelar (2 Milhos-Estelares) e leve uma tigela para Lumi."
+  }
+ ]
+}

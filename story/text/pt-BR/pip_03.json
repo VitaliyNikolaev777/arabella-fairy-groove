@@ -1,0 +1,374 @@
+{
+ "pip_03.prank": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Pip. Como soberana desta colina, eu lhe ofereço uma... rara geleia de frutinhas rubras. Coma uma colherada cheia de uma vez."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Espera—pra MIM?! Você fez algo na sua própria cozinha e trouxe até aqui?! Ah, Arabella, ninguém nunca—"
+  },
+  {
+   "who": "",
+   "text": "Pip afunda a colher antes mesmo de Arabella saborear o suspense, e engole a porção inteira numa só bocada confiante."
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Mmf—doce no começo, e depois—AAAH!! QUEIMA!! Arabella, isso é—é fumaça e fogo—!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Há! Ahahaha!! Uma colherada cheia!! Magnífico! Meus antigos generais se desafiavam com pasta de Pimenta-de-Fogo antes de um cerco!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Anda, pode tossir—você ganhou uma medalha por bravura, brotinho! ...Espera. Brotinho?"
+  },
+  {
+   "who": "",
+   "text": "Pip não corre para o lago. Suas asas caíram murchas contra as costas, e toda a cor sumiu de suas bochechas.",
+   "sting": "hush"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Arabella... minha cabeça está girando estranho. O chão fica tombando pro lado. Acho que—preciso sentar."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "E-ei! Pare de ficar pálida assim! É só pimenta—espera, não cambaleie! Onde eu—aqui, sente no banco!"
+  },
+  {
+   "who": "",
+   "text": "Arabella paira tensa sobre ela, as mãos travadas a um palmo dos ombros de Pip, como se temesse machucá-la com as próprias garras."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Desculpa... não quis estragar sua brincadeira. Meu estômago ficou muito ruim. Obrigada por trazer o pote mesmo assim... vou me deitar."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Ela me agradeceu. Ela mal consegue ficar de pé e ainda me agradeceu.)"
+  },
+  {
+   "who": "",
+   "text": "Pip caminha devagar de volta à sua cabana, apoiando-se nas estacas da cerca. Arabella fica sozinha na estrada, segurando o pote."
+  }
+ ],
+ "pip_03.after": [
+  {
+   "who": "",
+   "text": "Pip está encolhida sob uma colcha de retalhos ao lado da chaleira, com um pano úmido e frio dobrado na testa."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Oi, Arabella! Não faz essa cara preocupada, juro—já estou bem melhor! Só meus joelhos ficaram meio bambos, nada demais."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "E-eu não estou preocupada. Estou... avaliando o estrago. Beba sua água. E pare de tentar se levantar quando eu entro."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Ela ainda está branca feito leite. E eu não tenho nada inteligente para dizer.)"
+  }
+ ],
+ "pip_03.after.2": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Bom dia, Arabella! Viu? Zerinha em folha! Já de pé e cuidando das mudinhas!"
+  },
+  {
+   "who": "",
+   "text": "Arabella ajeita a bolsa para conferir os bolsos—e o sorriso de Pip falha por meio segundo enquanto ela dá um passinho para trás."
+  },
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Ui—desculpa! Reflexo! Eu sei que você só ia pegar a enxada! Hehe, boba eu!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Ela se encolheu. Nunca se encolheu com meus chifres, minha foice ou meus gritos. Ela se encolheu da minha mão.)"
+  }
+ ],
+ "pip_03.night": [
+  {
+   "who": "",
+   "text": "As brasas na lareira viraram cinza fria. Lá fora a estrada dorme. Lá dentro, Arabella encara fixamente as vigas do teto."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Nas Fronteiras de Cinza, uma peça era enfiar um besouro-de-fogo na manopla de um capitão. Se ele xingasse e jogasse uma cadeira, todos brindavam.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Tudo que já governei tinha escamas grossas, costelas de ferro e dentes afiados. Você podia bater com força total e aquilo ria de volta.)"
+  },
+  {
+   "who": "",
+   "text": "Ela se vira de lado e olha para o pequeno vaso de barro no parapeito—a semente tímida que Pip confiou a ela para proteger."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Este vale não é feito de basalto. As coisas aqui se machucam. Confiam em você de mãos abertas, e se você bate por graça, elas quebram.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Minha força não é piada para elas. Eu devia ter sabido disso antes de abrir aquela tampa.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "(Saffron deixou mel de trevo e Frutas-do-Sol na porta. Amanhã acendo o forno antes do amanhecer—e nenhuma pimenta chega perto daquela cozinha.)"
+  }
+ ],
+ "pip_03.morning": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Já amanheceu. Ótimo. Não adianta ficar deitada ensaiando desculpas."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Mel, Frutas-do-Sol, forma limpa. Vamos consertar o que eu quebrei.)"
+  }
+ ],
+ "pip_03.apology": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Pip. Fique parada e pegue esta forma antes que a massa esfrie."
+  },
+  {
+   "who": "",
+   "text": "Arabella estende uma Torta de Mel dourada e quentinha, embrulhada em linho limpo. Pip ergue as duas mãos—e hesita a um dedo do prato."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Ah... tem um cheiro maravilhoso. Bem docinho. Hum... Arabella? É de verdade mesmo, né? Não tem... pimenta escondida embaixo?"
+  },
+  {
+   "who": "",
+   "text": "Pip se inclina para cheirar a cobertura e solta uma risadinha clara para disfarçar a hesitação."
+  },
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Hehe, desculpa! Só conferindo! Você é boa demais em manter a cara séria!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Isso doeu mais do que qualquer lâmina do Conselho.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "É de verdade. Mel, Frutas-do-Sol, manteiga, nada mais. E-eu não assei por coincidência logística! Não—pare. Não diga isso."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Eu... sinto muito, Pip. De verdade. Não vou dizer duas vezes—não, espera, digo duas vezes sim se você precisar. Me desculpe."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "De onde eu vim, todos tinham couraça. A gente testava alguém batendo forte para ver se ria. Esqueci que... você não é um soldado demônio."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Minha avaliação da fragilidade local foi—foi de uma negligência criminosa. Você confiou em mim, e eu usei isso para deixá-la doente. Não vai se repetir."
+  },
+  {
+   "who": "",
+   "text": "Desta vez, Pip não desconversa rindo. Ela olha para os ombros rígidos de Arabella, respira fundo em silêncio e escuta de verdade."
+  },
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "...Você ficou no fogão antes do sol nascer só para garantir que não tivesse nem um grãozinho de pimenta, não foi?"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Tá bom. Eu te perdoo, Arabella. Não só por educação—eu digo isso de verdade."
+  },
+  {
+   "who": "",
+   "text": "Pip dá uma mordida grande e sem medo na Torta de Mel, radiante com o mel quentinho brilhando no queixo."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Mmm!! A melhor torta de todo o prado! E já que você ainda está aprendendo como o pessoal do vale é delicado, vou andar com você daqui em diante—estritamente para ficar de olho!"
+  }
+ ],
+ "pip_03.others.ember": [
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "Eu? Teria comido o pote inteiro de concha e pedido pão cascudo! Pimenta nem faz cócegas na minha garganta."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "A Pip não é feita feito a gente, majestade—ela é flor de primavera, não ferro de forja. Vai consertar isso direito, beleza?"
+  }
+ ],
+ "pip_03.others.lumi": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ah, duvido que uma colher de pimenta me derrubasse—eu provavelmente só espirraria até apagar minha lanterna."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Mas a Pip é bem mais delicada do que o resto de nós, Arabella. Ela recebe cada presente direto no coração... e direto no estômago."
+  }
+ ],
+ "pip_03.others.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Me desse aquele pote e eu jogava na neve, não engolia inteiro. O resto de nós tem pele grossa."
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "A Pip não tem. Ela confiou na sua mão antes de olhar a colher. Conserte isso."
+  }
+ ],
+ "pip_03.gifts": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ah! E Arabella? Da próxima vez que quiser agradar alguém, nem precisa fazer discurso—basta trazer uma Fruta-do-Sol! É assim no vale: cada um tem seu favorito!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Aha! Um sistema estruturado de tributos! Enfim um costume deste vale que faz sentido imperial. ...Mas como vou adivinhar o que cada uma quer?"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Fácil—pergunte à Saffron na padaria! Ninguém cozinha para o vale inteiro sem decorar o prato favorito de todo mundo!"
+  },
+  {
+   "who": "",
+   "text": "As vizinhas se aproximam muito mais rápido quando Arabella traz algo de que gostam. Fale com alguém e escolha presentear. Saffron, na padaria, conhece os favoritos de cada uma."
+  }
+ ],
+ "pip_03.plan": [
+  {
+   "who": "Arabella",
+   "text": "(Sementes de Pimenta-de-Fogo. A brotinho entrega a uma Imperatriz Demônio a pimenta mais feroz do vale e chama isso de prêmio por ser gentil.)",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Inúteis na terra fria da primavera, claro. Pimentas assim exigem calor de verão de verdade antes sequer de pensar em brotar.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Pois muito bem. Quando o verão chegar, vou colher uma safra ardente, defumar tudo numa geleia escarlate e oferecer uma colherada generosa a certa jardineira animada.)",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Uma peça digna de um trono. Até o verão, então. Sei esperar. Uma Imperatriz é magnífica na arte de esperar.)",
+   "face": "smug"
+  }
+ ],
+ "pip_03.ask_jam": [
+  {
+   "who": "",
+   "text": "Há Geleia de Pimenta Defumada ao alcance."
+  }
+ ],
+ "pip_03.answers_jam": [
+  {
+   "who": "",
+   "text": "Deixar"
+  },
+  {
+   "who": "",
+   "text": "Oferecer “docinho de frutas” à Pip"
+  }
+ ],
+ "pip_03.goal_bed": [
+  {
+   "who": "",
+   "text": "Um belo dia de travessuras. Vá dormir."
+  }
+ ],
+ "pip_03.saffron_knocks": [
+  {
+   "who": "",
+   "text": "Manhã. Arabella já está acordada faz tempo."
+  }
+ ],
+ "pip_03.saffron": [
+  {
+   "who": "Saffron",
+   "face": "worry",
+   "text": "Toc, toc! Entrega de mel! ...Ai, docinho. Conheço essa cara. É de quem fez o que não tem como desfazer."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Não tenho cara nenhuma! ...Em tese. Se alguém desse a uma amiga... uma CONHECIDA... um pote de fogo, qual seria a devida reparação?"
+  },
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Uma Torta de Mel e duas palavrinhas, querida. Mel e Frutas-do-Sol, assados até cheirar a desculpa. Deixo um pote e uma cestinha dos meus arbustos: as suas ainda levam semanas para madurar."
+  },
+  {
+   "who": "",
+   "text": "Saffron ensinou a Torta de Mel (1 Mel, 1 Fruta-do-Sol) e deixou dois potes de Mel e duas Frutas-do-Sol."
+  }
+ ],
+ "pip_03.goal_tart": [
+  {
+   "who": "",
+   "text": "Asse uma Torta de Mel na cozinha e leve à Pip."
+  }
+ ],
+ "pip_03.joins": [
+  {
+   "who": "",
+   "text": "Pip já pode acompanhar você. Fale com ela e convide-a. Ela prende inimigos com cipós.  ♥ Pip: 3"
+  }
+ ],
+ "pip_03.goal_along": [
+  {
+   "who": "",
+   "text": "Convide Pip e explorem a Trilha das Raízes."
+  }
+ ]
+}

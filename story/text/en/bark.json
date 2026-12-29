@@ -1,0 +1,3326 @@
+{
+ "bark.companion.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Vines, grab 'em! Hold still!"
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "Root bind! Nobody moves!"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Arabella! Careful! Eat a tart!"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Hey! Don't hit my partner!!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Yay! Down it goes!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Nice swing, Arabella!"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Ooh! Hidden seeds right here!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Look what I sniffed out!"
+  }
+ ],
+ "bark.companion.ember": [
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "Hammer time! Eat brass!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Watch me crack that shell!"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Whoa, watch your guard!"
+  },
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "Hey! Pick on my hammer instead!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Boom! Flat as a gasket!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Heh! Next scrap heap, please!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Yo! Good ore over here!"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "WHOA, look at this salvage!"
+  }
+ ],
+ "bark.companion.lumi": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Lantern light, mend her gently."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Step into the warmth, Arabella."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Oh! Hold on, I have you!"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Please stay close to my light!"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ah... quiet at last."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "How cleanly you struck."
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Look... a hidden door glowing."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Something glints in the shade."
+  }
+ ],
+ "bark.companion.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Freeze. Right there."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Winter says sit down."
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "Brace! Don't take that hit!"
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "Back off her. Now."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Shattered. Moving on."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Clean finish."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Footbridge frozen. Cross now."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Something useful under the rime."
+  }
+ ],
+ "bark.arabella.farm": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "First harvest secured! Behold imperial agriculture!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Plump, spotless, golden. Naturally — I grew it."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Tch! A wilted bed! Who neglected the water — oh. Me."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Wilted?! Unacceptable! Fetch the watering can at once!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Rain! At last, the sky performs unpaid labour."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Damp wings... fine. At least the fields are soaked."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Water rushing down my canal! Sheer hydraulic perfection!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Every furrow wet without lifting a can. Genius."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I was NOT smiling at that sprout! The wind hit my eye!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Good little turnip — ahem! Nobody heard that!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Straight rows, zero weeds. This farm obeys my sickle."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Sun is up. Time to conquer these terraces."
+  }
+ ],
+ "bark.arabella.fight": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Tch... I need food before I drop!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Not falling here! Hold the line!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Read it like a book! Your opening!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Too slow! Perfect brace!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Demon Flare! Kneel before me!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Feel the wrath of an Empress!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Stronger already! Naturally!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "My true power stirs! Level up!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Reaped cleanly. Next!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Out of my dungeon, pest!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Sickle up! Show me what you have!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Not even a scratch on my apron!"
+  }
+ ],
+ "bark.arabella.faint": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Gah!! Back in my own bed?! And my lunch basket is empty! Who dragged me home?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(How mortifying. An empress, carried back like a sack of turnips!) Hmph! A tactical retreat to conserve strength!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Ugh, my ribs ache... Fine. Next time I actually eat the stew BEFORE my vision goes sideways."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Unacceptable! That creature caught me off balance! Sharpen the sickle — I am going straight back!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "...Well, at least my tools and crops are intact. Rest one minute, then back on my feet."
+  }
+ ],
+ "bark.arabella.sleep": [
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "Fields watered, baskets full, zero disasters. A triumph of imperial management..."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "My wings feel like lead. Still... a fine day's harvest. Five minutes of rest..."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Ugh, dirt behind my ears again. Tomorrow I conquer the south terrace before noon."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(I actually laughed with them today. ...Don't think about it. Go to sleep.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Rough day underground... Pack extra tarts tomorrow and keep the guard tight."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "Quiet night over Turnip Manor. ...Not the worst place to wake up."
+  }
+ ],
+ "bark.arabella.water": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tch! Stagnant water! Give it an outlet before slimes move in!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "A dead-end canal?! Sloppy hydraulics! Open a loop at once!"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Frozen solid overnight! Well, at least I can walk across it."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Ice in my channels! Time to set a Heat Brazier by the bank."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Reservoir brim-full! Let the next drought try its luck now!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Every drop of rain captured and banked. Magnificent!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "The Low Marsh is drained! Look at all that dark, rich soil!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Swamp conquered! The finest moon-crop beds in the valley!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Sluice open! Flow where I command you, water!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Gate raised. Diverting supply to the thirsty terrace!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Pressure's dropping! That steam pump ate its last log!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Out of firewood?! Feed the boiler before the beds dry out!"
+  }
+ ],
+ "bark.arabella.skill": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Full circle! Reap them all!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Clear the ring! Crescent Reap!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Coordinated strike! Not 'teamwork'!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Match my swing! Strictly tactical!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Now! Show them your best move!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Your cue! Don't hold back!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Right through your weak spot!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Hah! That element stung, didn't it?"
+  }
+ ],
+ "bark.companion.pip.bond": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Wild Briar Burst!! Stay put, everybody!!"
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "Roots up! Whole room tangled right now!"
+  },
+  {
+   "who": "Pip",
+   "text": "Meadow Bloom!! Tangle the whole floor!!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Full Briars!! Nobody takes a step!!",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "text": "Sunleaf Surge!! Roots everywhere!!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Overgrowth!! Every corner belongs to us!!",
+   "face": "smug"
+  },
+  {
+   "who": "Pip",
+   "text": "Dandelion Storm!! Hold them all down!!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Wild Hedge!! Lock the whole room!!",
+   "face": "anger"
+  }
+ ],
+ "bark.companion.ember.bond": [
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "Full Torque Slam!! Goodbye, armour!!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "WHOA, stand back — cracking this wide open!"
+  },
+  {
+   "who": "Ember",
+   "text": "Forge Quake!! Every plate shatters now!!",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "Max Pressure!! Here comes the anvil!!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "Steam Burst!! Clear the whole floor!!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Copperwheel Slam!! Crack every last shell!!",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "Red-Hot Hammer!! Duck and watch!!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "Full Boiler Blow!! Nothing stays armoured!!",
+   "face": "smug"
+  }
+ ],
+ "bark.companion.lumi.bond": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Starlight veil... breathe easy, Arabella."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Let the full lantern mend every bruise."
+  },
+  {
+   "who": "Lumi",
+   "text": "Full Moon Lantern — shine across everything!",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Starlight flood... wash every wound away.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Twilight Sanctuary! Warmth for us both!",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Every star answers — mend and shield her.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Brightest wick! Drive the dark back!",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Golden dome of light... breathe free, Arabella.",
+   "face": "neutral"
+  }
+ ],
+ "bark.companion.bramble.bond": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Deep Midwinter. Nothing in this room moves."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Absolute frost. Pick them off cleanly."
+  },
+  {
+   "who": "Bramble",
+   "text": "Whiteout. Every step stops here.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Solstice chill. The whole room sleeps.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "Rime across every stone. Take them.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Total freeze. Not one blade rises.",
+   "face": "anger"
+  },
+  {
+   "who": "Bramble",
+   "text": "Winter claims this hall. Move freely.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Still air, solid ice. Clean work.",
+   "face": "smug"
+  }
+ ],
+ "bark.companion.pip.link": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh, you called me!! Together on three!!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Best partners ever!! Vines and sickle!!"
+  },
+  {
+   "who": "Pip",
+   "text": "Meadow and Empress!! Together right now!!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Full harvest strike!! Go, Arabella!!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Roots and crescent!! Unstoppable team!!",
+   "face": "smug"
+  },
+  {
+   "who": "Pip",
+   "text": "On three — wait, NOW!! Swing together!!",
+   "face": "joy"
+  }
+ ],
+ "bark.companion.ember.link": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Heh! Knew you wanted my hammer! Let's smash!!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Co-inventor combo!! Zero mercy, max sparkle!!"
+  },
+  {
+   "who": "Ember",
+   "text": "Hammer and sickle!! Full steam ahead!!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "Two engineers, zero mercy!! Smash 'em!!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Right on my mark, boss!! BOOM!!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "Forge fire and imperial fury!! NOW!!",
+   "face": "anger"
+  }
+ ],
+ "bark.companion.lumi.link": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... our flames together! How lovely!"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "You called my light — let us shine as one!"
+  },
+  {
+   "who": "Lumi",
+   "text": "Gold and violet — shine as one!!",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Side by side in full starlight!!",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Our shared flame breaks every shadow!",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Together, Arabella — let the night blaze!",
+   "face": "joy"
+  }
+ ],
+ "bark.companion.bramble.link": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "You asked. Almost. Strike on my frost."
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Shatter them, partner. Don't tell anyone."
+  },
+  {
+   "who": "Bramble",
+   "text": "Frost and sickle. Together, Arabella.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "Ice breaks on your mark. Strike.",
+   "face": "joy"
+  },
+  {
+   "who": "Bramble",
+   "text": "No holding back. Side by side.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Winter answers your call. Finish this.",
+   "face": "smug"
+  }
+ ],
+ "bark.boss.blightcap": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Big slam incoming! Brace or hop!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Telegraphed a mile off! Clear the ring!"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Watch the grey spores!! Hold your breath!"
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "Quit choking my roots, you giant toadstool!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "You touched Pip! I will shred you to mulch!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Not one spore survives this chamber!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Rot purged. ...Pip, hold on!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Stay down, monster. I have to check on her."
+  }
+ ],
+ "bark.boss.ninety-nine": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Steam ring! Back off the grate!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Watch those hot vents — hop clear!"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Ninety-eight scrap piles, and THIS one wakes up!"
+  },
+  {
+   "who": "Ember",
+   "face": "sadness",
+   "text": "I know that valve pitch... I built that arm!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Panels are flying off — it's speeding up!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Halfway scrapped! Break the last casing!"
+  },
+  {
+   "who": "Ember",
+   "face": "sadness",
+   "text": "...Should've finished you properly, Ninety-Nine."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Quiet at last. Sorry I left you in the dark."
+  }
+ ],
+ "bark.boss.hollow-wick": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Room's going pitch dark! Eyes sharp!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "It drank the light — watch for the flash!"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Strike its glass chest when it breathes in!"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Hold tight to my light, Arabella..."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Its glass is cracking! Keep pressing!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Give back everything you stole, thief!"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Ah... rest now, poor hungry little flame."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "The dark is quiet again. Thank you, Arabella."
+  }
+ ],
+ "bark.arabella.season": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Spring again. Thaw the soil and unleash the turnip offensive!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Pollen everywhere already... At least the beds wake up fast."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Summer sun! Keep the canals full and watch for drought."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Blazing heat — prime Firepepper weather. My favourite yield."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Crisp autumn air. Time for Moonmelons, preserves, and long nights."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Leaves in my canals already! Still... harvest looks grand."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Winter frost. Light the braziers and sow the Frost Carrots."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Snow on the roof again. ...Time for hot Frost Tea, I suppose."
+  }
+ ],
+ "bark.arabella.pep": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Grow by tomorrow, sprout, or you meet the compost pit!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Eyes front, vegetable! I expect first-prize girth!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "You are doing... acceptably well. Do not tell Pip I said so.",
+   "alone": true
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Drink your water, stand up straight, and stop slouching!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Strong little leaves today. ...Ahem! Tactical inspection complete!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "I have commanded ten thousand imps — you WILL ripen on schedule!"
+  },
+  {
+   "who": "Arabella",
+   "text": "No slouching in this furrow! Rise to full height or face the soup pot!",
+   "face": "anger"
+  },
+  {
+   "who": "Arabella",
+   "text": "I have seen sharper discipline from cave slimes. Show me a leaf worth saluting!",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "You drink from imperial canals! Grow like you mean to pay rent!",
+   "face": "determined"
+  },
+  {
+   "who": "Arabella",
+   "text": "Do not make me fetch the sickle for a motivational demonstration. Stretch!",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "Look at your neighbour's bed — do you want to lose to THAT? Put some backbone into your stem!",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "By royal decree, this bed advances one stage before dusk. Dismissed!",
+   "face": "anger"
+  },
+  {
+   "who": "Arabella",
+   "text": "Ahem. Good colour on those leaves today. ...Do not breathe a word to Pip or I will deny it.",
+   "face": "blush",
+   "alone": true
+  },
+  {
+   "who": "Arabella",
+   "text": "Take your time, small one — no, wait, stand straight! Nobody is watching, so do not get lazy!",
+   "face": "worry",
+   "alone": true
+  }
+ ],
+ "bark.arabella.vents": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Floor's red-hot! Keep those boots moving!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Don't stand still — the basalt's scorching!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hot cinder core secured! Move out!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Got one blazing! Straight for the cage!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "It's dimming! Run before it turns grey!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Faster! Don't you dare cool down on me!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Core locked in hot! Still burning bright!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Safe in the iron cage! Clean delivery!"
+  }
+ ],
+ "bark.companion.pip.vents": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Ooh, hot hot hot! Hopping like popcorn!"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Yikes, my soles are toasting! Keep moving!"
+  }
+ ],
+ "bark.companion.ember.vents": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Heh! Feels just like my forge floor!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Nice and toasty! Still — don't stand put!"
+  }
+ ],
+ "bark.companion.lumi.vents": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Oh my... the stone glows like coals!"
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Quick steps, Arabella — mind your wings!"
+  }
+ ],
+ "bark.companion.bramble.vents": [
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "I hate this room. Move faster."
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "My frost is hissing. Let's not linger."
+  }
+ ],
+ "bark.arabella.forecast": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Rain tomorrow. Free labour from the sky."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Rain clouds inbound — reservoirs will feast!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Clear and dry tomorrow. Check the canals."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Not a cloud in sight. Keep the pumps ready."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Snow coming. Good day for Frostblooms."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Heavy snow ahead. Stoke the braziers."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Hard frost tonight! Protect tender beds!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Freezing air rolling in. Check every cage!"
+  }
+ ],
+ "bark.arabella.frame": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Defying the calendar under my own glass."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Out of season and thriving. Superior tech."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Frost outside, green inside. Try harder, ice."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Not one frozen leaf. Pip knew her glass."
+  }
+ ],
+ "bark.arabella.keep": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "One gate up, one down. Old keep tricks."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Winch locked! Through the portcullis!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "You used to kneel to me, empty tin!"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Hollow guards... still keeping a dead post."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Stone wings waking! Watch the lunge!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "My own statues biting back? Insolent!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Step aside, imp! You're dismissed!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Shadow imps? I trained you better!"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "These flagstones... I walked here for years."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "I remember this hall. It feels smaller now."
+  }
+ ],
+ "bark.companion.pip.keep": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Not a single flower down here... how lonely."
+  },
+  {
+   "who": "Pip",
+   "face": "sadness",
+   "text": "You lived under all this cold stone, Arabella?"
+  }
+ ],
+ "bark.companion.ember.keep": [
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Whoa, look at this masonry! Zero warmth, huh?"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Grand halls, sure — glad you've got Turnip Manor."
+  }
+ ],
+ "bark.companion.lumi.keep": [
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Ah... no sky at all. Just ceilings of stone."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Stay in my lantern light, Arabella."
+  }
+ ],
+ "bark.companion.bramble.keep": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "So this is your old fortress. Cold as mine."
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "No wonder you forgot how to sit still."
+  }
+ ],
+ "bark.arabella.vault": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Scrap statue's waking! Sickle up!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Half-built tin soldier — out of my path!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Buzzing gear drone! Swat it down!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Crooked rotor — easy to read!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "One bolt short of brilliant. Stupid pride..."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "So many half-finished wonders in the dark."
+  }
+ ],
+ "bark.stealth": [
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "One, two, three jars on the top shelf..."
+  },
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "Where did I put my tallow rag again?"
+  },
+  {
+   "who": "Barnaby",
+   "face": "smug",
+   "text": "Nice morning to polish the far counter..."
+  },
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "Four, five, six... definitely not looking."
+  },
+  {
+   "who": "Barnaby",
+   "face": "surprise",
+   "text": "Hmm? Thought I heard a tiny boot squeak!"
+  },
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "Wait — was someone by the ledger stand?"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Eyes on the jars, merchant. Move!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Freeze! Behind the turnip crate!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "A demon empress, sneaking past a grocer..."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Almost at the desk. Hold steady."
+  }
+ ],
+ "bark.hold": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Quarter bound. Keep them off the door."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "First rune set. Don't blink."
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "Halfway there. Hold the centre!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Seal's halfway fused. Stay standing."
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "Three quarters! Push them back!"
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "Almost locked — ten breaths more!"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Seal complete! Stand clear!"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Locked tight! That's the last of them."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Tch — too many! Keep casting, Bramble!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "None of you cross this threshold!!"
+  }
+ ],
+ "bark.pip_10.rows": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Row by row under the stars — so peaceful!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh, look how straight your furrow is!"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "Bet my row sprouts two minutes before yours!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Our very own shared field! Still feels dreamy."
+  },
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Thanks for putting my name in the Roll, partner."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Sleep tight, little seeds! Grow up grumpy!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Halfway done! My arms aren't even tired!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Wait till the valley sees this whole field bloom!"
+  }
+ ],
+ "bark.ember_10.valves": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Water's singing straight into my beds!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Sunleaf online! Two valves left!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Clean meltwater, zero heat. Well built."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Chalet supplied! On to the Observatory!"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... listen to it shimmer down the terrace!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "All three valves open! The valley runs!"
+  }
+ ],
+ "bark.lumi_10": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "First flame lit — right by Turnip Manor."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "My fields shine first. Move out!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh, purple and gold! Goodnight, sprouts!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Sunleaf is safe. Next lantern!"
+  },
+  {
+   "who": "Barnaby",
+   "face": "joy",
+   "text": "Brightest lamp in the square! Well done!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Market secured. Keep the pace!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Whoa, steady burn! Beats a forge torch!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Forge lit! Only the Chalet left!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Gentle light on the snow. Thank you both."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Every last lantern burning!"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "The moon is dipping low — hurry, Arabella!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Faster! We beat moonset to the ridge!"
+  }
+ ],
+ "bark.bramble_10.tasks": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Snow's heavy on the bud. Gently."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Brushed clean. Not a petal bent."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Shift the brazier one pace before it warms."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Moved. Exact spacing, as instructed."
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "Steeped right. Pour two cups."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Poured. Still hot — take yours."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Sit beside me till the sky turns pale."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "Quiet night. ...I am staying right here."
+  }
+ ],
+ "bark.sprocket": [
+  {
+   "who": "",
+   "text": "Sprocket chirps twice and waters the turnips."
+  },
+  {
+   "who": "",
+   "text": "Sprocket hovers proudly over a ripe radish."
+  },
+  {
+   "who": "",
+   "text": "Sprocket polishes its tiny brass wings."
+  },
+  {
+   "who": "",
+   "text": "Sprocket salutes a scarecrow, then zooms off."
+  },
+  {
+   "who": "",
+   "text": "Sprocket tips the watering can without spilling."
+  },
+  {
+   "who": "",
+   "text": "Sprocket bumps Arabella's boot with a soft chirp."
+  }
+ ],
+ "bark.arabella.seasonal": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "First snow on my roof already... Bank the hearth and stoke the cages!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "White eaves overnight. Winter never knocks before moving in."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Crunch... crunch.) I am clearing debris, NOT kicking leaves for fun!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Dry autumn leaves ankle-deep on my path! ...Fine, the crunch is neat."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Blistering heat! My wings feel like baked parchment — check the pumps!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "First real scorcher of the year. Even the weeds are panting."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Rain hitting warm dry earth... Strange how quickly that calms a yard."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "That rain smell! Dry soil drinking deep — and zero effort from my can."
+  }
+ ],
+ "bark.empress.legion": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Weed the weak, little farmer!"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Small things belong underfoot!"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Kneel before my legion, farmer!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Mercy rots an empire!"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Your ditch weeds cannot save you!"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Cut the stragglers, little farmer!"
+  }
+ ],
+ "bark.empress.forge": [
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Empresses build alone. Never beside a village tinker!"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Drop the wrench, little farmer!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Burn in my forge fire!"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Soot does not suit royalty!"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Finished things only get judged!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Ash is all you ever made!"
+  }
+ ],
+ "bark.empress.night": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Afraid of the dark, little farmer?"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "No stars waited beneath our stone!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Snuff out that silly lantern!"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Nobody here remembers your name!"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Sit alone in the dark!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Night belongs to me alone!"
+  }
+ ],
+ "bark.empress.frost": [
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Trust no one, little farmer!"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Break your warden like before!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Freeze alone upon your ice!"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Every friend keeps a ledger!"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Solitude never betrays you, farmer!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Shatter the frost and kneel!"
+  }
+ ],
+ "bark.empress.crown": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Face your own sickle, little farmer!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "I know every swing you own!"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Drop the apron and rule!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Why won't you stay angry?!"
+  },
+  {
+   "who": "Shadow",
+   "face": "wavering",
+   "text": "Wait... why aren't you afraid?"
+  },
+  {
+   "who": "Shadow",
+   "face": "wavering",
+   "text": "Without the crown... what am I?"
+  }
+ ],
+ "bark.arabella.empress": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Shut your cold mouth and swing!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Do NOT call my friends weeds!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "I am done taking orders from my past!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Watch how hard a 'little farmer' hits!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "I remember every lie you're shouting."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Your guard is sloppy — I know that stance."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "I outgrew that throne months ago."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "You fight alone. I don't anymore."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "You must be exhausted, standing guard alone."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Put the black blade down. Please."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "You don't have to be afraid of the dark."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "I remember how small we felt that night."
+  }
+ ],
+ "bark.finale.pip": [
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "Vines up!! Nobody bullies my farming partner!!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Dandelions don't quit — and neither do we!!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "I've got your flank, Arabella! Swing away!"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "First of my kind, reporting for battle!!"
+  }
+ ],
+ "bark.finale.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Hammer's hot!! Let's show her real craftsmanship!!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Co-inventors don't run from a little smoke!!"
+  },
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "Crack that black crown wide open, partner!!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Two wrenches beat one throne any day!!"
+  }
+ ],
+ "bark.finale.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Our shared flame shines — no shadow can hide here."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Stay in the gold light, Arabella. I remember you."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "The night is gentle when two hold the lamp!"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Let her see how bright your aura has grown."
+  }
+ ],
+ "bark.finale.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Step back to back, friend. Let her try."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Frost holds true when it protects someone."
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "No more wardens, no more cages. Strike!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "I have your left. Finish the Crown."
+  }
+ ],
+ "bark.arabella.level": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Stronger already! The Council's seal can barely hold me!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Feel that surge! Every swing bites deeper now!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Level up! Naturally — imperial talent never stays small!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "More Health, sharper sickle. Let the dungeons try me!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "My true power stirs again! Tremble, pests!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hard work pays dividends. Even in a turnip patch!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Hah! Getting back into royal fighting form!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "One step closer to unstoppable. Keep moving!"
+  }
+ ],
+ "bark.arabella.zone": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Thistle Common cleared! First conquest of Turnip Manor!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Clover Steps open and tidy — perfect ground for copper pipes and canals!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Spring Head secured! Now the whole hill drinks on my orders!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Frost Hollow cleared — year-round snow beds under my command!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Low Marsh drained dry! Behold the richest dark loam in the valley!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "The Great South Field is mine! An empire of straight rows!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "East paddock cleared! Clean banks ready for orchards and wheels!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Even the lane verge is spotless — let the neighbours stare!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Every last inch of Turnip Manor conquered and groomed!"
+  }
+ ],
+ "bark.arabella.pump": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "First Lever Pump set! One pull each morning beats twenty cans!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "A Frog Pump — runs all by itself! Now that is proper laziness!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Windmill Pump climbing the terrace! Let the breeze do the lifting!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Waterwheel Pump biting the creek! Endless current, zero sweat!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Steam Pump online — two terraces conquered in one roar!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Turbine Pump driven purely by my own canal! Hydraulic genius!"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "The Moon Pump hums awake... Two names, watering every furrow."
+  }
+ ],
+ "bark.arabella.night": [
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "Past ten already? Tch — time flies when running an empire."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "My wings are drooping... One last row, then straight to bed."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Late hour — better head indoors before I faint on my own turnips."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "Stars overhead, quiet fields... Even tyrants need sleep eventually."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Saffron would wave her spoon if she saw me still awake."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Lanterns look lovely this late. ...Ahem! Bedtime, right now."
+  }
+ ],
+ "bark.arabella.rain": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Rain! Clearly the clouds received my irrigation requisition!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Every bed soaked free of charge — I shall take full credit."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Wet wings, zero watering chores. An acceptable trade."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Pour faster, sky! Fill my reservoirs to the brim!"
+  }
+ ],
+ "bark.arabella.snow": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Snowfall! Check the Heat Braziers and let the Frostblooms shine."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "White drifts across my yard again. Winter never asks permission."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Quiet snow on the eaves... Almost makes me want Frost Tea."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Bundle up — not even a blizzard slows Turnip Manor!"
+  }
+ ],
+ "bark.arabella.still": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Dead-still morning! Those lazy Windmill Pumps aren't turning a lick!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Zero breeze?! Fine — check the flywheel or haul the can myself!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Not a leaf stirring. Make sure the upper terraces didn't go dry."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Quiet air, idle sails. Time to upgrade to creek wheels and manifolds."
+  }
+ ],
+ "bark.arabella.low": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Ugh... vision's blurring! Open the lunch basket NOW!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Barely standing — eat something before I wake up in bed!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Tch! Not dropping to these pests! Grab a tart!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "One more hit and I'm out! Guard tight and heal!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "My ribs are screaming... Snack first, vengeance second!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "An empress does NOT faint! ...Okay, eat the stew!"
+  }
+ ],
+ "bark.arabella.rich": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "One thousand Dew! First proper war chest of Turnip Manor!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Five thousand Dew! Copperfall's road toll looks like pocket change now!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Twenty thousand Dew! Even Barnaby is sweating behind his counter!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "One hundred thousand Dew!! Behold the undisputed Turnip Empress!!"
+  }
+ ],
+ "bark.arabella.save": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Imperial ledger updated and sealed. Zero progress left to chance."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Field report filed cleanly. Carry on."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Every turnip, coin, and conquest logged in dark ink."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Saved! Unlike certain bureaucracies, MY records stay accurate."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Progress secured. No monster steals a day's work from me."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Report stamped and archived. Forward!"
+  }
+ ],
+ "bark.arabella.scowl": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Hey! Don't snap shut on me — I watered you this morning!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Unbelievable! Caught it glowing gold and it hid like a guilty imp!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I was NOT staring! Fine — I will turn my back while you bloom!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Stubborn, dramatic, refuses eye contact... Pip really did name it after me."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Open back up, you petulant weed! That is an imperial order!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Closed the instant I stepped close... Fine. Keep your secrets, flower."
+  }
+ ],
+ "bark.arabella.burning": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Gah — my hem's on fire! Keep moving!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Flame?! Against a demon?! Shake it off!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Hot — watch the wings! Run it out!"
+  }
+ ],
+ "bark.arabella.chilled": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Brrr — my swing arm's stiff as slate!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Frostbite slowing me down?! Unacceptable!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Too cold... need something hot from the basket!"
+  }
+ ],
+ "bark.arabella.frozen": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Frozen solid?! Break out — NOW!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Ice cannot hold an empress! Crack!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "I can't move! Shatter this shell!!"
+  }
+ ],
+ "bark.arabella.rooted": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Vines around my ankles?! Cut them off!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Insolent weeds — taste my sickle!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Pinned in place! Swing free!"
+  }
+ ],
+ "bark.arabella.poisoned": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Ugh... foul spores in my lungs!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Venom? Cheap trick — find the remedy!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Tch! My head's spinning — shake it off!"
+  }
+ ],
+ "bark.arabella.cured": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Clear again! Now it is MY turn!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Shook it right off! Come here!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Back at full strength — prepare to be reaped!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Hah! You'll need stronger tricks than that!"
+  }
+ ],
+ "bark.companion.pip.harm": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Arabella!! Shake it off — I've got your flank!"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Whoa, hang in there!! Check your basket!"
+  },
+  {
+   "who": "Pip",
+   "text": "Arabella! Shake it off! I'm right here!",
+   "face": "worry"
+  },
+  {
+   "who": "Pip",
+   "text": "Eek, rough status! Hang tight, partner!",
+   "face": "surprise"
+  },
+  {
+   "who": "Pip",
+   "text": "Hold on! Grab a remedy quick!",
+   "face": "worry"
+  },
+  {
+   "who": "Pip",
+   "text": "Hey!! Back off while she recovers!!",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "text": "Deep breath, Arabella! I'll cover you!",
+   "face": "worry"
+  },
+  {
+   "who": "Pip",
+   "text": "Whoa, nasty trick! Stay standing, okay?!",
+   "face": "surprise"
+  }
+ ],
+ "bark.companion.ember.harm": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Whoa, rough hit! Hold on — I'll clear space!"
+  },
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "Hey! Leave my co-inventor alone!!"
+  },
+  {
+   "who": "Ember",
+   "text": "Cheap trick! Back off her, creeps!!",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "Whoa, bad hit! Catch your breath, boss!",
+   "face": "worry"
+  },
+  {
+   "who": "Ember",
+   "text": "Hands off my partner till she's clear!",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "Dig in, majesty! I've got 'em!",
+   "face": "worry"
+  },
+  {
+   "who": "Ember",
+   "text": "Nasty curse! Shake it off, quick!",
+   "face": "surprise"
+  },
+  {
+   "who": "Ember",
+   "text": "Try that on MY hammer instead!!",
+   "face": "anger"
+  }
+ ],
+ "bark.companion.lumi.harm": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Oh no — step toward my lantern, Arabella!"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Breathe gently — let my light steady you!"
+  },
+  {
+   "who": "Lumi",
+   "text": "Oh! Stay near my flame, Arabella!",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "Hold fast — let the warm light help.",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "Careful! Clear that off at once!",
+   "face": "surprise"
+  },
+  {
+   "who": "Lumi",
+   "text": "Right beside you — do not falter.",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "Ah, cruel magic... steady your breath!",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "Step into my glow until it fades.",
+   "face": "neutral"
+  }
+ ],
+ "bark.companion.bramble.harm": [
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "Hold steady. I'll buy you three seconds."
+  },
+  {
+   "who": "Bramble",
+   "face": "anger",
+   "text": "Back off her until she clears it."
+  },
+  {
+   "who": "Bramble",
+   "text": "Do not panic. Clear it cleanly.",
+   "face": "worry"
+  },
+  {
+   "who": "Bramble",
+   "text": "Stay back from her while she recovers.",
+   "face": "anger"
+  },
+  {
+   "who": "Bramble",
+   "text": "I have the front. Shake it off.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Check your basket. Stay on your feet.",
+   "face": "worry"
+  },
+  {
+   "who": "Bramble",
+   "text": "Dirty trick. I will hold them here.",
+   "face": "anger"
+  },
+  {
+   "who": "Bramble",
+   "text": "Breathe through it. I have your flank.",
+   "face": "neutral"
+  }
+ ],
+ "bark.arabella.true": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tch! This fairy-sized hoe feels like a soup spoon in my hand now!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Mind the doorway — nearly clipped my dread horns on my own porch beam!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Why do these radishes sit so ridiculously far down near my boots?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "One step crosses two whole canals now! Superior imperial stride!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "S-stop snickering, Sprocket! Yes, the watering can looks tiny in my fist!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Full demon stature, tending turnips in an apron — let the realms stare!"
+  }
+ ],
+ "bark.arabella.chest": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "wood",
+   "text": "A humble timber chest — still, spoils are spoils."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "wood",
+   "text": "Popped the wooden latch cleanly. Let us see what hid inside."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "iron",
+   "text": "Heavy iron banding — now THAT promises serious loot!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "iron",
+   "text": "No iron padlock keeps tribute from an empress!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "gilt",
+   "text": "A gilded treasury coffer!! Finally, storage worthy of my rank!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "gilt",
+   "text": "Polished gold hinges gleaming in the dark — mine by right!"
+  }
+ ],
+ "bark.arabella.mimic": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Wait — chests do NOT breathe!! Back off — it has TEETH!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "A mimic?! Trying to bite an empress over loose change?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Splintered lid, shattered teeth! Next time stay furniture!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Hmph! Still dropped its loot — a truly humiliating ambush."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Ow!! That padlock just bit my thumb!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Who taught a storage box to chew?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Release my bootlace, you hinged menace!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Every treasure chest in this valley has an attitude problem!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Stop snapping your lid at me — I am NOT opening you politely!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Fine! Next dungeon I am kicking every crate twice before touching the latch!"
+  }
+ ],
+ "bark.arabella.elite": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Take that ridiculous crown off at once — there is ONE sovereign in this room!!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Who authorised a monster to wear regalia?! Hand it over!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A self-appointed dungeon monarch?! How adorably treasonous!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Usurper spotted!! Kneel or be harvested!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Honestly, they hand out crowns to anything with legs these days!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Oh, so we are BOTH wearing royal silhouettes? Let us settle precedence!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Cute little circlet! Shame it is about to roll across the floor!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Only ONE Empress walks out of this chamber with her dignity intact!"
+  }
+ ],
+ "bark.arabella.kill.root-grub": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Stay underground where you belong, oversized earthworm!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Popped up right under my sickle — terrible navigation!"
+  }
+ ],
+ "bark.arabella.kill.drip-jelly": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Not a single drop on my collar! Clean work!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Back into a puddle with you, ceiling nuisance!"
+  }
+ ],
+ "bark.arabella.kill.rime-hare": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Fast feet mean nothing against proper reach!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Keep your snow-kicks to yourself, frost-bunny!"
+  }
+ ],
+ "bark.arabella.kill.spanner-imp": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Stop throwing hardware at royalty! Ember can use those bolts!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Out of nuts and out of luck, scrap gremlin!"
+  }
+ ],
+ "bark.arabella.kill.ash-moth": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Swatted clean — and my cape is still un-singed!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Find a cheaper lantern to orbit next time!"
+  }
+ ],
+ "bark.arabella.kill.drowned-candle": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Snuffed! Stay out and stop waking your neighbours!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Lights out, shrine meddler!"
+  }
+ ],
+ "bark.arabella.kill.hollow-page": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Service dismissed! Keep the tray!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Decent posture, appalling combat footwork!"
+  }
+ ],
+ "bark.arabella.hop": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Hup! Honestly — hopping over my own canals like a garden frog! Strictly tactical terrain traversal!",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Cleared the copper pipe without scuffing a heel! Imperial footwork remains undefeated!",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Hup — w-who laid a ditch right across the shortcut?! ...Fine, I did. Build a footbridge tomorrow!",
+    "face": "blush"
+   }
+  ]
+ ],
+ "bark.arabella.mimic-fed": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "I am NOT bribing a wooden box with lunch!! ...Wait, nice sear."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Did a storage crate just out-season an Empress?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Stop chewing with your hinges open — and hand that over!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Fine! One bite for an upgrade. Strictly culinary trade!"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Wait... it chewed, thought about it, and added spice?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Why does a biting chest cook better than half my court?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Do NOT get attached! I am merely using you as a spice rack!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Gross... yet aromatic. Deal, you greedy piece of furniture."
+  }
+ ],
+ "bark.pip.pep": [
+  {
+   "who": "Pip",
+   "text": "You're doing SO good, little sprout! Look at that leaf — that's a BRAVE leaf!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Ooh, did you just stretch a millimetre?! You DID! I saw it! Do it again!",
+   "face": "surprise"
+  },
+  {
+   "who": "Pip",
+   "text": "Psst — don't tell Arabella, but she checks your bed first every morning. That means she likes you!",
+   "face": "blush",
+   "about": "morning"
+  },
+  {
+   "who": "Pip",
+   "text": "When you're all grown up we'll throw a party! With tiny paper hats! Yours gets a feather!",
+   "face": "joy",
+   "about": "hats"
+  },
+  {
+   "who": "Pip",
+   "text": "Look at your roots holding on so tight! Best little dirt-hugger in the whole row!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "It's okay if you're shy! I was shy in my ditch too, and look how tall I got!",
+   "face": "blush",
+   "after": "pip_08"
+  },
+  {
+   "who": "Pip",
+   "text": "La-la-la, grow little stem, la-la — oops, forgot the middle! You get the idea, keep stretching!",
+   "face": "joy",
+   "about": "song"
+  },
+  {
+   "who": "Pip",
+   "text": "Whoa, what a glossy sheen on that tip! Did you polish yourself while nobody was looking?!",
+   "face": "surprise"
+  },
+  {
+   "who": "Pip",
+   "text": "You don't have to hurry — just one happy little wiggle upward whenever you feel ready!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Secret between us: I think you're the prettiest sprout on the whole terrace. Shh, don't make the others jealous!",
+   "face": "blush"
+  },
+  {
+   "who": "Pip",
+   "text": "Good job drinking your water! Every single drop goes straight into being wonderful!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "One, two, stretch! Reach up high! You're practically touching my nose already!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Hey, ignore all that scary shouting earlier! She only yells because she wants you healthy!",
+   "face": "worry"
+  },
+  {
+   "who": "Pip",
+   "text": "Look how straight you're standing! Ten out of ten posture, gold star, best sprout!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Oh!! Is that a brand-new curl on your leaf?! Fancy!! You're showing off for me, aren't you?!",
+   "face": "surprise"
+  },
+  {
+   "who": "Pip",
+   "text": "I brought you a compliment from the hedge — the dandelions say you're doing amazing!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "If a beetle tries to nibble you, you just lean sideways and yell for Pip, okay? I've got your back!",
+   "face": "blush"
+  },
+  {
+   "who": "Pip",
+   "text": "Grow, grow, cozy toe — wait, roots aren't toes! Still counts! Look at you go!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "I believe in you SO much! Even your tiny wobbly bits are doing their absolute best!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Psst! Want to hear a joke? What did the soil say to the seed? 'You're rooting for me!' Hehe, get it?!",
+   "face": "blush",
+   "about": "song"
+  },
+  {
+   "who": "Pip",
+   "text": "Hooray for tiny green miracles!! Take a big deep breath and pop right up!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Look at your neighbours cheering you on! The whole bed's one big happy team!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Don't mind the pointy horns hovering behind me — she secretly thinks you're adorable too!",
+   "face": "blush",
+   "about": "morning"
+  },
+  {
+   "who": "Pip",
+   "text": "Best little leaf in the valley! Keep shining and I'll sing you another verse tomorrow!",
+   "face": "joy"
+  }
+ ],
+ "bark.arabella.pep.pip": [
+  {
+   "who": "Arabella",
+   "text": "Utterly unscientific coddling. ...How did it grow taller than the one I threatened?!",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "W-what nonsense are you whispering to my crops?! Stop telling vegetables my morning routine!",
+   "face": "blush",
+   "about": "morning"
+  },
+  {
+   "who": "Arabella",
+   "text": "Tiny paper hats. Really. ...Fine, keep talking to them, the yield numbers are infuriatingly solid.",
+   "face": "pout",
+   "about": "hats"
+  },
+  {
+   "who": "Arabella",
+   "text": "Did that sprout just wiggle at you?! Insubordinate greenery — mine only snap to attention!",
+   "face": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "text": "This completely undermines my chain of command. ...Do the next row too.",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "I do NOT check on them first because I 'like' them! It is perimeter reconnaissance!",
+   "face": "blush",
+   "about": "morning"
+  },
+  {
+   "who": "Arabella",
+   "text": "Tch. Fear works faster, obviously. ...Though your bizarre flattery appears to be an acceptable secondary tactic.",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "Half a song and a terrible pun, and it shoots up an inch. This valley defies every law of governance.",
+   "face": "pout",
+   "about": "song"
+  }
+ ],
+ "bark.companion.pip.spell": [
+  {
+   "who": "Pip",
+   "text": "Tangling roots! Stay put!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Briar net! Catch them all!",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "text": "Sprout snare! Freeze right there!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Vines up! No running away!",
+   "face": "smug"
+  },
+  {
+   "who": "Pip",
+   "text": "Creepers, hug their feet tight!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Thistle grip! Hold them fast!",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "text": "Green knot! Now, Arabella!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Pinned in petals! Swing away!",
+   "face": "smug"
+  },
+  {
+   "who": "Pip",
+   "text": "Meadow grab! Stand still!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Deep roots! Tie them down!",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Vines, grab 'em! Hold still!"
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "Root bind! Nobody moves!"
+  }
+ ],
+ "bark.companion.ember.spell": [
+  {
+   "who": "Ember",
+   "text": "Anvil drop! Break their guard!",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "Crack the plates! Wide open!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Clang! Feel that shockwave!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "Sledge smash! Armour's toast!",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "Rivet breaker! Stunned flat!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Forge slam! Dent 'em good!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "Iron quake! Drop your shield!",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "Sparks flying! Shell's cracked!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Full swing! Ring their bell!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "Heavy brass! Shatter that plating!",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "face": "anger",
+   "text": "Hammer time! Eat brass!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Watch me crack that shell!"
+  }
+ ],
+ "bark.companion.lumi.spell": [
+  {
+   "who": "Lumi",
+   "text": "Gold veil — shield her now.",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Warm light, heal and guard.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Starlight cloak! Take the blow.",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Soft flame, mend her breath.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Lantern ward! I have you.",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Twilight gleam, wrap her safe.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "A bright veil for you!",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Gentle glow, soothe every bruise.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Flame and veil — stand firm.",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "My light catches the next hit.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Lantern light, mend her gently."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Step into the warmth, Arabella."
+  }
+ ],
+ "bark.companion.bramble.spell": [
+  {
+   "who": "Bramble",
+   "text": "Rime holds them. Strike.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Still as ice. Your turn.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "Frost lock. Hold still.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Cold snap. Nobody moves.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Frozen in place. Clean.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "Quiet now. Stay iced.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Hard frost. Stop moving.",
+   "face": "anger"
+  },
+  {
+   "who": "Bramble",
+   "text": "Snowbound. Take them out.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Ice bites deep. Go.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "Held in crystal. Finish them.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Freeze. Right there."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Winter says sit down."
+  }
+ ],
+ "bark.arabella.veil": [
+  {
+   "who": "Arabella",
+   "text": "Lumi's veil caught it! Hah!",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "Not a scratch! Nice light!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "Blocked by starlight! My turn!",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "Tch — useful lantern! Thank you!",
+   "face": "blush"
+  },
+  {
+   "who": "Arabella",
+   "text": "Bounced straight off the veil!",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "Shield held! Now pay for that!",
+   "face": "determined"
+  }
+ ]
+}

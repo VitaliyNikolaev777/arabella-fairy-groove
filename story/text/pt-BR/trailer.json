@@ -1,0 +1,144 @@
+{
+ "trailer.cards": [
+  {
+   "who": "",
+   "text": "Um dia, ela governou dez mil."
+  },
+  {
+   "who": "",
+   "text": "Hoje, acorda com asas."
+  },
+  {
+   "who": "",
+   "text": "Uma fazenda. Três terraços."
+  },
+  {
+   "who": "",
+   "text": "Domine cada canal e bomba."
+  },
+  {
+   "who": "",
+   "text": "Ceife quatro masmorras profundas."
+  },
+  {
+   "who": "",
+   "text": "Cozinhe, embale e resista firme."
+  },
+  {
+   "who": "",
+   "text": "Quatro vizinhas sem medo algum."
+  },
+  {
+   "who": "",
+   "text": "Encare a Imperatriz que você foi."
+  },
+  {
+   "who": "",
+   "text": "Exilada para colher, condenada a se importar."
+  },
+  {
+   "who": "",
+   "text": "Arabella Fairy Groove."
+  }
+ ],
+ "trailer.voice": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "tag": "intro",
+   "text": "Onde estão meus grandiosos aposentos de obsidiana?! Por que estou com ASAS cintilantes?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "tag": "pip_04.plants",
+   "text": "Ouça bem, abóbora. Cresça, ou mando transformar você em adubo diante de toda a sua família."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "tag": "pip_05.shield",
+   "text": "Você ousa encostar um esporo nela?! Vou reduzir esta caverna a cinzas até a rocha viva!"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "tag": "lumi_09.true",
+   "text": "Eu disse a todos que estava furiosa naquela noite. Não estava. Eu era pequena, e estava escuro."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "ending.good",
+   "text": "Hmph! Que o Conselho ouça bem alto e claro: eu fico. Estritamente pela colheita!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "pip_06.seed",
+   "text": "N-não confunda gestão botânica disciplinada com sentimentalismo, Pip!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "ember_05.confess",
+   "text": "Pois bem, hoje ninguém vai a pé a lugar nenhum. Passe a chave. Nós vamos consertar."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "new",
+   "text": "Cave os canais, afie a foice e NÃO chame meus chifres de fofinhos!"
+  }
+ ],
+ "trailer.shots": [
+  {
+   "who": "",
+   "text": "0:00–0:06 (6s) Batida calma: Arabella acorda no pátio do Solar do Nabo, encara suas asas brilhantes e empunha sua Foice crescente."
+  },
+  {
+   "who": "",
+   "text": "0:06–0:13 (7s) Batida calma: Plano aberto sobre o Solar do Nabo ao nascer do sol enquanto a água corre pelos canais recém-cavados em três terraços."
+  },
+  {
+   "who": "",
+   "text": "0:13–0:19 (6s) Batida cômica: Bancada de vasos de Pip — Arabella ameaça uma Abóbora Roda-Solar murcha e ela se apruma como um soldado."
+  },
+  {
+   "who": "",
+   "text": "0:19–0:25 (6s) Batida cômica: Barnaby sua frio atrás do balcão de Musgo & Chave enquanto Arabella encara em silêncio três potes de picles."
+  },
+  {
+   "who": "",
+   "text": "0:25–0:31 (6s) Batida cômica: Sprocket passa piando com um Regador enquanto uma Arabella perplexa o fulmina com o olhar."
+  },
+  {
+   "who": "",
+   "text": "0:31–0:38 (7s) Batida de combate: Ação na Trilha das Raízes — Arabella encaixa uma Guarda perfeita, gira em Ceifar Crescente e dispara Chama Demoníaca."
+  },
+  {
+   "who": "",
+   "text": "0:38–0:44 (6s) Batida de combate: Cortes rápidos deslizando no gelo da Caverna de Geada, o martelo de Ember estilhaçando armadura e o golpe de esporos do Chapéu-Praga."
+  },
+  {
+   "who": "",
+   "text": "0:44–0:50 (6s) Batida de combate: Salão do portão da Cidadela Subterrânea — a Sombra da Imperatriz surge da névoa violeta quando as quatro fadas chegam."
+  },
+  {
+   "who": "",
+   "text": "0:50–0:57 (7s) Batida terna: Varanda ao entardecer com a lanterna dourada e violeta de Lumi e duas tigelas fumegantes de Sopa Luz-Estelar."
+  },
+  {
+   "who": "",
+   "text": "0:57–1:03 (6s) Batida terna: Mesa Longa de solstício dentro do Solar do Nabo — cinco tigelas, calor da lareira, todos os quatro vizinhos rindo."
+  },
+  {
+   "who": "",
+   "text": "1:03–1:09 (6s) Batida terna: Arabella estende a mão aberta para a Sombra vacilante e depois sela o portão com uma flor violeta."
+  },
+  {
+   "who": "",
+   "text": "1:09–1:15 (6s) Batida de título: Arte principal do nascer do sol sobre o Groove, o lema surge suavemente e então o emblema completo de 'Arabella Fairy Groove'."
+  }
+ ]
+}

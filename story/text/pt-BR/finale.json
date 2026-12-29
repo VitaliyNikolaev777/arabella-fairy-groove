@@ -1,0 +1,649 @@
+{
+ "finale.gate": [
+  {
+   "who": "",
+   "text": "O grande portão de ferro da Cidadela Subterrânea range e se abre do outro lado. Fumaça violeta e gélida desliza pelas lajes.",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "Um coro de vozes reverentes sobe do abismo: 'Salve a Imperatriz! Seu salão de obsidiana está vazio. Retome seu trono!'"
+  },
+  {
+   "who": "",
+   "text": "Da fumaça surge uma figura alta em seda imperial sombria, de chifres intactos e olhos frios como ardósia."
+  },
+  {
+   "stage": "enter",
+   "who": "Shadow",
+   "side": "right"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Olhe só para você. Terra sob as unhas, purpurina nas costas e uma ferramenta de jardim na mão."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Você... essa é a minha voz. Meu antigo manto. O que é você?",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Tudo o que você jogou fora para agradar quatro vizinhas molengas, fazendeirinha. Sou a Imperatriz que você costumava ser."
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "As legiões ainda se ajoelham. O portão está aberto. Largue a foice, deixe seu mato para trás e volte ao seu lugar."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Minha foice continua na minha mão. E não vou deixar você dar um passo sequer neste vale.",
+   "pose": "resolve"
+  }
+ ],
+ "finale.offer": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Espere, fazendeirinha. Olhe para trás. Nenhuma fada desceu estas escadas por você.",
+   "sting": "mystery"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Por que sangrar por um prado que mal sabe o seu nome? Segure minha mão, e o trono de obsidiana será seu ainda hoje."
+  },
+  {
+   "who": "",
+   "text": "A Sombra da Imperatriz estende uma mão enluvada sobre o limiar."
+  },
+  {
+   "choice": [
+    {
+     "text": "Erguer a foice e lutar.",
+     "tag": "fight",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "determined",
+       "text": "Guarde essa mão. Eu ainda não terminei aqui.",
+       "pose": "resolve"
+      }
+     ]
+    },
+    {
+     "text": "Segurar a mão dela.",
+     "tag": "hand",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "sadness",
+       "text": "...Certo. Leve-me de volta.",
+       "pose": "sad"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "finale.legion": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Lembra como podávamos a legião, fazendeirinha? Os pequenos, os fracos — fora! Meus diabretes vão refrescar sua memória!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Eu me lembro de cada um deles. Erga seus círculos — eu mesma vou rompê-los sozinha!",
+   "pose": "resolve"
+  }
+ ],
+ "finale.forge": [
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Você construiu uma máquina de guerra para esmagar impérios, não bombas de fazenda ao lado de uma fada suja de fuligem! Queime sob a chama!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Então veja o que estas mãos aprenderam a segurar!",
+   "pose": "anger"
+  }
+ ],
+ "finale.night": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "A Imperatriz nunca teve medo do escuro! Volte ao vazio sem teto onde ninguém sabe o seu nome!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "A escuridão não me domina mais! Apareça e lute!",
+   "pose": "resolve"
+  }
+ ],
+ "finale.frost": [
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Não confie em ninguém. Quebre cada guardiã. Fique só no gelo, onde ninguém pode alcançar você!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Eu já quebrei essa jaula uma vez! Seu gelo não vai me deter!",
+   "pose": "resolve"
+  }
+ ],
+ "finale.pip": [
+  {
+   "who": "",
+   "text": "Vinhas irrompem pelo círculo de invocação, desfazendo os diabretes sombrios em folhas inofensivas. Pip pousa com sua Coroa de Cardo.",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "left"
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "Ei!! Ninguém chama minhas amiguinhas de mato nem descarta quem é pequeno! Comigo por perto, não!",
+   "pose": "anger",
+   "emote": "flower"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Um dente-de-leão de vala ousa interromper uma convocação imperial?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Primeira de sua espécie, na verdade. Ótima hora, Pip!",
+   "pose": "joy"
+  }
+ ],
+ "finale.ember": [
+  {
+   "who": "",
+   "text": "Um martelo de forja de bronze golpeia o chão, estilhaçando a muralha de pilares de fogo em faíscas inofensivas.",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "left"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Ô, corta esses fogos fajutos! A Arabella montou uma Bomba Lunar com as próprias mãos — aposto que VOCÊ não veda nem uma junta!",
+   "pose": "joy",
+   "emote": "flame"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Uma mecânica coberta de fuligem... você deixou ISSO lhe ensinar?"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A melhor engenheira de dois reinos. Respire fundo, Sombra — sua fase da forja virou sucata!",
+   "pose": "joy"
+  }
+ ],
+ "finale.lumi": [
+  {
+   "who": "",
+   "text": "Dourado e violeta crepuscular florescem pelo salão escuro, repelindo cada sombra aos cantos enquanto Lumi desce flutuando.",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "left"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ah... ninguém vai ficar sozinha no escuro hoje. Eu sei o nome dela, e minha lanterna nunca vai deixar esse nome se perder.",
+   "pose": "calm",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Apague essa lamparina ridícula! O lugar dela é na escuridão!"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Mantenha a lanterna erguida, Lumi. Agora eu a vejo com clareza.",
+   "pose": "blush"
+  }
+ ],
+ "finale.bramble": [
+  {
+   "who": "",
+   "text": "Um anel de cristal azul límpido brota do chão escorregadio, travando no ar os espinhos de gelo da Sombra. Bramble dá um passo à frente.",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "left"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Seu inverno é só uma porta trancada. Ela selou este portão com o próprio chifre e escolheu ficar. Recue.",
+   "pose": "calm",
+   "emote": "snowflake"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "A pequena carcereira defende sua prisioneira. Comovente."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Ela pediu demissão, Sombra. Está aqui como minha amiga.",
+   "pose": "resolve"
+  }
+ ],
+ "finale.crown": [
+  {
+   "who": "",
+   "text": "Os anéis externos se estilhaçam. A Sombra da Imperatriz ergue uma lâmina crescente dupla de vidro negro e avança sozinha ao centro.",
+   "sting": "shock"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Pois bem. Mande suas ervas daninhas para a lateral. Agora somos só você e a Coroa."
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "'Amigos são recursos.' 'Plantações são estritamente ativos táticos.' 'Eu comandei legiões!'"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Essas eram as SUAS palavras, fazendeirinha! Vamos ver qual de nós golpeia mais forte!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Eram minhas palavras. Não são mais. Pode vir!",
+   "pose": "resolve"
+  }
+ ],
+ "finale.barks": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Lenta demais, fazendeirinha!"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Você amoleceu no trevo!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Largue esse brinquedo e ajoelhe-se!"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Conheço cada golpe seu!"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "Empatia é uma coleira! Arrebente-a!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Aprendi golpes melhores desde então!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Veja o peso do golpe de uma fazendeira!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Você é só aquilo que eu superei!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Ninguém toca neste vale!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Fique parada e me escute!"
+  }
+ ],
+ "finale.reach": [
+  {
+   "who": "",
+   "text": "A foice negra se estilhaça. A Sombra da Imperatriz cai de joelhos, encarando-a de baixo à espera do golpe fatal.",
+   "sting": "tender"
+  },
+  {
+   "who": "",
+   "text": "Arabella abaixa a própria foice, aproxima-se e estende a mão aberta em vez disso."
+  },
+  {
+   "who": "Shadow",
+   "face": "wavering",
+   "text": "O que está fazendo? Golpeie. Acabe com isso. Você venceu."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Eu sei por que você gritava atrás de tanta armadura. Tinha pavor de que, se parasse de mandar, ninguém ficasse.",
+   "pose": "sad"
+  },
+  {
+   "who": "Shadow",
+   "face": "wavering",
+   "text": "...Pare de falar. Se eu largar a coroa, fico pequena. E tudo escurece. E ninguém me quer.",
+   "emote": "tear"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Olhe atrás de mim. Quatro idiotas invadiram uma cidadela antiga só para me tirar do escuro. Você não precisa mais vigiar sozinha.",
+   "pose": "tender",
+   "emote": "heart"
+  },
+  {
+   "who": "",
+   "text": "A Sombra hesita, depois pousa a mão fria na de Arabella. Um crepúsculo morno inunda o salão enquanto as duas metades se unem."
+  },
+  {
+   "stage": "exit",
+   "who": "Shadow",
+   "side": "right"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Volte para casa. Temos uma fazenda para cuidar.",
+   "pose": "calm"
+  }
+ ],
+ "finale.retreat": [
+  {
+   "who": "",
+   "text": "A Sombra da Imperatriz cambaleia de volta às portas de ferro entreabertas, com fumaça se desprendendo de seu manto.",
+   "sting": "mystery"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Fazendeirinha teimosa. Você me repeliu, mas a tranca continua frouxa."
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "O portão segue entreaberto. Quando seu prado ficar frio e silencioso, lembre-se de quem espera atrás do ferro."
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Você vai chamar por mim."
+  },
+  {
+   "who": "",
+   "text": "Ela desliza de volta à névoa violeta. O portão estremece semifechado, à espera do dia em que Arabella voltará mais forte."
+  },
+  {
+   "stage": "exit",
+   "who": "Shadow",
+   "side": "right"
+  }
+ ],
+ "finale.again": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "De volta ao limiar, pequena fazendeira? Testando se a sua foice ainda tem fio para encarar a minha coroa?"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Toda comandante treina contra o próprio reflexo para manter o fio. Dê um passo à frente e veja o quanto estou mais rápida.",
+   "pose": "joy"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Divertido. Erga sua lâmina — vamos cronometrar este embate."
+  }
+ ],
+ "finale.stage": [
+  {
+   "who": "",
+   "text": "Diabretes sombrios se reúnem em anéis cerrados ao redor da Imperatriz."
+  },
+  {
+   "who": "",
+   "text": "Pilares de fogo sombrio marcham sobre a pedra fria."
+  },
+  {
+   "who": "",
+   "text": "A escuridão engole o salão, restando apenas dois olhos à espreita."
+  },
+  {
+   "who": "",
+   "text": "A geada negra toma o piso sob espinhos de cristal que se erguem."
+  },
+  {
+   "who": "",
+   "text": "Resta apenas a Coroa: sua própria foice voltada contra si mesma."
+  }
+ ],
+ "finale.fainted": [
+  [
+   {
+    "who": "",
+    "text": "A luz da manhã corta a colcha do Solar. Arabella se senta num salto, apertando as costelas."
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "Tsc! Rechaçada pela minha própria Sombra! Preparem um ensopado mais ardido e afiem a foice — voltarei lá embaixo agora mesmo!"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Um manto dobrado repousa aos pés da cama ao lado de uma xícara de chá quente — alguém a carregou desde o salão do portão."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(Trazida para casa de novo... e nem ficaram para se gabar.) ...Obrigada. Da próxima vez, eu termino isso."
+   }
+  ]
+ ],
+ "finale.locked": [
+  {
+   "who": "",
+   "text": "As portas de ferro estremecem de leve, mas a intimação final do Conselho ainda não chegou. O vale ainda tem trabalho lá em cima."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Ainda não. O que quer que aguarde atrás desta fechadura pode esperar até eu estar bem pronta."
+  }
+ ],
+ "finale.two": [
+  {
+   "who": "",
+   "text": "Por um instante sem fôlego há duas dela no salão do portão — coroa de ferro e asas cintilantes, palma contra palma."
+  },
+  {
+   "who": "",
+   "text": "Então a sombra se dobra suavemente na luz, deixando uma só fada de pé onde duas lutaram, segurando a própria mão."
+  }
+ ],
+ "finale.help.pip": [
+  {
+   "who": "Pip",
+   "text": "Raízes para cima!! Segurem ela aí, brotinhos!!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Agarrem as botas dela, ramos! Não soltem!!",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "text": "Prendi ela!! Agora é sua vez, Arabella!!",
+   "face": "smug"
+  },
+  {
+   "who": "Pip",
+   "text": "Cardos e ramos — amarrem bem firme!!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Ela enroscou!! Acerte enquanto está presa!!",
+   "face": "joy"
+  }
+ ],
+ "finale.help.ember": [
+  {
+   "who": "Ember",
+   "text": "ENGULA FERRO!! Larga esse golpe, Sombra!!",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "Martelo nela!! Arrancou direto das mãos dela!!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "CLANG!! Cuidado com os dedos, majestade!!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "Minha vez na bigorna! Golpe quebrado, chefe!!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Não sob meu turno!! Prove ferro de forja!!",
+   "face": "anger"
+  }
+ ],
+ "finale.help.lumi": [
+  {
+   "who": "Lumi",
+   "text": "Deixe a luz morna fechar esse corte, Arabella.",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Respire o brilho da lanterna... estou aqui.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Ouro suave para seus ferimentos. Fique de pé.",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Firme um instante — deixe a chama curar você.",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "Minha lanterna brilha por você. Recupere a força.",
+   "face": "joy"
+  }
+ ],
+ "finale.help.bramble": [
+  {
+   "who": "Bramble",
+   "text": "Congelado. Esse golpe não vai cair.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "O gelo trava a lâmina dela. Avance.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "A geada tomou o chão. Continue, Arabella.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Presa na geada. Nenhum golpe passa aqui.",
+   "face": "anger"
+  },
+  {
+   "who": "Bramble",
+   "text": "Trancada no gelo. Aproveite a brecha.",
+   "face": "neutral"
+  }
+ ],
+ "finale.ask": [
+  {
+   "who": "",
+   "text": "Além deste portão está o fim da história de Arabella. Tudo o que ainda ficou por fazer no vale permanecerá como ela deixou."
+  }
+ ],
+ "finale.answers": [
+  {
+   "who": "",
+   "text": "Ainda não"
+  },
+  {
+   "who": "",
+   "text": "Ficar diante do portão"
+  }
+ ],
+ "finale.goal_after": [
+  {
+   "who": "",
+   "text": "O salão do portão, depois."
+  }
+ ],
+ "finale.goal_fight": [
+  {
+   "who": "",
+   "text": "A Sombra da Imperatriz. Tudo que ela faz, Arabella já fez."
+  }
+ ]
+}

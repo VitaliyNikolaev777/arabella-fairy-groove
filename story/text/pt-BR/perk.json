@@ -1,0 +1,170 @@
+{
+ "perk.ember.work": [
+  {
+   "who": "Ember",
+   "text": "Sobe a pegada um dedo no cabo, chefe — poupa metade do cotovelo!",
+   "face": "joy",
+   "held": "hoe shovel pick"
+  },
+  {
+   "who": "Ember",
+   "text": "Há! Boa alavanca nesse golpe! Você mal está suando!",
+   "face": "smug",
+   "held": "hoe shovel pick"
+  },
+  {
+   "who": "Ember",
+   "text": "Deixa que eu firmo o regador — trabalha com jeito, não na força bruta!",
+   "face": "joy",
+   "held": "can"
+  },
+  {
+   "who": "Ember",
+   "text": "Passei óleo na ferragem da sua enxada quando você não viu. Lisinho, né?",
+   "face": "smug",
+   "held": "hoe"
+  },
+  {
+   "who": "Ember",
+   "text": "Mantém o ritmo! Igual tocar fole — fácil na ida, fácil na volta!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "Dois pares de mãos vencem um ombro dolorido em qualquer manhã!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Apoia no calcanhar da lâmina, majestade — deixa o ferro fazer a força!",
+   "face": "joy",
+   "held": "hoe shovel"
+  },
+  {
+   "who": "Ember",
+   "text": "Olha a gente limpando fileiras sem nem ofegar! Ritmo de forja!",
+   "face": "smug",
+   "held": "hoe"
+  }
+ ],
+ "perk.bramble.shop": [
+  {
+   "who": "Bramble",
+   "text": "Não pedi desconto. Apenas li a etiqueta em silêncio.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Dez por cento a menos. Curioso o que dez segundos de silêncio resolvem.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "Não estou pechinchando. Estou olhando para o giz.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "O preço caiu sozinho. Bons modos de um comerciante.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "Valor justo agora. Pague antes que ele refaça a conta.",
+   "face": "neutral",
+   "at": "moss"
+  },
+  {
+   "who": "Bramble",
+   "text": "As pessoas falam demais nos balcões. Um olhar gelado poupa fôlego.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "Isso está mais perto do que semente de nabo realmente vale.",
+   "face": "neutral",
+   "at": "moss"
+  },
+  {
+   "who": "Bramble",
+   "text": "Viu. Nenhuma palavra dita, e sua bolsa continua mais pesada.",
+   "face": "neutral"
+  }
+ ],
+ "perk.barnaby.shop": [
+  {
+   "who": "Barnaby",
+   "text": "Um, dois, três — ah! Bom dia, Srta. Bramble! Deixe-me tirar um décimo aqui, puramente para vizinhas queridas!",
+   "face": "worry"
+  },
+  {
+   "who": "Barnaby",
+   "text": "Nossa senhora, entrou vento na loja? Não, não, tudo bem — dez por cento de desconto, giz novo, agora mesmo!",
+   "face": "surprise"
+  },
+  {
+   "who": "Barnaby",
+   "text": "Oitenta, noventa... digo, na verdade, setenta e dois fica bem mais bonito no livro, não acha, Srta. Bramble?",
+   "face": "worry"
+  },
+  {
+   "who": "Barnaby",
+   "text": "Não repare nos preços antigos, Srta. Arabella — com a Srta. Bramble olhando a lousa, acabei de lembrar de um desconto da estação!",
+   "face": "blush"
+  },
+  {
+   "who": "Barnaby",
+   "text": "Há há, ainda sem piscar, hein? Um décimo de desconto no cesto inteiro, e um saquinho de papel de brinde!",
+   "face": "worry"
+  },
+  {
+   "who": "Barnaby",
+   "text": "Vejamos... menos um décimo pelo friozinho no ar. Negócio justo, negócio justo!",
+   "face": "neutral"
+  }
+ ],
+ "perk.lumi.late": [
+  {
+   "who": "Lumi",
+   "text": "Ah... o vale respira tão mansinho depois da meia-noite. Sem pressa, Arabella.",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Minha lanterna fica bem acesa até as duas. O escuro não pode nos apressar esta noite...",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Veja como as estrelas brilham mais assim que as chaminés da vila aquietam.",
+   "face": "joy",
+   "at": "outside"
+  },
+  {
+   "who": "Lumi",
+   "text": "Hum... até meus olhos sonolentos adoram a madrugada quando alguém caminha ao meu lado.",
+   "face": "sleepy"
+  },
+  {
+   "who": "Lumi",
+   "text": "Nada de bocejar ainda — o pavio ainda sustenta um aro dourado limpo para nós.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "A terra noturna cheira a orvalho fresco e histórias antigas. Não é tranquilo aqui fora?",
+   "face": "joy",
+   "at": "outside"
+  },
+  {
+   "who": "Lumi",
+   "text": "Só não passe das duas, está bem — até minha lanterna precisa se deitar antes da aurora.",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "Duas horas extras roubadas de mansinho do sono... nosso pequeno segredo do crepúsculo, Arabella.",
+   "face": "joy"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "perk.ember.work": [
+  {
+   "who": "Ember",
+   "text": "Shift your grip an inch up the handle, boss — saves half your elbow!",
+   "face": "joy",
+   "held": "hoe shovel pick"
+  },
+  {
+   "who": "Ember",
+   "text": "Hah! Good leverage on that swing! You're barely breaking a sweat!",
+   "face": "smug",
+   "held": "hoe shovel pick"
+  },
+  {
+   "who": "Ember",
+   "text": "Here, let me steady the can — work smarter, not harder!",
+   "face": "joy",
+   "held": "can"
+  },
+  {
+   "who": "Ember",
+   "text": "Oiled the ferrule on your hoe while you weren't looking. Smooth, right?",
+   "face": "smug",
+   "held": "hoe"
+  },
+  {
+   "who": "Ember",
+   "text": "Keep that rhythm! Like pumping bellows — easy in, easy out!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "Two pairs of hands beat one sore shoulder any morning of the week!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Lean into the heel of the blade, majesty — let iron do the heavy work!",
+   "face": "joy",
+   "held": "hoe shovel"
+  },
+  {
+   "who": "Ember",
+   "text": "Look at us clearing rows without even puffing! Proper forge pace!",
+   "face": "smug",
+   "held": "hoe"
+  }
+ ],
+ "perk.bramble.shop": [
+  {
+   "who": "Bramble",
+   "text": "I did not ask for a discount. I merely read the tag aloud in my head.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Ten percent off. Amazing what ten seconds of quiet achieves.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "I am not haggling. I am looking at the chalk.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "The price dropped on its own. Good manners in a shopkeeper.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "Fair sum now. Pay him before he recalculates.",
+   "face": "neutral",
+   "at": "moss"
+  },
+  {
+   "who": "Bramble",
+   "text": "People talk too much at counters. A frost stare saves breath.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "That is closer to what turnip seed is actually worth.",
+   "face": "neutral",
+   "at": "moss"
+  },
+  {
+   "who": "Bramble",
+   "text": "See. Not a word spoken, and your purse stays heavier.",
+   "face": "neutral"
+  }
+ ],
+ "perk.barnaby.shop": [
+  {
+   "who": "Barnaby",
+   "text": "One, two, three — ah! Good day, Miss Bramble! Let me just trim a tenth off there, purely for regular neighbours!",
+   "face": "worry"
+  },
+  {
+   "who": "Barnaby",
+   "text": "My word, is there a draught in the shop? No, no, quite alright — ten percent off, fresh chalk, right away!",
+   "face": "surprise"
+  },
+  {
+   "who": "Barnaby",
+   "text": "Eighty, ninety... er, actually, seventy-two looks much tidier in the ledger, doesn't it, Miss Bramble?",
+   "face": "worry"
+  },
+  {
+   "who": "Barnaby",
+   "text": "Please don't mind the old prices, Miss Arabella — with Miss Bramble inspecting the board, I suddenly recall a seasonal markdown!",
+   "face": "blush"
+  },
+  {
+   "who": "Barnaby",
+   "text": "Ha ha, still not blinking, eh? One tenth off the whole basket, and a complimentary paper bag!",
+   "face": "worry"
+  },
+  {
+   "who": "Barnaby",
+   "text": "Let's see... minus a tenth for the chill in the air. Fair trade, fair trade!",
+   "face": "neutral"
+  }
+ ],
+ "perk.lumi.late": [
+  {
+   "who": "Lumi",
+   "text": "Ah... the valley breathes so softly after midnight. Take your time, Arabella.",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "My lantern is wide awake until two. The dark cannot rush us tonight...",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Look how bright the stars turn once the village chimneys go quiet.",
+   "face": "joy",
+   "at": "outside"
+  },
+  {
+   "who": "Lumi",
+   "text": "Mm... even my sleepy eyes love the small hours when someone walks beside me.",
+   "face": "sleepy"
+  },
+  {
+   "who": "Lumi",
+   "text": "No yawning yet — the wick still holds a clear gold ring for us.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Night soil smells of cool dew and old stories. Is it not peaceful out here?",
+   "face": "joy",
+   "at": "outside"
+  },
+  {
+   "who": "Lumi",
+   "text": "Do not stray past two, though — even my lantern has to tuck itself in before dawn.",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "Two extra hours stolen cleanly from sleep... our little twilight secret, Arabella.",
+   "face": "joy"
+  }
+ ]
+}

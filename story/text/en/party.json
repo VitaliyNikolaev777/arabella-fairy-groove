@@ -1,0 +1,134 @@
+{
+ "party.home.pip": [
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Oh!! I just remembered something huge — no, tiny! Not a secret at all! I have to dash back to Sunleaf Farm, come find me there soon, okay?!"
+  },
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Eep! Wait — I just remembered a super urgent potting thing at home! Don't ask what! Come see me at Sunleaf Farm when you have a minute!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh, Arabella, I've gotta zip home right this second — nothing's wrong, I promise! Just come knock at Sunleaf Farm soon, okay?!"
+  }
+ ],
+ "party.home.ember": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Hold up — left something sitting on my bench back at Copperwheel Forge. Gotta run. Drop by the forge when you've got a minute. It matters."
+  },
+  {
+   "who": "Ember",
+   "face": "pout",
+   "text": "Tch, my firebox is gonna go cold if I stand around out here. Heading back to the forge — come find me at the bench soon, partner. Need to talk."
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Listen, I need four walls and my own tools before I say this out loud. Going back to Copperwheel Forge — come see me there when you're free, yeah?"
+  }
+ ],
+ "party.home.lumi": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "...Forgive me, Arabella. I ought to return to the Observatory. Would you come and speak with me there when you have a quiet moment?"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "...Ah, excuse me for breaking off our walk so suddenly. I should go home to the Observatory — please come find me there when you are able."
+  },
+  {
+   "who": "Lumi",
+   "face": "blush",
+   "text": "...I am sorry to leave the road early, Arabella. There is something I would rather ask you properly at the Observatory. Come by when you can."
+  }
+ ],
+ "party.home.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Going back to the Chalet. Do not ask why. ...Come up there when you have a free hour."
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "I have business at my own door, not out in the lane. Save the questions — just come to the Chalet when you can."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Heading home. Nothing to say on a public path. ...Find me at the Chalet when you are ready."
+  }
+ ],
+ "party.note_waiting": [
+  {
+   "who": "",
+   "text": "{name} has gone home. She is waiting there for what she asked of you."
+  }
+ ],
+ "party.note_asks": [
+  {
+   "who": "",
+   "text": "{name} has gone home. She has something to ask: talk to her there."
+  }
+ ],
+ "party.perk.pip": [
+  {
+   "who": "",
+   "text": "With Pip along: she gives two pep talks a day of her own."
+  }
+ ],
+ "party.perk.ember": [
+  {
+   "who": "",
+   "text": "With Ember along: farm work takes half the Vigor."
+  }
+ ],
+ "party.perk.lumi": [
+  {
+   "who": "",
+   "text": "With Lumi along: Arabella can stay awake until two in the morning."
+  }
+ ],
+ "party.perk.bramble": [
+  {
+   "who": "",
+   "text": "With Bramble along: everything in the shops costs a tenth less."
+  }
+ ],
+ "party.note_bramble_price": [
+  {
+   "who": "",
+   "text": "Bramble looks at the price tags without blinking. Every price drops by a tenth."
+  },
+  {
+   "who": "",
+   "text": "Bramble says nothing at the counter. Quietly, a tenth comes off every tag."
+  },
+  {
+   "who": "",
+   "text": "One cool glance from Bramble across the shelves, and the shopkeeper trims every price by a tenth."
+  }
+ ],
+ "party.note_lumi_late": [
+  {
+   "who": "",
+   "text": "Midnight passes. Lumi's steady lantern keeps Arabella on her feet until two."
+  },
+  {
+   "who": "",
+   "text": "Twelve strikes, yet sleep stays away — Lumi's lantern holds the night open until two."
+  },
+  {
+   "who": "",
+   "text": "Past midnight now. Beside Lumi's warm gold glow, Arabella has two quiet hours left."
+  }
+ ]
+}

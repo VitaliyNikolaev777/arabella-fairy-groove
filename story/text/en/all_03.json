@@ -1,0 +1,172 @@
+{
+ "all_03.fair": [
+  {
+   "who": "",
+   "text": "First Harvest Fair at Moss & Key. Arabella stands behind a tidy stall piled high with glowing turnips.",
+   "sting": "comic"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Arabella!! You actually brought a stall! Look, everybody, my favourite tactical partner is selling turnips!",
+   "pose": "joy"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Wait a second —'tactical partner'? Hold on! She told ME I was her 'essential industrial asset'!",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ah... how lovely. She informed me our soup evenings were strictly 'nocturnal dew research'.",
+   "pose": "calm"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "She sits in my chalet for two hours in silence 'for hydration'. Apparently we are all on a ledger.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(All four of them at once?! They are comparing notes! This is a coordinated ambush!)",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "S-silence!! A disciplined commander maintains separate strategic alliances! That is basic statecraft!",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "stage": "exit",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "Ooh! Even when she bakes honey tarts to say sorry and carries slimes in a basket?"
+  },
+  {
+   "stage": "exit",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Wait, she carried slimes?! And she told ME she doesn't 'geek out' over a two-millimetre gasket!",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "She also inspects her sprouts at midnight with her very nicest strategic scowl.",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Four friends, all filed under logistics. The Council is going to enjoy this.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I-I am NOT taking slander in front of paying customers! Buy a turnip or clear my storefront!",
+   "pose": "blush"
+  },
+  {
+   "stage": "exit",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "We'll take three crates each! Come on, neighbours — best turnips in the valley, grown by our favourite tyrant!"
+  },
+  {
+   "who": "",
+   "text": "Before Arabella can formulate a rebuttal, the crowd surges forward and buys out her entire stall."
+  }
+ ],
+ "all_03.prices": [
+  {
+   "who": "",
+   "text": "Harvest Fair bonus: every crop sold today fetches half as much again."
+  }
+ ]
+}

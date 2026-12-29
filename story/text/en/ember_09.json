@@ -1,0 +1,298 @@
+{
+ "ember_09.start": [
+  {
+   "who": "",
+   "text": "A huge parchment sheet covers the entire workbench: the Moon Pump, a waterwork grand enough to feed the whole valley."
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "This is it. My real masterwork. Farm crops for the seal oils, vault brass, and parts from every dungeon floor.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "An absurdly ambitious shopping list. Good. Anything less would be beneath us.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Heh. Once we've got the pieces, we haul it to Copperfall and assemble it right in front of the judges.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Then let us gather every bolt and crystal. No half-measures.",
+   "pose": "calm"
+  }
+ ],
+ "ember_09.road": [
+  {
+   "who": "",
+   "text": "The cart rattles along the road to Copperfall under the late-summer sun. Ember hasn't stopped talking for a mile.",
+   "sting": "comic"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "And wait till Rivet sees the flywheel coupling! Bam! Zero slippage! Whoa, is my belt crooked? Do I smell like onions?!",
+   "pose": "joy",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "You are yelling at the roadside hedges, Ember. Breathe.",
+   "pose": "calm"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "...Yeah. Okay. Breathing. Glad you're on this cart with me.",
+   "pose": "sad"
+  }
+ ],
+ "ember_09.hall": [
+  {
+   "who": "",
+   "text": "Copperfall's guild hall hums with turning shafts. Three judges sit behind a tall oak rail."
+  },
+  {
+   "who": "Rivet",
+   "face": "neutral",
+   "text": "Ember. Five years late. Show us brass, not excuses."
+  },
+  {
+   "who": "Maris",
+   "face": "neutral",
+   "text": "A Moon Pump on a single night-cycle manifold? Ambitious. Assemble it on the floor so we may inspect every joint."
+  },
+  {
+   "stage": "exit",
+   "who": "Rivet",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Chime",
+   "side": "right"
+  },
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "You've got this, Ember!! Show them the dual-chamber siphon!"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Right. Deep breath. Let's bolt this beauty together.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Tools ready. Ignore the gallery and watch the tolerances.",
+   "pose": "resolve"
+  }
+ ],
+ "ember_09.stall": [
+  {
+   "who": "",
+   "text": "Ember pulls the starter lever. The Moon Pump shudders once, coughs a ring of mist, and dies silent.",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "A murmur ripples across the hall. Ember's colour drains, and her boots turn half a step toward the exit door."
+  },
+  {
+   "who": "Rivet",
+   "face": "anger",
+   "text": "Stalled again. Same as last time."
+  },
+  {
+   "who": "",
+   "text": "Arabella steps cleanly between Ember and the door, and turns to face the entire hall."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "I have had ten thousand engineers at my command, and I have turned a wrench with my own hands for longer than this guild has stood. She is better than every one of them. So sit down and let her finish.",
+   "pose": "anger",
+   "emote": "flame"
+  },
+  {
+   "stage": "exit",
+   "who": "Rivet",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Maris",
+   "side": "right"
+  },
+  {
+   "who": "Maris",
+   "face": "surprise",
+   "text": "...Bold words from an assistant. Very well. The floor is still hers."
+  },
+  {
+   "who": "",
+   "text": "Arabella turns back, holding out the brass tray without a tremor."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "The intake gasket is seating two millimetres shy under load. Fix it, Ember.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "...Hand me the two-millimetre shim, co-inventor.",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Here. Now make them listen.",
+   "pose": "tender"
+  }
+ ],
+ "ember_09.end": [
+  {
+   "who": "",
+   "text": "The shim clicks home. Ember throws the lever, and the Moon Pump wakes in a smooth, silver roar of water.",
+   "sting": "triumph"
+  },
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "WHOA!! Look at that pressure arc!! Not a single rattle!!"
+  },
+  {
+   "who": "Maris",
+   "face": "joy",
+   "text": "Flawless calibration. Every joint holds true. The guild recognizes the Moon Pump as a Masterwork."
+  },
+  {
+   "stage": "exit",
+   "who": "Chime",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Rivet",
+   "side": "right"
+  },
+  {
+   "who": "Rivet",
+   "face": "smug",
+   "text": "Good work, Ember. Worth the five years."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "We did it, Arabella!! We actually finished it!!",
+   "pose": "joy",
+   "emote": "sparkle"
+  }
+ ],
+ "ember_09.late": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Whoa, past four already! It's a full morning's haul to Copperfall and the judges sit sharp at noon. Meet me first thing tomorrow, yeah?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Hmph. I refuse to arrive late before Rivet and Maris. Dawn it is — have the cart greased."
+  }
+ ],
+ "ember_09.reward": [
+  {
+   "who": "",
+   "text": "Ember shares the Moon Pump's balanced manifold. Your Windmill Pumps now keep turning even on dead-still days."
+  }
+ ],
+ "ember_09.ready": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "One Pressure Heart, three Firepeppers, two Glowcaps, and one Frostbloom. Inspect the tray yourself, grease-monkey — every item on your manifest is accounted for."
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "No way... ALL of it?! Clean core, crisp bloom, not a bruise on the peppers — oh, stars, that's really it! That's the Moon Pump!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Grab your cloak, partner! We're marching straight up to Copperfall — the Guild judges sit at noon, and we are NOT being late!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "'Partner.' ...I am accompanying you solely to supervise assembly tolerances and ensure those stuffy judges keep their monocles straight. Move!"
+  }
+ ],
+ "ember_09.part": [
+  {
+   "who": "",
+   "text": "{have} of {need} {item} ({from})"
+  }
+ ],
+ "ember_09.from_vault": [
+  {
+   "who": "",
+   "text": "from the scrap vault"
+  }
+ ],
+ "ember_09.for_oil": [
+  {
+   "who": "",
+   "text": "for the seal oil"
+  }
+ ],
+ "ember_09.from_rootway": [
+  {
+   "who": "",
+   "text": "from the Rootway"
+  }
+ ],
+ "ember_09.from_cold": [
+  {
+   "who": "",
+   "text": "from the cold side of the valley"
+  }
+ ],
+ "ember_09.goal_parts": [
+  {
+   "who": "",
+   "text": "The Moon Pump: {parts}. Then talk to Ember."
+  }
+ ],
+ "ember_09.joint_title": [
+  {
+   "who": "",
+   "text": "Assemble the Moon Pump: joint {n} of 3"
+  }
+ ],
+ "ember_09.joint_how": [
+  {
+   "who": "",
+   "text": "Seat the part as the mark crosses the green."
+  }
+ ],
+ "ember_09.done": [
+  {
+   "who": "",
+   "text": "The guild crowns the Moon Pump a Masterwork. Its balanced manifold now keeps every Windmill Pump turning even on still days."
+  }
+ ]
+}

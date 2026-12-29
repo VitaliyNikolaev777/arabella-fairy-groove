@@ -1,0 +1,62 @@
+{
+ "teach.move": [
+  {
+   "who": "",
+   "text": "Walk across fields, lanes, and dungeon rooms to explore the valley. Hop cleanly over canals, gaps, and low enemy swings."
+  },
+  {
+   "who": "",
+   "text": "Interact with neighbours, doors, chests, and farm objects right ahead of you. Open the menu anytime to check hearts, tasks, and settings."
+  }
+ ],
+ "teach.farm": [
+  {
+   "who": "",
+   "text": "Break fresh loam with the hoe before planting any seed. Sow seasonal seeds into tilled ground to start a bed."
+  },
+  {
+   "who": "",
+   "text": "Water every planted tile daily so it grows overnight. Reap ripe crops with your sickle and haul them to the handcart or stove."
+  }
+ ],
+ "teach.water": [
+  {
+   "who": "",
+   "text": "Dig open canals downhill from water to wet both banks automatically. Lay copper pipes to carry supply beneath paths and up cliffs."
+  },
+  {
+   "who": "",
+   "text": "Set pumps beside water sources to push flow through your pipe grid. Attach sprinklers to wet whole five-by-five plots each morning."
+  }
+ ],
+ "teach.food": [
+  {
+   "who": "",
+   "text": "Cook harvested crops at the Manor scullery stove to unlock lasting buffs. Eat dishes to restore Health, Vigor, and battle bonuses."
+  },
+  {
+   "who": "",
+   "text": "Pack meals into your lunch basket before heading underground. Share a dish mid-delve to heal your companion and deepen friendship."
+  }
+ ],
+ "teach.fight": [
+  {
+   "who": "",
+   "text": "Chain three sickle strikes or hold attack to unleash a spinning Reap. Crouch right before a blow lands to stagger attackers with a perfect Brace."
+  },
+  {
+   "who": "",
+   "text": "Spend a full Wrath gauge on Demon Flare for doubled damage. Call your companion's bond skill to root, shatter, heal, or freeze."
+  }
+ ],
+ "teach.friends": [
+  {
+   "who": "",
+   "text": "Chat with your four neighbours each day as their routines move across the valley. Bring cooked gifts — especially favourite dishes — to warm them fast."
+  },
+  {
+   "who": "",
+   "text": "Watch the flower gauge beside each fairy in your menu. Once full, seek her out to begin her next heart event and unlock new powers."
+  }
+ ]
+}

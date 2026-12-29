@@ -1,0 +1,114 @@
+{
+ "first.golden-glow-turnip": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "わたくしの最初の黄金カブ！征服した属州からの貢ぎ物のように輝いていますわ！"
+  }
+ ],
+ "first.firepepper": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "熱く真っ赤な火唐辛子！ようやく本物の冥界の気概を持つ作物ですわ！"
+  }
+ ],
+ "first.frost-carrot": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "凍った土から引き抜いた、しゃきしゃきの霜ニンジン。思い知りなさい、冬！"
+  }
+ ],
+ "first.moon-cabbage": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "ランタンの明かりで育てた銀の月キャベツ。…べつに夜風が心地よかったわけではありませんわ。"
+  }
+ ],
+ "first.sunwheel-squash": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "ご覧なさい、この日輪カボチャの大きさ！これぞ植物の規律ですわ！"
+  }
+ ],
+ "first.heart-beet": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "深紅のハートビーツ——ダンジョンの保険に、まっすぐジャム鍋行きですわ。"
+  }
+ ],
+ "first.star-corn": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "かごの中できらめく金色の星トウモロコシ！スープの夜は確保しましたわ！"
+  }
+ ],
+ "first.nightbell-aubergine": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "つややかな紫の夜鈴ナス——フリッターによし、ルミのインクにはなおよしですわ。"
+  }
+ ],
+ "first.copper-onion": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "丈夫な銅タマネギ——手間いらず、水も少なく、収量は多い。わが農園の模範市民ですわ。"
+  }
+ ],
+ "first.pearl-peas": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "莢の中でころころ鳴る、ふっくらした真珠エンドウ！スープが何日分もできますわ！"
+  }
+ ],
+ "first.sunberry": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "甘い金色のサンベリー…ふん！あくまで足が速くなるタルトを焼くためですわ！"
+  }
+ ],
+ "first.frostbloom": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "手のひらでも溶けない、涼しげな青い霜花の花びら。ブランブルのやかんが喜びますわね。"
+  }
+ ],
+ "first.dandelion": [
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "育てたタンポポの初収穫ですわ。雑草ではなく——史上初の一輪。"
+  }
+ ],
+ "first.arabellas-scowl": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "閉じてしまう前に摘んだ「アラベラのしかめっ面」！ばかげていて、きれいな花…。"
+  }
+ ],
+ "first.midwinter-bloom": [
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "この手の中に、真冬の花。十度の冬に一度きり…それが、わたくしたちのために咲いた。"
+  }
+ ],
+ "first.apple": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "シャキッと甘酸っぱく、磨き上げた赤！新たに併合した果樹園領の、記念すべき初収穫ですわ！"
+  }
+ ]
+}

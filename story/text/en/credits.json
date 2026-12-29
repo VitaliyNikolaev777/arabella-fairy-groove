@@ -1,0 +1,295 @@
+{
+ "credits.thanks": [
+  {
+   "who": "",
+   "text": "Thank you for tending Turnip Manor, digging every canal, and walking beside four stubborn fairies."
+  },
+  {
+   "who": "",
+   "text": "Wherever the seasons carry you next, the kettle is warm and the Groove is always open."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "W-what are you still staring at the credits for?! The turnips won't harvest themselves! ...Thank you for playing."
+  }
+ ],
+ "credits.roles": [
+  {
+   "who": "",
+   "tag": "direction",
+   "text": "Drafted the Sentence"
+  },
+  {
+   "who": "",
+   "tag": "programming",
+   "text": "Dug the Canals"
+  },
+  {
+   "who": "",
+   "tag": "systems",
+   "text": "Calibrated the Pressure Valves"
+  },
+  {
+   "who": "",
+   "tag": "writing",
+   "text": "Transcribed the Scowls"
+  },
+  {
+   "who": "",
+   "tag": "art",
+   "text": "Painted the Valley"
+  },
+  {
+   "who": "",
+   "tag": "characters",
+   "text": "Wove the Wings and Horns"
+  },
+  {
+   "who": "",
+   "tag": "music",
+   "text": "Tuned the Singing Stones"
+  },
+  {
+   "who": "",
+   "tag": "sound",
+   "text": "Lit the Watch-Lanterns"
+  },
+  {
+   "who": "",
+   "tag": "ui",
+   "text": "Bound the Field Journals"
+  },
+  {
+   "who": "",
+   "tag": "qa",
+   "text": "Counted the Turnips Twice"
+  },
+  {
+   "who": "",
+   "tag": "character-voice",
+   "text": "Passed Imperial Inspection"
+  },
+  {
+   "who": "",
+   "tag": "special-thanks",
+   "text": "Kept the Kettle Warm"
+  }
+ ],
+ "credits.vignette": [
+  {
+   "who": "",
+   "tag": "turnip-cart",
+   "text": "A wooden handcart creaking uphill beneath an absurdly gleaming pyramid of Golden Glow Turnips."
+  },
+  {
+   "who": "",
+   "tag": "pip-and-scarecrow",
+   "text": "Pip tying a fresh dandelion ribbon onto the Manor scarecrow while giving it an earnest pep talk."
+  },
+  {
+   "who": "",
+   "tag": "ember-asleep-at-bench",
+   "text": "Ember fast asleep over her blueprints, goggles crooked, a clean empty stew bowl beside her elbow."
+  },
+  {
+   "who": "",
+   "tag": "lumi-reading-to-fireflies",
+   "text": "Lumi reading aloud from a freshly bound journal while a cloud of gold fireflies listens overhead."
+  },
+  {
+   "who": "",
+   "tag": "bramble-with-wolf-pup",
+   "text": "Bramble sitting still in the snow while one small winter wolf pup naps peacefully against her boot."
+  },
+  {
+   "who": "",
+   "tag": "barnaby-counting",
+   "text": "Barnaby tapping coin stacks on the counter of Moss & Key, counting softly under his breath."
+  },
+  {
+   "who": "",
+   "tag": "saffron-and-bees",
+   "text": "Saffron lifting a golden comb from the orchard hives, humming while the bees circle gently round her apron."
+  },
+  {
+   "who": "",
+   "tag": "nerine-on-her-round",
+   "text": "Nerine skimming light-footed down the east creek, satchel packed tight with letters and dry twine."
+  },
+  {
+   "who": "",
+   "tag": "vesper-brewing",
+   "text": "Vesper peering happily into a violet-steaming cauldron, quill poised for an especially interesting symptom."
+  },
+  {
+   "who": "",
+   "tag": "chime-and-sprocket",
+   "text": "Chime crouching eye-to-eye with Sprocket, furiously sketching its brass wing hinges on a scrap of paper."
+  },
+  {
+   "who": "",
+   "tag": "five-bowls",
+   "text": "Five steaming bowls laid neatly along the long table at Turnip Manor, every chair pulled in warm."
+  },
+  {
+   "who": "",
+   "tag": "the-sill",
+   "text": "Morning sunlight falling across the Manor windowsill, where Arabella's Scowl blooms gold when nobody is looking."
+  }
+ ],
+ "credits.road": [
+  {
+   "who": "",
+   "text": "The road winds past three terraces where canals still carry the morning spring."
+  },
+  {
+   "who": "",
+   "text": "Past a sunlit glasshouse, a humming forge wheel, and a quiet white orchard by the bridge."
+  },
+  {
+   "who": "",
+   "text": "Beneath brass lanterns that keep the dark gentle from dusk until first light."
+  },
+  {
+   "who": "",
+   "text": "Where old stone sleeps silent beneath the mountain, and a violet flower holds the seam."
+  },
+  {
+   "who": "",
+   "text": "The kettle stays warm, the fields stay green, and the Groove waits whenever you return."
+  }
+ ],
+ "credits.page.key-art-wide": [
+  {
+   "who": "",
+   "text": "Arabella Fairy Groove"
+  },
+  {
+   "who": "",
+   "text": "Exiled to harvest, doomed to care."
+  }
+ ],
+ "credits.page.turnip-cart": [
+  {
+   "who": "",
+   "text": "{direction}: Vitalii Nikolaev"
+  }
+ ],
+ "credits.page.pip-and-scarecrow": [
+  {
+   "who": "",
+   "text": "{writing} and {character_voice}: the Arabella writing agent"
+  }
+ ],
+ "credits.page.ember-asleep-at-bench": [
+  {
+   "who": "",
+   "text": "{art}, {characters}: Astra, working to a locked style guide"
+  }
+ ],
+ "credits.page.lumi-reading-to-fireflies": [
+  {
+   "who": "",
+   "text": "{music}, {sound}: Astra"
+  },
+  {
+   "who": "",
+   "text": "Every picture and sound in this game was made with generative tools and chosen, corrected and placed by hand."
+  }
+ ],
+ "credits.page.bramble-with-wolf-pup": [
+  {
+   "who": "",
+   "text": "{programming}, {systems}, {ui}: Claude"
+  },
+  {
+   "who": "",
+   "text": "Built with Godot. Text is set in Alegreya."
+  }
+ ],
+ "credits.page.barnaby-counting": [
+  {
+   "who": "",
+   "text": "{qa}: an automated playtest, and Vitalii with a controller"
+  }
+ ],
+ "credits.page.five-bowls": [
+  {
+   "who": "",
+   "text": "{special_thanks}: you, for playing."
+  }
+ ],
+ "credits.plain.direction": [
+  {
+   "who": "",
+   "text": "design and direction"
+  }
+ ],
+ "credits.plain.writing": [
+  {
+   "who": "",
+   "text": "writing"
+  }
+ ],
+ "credits.plain.character-voice": [
+  {
+   "who": "",
+   "text": "Arabella's voice"
+  }
+ ],
+ "credits.plain.art": [
+  {
+   "who": "",
+   "text": "paintings and sprites"
+  }
+ ],
+ "credits.plain.characters": [
+  {
+   "who": "",
+   "text": "characters"
+  }
+ ],
+ "credits.plain.music": [
+  {
+   "who": "",
+   "text": "music"
+  }
+ ],
+ "credits.plain.sound": [
+  {
+   "who": "",
+   "text": "sound"
+  }
+ ],
+ "credits.plain.programming": [
+  {
+   "who": "",
+   "text": "code"
+  }
+ ],
+ "credits.plain.systems": [
+  {
+   "who": "",
+   "text": "systems"
+  }
+ ],
+ "credits.plain.ui": [
+  {
+   "who": "",
+   "text": "interface"
+  }
+ ],
+ "credits.plain.qa": [
+  {
+   "who": "",
+   "text": "testing"
+  }
+ ],
+ "credits.plain.special-thanks": [
+  {
+   "who": "",
+   "text": "thank you"
+  }
+ ]
+}

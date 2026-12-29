@@ -1,0 +1,216 @@
+{
+ "lumi_07.start": [
+  {
+   "who": "",
+   "text": "No alto da cúpula do Observatório do Crepúsculo, o grande telescópio de latão repousa travado em seu anel enferrujado."
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "As engrenagens travaram no último outono, e a ocular rachou. Eu costumava ler o clima de amanhã direto nas estrelas.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Um instrumento tático de previsão parado? Inadmissível! Quais peças morreram?",
+   "pose": "joy"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Uma lente recém-polida — Ember tem a roda de vidro para isso — e dentes finos de latão com a jovem Chime, em Copperfall.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Deixe comigo. Espere aqui com o pano de óleo.",
+   "pose": "resolve"
+  }
+ ],
+ "lumi_07.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Uma lente estelar pro telescópio da Lumi? Moleza! Lixei esse cristal bruto até a espessura de um fio de cabelo na semana passada!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Sem bolhas, sem arranhões. Trabalho aceitável, fada da forja.",
+   "pose": "joy"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Hehe. Fala pra Lumi apontar isso pra minha chaminé se quiser ver faíscas de verdade!"
+  }
+ ],
+ "lumi_07.chime": [
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Engrenagens anulares do Observatório?! Ah, cortei três extras só pra praticar! Olha o chanfro desses dentes!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Trabalho surpreendentemente limpo para uma aprendiz. Dê-me o par mais justo.",
+   "pose": "calm"
+  },
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Todo seu! Manda um oi pra Ember por mim!"
+  }
+ ],
+ "lumi_07.who": [
+  {
+   "who": "",
+   "text": "O telescópio desliza nos novos dentes de latão. Pela lente nova, o céu de outono ganha nitidez absoluta.",
+   "sting": "sad"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah… lá estão elas. Cada agulha de prata em seu lugar.",
+   "pose": "joy"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Esta cúpula tem dois bancos e duas iniciais gravadas sob o trilho. Não consigo lembrar quem a construiu comigo.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Não a deixe presa nesse silêncio. Dê a ela algo novo para olhar.)",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Esqueça iniciais empoeiradas! Aquele vazio ao norte do zênite implora por uma constelação decente. Dê licença.",
+   "pose": "joy"
+  }
+ ],
+ "lumi_07.stars": [
+  {
+   "who": "",
+   "text": "Arabella liga cinco estrelas brilhantes com duas pontas afiadas acima delas e bate no mapa de latão.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Pronto. A Arabella Maior. Sete estrelas, dois chifres. É astronomicamente precisa.",
+   "pose": "joy",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Que encanto… Vou procurá-la todas as noites, caso eu precise me lembrar.",
+   "pose": "tender"
+  },
+  {
+   "who": "",
+   "text": "Lumi abre seu diário mais novo e escreve com esmero no topo de uma página limpa: 'Hoje à noite, não esquecer.'"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "N-não escreva meu nome em tinta forte de novo! É estritamente uma referência de navegação!",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Claro… A referência mais brilhante do meu céu.",
+   "pose": "joy"
+  }
+ ],
+ "lumi_07.chime-visit": [
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Surpresa! Eu mesma trouxe as engrenagens do Observatório direto até a Musgo & Chave para você não ter que pagar o pedágio de Copperfall!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Iniciativa E senso fiscal. Diga ao Mestre Rivet que, por mim, você merece um aumento, aprendiz.",
+   "pose": "joy"
+  }
+ ],
+ "lumi_07.indoors": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "A lente da Ember e as engrenagens de anel da Chime... enfim temos tudo. Vamos entrar na cúpula e devolver a vida ao telescópio?"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Para dentro já, antes que a poeira da montanha pouse nesse vidro. Afaste-se e me passe a chave de latão."
+  }
+ ],
+ "lumi_07.goal_parts": [
+  {
+   "who": "",
+   "text": "O telescópio precisa de uma lente de Ember e engrenagens de anel de Chime (Copperfall ou quintal do Musgo & Chave). Lumi espera dentro do Observatório."
+  }
+ ],
+ "lumi_07.note_parts": [
+  {
+   "who": "",
+   "text": "Lente — {lens}   ·   Engrenagens — {gears}"
+  }
+ ],
+ "lumi_07.lens_got": [
+  {
+   "who": "",
+   "text": "obtida"
+  }
+ ],
+ "lumi_07.lens_ask": [
+  {
+   "who": "",
+   "text": "peça à Ember"
+  }
+ ],
+ "lumi_07.gears_got": [
+  {
+   "who": "",
+   "text": "obtidas"
+  }
+ ],
+ "lumi_07.gears_ask": [
+  {
+   "who": "",
+   "text": "peça a Chime"
+  }
+ ],
+ "lumi_07.done": [
+  {
+   "who": "",
+   "text": "O telescópio de latão desliza com precisão. A previsão de amanhã aparece no menu, e a Arabella Maior brilha na ocular."
+  }
+ ],
+ "lumi_07.note_lens": [
+  {
+   "who": "",
+   "text": "Obteve a lente estelar lapidada à mão por Ember."
+  }
+ ],
+ "lumi_07.note_gears": [
+  {
+   "who": "",
+   "text": "Obteve as coroas de latão de precisão de Chime."
+  }
+ ]
+}

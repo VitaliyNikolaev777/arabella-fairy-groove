@@ -1,0 +1,82 @@
+{
+ "fed.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "love",
+   "text": "戦いの最中にハチミツタルト？！もう、あいつら本当におしまいだよ！！"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "like",
+   "text": "んー、おいしい！ありがと、アラベラ！戦いに戻るね！"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "dislike",
+   "text": "うえっ、からい！あ、ありがと！急いで飲みこむね！"
+  }
+ ],
+ "fed.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "love",
+   "text": "スパイスシチュー！！うおお、全開だぜ！この槌を見てな！"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "like",
+   "text": "いい燃料だ！ぶっ叩きに戻るぜ！"
+  },
+  {
+   "who": "Ember",
+   "face": "pout",
+   "tag": "dislike",
+   "text": "うぇ、味しねえ…まあいい、カロリーはカロリーだっての！"
+  }
+ ],
+ "fed.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "love",
+   "text": "星明かりのスープ…ああ、もうランタンが明るくなってきたわ…。"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "like",
+   "text": "ん…あたたかくて、やさしい味。ありがとう、アラベラ。"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "dislike",
+   "text": "あら…舌にずいぶんぴりっとくるのね。でも、ありがとう。"
+  }
+ ],
+ "fed.bramble": [
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "tag": "love",
+   "text": "霜のお茶。温度は完璧。下がって見ていて。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "like",
+   "text": "しっかりした糧食。寒さを防ぐ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "tag": "dislike",
+   "text": "ひどい。二度と詰めないで。…いい、食べた。"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "ember.greenhouse.daily": [
+  [
+   {
+    "who": "Ember",
+    "text": "Duas Pimentas-de-Fogo, duas Cebolas-de-Cobre—um, dois, três, quatro! Colheita limpa, majestade. Deixa os brotinhos pro calor de amanhã!",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "Você não precisa contar por cima do meu ombro feito um almoxarife! Peguei exatamente a cota combinada!",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Duas vermelhas, duas bronze—contadas e liberadas! O calor da forja faz as pimentas mais arretadas do vale, né?",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Quatro na cesta—duas pimentas, duas cebolas, nenhum talo machucado. Você está ficando bem caprichosa com essas garras, parceira!",
+    "face": "smug"
+   }
+  ]
+ ]
+}

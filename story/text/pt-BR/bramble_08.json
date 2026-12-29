@@ -1,0 +1,215 @@
+{
+ "bramble_08.letter": [
+  {
+   "who": "Nerine",
+   "face": "joy",
+   "text": "Correio para o Solar do Nabo! Lacre fresquinho do Chalé Flor-de-Geada — opa! Não, espere, essa é a mala do Conselho! Arabella, não—",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "O lacre de cera já se partiu entre os dedos de Arabella. Nerine congela, pálida, e recua pela porta."
+  },
+  {
+   "stage": "exit",
+   "who": "Nerine",
+   "side": "right"
+  },
+  {
+   "who": "Letter",
+   "text": "Relatório da Guardiã, Posto Flor-de-Geada. Cláusula 1: O portão da Cidadela Subterrânea segue intacto. O sujeito não dá sinal de buscar retorno."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: O sujeito segue cuidando das plantações com ferocidade absurda. Os vizinhos não se assustam mais com seus chifres."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: O sujeito ficou três dias cuidando de um resfriado que não causou. A avaliação de empatia do Conselho foi... incompleta."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "“O sujeito.” Relatório da Guardiã. Cada xícara de chá... cada santo dia desde que cheguei.",
+   "pose": "anger",
+   "emote": "broken-heart"
+  }
+ ],
+ "bramble_08.descent": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "(Uma guardiã. Ela nunca quis uma vizinha. Só foi destacada para vigiar a jaula.)",
+   "pose": "anger"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "(Pela Caverna de Geada abaixo. Passando pelos lobos. Bem pela escadinha particular dela.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "(É claro. Ninguém se senta no frio com um demônio de graça. Sempre há um livro de registros.)",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "(Abra a grade. Vejamos o que ela andou guardando.)",
+   "pose": "resolve"
+  }
+ ],
+ "bramble_08.gate": [
+  {
+   "who": "",
+   "text": "Nas profundezas da caverna, portas de ferro negro se erguem na pedra antiga. A geada estala pela soleira.",
+   "sting": "mystery"
+  },
+  {
+   "who": "",
+   "text": "Vozes baixas sobem pelas frestas da pedra: “Minha rainha... volte para casa, minha rainha...”"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "O portão. A própria porta pela qual o Conselho me jogou. Esteve debaixo da casa dela esse tempo todo.",
+   "pose": "surprise"
+  },
+  {
+   "who": "",
+   "text": "Os sussurros pressionam o ferro mais de perto: “O trono aguarda, minha rainha. Quebre o gelo.”"
+  }
+ ],
+ "bramble_08.truth": [
+  {
+   "who": "",
+   "text": "Bramble está diante das portas seladas, cajado de cristal abaixado, um envelope aberto na outra mão.",
+   "sting": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "Nerine me contou. Você encontrou o relatório.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Todos aqueles bules de chá. Alguma parte era você? Ou era tudo pelo relatório?",
+   "pose": "anger",
+   "emote": "broken-heart"
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "No começo, o relatório. O Conselho me pôs aqui para guardar o portão e vigiar a prisioneira. Guardiãs não fazem amigos."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Então eu era um número de arquivo. Uma tarefa de inverno tratada com cortesia para eu não arrombar a porta.",
+   "pose": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "Não. Há muito tempo não."
+  },
+  {
+   "who": "",
+   "text": "Bramble estende a carta aberta, a tinta seca e o papel vincado de tanto ser dobrado e desdobrado."
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "Leia a última. “Ela é minha amiga. Arrumem outra guardiã.” Não consegui enviar. Ficaria sem motivo para estar perto de você.",
+   "emote": "tear"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "...Você escreveu isso e guardou no bolso."
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "Fui covarde, Arabella. Não sabia como ficar sem uma missão."
+  },
+  {
+   "who": "",
+   "text": "Arabella lê a única folha uma vez, dobra-a com cuidado no vinco e a pousa numa saliência de pedra."
+  },
+  {
+   "who": "",
+   "text": "Sem dizer outra palavra, ela dá as costas ao salão do portão e sobe a longa escada sozinha."
+  },
+  {
+   "stage": "exit",
+   "who": "Arabella",
+   "side": "left"
+  }
+ ],
+ "bramble_08.away": [
+  [
+   {
+    "who": "Bramble",
+    "face": "sadness",
+    "text": "Sei o que devo a você, Arabella. Até resolvermos o portão, não posso fingir que nada se quebrou."
+   },
+   {
+    "who": "Arabella",
+    "face": "grim",
+    "text": "…Pois bem. Mantenha distância até eu decidir o que vem a seguir."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "A mesa de chá continua posta se quiser silêncio. Não vou andar às suas costas enquanto duvidar de mim."
+   },
+   {
+    "who": "Arabella",
+    "face": "sadness",
+    "text": "Ainda não estou pedindo que caminhe comigo. Fique no seu posto."
+   }
+  ]
+ ],
+ "bramble_08.before": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "O chá está quente. Sente-se, se quiser, mas em silêncio — tenho um relatório longo para terminar antes da ronda da Nerine."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Sempre rabiscando relatórios sobre um pomar de geada. Pois bem — sirva minha xícara e mantenha essa tinta longe da bandeja."
+  }
+ ],
+ "bramble_08.reward": [
+  {
+   "who": "",
+   "text": "Bramble sobe sozinha a escada da carcereira. Até o portão ser resolvido, ela não caminhará ao lado de Arabella."
+  }
+ ],
+ "bramble_08.goal_stair": [
+  {
+   "who": "",
+   "text": "Desça a escada da guardiã atrás do santuário de cristal da Caverna de Geada. Encare Bramble no portão, sozinha."
+  }
+ ],
+ "bramble_08.note_early": [
+  {
+   "who": "",
+   "text": "Nada a fazer aqui ainda. Algo chegará à porta do Solar pela manhã."
+  }
+ ],
+ "bramble_08.done": [
+  {
+   "who": "",
+   "text": "Bramble sobe sozinha. Não acompanhará Arabella até resolverem a questão do portão. Espere uma semana."
+  }
+ ]
+}

@@ -1,0 +1,629 @@
+{
+ "hint": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "move",
+   "text": "Walk across this ridiculous meadow instead of standing here like a scarecrow."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "tools",
+   "text": "Cycle through your tools so you stop swinging a hoe at slimes."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "talk",
+   "text": "Speak to neighbours, open doors, and inspect objects right in front of you."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "hoe",
+   "text": "Break fresh loam with the hoe before sowing seeds, or dig up stray thistles."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "water",
+   "text": "Fill the watering can at water and soak tilled beds — dry seeds refuse to grow."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "canal",
+   "text": "Dig canals from water with the shovel. Both banks stay watered automatically."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "pipes",
+   "text": "Set a pump by water and lay copper pipes to drive irrigation anywhere, even uphill."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "cook",
+   "text": "Cook harvested crops at the scullery stove for real meals and lasting buffs."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "basket",
+   "text": "Pack cooked dishes in the lunch basket and eat mid-delve before you drop."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "brace",
+   "text": "Crouch to halve incoming damage. Brace right before impact to stagger the attacker."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "hop",
+   "text": "Hop cleanly over canals, gaps, and low swings — you cannot be hit mid-leap."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "tag": "wrath",
+   "text": "When your Wrath gauge burns full, trigger Demon Flare for doubled damage."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "reap",
+   "text": "Hold attack to charge Crescent Reap — clears enemies in a circle or harvests nine tiles."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "bond",
+   "text": "Signal your companion to unleash her signature move — strictly for tactical leverage."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "gate",
+   "text": "Flip a sluice gate to divert canal water down the other branch whenever a field runs dry."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "reservoir",
+   "text": "Build a reservoir to hoard rainy-day water and keep supply flowing through three dry mornings."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "gift",
+   "text": "Hand a neighbour a dish from your basket — their favourite meal wins twice the warmth."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "oil",
+   "text": "Coat your sickle with crafted oil to infuse every swing with an element for the whole day."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "elements",
+   "text": "Water beats fire, fire beats sprout, sprout beats water. Frost slows foes and light burns shadows."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "armour",
+   "text": "Armoured foes shrug off front strikes — hop behind their guard or bring Ember's hammer to crack them."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "link",
+   "text": "Spend a full Wrath gauge beside a trusted companion to unleash a joint strike — strictly tactical."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "pep",
+   "text": "Deliver one daily Pep Talk to a growing crop to bully — or encourage — it straight to its next stage."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "frame",
+   "text": "Plant any seed inside the glass cold frame and it grows right through winter frost and off-seasons."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "sprocket",
+   "text": "Assign Sprocket to a field and it waters and harvests up to twelve tiles automatically each morning."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "forecast",
+   "text": "Check Lumi's restored telescope in the menu to see tomorrow's weather and any coming night raids."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "bookshelf",
+   "text": "Read Lumi's bound valley journals from the menu shelf whenever you want lore or quiet clues."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "witchlight",
+   "text": "Rest at any lit witchlight underground to save, cook simple fare, fast-travel, or swap companions."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "map",
+   "text": "Walk out the west farm road to open the valley map and travel between estates, town, and Copperfall."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "tag": "sleep",
+   "text": "Turn in at the Manor bed indoors to end the day, grow your watered crops, and refill health and vigor."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "save",
+   "text": "Record your progress from the menu or any witchlight — do not trust fate with a full harvest."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "affinity",
+   "text": "Watch the flower beside each neighbour in the menu. Talking, gifts, and walks bring her next event."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "seasons",
+   "text": "Most crops sleep out of season — check what thrives this quarter, or shelter favourites under glass."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "tag": "frost",
+   "text": "Frost kills tender crops overnight from late autumn through winter unless a Heat Brazier stands nearby."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "tag": "stagnant",
+   "text": "Dead-end canals turn stagnant and breed Spring Slimes — loop your channels or give them a clean outlet."
+  }
+ ],
+ "hint.stuck.pip_04": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Pip's six wilting squash are still waiting on her potting bench over at Sunleaf Farm."
+  }
+ ],
+ "hint.stuck.pip_05": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "The grey blighted roots lead down the hollow stump west of Turnip Manor into the middle Rootway."
+  }
+ ],
+ "hint.stuck.pip_06": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Craft the pots, frames, and panes at the workbench, then place the cold frame in the Turnip Manor yard."
+  }
+ ],
+ "hint.stuck.pip_07": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Meet Pip before 11:00 at Sunleaf Farm or the Clover Steps so we have a full day for the windmill."
+  }
+ ],
+ "hint.stuck.pip_08": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Check Moss & Key with Barnaby, then climb alone down the hollow stump to the deepest Rootway hollow."
+  }
+ ],
+ "hint.stuck.pip_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Pick thistle on Thistle Common, dandelion in the deep hollow, daisy at Sunleaf, craft the crown, and visit Moss & Key."
+  }
+ ],
+ "hint.stuck.pip_10": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Check the blooming shy seed on the Manor windowsill, then meet Pip on the shared field beside Sunleaf Farm."
+  }
+ ],
+ "hint.stuck.ember_04": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Grow Firepeppers and Copper Onions in Ember's greenhouse, cook Spiced Stew at the Manor, and reach Copperwheel Forge before 18:00."
+  }
+ ],
+ "hint.stuck.ember_05": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "The overheating Steam Pump only runs after dark — visit Copperwheel Forge at night to fix it."
+  }
+ ],
+ "hint.stuck.ember_06": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Head down the Rootway ember vents, grab three hot cinder cores from Cinder Slimes, and sprint them to the witchlight cage."
+  }
+ ],
+ "hint.stuck.ember_07": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Walk back over to Copperwheel Forge on a fresh day to finish the next build stage of Gear-Fairy No. 1."
+  }
+ ],
+ "hint.stuck.ember_08": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Ember vanished down the cellar trapdoor inside Copperwheel Forge — follow her into the scrap vault."
+  }
+ ],
+ "hint.stuck.ember_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Finish gathering the Moon Pump parts and meet Ember at Copperwheel Forge before 16:00 to ride to Copperfall."
+  }
+ ],
+ "hint.stuck.ember_10": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Open the three valley valves at Sunleaf Farm, Frostbloom Chalet, and Twilight Observatory, then return to Turnip Manor."
+  }
+ ],
+ "hint.stuck.lumi_04": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Step onto the Turnip Manor field at dusk and water wet trails to draw fireflies into all five jars."
+  }
+ ],
+ "hint.stuck.lumi_05": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Wait for night on the Manor field to defend Lumi, then light all four dark watch posts in the corners of the Observatory yard."
+  }
+ ],
+ "hint.stuck.lumi_06": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Make ink from Nightbell Aubergine and glowcaps, then go inside Twilight Observatory to bind Lumi's eight journals."
+  }
+ ],
+ "hint.stuck.lumi_07": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Fetch the lens from Ember at the Forge and the gears from Chime at Moss & Key or Copperfall, then return to the Observatory."
+  }
+ ],
+ "hint.stuck.lumi_08": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Enter the Sunken Grotto north of the upper spring and drain the lowest sluice down to the drowned shrine."
+  }
+ ],
+ "hint.stuck.lumi_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Mix Star Corn, Moon Cabbage, Frostbloom dew, and a cinder core into Star Oil, then bring it to Twilight Observatory."
+  }
+ ],
+ "hint.stuck.lumi_10": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Carry the shared flame at night to the five lanterns at the Manor, Sunleaf, the Forge, the Chalet, and the Observatory."
+  }
+ ],
+ "hint.stuck.bramble_04": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Cook three jars of winter preserves in the Manor scullery, then meet Bramble outside Moss & Key."
+  }
+ ],
+ "hint.stuck.bramble_05": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Wait for the winter blizzard at Turnip Manor, then chase the wolf tracks east into the snowfields."
+  }
+ ],
+ "hint.stuck.bramble_06": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Head over to the snow orchard beside Frostbloom Chalet to lay out the six Frostbloom trees and three braziers."
+  }
+ ],
+ "hint.stuck.bramble_07": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Bring two Rootway glowcaps and one frost lily to Vesper, then deliver daily cups to Bramble at Frostbloom Chalet."
+  }
+ ],
+ "hint.stuck.bramble_08": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Walk alone down the warden's stair behind Frostbloom Chalet — or through the Frost Cavern — to the gate hall."
+  }
+ ],
+ "hint.stuck.bramble_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Get brass from Ember at the Forge, frost crystal from the Frost Cavern shrine, and bring the seal to the Underkeep gate hall."
+  }
+ ],
+ "hint.stuck.bramble_10": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Visit Frostbloom Chalet on winter solstice night to keep the midnight orchard vigil with Bramble."
+  }
+ ],
+ "hint.word.pip": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Pip has been hovering near the fence with that 'I have a huge idea' bounce for three days. I had better go hear her out before she bursts.",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "That sprout keeps waving and stopping herself whenever I pass. Clearly she wants to ask something — might as well march over and get it over with.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "hint.word.ember": [
+  [
+   {
+    "who": "Arabella",
+    "text": "The grease-monkey keeps glancing up from her bench whenever I walk past. She has something to ask. I had better go hear it before she breaks a wrench.",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Ember has been tapping her hammer in impatient rhythm for three mornings straight. Whatever she is scheming, I should go listen.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "hint.word.lumi": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Lumi has been holding her notebook shut with two fingers whenever we cross paths — her surest sign she has something on her mind. I should go ask.",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "The stargazer started to speak three days ago and trailed off into a polite hum. If I do not go prompt her, she will stay polite until winter.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "hint.word.bramble": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Bramble has stopped at my gatepost three mornings running and left without a word. For her, that practically counts as shouting for an audience.",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "The frost warden has something weighing on her brow and refuses to send a note. I suppose I will have to climb up and pry it out of her.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "hint.grow.lumi.glass": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ah... {crop} is out of season right now, yet Pip's glasshouse by the pond ignores the calendar. Barnaby at Moss & Key will sell you the seed if you ask."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Do not worry about the calendar for {crop}: inside the glasshouse it will sprout even today, and Barnaby keeps the seed on hand while you need it."
+  }
+ ],
+ "hint.grow.lumi.noglass": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "{crop} is out of season, I am afraid. Pip has been hoping to build a glasshouse — under glass it would grow at any time. Otherwise we wait. I am good at waiting."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "The open soil is asleep to {crop} just now. Only a glasshouse of Pip's would wake it out of season — or we can let the year turn at its own pace."
+  }
+ ],
+ "hint.grow.lumi.hollow": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Frostbloom drinks only snow. The Frost Hollow, at the top right of your farm, keeps its snow all year — and you will find the seed on the handcart by your door."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Even in warm weather, Frostbloom opens in the Frost Hollow at the top right of your farm. Check the handcart by the Manor door for the seed."
+  }
+ ],
+ "hint.grow.ember.hollow": [
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Frostbloom needs real snow, partner! Luckily the Frost Hollow at the top right of your farm stays frozen all year — grab the seed off your handcart by the door."
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Can't grow Frostbloom in warm dirt. Plant it up in the Frost Hollow at the top right of your farm. The seed rides the handcart."
+  }
+ ],
+ "hint.grow.ember.glass": [
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "{crop} is out of season, yeah, but Pip's glasshouse laughs at the calendar! Grab the seed from Barnaby at Moss & Key and plant it under glass."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "No need to wait a year for {crop} — the glasshouse by your pond grows anything anytime, and Barnaby has the seed in stock!"
+  }
+ ],
+ "hint.grow.ember.noglass": [
+  {
+   "who": "Ember",
+   "face": "pout",
+   "text": "Tough break: {crop} is out of season right now. Pip keeps talking about building a glasshouse that ignores the calendar — or else we wait for the season to come round."
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Won't sprout outdoors till its season turns, majesty. Unless you help Pip put up a glasshouse, {crop} will have to wait."
+  }
+ ],
+ "hint.grow.bramble.glass": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "{crop} is out of season. The glasshouse by your pond ignores the calendar. Barnaby at Moss & Key has the seed."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "You won't grow {crop} in open dirt today. Use the glasshouse, and ask Barnaby for the seed."
+  }
+ ],
+ "hint.grow.bramble.noglass": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "{crop} is out of season. The sprout wants a glasshouse built — under glass it would grow now. Otherwise wait for the year to turn."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Wrong season for {crop}. Either help Pip build her glasshouse, or wait until the right months return."
+  }
+ ],
+ "hint.taste.pip": [
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "A baker's tip, sweet pea: Pip would trade her straw hat for a fresh Sunberry — or a warm Honey Tart, if your oven happens to be lit."
+  },
+  {
+   "who": "Saffron",
+   "face": "smug",
+   "text": "Want to see Pip's wings blur, sweet pea? Tuck a ripe Sunberry or a Honey Tart into her hands and watch her grin clear across the meadow."
+  }
+ ],
+ "hint.taste.ember": [
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "That forge girl forgets supper half the week, sweet pea. Bring Ember a Firepepper — or a steaming bowl of Spiced Stew — and watch her drop the hammer on the spot."
+  },
+  {
+   "who": "Saffron",
+   "face": "smug",
+   "text": "Between you and me, sweet pea, Ember runs on heat: slip her a crisp Firepepper or a hot Spiced Stew and you'll have a friend for life."
+  }
+ ],
+ "hint.taste.lumi": [
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Lumi lights right up over a Moon Cabbage, bless her, sweet pea — and a bowl of Starlight Soup will keep her smiling long past midnight."
+  },
+  {
+   "who": "Saffron",
+   "face": "smug",
+   "text": "If you ever climb up to Lumi's lamp, sweet pea, bring a fresh Moon Cabbage or a pot of Starlight Soup — nothing warms a quiet watcher quicker."
+  }
+ ],
+ "hint.taste.bramble": [
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Bramble acts like granite, sweet pea, yet she never turns down a Frost Carrot or a Frostbloom — and hand her Frost Tea and she practically smiles."
+  },
+  {
+   "who": "Saffron",
+   "face": "smug",
+   "text": "A secret from behind the counter, sweet pea: bring Bramble a crisp Frost Carrot or a Frostbloom — or steep her proper Frost Tea — and watch the ice thaw."
+  }
+ ],
+ "hint.planned.ember_04": [
+  {
+   "who": "Arabella",
+   "text": "(The forge lamp was still burning past midnight. I meant to look in on Ember at Copperwheel Forge — I had better actually go.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Still no sign of Ember on the road. If she has fused herself to her anvil inside Copperwheel Forge, I am going to have to pry her loose myself.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Three days without a single loud opinion about my copper pipes. That is not normal for Ember. Copperwheel Forge, today.)",
+   "face": "grim"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "fed.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "love",
+   "text": "Honey Tart mid-fight?! Oh, now they're REALLY in trouble!!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "like",
+   "text": "Mmm, yummy! Thanks, Arabella — back in the fight!"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "dislike",
+   "text": "Blegh — spicy! Er, thanks! Swallowing fast!"
+  }
+ ],
+ "fed.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "love",
+   "text": "Spiced Stew!! WHOA, full steam ahead — watch this hammer!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "like",
+   "text": "Nice fuel! Back to smashing!"
+  },
+  {
+   "who": "Ember",
+   "face": "pout",
+   "tag": "dislike",
+   "text": "Ugh, bland — whatever, calories are calories!"
+  }
+ ],
+ "fed.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "love",
+   "text": "Starlight Soup... ah, my lantern is glowing brighter already."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "like",
+   "text": "Mm, warm and gentle. Thank you, Arabella."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "dislike",
+   "text": "Oh... quite sharp on the tongue. Still, thank you."
+  }
+ ],
+ "fed.bramble": [
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "tag": "love",
+   "text": "Frost Tea. Perfect temperature. Now step back and watch."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "like",
+   "text": "Solid rations. Keeps the chill out."
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "tag": "dislike",
+   "text": "Dreadful. Never pack that again. ...Fine, I ate it."
+  }
+ ]
+}

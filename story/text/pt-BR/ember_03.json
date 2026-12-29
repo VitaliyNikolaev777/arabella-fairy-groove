@@ -1,0 +1,81 @@
+{
+ "ember_03.again": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Lá no terraço de cima, no arco de pedra ao norte da nascente. Encontro você assim que entrar. Não vá destruir minha... a Gruta."
+  }
+ ],
+ "ember_03.start": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Se for explorar a Gruta Submersa lá no norte, deixei cair meu projeto da Fada Mecânica lá embaixo!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Deixou cair. Numa ruína alagada. Você."
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "Acontece! A mão escorregou! O arco fica no terraço de cima, depois da nascente. Os volantes das comportas ainda funcionam. Gire um e a água muda de lugar."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tsc. Está bem. Vou buscar seu pedaço de papel. Você vem comigo e carrega o martelo."
+  },
+  {
+   "who": "",
+   "text": "A Gruta Submersa fica no arco de pedra do terraço de cima, ao norte da nascente. Ember vem com você lá dentro."
+  }
+ ],
+ "ember_03.goal_grotto": [
+  {
+   "who": "",
+   "text": "Ache o projeto da Fada Mecânica na Gruta Submersa, ao norte da nascente."
+  }
+ ],
+ "ember_03.found": [
+  {
+   "who": "",
+   "text": "Um tubo de latão selado com rolha e cera, de pé numa prateleira seca. Nem uma gota."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Caiu. Atrás de três comportas trancadas e um selo de pressão. Você mente muito mal, fada da forja."
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "...Tá. É. Eu escondi."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Queria ver se alguém se dava ao trabalho. Três volantes, toda essa água. A maioria desiste no primeiro."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Eu não “desisto”. E sua sequência de comportas é sofrível. O segundo volante faz o trabalho de dois."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Hehe. É por ISSO. É uma Fada Mecânica. Ainda não sei fazer. Mas quando souber, quero você na outra chave."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Por que meu rosto está quente? É uma cisterna. Está frio aqui.) ...Humf. Veremos se suas tolerâncias melhoram."
+  },
+  {
+   "who": "",
+   "text": "Você obteve o projeto da Fada Mecânica. Ember já pode acompanhar você. O martelo dela desequilibra inimigos.  ♥ Ember: 3"
+  }
+ ]
+}

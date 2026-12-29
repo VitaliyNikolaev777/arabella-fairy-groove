@@ -1,0 +1,87 @@
+{
+ "pip_02.again": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Desceram pelo toco oco a oeste da roça! Enfraqueça e recolha cada um. Com jeitinho!"
+  }
+ ],
+ "pip_02.start": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Arabella!! Que horror! Uns Slimes-Broto entraram na minha estufa e comeram as mudinhas até a última!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Slimes. Enfim, um problema simples de resolver. Vou ceifá-los até a última gota."
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "NADA de ceifar! Só estavam com fome! O rastro desce pelo toco oco até a Trilha das Raízes. Vamos trazer todos numa cesta."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Comandei legiões. Não vou carregar um slime numa cesta."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Você leva a cesta e ponto final! Dê uns tapinhas até eles apagarem e pegue antes que acordem."
+  },
+  {
+   "who": "",
+   "text": "A Trilha das Raízes está aberta no toco oco a oeste do Solar. Bata em cada slime até ficar tonto e aperte o botão de falar junto dele."
+  }
+ ],
+ "pip_02.goal_stump": [
+  {
+   "who": "",
+   "text": "Siga o rastro de slime pelo toco oco a oeste do Solar."
+  }
+ ],
+ "pip_02.rescued": [
+  {
+   "who": "",
+   "text": "Três slimes piscam na cesta. Um se aninha no braço de Arabella."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Você pegou todos! Sem esmagar nenhum!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Eram fracos. Nem deu graça. ...Pare de se remexer, você."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Mas você tá levando com tanto carinho! Olha, ele gosta de você!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Ele NÃO gosta de mim! Está avaliando meus pontos fracos! Como deve ser!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Podem morar num tanque de compostagem perto do Solar. Vão fazer o melhor adubo toda manhã. E aqui, sementes de Pimenta-de-Fogo, pela coragem E pelo carinho."
+  },
+  {
+   "who": "",
+   "text": "Há um tanque de compostagem junto ao Solar. Pegue o composto de slime toda manhã e adube uma planta em crescimento. Você ganhou três sementes de Pimenta-de-Fogo.  ♥ Pip: 2"
+  }
+ ],
+ "pip_02.goal_peppers": [
+  {
+   "who": "",
+   "text": "Cultive Pimentas-de-Fogo. Com duas, faça um pote de Geleia de Pimenta Defumada na cozinha."
+  }
+ ]
+}

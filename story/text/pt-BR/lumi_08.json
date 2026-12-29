@@ -1,0 +1,246 @@
+{
+ "lumi_08.start": [
+  {
+   "who": "",
+   "text": "Na comporta mais baixa da Gruta Submersa, a água escura recua e revela uma escadaria de pedra alagada.",
+   "sting": "mystery"
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Ah… eu não sabia que havia outro andar abaixo das pedras cantantes. Minha lanterna está puxando para lá.",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Então foi de lá que veio a primeira lanterna de vigília. E onde descobriremos como quebrar esse pacto.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Fique na luz, Arabella. A escuridão lá embaixo parece… faminta.",
+   "pose": "sad"
+  }
+ ],
+ "lumi_08.dark": [
+  {
+   "who": "",
+   "text": "Além do arco, a câmara alagada mergulha no breu. Vultos se agitam logo fora do halo dourado da lanterna de Lumi."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Gorros-Noturnos… não dá para vê-los até roçarem sua manga. Mantenha-se junto aos pedestais acesos.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Covardes escondidos no escuro. Erga bem essa luz — eu vou abrir caminho.",
+   "pose": "resolve"
+  }
+ ],
+ "lumi_08.boss": [
+  {
+   "who": "",
+   "text": "No Santuário Submerso paira uma lanterna alta e rachada, envolta em fumaça negra: o Pavio Oco.",
+   "sting": "shock"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Ah… é nisso que uma lanterna de vigília se torna quando sua guardiã já não tem nada a oferecer.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Pois não vai arrancar nem mais uma lembrança sua. Prepare a lanterna!",
+   "pose": "resolve"
+  }
+ ],
+ "lumi_08.steal": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Ei! Devolva a luz da Lumi, seu ladrão!"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Minha cesta de almoço?! Tire as mãos do meu jantar!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Roubou minha guarda! Acerte o peito de vidro dele!"
+  }
+ ],
+ "lumi_08.wall": [
+  {
+   "who": "",
+   "text": "O Pavio Oco se desfaz em fagulhas pálidas. Atrás do altar, entalhes antigos brilham nítidos sob a umidade.",
+   "sting": "mystery"
+  },
+  {
+   "who": "",
+   "text": "Uma lanterna de vigília alimentada por uma só guardiã devora suas memórias para conter a escuridão."
+  },
+  {
+   "who": "",
+   "text": "Uma lanterna de vigília dividida entre duas nada devora, pois nenhuma guarda a noite sozinha."
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Ah… olhe a marca ao lado do primeiro voto. É a minha letra. Eu assumi a vigília sozinha de propósito.",
+   "pose": "sad"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Então fui eu quem escolheu… Quem será que eu protegia? Espero que tenha valido a pena.",
+   "emote": "tear"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Provavelmente era um idiota. Você tem talento para colecioná-los. …Nós vamos consertar esta lanterna.",
+   "pose": "anger"
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Consertar? Arabella, dividir a chama de vigília é ligar sua própria luz à minha. Veja a receita gravada abaixo.",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Óleo Estelar. Quatro ingredientes do vale e uma oferenda sincera. Simples.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Você não precisa carregar minha vigília noturna por mim…",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Não estou carregando por você. Estamos dividindo ao meio. Venha lá para cima, Lumi.",
+   "pose": "calm"
+  }
+ ],
+ "lumi_08.ask": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Ah... Arabella? Minha lanterna está puxando para baixo a semana toda... Rumo à Gruta Submersa, e ainda mais fundo que as pedras cantantes."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Mais fundo que a própria Gruta? Então é lá que repousa a primeira chama-vigia — e onde descobriremos como impedi-la de devorar suas memórias."
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Parece tão escuro lá embaixo... Você realmente não precisa vir comigo..."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Que tolice. Traga sua lanterna e fique nos meus calcanhares. Vamos drenar a comporta mais baixa."
+  }
+ ],
+ "lumi_08.reward": [
+  {
+   "who": "",
+   "text": "Você pegou o Amuleto do Pavio no Santuário Submerso — latão morno que zumbe baixinho sempre que as sombras se juntam."
+  }
+ ],
+ "lumi_08.returned": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A luz da Lumi voltou! Agora queime, ladrão de sombras!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Minha cesta de almoço voltou! Tire essas mãos de vidro do meu ensopado!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Minha Guarda voltou! Tente me acertar agora!"
+  }
+ ],
+ "lumi_08.after": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Você leu a linha de baixo, Arabella? A gravura realmente deu a receita—Óleo Estelar. Com ele, uma lanterna pode ser dividida entre duas guardiãs sem se apagar."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "U-uma fórmula alquímica limpa, nada mais! Certo—me passe a lista e eu requisito cada gota antes do pôr do sol!"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Hoje não... minhas mãos ainda tremem um pouco só de ver aquilo. Deixe-me copiar a receita do Óleo Estelar no meu caderno e pensar com calma primeiro."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Faça-me companhia por mais um tempo, Arabella, e venha falar comigo de novo no outono. Quando a estação virar e a tinta secar, digo o que o óleo precisa."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Pois bem. Outono, então. Copie com calma—uma Imperatriz se recusa a trabalhar com listas borradas mesmo. (...Duas guardiãs. Aguente firme, Lumi.)"
+  }
+ ],
+ "lumi_08.goal_sluice": [
+  {
+   "who": "",
+   "text": "A Primeira Lâmpada — leve Lumi à ala silenciosa da Gruta Submersa e gire a roda da comporta."
+  }
+ ],
+ "lumi_08.goal_down": [
+  {
+   "who": "",
+   "text": "A Primeira Lâmpada — desça a escada drenada e atravesse a escuridão."
+  }
+ ],
+ "lumi_08.goal_next": [
+  {
+   "who": "",
+   "text": "A Primeira Lanterna foi lida. Próximo passo: Óleo Estelar, quando Lumi estiver pronta (outono). Passe tempo com ela e depois fale com ela."
+  }
+ ],
+ "lumi_08.carving_name": [
+  {
+   "who": "",
+   "text": "O primeiro juramento"
+  }
+ ],
+ "lumi_08.carving_under": [
+  {
+   "who": "",
+   "text": "Duas guardiãs e uma lanterna entre elas. Ao lado, uma pequena marca gravada depois, por outra mão."
+  }
+ ],
+ "lumi_08.done": [
+  {
+   "who": "",
+   "text": "Nas brasas, o Amuleto do Pavio. O terceiro golpe de foice agora arde com luz. Equipe-o em Itens no menu."
+  }
+ ]
+}

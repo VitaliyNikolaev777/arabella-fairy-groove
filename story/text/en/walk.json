@@ -1,0 +1,210 @@
+{
+ "walk.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh, look at that fat bumblebee napping in a clover!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Walking with you beats working solo every single day!"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "Psst — that little dandelion by the rock just winked at us!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Smell Saffron's oven from all the way down the lane?!"
+  },
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "Nice breeze today — perfect weather for growing tall!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hey, race you to the next fence post! ...Okay, fine, no running!"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Ooh, check out those clouds — think rain's coming tonight?"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Your wings catch the sun so prettily when you march!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "I packed extra snacks just in case our tummies rumble!"
+  },
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Best farming partner in the whole wide meadow, right here!"
+  }
+ ],
+ "walk.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Yo, nice stonework on that terrace wall — barely a crack!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Bet I could rig a tiny pump right off that puddle!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Feels good stretching my legs outside the soot for once!"
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Listen to the creek — solid head pressure all afternoon."
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Wait, did my hammer just clank in rhythm with your boots?"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Hey, shout if you spot any stray copper scrap along the verge!"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Hmm... did I turn off the forge damper before leaving? Nah, probably!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Walking patrol with the Empress — who'd have guessed, huh?"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Your canals are straighter than half the pipes in Copperfall!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Got a fresh schematic cooking in my head already — wait till tonight!"
+  }
+ ],
+ "walk.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... how softly the grass bends under our feet today."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "A quiet breeze, a clear path... lovely walking beside you."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Look how the sunlight pools in your canals like liquid glass."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Even by daylight, your twilight aura shimmers gently beside me."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "I ought to remember the colour of those clouds for my journal."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "No hurry, Arabella. The valley never minds a slow step."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Hear the windmill turning far up the hill? Like a steady lullaby."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "My lantern swings so lightly whenever we walk the road together."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... look, a tiny moth riding on the edge of my sleeve."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Wherever you are bound today, I am glad to walk along."
+  }
+ ],
+ "walk.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Good pace. Not dawdling, not sprinting."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Wind's shifting north. Expect cooler air by dusk."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Quiet lane today. Just how I like it."
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "If one dandelion floats near my nose, I am freezing the whole hedge."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Your boots don't stomp quite as loud as they used to."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Barnaby's awning looks crooked from here. Don't tell him — he'll count it."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Fresh air beats sitting indoors behind a desk."
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "Tea will taste sharp after this walk."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "You actually check the perimeter properly. Good habit."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Decent company, for a former tyrant. Don't repeat that."
+  }
+ ]
+}

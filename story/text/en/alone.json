@@ -1,0 +1,50 @@
+{
+ "alone.pip": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Hey, wait — you're going down there without me? Are you sure, Arabella?"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Stay above ground, Pip. This errand is mine alone. I will be back."
+  }
+ ],
+ "alone.ember": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Whoa, hold on — leaving the hammer behind? You sure you don't want backup down there?"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Wait at the forge, Ember. Some doors have to be opened alone."
+  }
+ ],
+ "alone.lumi": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Ah... you wish to walk into the dark by yourself? Please take care, Arabella."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Keep your lantern warm up here, Lumi. I will not be long."
+  }
+ ],
+ "alone.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Going alone. I will not argue, though I expect you back before dusk."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Naturally. Wait at the surface until I finish this."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "teach.move": [
+  {
+   "who": "",
+   "text": "Caminhe por campos, trilhas e salas de masmorra para explorar o vale. Salte com precisão sobre canais, vãos e golpes rasteiros."
+  },
+  {
+   "who": "",
+   "text": "Interaja com vizinhas, portas, baús e objetos da fazenda bem à sua frente. Abra o menu a qualquer hora para ver corações, tarefas e ajustes."
+  }
+ ],
+ "teach.farm": [
+  {
+   "who": "",
+   "text": "Revire a terra fresca com a enxada antes de plantar qualquer semente. Semeie sementes da estação no solo arado para começar um canteiro."
+  },
+  {
+   "who": "",
+   "text": "Regue cada quadrado plantado todo dia para que cresça à noite. Ceife as colheitas maduras com a foice e leve-as ao carrinho ou ao fogão."
+  }
+ ],
+ "teach.water": [
+  {
+   "who": "",
+   "text": "Cave canais abertos morro abaixo a partir da água para molhar as duas margens. Instale canos de cobre sob caminhos e morro acima."
+  },
+  {
+   "who": "",
+   "text": "Coloque bombas junto a fontes de água para impulsionar o fluxo pelos canos. Conecte aspersores para regar áreas de cinco por cinco toda manhã."
+  }
+ ],
+ "teach.food": [
+  {
+   "who": "",
+   "text": "Cozinhe suas colheitas no fogão da copa do Solar para liberar bônus duradouros. Coma pratos para restaurar Vida, Vigor e bônus de batalha."
+  },
+  {
+   "who": "",
+   "text": "Guarde refeições na cesta de almoço antes de descer ao subsolo. Divida um prato na expedição para curar sua companheira e estreitar o vínculo."
+  }
+ ],
+ "teach.fight": [
+  {
+   "who": "",
+   "text": "Encadeie três golpes de foice ou segure o ataque para um Ceifar giratório. Agache bem antes do impacto para atordoar com uma Guarda perfeita."
+  },
+  {
+   "who": "",
+   "text": "Gaste a barra cheia de Ira na Chama Demoníaca para dobrar o dano. Chame o golpe de vínculo da companheira para enraizar, quebrar, curar ou congelar."
+  }
+ ],
+ "teach.friends": [
+  {
+   "who": "",
+   "text": "Converse com suas quatro vizinhas todo dia conforme circulam pelo vale. Leve pratos caseiros — sobretudo os favoritos — para conquistá-las rápido."
+  },
+  {
+   "who": "",
+   "text": "Observe o medidor de flor ao lado de cada fada no menu. Quando encher, procure-a para iniciar o próximo evento de coração e liberar novos poderes."
+  }
+ ]
+}

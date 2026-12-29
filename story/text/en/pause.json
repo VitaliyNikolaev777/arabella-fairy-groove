@@ -1,0 +1,44 @@
+{
+ "pause.quote": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Standing frozen in the field? That had better be strategic planning."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Reviewing supply lines, rations, and alliances. Proper imperial conduct."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Check your lunch basket before marching underground! I will not faint twice!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Hmph. Take your breather. Even a demon empress checks her inventory."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I am NOT checking on my friends' heart gauges! That is strictly alliance tracking!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Watered beds grow overnight. Neglected beds mock you by morning. Plan wisely."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Every tool sharp, every canal mapped. Resume whenever you are ready."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Do not stare at my wings while the game is paused. Unpause and swing the sickle."
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "journal.road": [
+  {
+   "who": "",
+   "text": "Arrive at Turnip Manor."
+  },
+  {
+   "who": "",
+   "text": "Bring in a first harvest."
+  },
+  {
+   "who": "",
+   "text": "Go down the Rootway under the old oak and deal with what is rotting it."
+  },
+  {
+   "who": "",
+   "text": "Open the sluices of the Sunken Grotto."
+  },
+  {
+   "who": "",
+   "text": "Reach the bottom of the Frost Cavern."
+  },
+  {
+   "who": "",
+   "text": "Stand at the bottom of all three."
+  },
+  {
+   "who": "",
+   "text": "Find the way down through the Underkeep."
+  },
+  {
+   "who": "",
+   "text": "Reach the gate hall."
+  },
+  {
+   "who": "",
+   "text": "Answer the Summons."
+  },
+  {
+   "who": "",
+   "text": "Face the Empress Shadow."
+  }
+ ],
+ "journal.between": [
+  {
+   "who": "",
+   "text": "Learn how to make real friends."
+  }
+ ],
+ "journal.together_titles": [
+  {
+   "who": "",
+   "text": "The First Harvest Fair"
+  },
+  {
+   "who": "",
+   "text": "The Long Table"
+  },
+  {
+   "who": "",
+   "text": "The Summons"
+  }
+ ],
+ "journal.served": [
+  {
+   "who": "",
+   "text": "The sentence is served."
+  }
+ ],
+ "journal.served_text": [
+  {
+   "who": "",
+   "text": "She is staying for the harvest."
+  }
+ ],
+ "journal.now": [
+  {
+   "who": "",
+   "text": "Now: {goal}"
+  }
+ ],
+ "journal.all_five": [
+  {
+   "who": "",
+   "text": "All five"
+  }
+ ],
+ "journal.all_five_later": [
+  {
+   "who": "",
+   "text": "All five  ·  still to come"
+  }
+ ],
+ "journal.card_not_met": [
+  {
+   "who": "",
+   "text": "Not met yet."
+  }
+ ],
+ "journal.card_season": [
+  {
+   "who": "",
+   "text": "Waits for {season}."
+  }
+ ],
+ "journal.card_under_way": [
+  {
+   "who": "",
+   "text": "Under way."
+  }
+ ],
+ "journal.card_ready": [
+  {
+   "who": "",
+   "text": "Ready: go and talk to her."
+  }
+ ],
+ "journal.card_soon": [
+  {
+   "who": "",
+   "text": "Something is on her mind. It will not be long now."
+  }
+ ],
+ "journal.card_time": [
+  {
+   "who": "",
+   "text": "She needs time first: talk to her each day, walk together, share lunch, and bring her something she likes."
+  }
+ ],
+ "journal.line_all": [
+  {
+   "who": "",
+   "text": "all ten"
+  }
+ ],
+ "journal.line_not_met": [
+  {
+   "who": "",
+   "text": "not met yet"
+  }
+ ],
+ "journal.line_season": [
+  {
+   "who": "",
+   "text": "waits for {season}"
+  }
+ ],
+ "journal.line_under_way": [
+  {
+   "who": "",
+   "text": "under way"
+  }
+ ],
+ "journal.line_ready": [
+  {
+   "who": "",
+   "text": "ready"
+  }
+ ],
+ "journal.line_time": [
+  {
+   "who": "",
+   "text": "needs time"
+  }
+ ],
+ "journal.first_harvest": [
+  {
+   "who": "",
+   "text": "the first harvest"
+  }
+ ],
+ "journal.first_canal": [
+  {
+   "who": "",
+   "text": "the first canal"
+  }
+ ]
+}

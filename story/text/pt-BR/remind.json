@@ -1,0 +1,302 @@
+{
+ "remind.pip_05": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Aquelas raízes cinzentas da praga ainda descem fundo na Trilha das Raízes, Arabella. Tô com a enxada pronta quando você quiser!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Não me esqueci. Firme a coragem — vamos cortar essa podridão pela raiz."
+  }
+ ],
+ "remind.pip_06": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Minhas mudinhas estão esperando na bandeja! Assim que fizer os vasos, as molduras de madeira e as vidraças, montamos a estufa fria!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Estou reunindo os componentes conforme especificação exata. Mantenha suas mudas úmidas até eu voltar."
+  }
+ ],
+ "remind.pip_07": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "O sol já está correndo e os Degraus do Trevo ainda nem foram colhidos! Vamos colher o Milho-Estelar e a Ervilha-Pérola antes de escurecer!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Saffron terá sua farinha antes do pôr do sol. Pare de tagarelar e cuide do próximo terraço!"
+  }
+ ],
+ "remind.pip_09": [
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "Ah, procurando florzinhas silvestres? Cardos crescem no Largo, margaridas perto da minha bancada e dentes-de-leão lá no Fundo Oco!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Três lugares, três flores. Ótimo.) Estou apenas catalogando a flora local! Não me siga!"
+  }
+ ],
+ "remind.ember_04": [
+  {
+   "who": "Ember",
+   "face": "sleepy",
+   "text": "Hehe, meu estômago ainda ronca mais alto que o fole... Lembra: Ensopado Picante antes do sino da forja!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Não ouse roer pão duro de novo! Fique longe da bigorna até eu trazer essa tigela!"
+  }
+ ],
+ "remind.ember_05": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Quente demais pra ligar o protótipo da Bomba a Vapor de dia. Me encontra na oficina à noite que a gente doma aquele manômetro!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Ao cair da noite, chave em punho. Não toque nas válvulas de alívio sem mim."
+  }
+ ],
+ "remind.ember_06": [
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Ainda preciso de três Núcleos de Brasa quentes das fendas da Trilha das Raízes! Sem moleza na volta ou esfriam e ficam cinza!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Três núcleos em brasa, entregues antes de perderem o fulgor. Considere resolvido."
+  }
+ ],
+ "remind.ember_07": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "A Fada-Engrenagem nº 1 tá pela metade na bancada! Passa na forja da árvore quando quiser tocar a próxima etapa!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A perfeição não aceita pressa. Mantenha a fornalha aquecida — terminaremos em breve."
+  }
+ ],
+ "remind.ember_08": [
+  {
+   "who": "Chime",
+   "face": "worry",
+   "text": "Ember ainda não voltou do Cofre de Sucata embaixo da forja! Dá para ouvir engrenagens velhas rangendo lá embaixo..."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Fique longe do alçapão, aprendiz. Vou descer para arrastá-la para fora pessoalmente."
+  }
+ ],
+ "remind.ember_09": [
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "A Bomba Lunar ainda precisa de umas peças na bancada — óleos da fazenda, latão do cofre e peças da masmorra. Fechou isso, partiu Copperfall!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Nem um único parafuso ficará abaixo do padrão. Aguarde aqui enquanto reúno o restante."
+  }
+ ],
+ "remind.lumi_04": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... lembre-se, os vaga-lumes seguem canteiros recém-regados ao anoitecer. Guie-os aos cinco potes quando tiver uma noite calma."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Trilhas úmidas, cinco potes, zero desperdício de água. Conheço o protocolo, moça da lanterna."
+  }
+ ],
+ "remind.lumi_05": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Os quatro postes de vigília no meu quintal no Observatório ainda esperam pela chama, Arabella. Há um em cada canto."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Eu não esqueci! Me dê um segundo para respirar e cada canto do seu quintal voltará a brilhar."
+  }
+ ],
+ "remind.lumi_06": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "As páginas soltas estão empilhadas esperando. Assim que extrair tinta de Sino-Noturno, restam oito diários para costurar e encadernar."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Oito lombadas impecáveis, nenhuma costura torta. Trarei tinta fresca em breve."
+  }
+ ],
+ "remind.lumi_07": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "O telescópio ainda espera uma lente lapidada da Ember e engrenagens finas de latão de Chime. Sem pressa... as estrelas sabem esperar."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Eu não deixo o céu esperando. Recolherei ambas as peças e farei o alinhamento correto."
+  }
+ ],
+ "remind.lumi_08": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "A comporta mais baixa da Gruta Submersa leva ao Santuário Submerso. Fique dentro das salas iluminadas quando voltarmos."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Drenamos a escuridão e arrancamos respostas daquela parede do santuário. Prepare sua lanterna."
+  }
+ ],
+ "remind.lumi_09": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Milho-Estelar, Repolho-da-Lua, orvalho de Flor-de-Geada e um Núcleo de Brasa... traga o Óleo Estelar ao conservatório quando estiver pronta."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Estou finalizando a mistura. Impeça essa lanterna de queimar mais uma memória até eu voltar."
+  }
+ ],
+ "remind.bramble_04": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Três potes de conserva de inverno — picles de cenoura, cebolas ou Geleia de Beterraba-Coração. Leve à Musgo & Chave quando terminar."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Três potes imaculados, e a bolsa de moedas do Barnaby há de tremer. Aguarde junto ao balcão."
+  }
+ ],
+ "remind.bramble_05": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "O céu pesa, mas a primeira nevasca de verdade ainda não caiu. Mantenha a despensa trancada até o vento ficar branco."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Minha despensa é uma fortaleza. Que a neve e os lobos tentem a sorte quando ousarem."
+  }
+ ],
+ "remind.bramble_06": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "O pomar nevado junto à ponte ainda espera: seis árvores de Flor-de-Geada, três braseiros, sem que um estrague o outro."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Simples tática espacial. Organizarei o terreno com perfeição antes do anoitecer."
+  }
+ ],
+ "remind.bramble_07": [
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "Atchim... Cogumelos-Brilho da Trilha das Raízes e um Lírio-de-Geada para Vesper, depois um véu de cristal de neve. Ande logo antes que a primavera acabe comigo."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Fique debaixo das cobertas e pare de fungar! Estou buscando os ingredientes agora mesmo."
+  }
+ ],
+ "remind.bramble_08": [
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "A escada do guardião sob a Caverna de Geada está destrancada. Se quer toda a verdade, desça até o salão do portão."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Ah, pode ter certeza de que vou descer. E é bom estar lá de pé quando eu chegar."
+  }
+ ],
+ "remind.bramble_09": [
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "Cristal de Geada, uma Barra de Latão e a lasca de chifre. A tranca do portão enfraquece a cada hora — leve o selo ao salão."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Segure a linha até eu terminar de forjá-lo. Não vou deixar essa porta arrebentar."
+  }
+ ],
+ "remind.all_06": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Eba! A gente ainda vai todo mundo pro Solar do Nabo quando o Inverno chegar e você cozinhar nossos quatro pratos favoritos, né?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Torta de Mel, Ensopado Picante, Sopa Luz-Estelar, Chá Gelado de Geada — sim! Pare de bisbilhotar a logística da minha despensa!"
+  }
+ ],
+ "remind.finale": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "O portão de ferro aos pés da Cidadela Subterrânea está aberto, e minha própria Sombra aguarda além dele."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Arrumar a cesta de almoço, conferir a foice e encerrar isso quando eu estiver pronta."
+  }
+ ],
+ "remind.underkeep": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "A Cidadela Subterrânea está aberta atrás do santuário da Caverna de Geada, esperando que eu conclua a descida."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Assim que minha cesta estiver cheia e minha foice afiada, eu desço e acerto as contas com o portão."
+  }
+ ]
+}

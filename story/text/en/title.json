@@ -1,0 +1,132 @@
+{
+ "title.quote": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "These wings are a clerical error."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Behold: imperial turnip logistics."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "My horns are NOT cute!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I was NOT smiling at that sprout!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Even gourds obey a proper chain of command."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Friendship is merely a tactical alliance."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Stop offering me tea and face my sickle!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Four seasons, zero sluggards."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I am staying strictly for the harvest!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I commanded legions. Now pass the watering can."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "cleared",
+   "text": "Staying for the harvest. And maybe the company."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "cleared",
+   "text": "My wings stay. Strictly for aerodynamic balance."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "cleared",
+   "text": "Welcome back to the Groove. Mind the turnips."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "cleared",
+   "text": "Four stubborn friends, one immaculate valley."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "cleared",
+   "text": "The kettle is warm. Don't make it strange."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "cleared",
+   "text": "Exiled to harvest. Chose to stay."
+  }
+ ],
+ "title.quote.groove": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Two O's. Imperially ratified. Welcome to the Groove."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "The gate is sealed, and the kettle is warm."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Staying for the harvest — and every stubborn neighbour."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Full demon power, full fields, zero regrets."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A retired empress never stops perfecting her canals."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Five chairs at the table, every single season."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Turnip Manor was home all along."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Sickle sharp, wings bright — another fine morning."
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "bramble_07.start": [
+  {
+   "who": "",
+   "text": "Pólen de primavera paira como poeira amarela sobre o Chalé Flor-de-Geada. Bramble está soterrada sob três colchas, olhos marejados.",
+   "sting": "comic"
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "Atchim! …Vá embora. A primavera é um ato de guerra.",
+   "pose": "calm",
+   "emote": "storm-cloud"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Ora, ora! Vejam a imperturbável Fada da Geada, abatida por uma brisa de campina e dois botões-de-ouro!",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "Ria o quanto quiser, demoniozinha. Espere até um Dente-de-Leão pousar no seu chifre.",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Ela parece mesmo péssima. Até o cajado de cristal está murcho.) Tsc. Fique na cama. Quem neste vale prepara remédios?",
+   "pose": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "Vesper… Cogumelos-Brilho e um Lírio-de-Geada… diga a ela para não se gabar…",
+   "pose": "calm"
+  }
+ ],
+ "bramble_07.vesper": [
+  {
+   "who": "Vesper",
+   "face": "joy",
+   "text": "Ah! Rinite primaveril severa numa elemental de inverno! Olhos lacrimejantes, seios nasais inflamados, espirros teatrais — um caso de manual!",
+   "sting": "comic"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Você está satisfeita demais com o sofrimento alheio, boticária. Consegue curar ou não?",
+   "pose": "blush"
+  },
+  {
+   "who": "Vesper",
+   "face": "smug",
+   "text": "Naturalmente. Cogumelos-Brilho da Trilha das Raízes, um Lírio-de-Geada do pomar, cozidos em fogo brando até cheirar levemente a arrependimento."
+  },
+  {
+   "who": "Vesper",
+   "face": "neutral",
+   "text": "Levará três dias para assentar direito. E diga a ela que um véu fino de cristal de neve bloqueará o pólen depois."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Três dias de poção e um véu da minha bancada. Pois bem. Entregue o frasco.",
+   "pose": "resolve"
+  }
+ ],
+ "bramble_07.day1": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Primeira dose, Vossa Gelidez. Francamente, um sopro de trevo e você entrega a estação inteira?",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "Atchim! ...Deixe a xícara aí e saia, tirana.",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Também aticei o fogão e fechei a janela leste. Não precisa agradecer.",
+   "pose": "calm"
+  }
+ ],
+ "bramble_07.day2": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Segunda dose. E sopa — sem pimenta, só Caldo de Ervilha-Pérola simples. Pare de fazer carranca para a colher.",
+   "pose": "calm"
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "Menos provocação hoje. Está perdendo o jeito?",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Zombar de uma doente carece de honra esportiva. Beba tudo antes que esfrie.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.day3": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Terceiro dia. Sua febre baixou e você não espirrou nem uma vez desde que abri a porta.",
+   "pose": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Você veio toda manhã antes de cuidar dos seus campos. Ouvi a chaleira.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "O Chalé fica na minha rota de patrulha! Fique quieta enquanto termino a última infusão.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.end": [
+  {
+   "who": "",
+   "text": "Arabella pousa a última xícara escura e um véu diáfano de cristal de neve sobre a mesa de chá.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Beba. Tudo. Não lutei contra cogumelos para você ficar bebericando com cerimônia.",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Amargo. Eficaz. ...E este véu tem um corte fino. Foi você quem fez?",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Obviamente. Agora não tem desculpa nenhuma para se trancar em casa a primavera inteira.",
+   "pose": "blush"
+  },
+  {
+   "who": "Bramble",
+   "face": "blush",
+   "text": "Atchim. ...Ninguém nunca cuidou de mim antes, Arabella.",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(NÃO olhe para o rosto dela. Finja que a chaleira está fervendo.) Hmph! Disse alguma coisa? Deve ter sido o vento!",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Deve ter sido. Pendure o véu no meu gancho. Caminhamos amanhã.",
+   "pose": "joy"
+  }
+ ],
+ "bramble_07.notyet": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Nada me aflige hoje. Pergunte de novo quando o vale amarelar — ou melhor, nem pergunte.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Enigma absurdo, como sempre. Pois bem — guarde seu segredo até a estação traí-la.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.dose-wait": [
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "Uma xícara por dia, disse Vesper. Tomar outra antes de amanhã só vai deixar minha língua roxa.",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Pois bem! Obedeça à dose da boticária, então. Estarei de volta ao nascer do sol com a próxima xícara.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.herbs": [
+  {
+   "who": "Vesper",
+   "face": "joy",
+   "text": "Uma fada de inverno derrubada por pólen da primavera? Ah, maravilhoso! Traga-me dois Cogumelos-Brilho da Trilha das Raízes e um Lírio-de-Geada do oco."
+  },
+  {
+   "who": "Vesper",
+   "face": "smug",
+   "text": "Mantenha o lírio bem viçoso, viu — pétalas murchas rendem uma infusão terrivelmente sem graça."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Dois Cogumelos-Brilho, um Lírio-de-Geada e zero deboche. Espere ao lado do seu caldeirão.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.goal_herbs": [
+  {
+   "who": "",
+   "text": "Leve a Vesper 2 Cogumelos-Brilho (Trilha das Raízes) e 1 Lírio-de-Geada (Vão da Geada). Nos dias pares, ela fica no Musgo & Chave."
+  }
+ ],
+ "bramble_07.done": [
+  {
+   "who": "",
+   "text": "Aprendeu Remédio de Pólen (2 Dentes-de-leão). Com o véu de cristais de neve, Bramble acompanha Arabella até na primavera."
+  }
+ ],
+ "bramble_07.goal_doses": [
+  {
+   "who": "",
+   "text": "Dê três doses a Bramble no Chalé, uma por dia."
+  }
+ ],
+ "bramble_07.goal_next": [
+  {
+   "who": "",
+   "text": "Época do Pólen — dose {n} de 3 dada. Traga a próxima amanhã."
+  }
+ ],
+ "bramble_07.note_herbs": [
+  {
+   "who": "",
+   "text": "Cogumelo-Brilho {glowcaps} de 2, Lírio-de-Geada {lily} de 1"
+  }
+ ]
+}

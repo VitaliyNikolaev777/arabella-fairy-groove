@@ -1,0 +1,295 @@
+{
+ "credits.thanks": [
+  {
+   "who": "",
+   "text": "カブ屋敷の世話をし、すべての水路を掘り、頑固な四人の妖精と並んで歩いてくれて、ありがとう。"
+  },
+  {
+   "who": "",
+   "text": "季節があなたを次にどこへ運ぼうと、やかんは温かく、グルーヴはいつでも開いている。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "い、いつまでクレジットを眺めていますの！？　カブは勝手に収穫されませんわよ！　…遊んでくれて、ありがとう。"
+  }
+ ],
+ "credits.roles": [
+  {
+   "who": "",
+   "tag": "direction",
+   "text": "判決文の起草"
+  },
+  {
+   "who": "",
+   "tag": "programming",
+   "text": "水路掘り"
+  },
+  {
+   "who": "",
+   "tag": "systems",
+   "text": "圧力バルブの調整"
+  },
+  {
+   "who": "",
+   "tag": "writing",
+   "text": "しかめっ面の書き取り"
+  },
+  {
+   "who": "",
+   "tag": "art",
+   "text": "谷の彩色"
+  },
+  {
+   "who": "",
+   "tag": "characters",
+   "text": "羽と角の仕立て"
+  },
+  {
+   "who": "",
+   "tag": "music",
+   "text": "歌う石の調律"
+  },
+  {
+   "who": "",
+   "tag": "sound",
+   "text": "見張りのランタンの点灯"
+  },
+  {
+   "who": "",
+   "tag": "ui",
+   "text": "畑日誌の製本"
+  },
+  {
+   "who": "",
+   "tag": "qa",
+   "text": "カブの数え直し"
+  },
+  {
+   "who": "",
+   "tag": "character-voice",
+   "text": "帝国検査合格"
+  },
+  {
+   "who": "",
+   "tag": "special-thanks",
+   "text": "やかんの火の番"
+  }
+ ],
+ "credits.vignette": [
+  {
+   "who": "",
+   "tag": "turnip-cart",
+   "text": "ばかばかしいほど輝く黄金カブのピラミッドを載せ、きしみながら坂を上る木の手押し車。"
+  },
+  {
+   "who": "",
+   "tag": "pip-and-scarecrow",
+   "text": "屋敷のかかしに新しいタンポポのリボンを結びながら、真剣に励ましの言葉をかけるピップ。"
+  },
+  {
+   "who": "",
+   "tag": "ember-asleep-at-bench",
+   "text": "設計図に突っ伏してぐっすり眠るエンバー。ゴーグルは傾き、肘のそばにはきれいに空になったシチューの器。"
+  },
+  {
+   "who": "",
+   "tag": "lumi-reading-to-fireflies",
+   "text": "製本したての日誌を読み上げるルミ。頭上では金色のホタルの群れが耳を傾けている。"
+  },
+  {
+   "who": "",
+   "tag": "bramble-with-wolf-pup",
+   "text": "雪の中でじっと座るブランブル。そのブーツに寄りかかって、小さな冬オオカミの子が安らかに眠っている。"
+  },
+  {
+   "who": "",
+   "tag": "barnaby-counting",
+   "text": "モス＆キーのカウンターで硬貨の山をとんとんと揃え、小声でそっと数えるバーナビー。"
+  },
+  {
+   "who": "",
+   "tag": "saffron-and-bees",
+   "text": "果樹園の巣箱から黄金色の巣板を持ち上げるサフラン。鼻歌に合わせ、ミツバチがエプロンのまわりをゆるやかに舞う。"
+  },
+  {
+   "who": "",
+   "tag": "nerine-on-her-round",
+   "text": "東の小川を軽やかに滑り下りていくネリネ。かばんには手紙と乾いた麻ひもがぎっしり。"
+  },
+  {
+   "who": "",
+   "tag": "vesper-brewing",
+   "text": "紫の湯気を立てる大釜を嬉しそうにのぞき込むヴェスパー。とびきり興味深い症状に備え、羽根ペンを構えている。"
+  },
+  {
+   "who": "",
+   "tag": "chime-and-sprocket",
+   "text": "しゃがんでスプロケットと目線を合わせ、真鍮の羽の蝶番を紙切れに猛然とスケッチするチャイム。"
+  },
+  {
+   "who": "",
+   "tag": "five-bowls",
+   "text": "カブ屋敷の長いテーブルにきちんと並んだ、湯気の立つ五つの器。どの椅子も、温かく引き寄せられている。"
+  },
+  {
+   "who": "",
+   "tag": "the-sill",
+   "text": "屋敷の窓辺に差し込む朝の光。誰も見ていないとき、「アラベラのしかめっ面」は金色に咲く。"
+  }
+ ],
+ "credits.road": [
+  {
+   "who": "",
+   "text": "道は三段の段々畑を過ぎてゆく。水路は今も、朝の湧き水を運んでいる。"
+  },
+  {
+   "who": "",
+   "text": "日の差す温室、うなる鍛冶場の車輪、橋のそばの静かな白い果樹園を過ぎて。"
+  },
+  {
+   "who": "",
+   "text": "夕暮れから夜明けまで闇をやさしく保つ、真鍮のランタンの下を。"
+  },
+  {
+   "who": "",
+   "text": "古い石が山の下で静かに眠り、紫の花が継ぎ目を守る場所へ。"
+  },
+  {
+   "who": "",
+   "text": "やかんは温かく、畑は青々として、グルーヴはいつでもあなたの帰りを待っている。"
+  }
+ ],
+ "credits.page.key-art-wide": [
+  {
+   "who": "",
+   "text": "Arabella Fairy Groove"
+  },
+  {
+   "who": "",
+   "text": "収穫へ追放、世話焼きの刑。"
+  }
+ ],
+ "credits.page.turnip-cart": [
+  {
+   "who": "",
+   "text": "{direction}：Vitalii Nikolaev"
+  }
+ ],
+ "credits.page.pip-and-scarecrow": [
+  {
+   "who": "",
+   "text": "{writing}・{character_voice}：アラベラ執筆エージェント"
+  }
+ ],
+ "credits.page.ember-asleep-at-bench": [
+  {
+   "who": "",
+   "text": "{art}、{characters}：Astra（固定のスタイルガイドに準拠）"
+  }
+ ],
+ "credits.page.lumi-reading-to-fireflies": [
+  {
+   "who": "",
+   "text": "{music}、{sound}：Astra"
+  },
+  {
+   "who": "",
+   "text": "このゲームの絵と音はすべて生成ツールで作り、人の手で選び、直し、配置しました。"
+  }
+ ],
+ "credits.page.bramble-with-wolf-pup": [
+  {
+   "who": "",
+   "text": "{programming}、{systems}、{ui}：Claude"
+  },
+  {
+   "who": "",
+   "text": "Godotで制作。欧文書体はAlegreya。"
+  }
+ ],
+ "credits.page.barnaby-counting": [
+  {
+   "who": "",
+   "text": "{qa}：自動プレイテスト、そしてコントローラーを握ったVitalii"
+  }
+ ],
+ "credits.page.five-bowls": [
+  {
+   "who": "",
+   "text": "{special_thanks}：遊んでくれたあなたへ。"
+  }
+ ],
+ "credits.plain.direction": [
+  {
+   "who": "",
+   "text": "企画・ディレクション"
+  }
+ ],
+ "credits.plain.writing": [
+  {
+   "who": "",
+   "text": "文章"
+  }
+ ],
+ "credits.plain.character-voice": [
+  {
+   "who": "",
+   "text": "アラベラの声"
+  }
+ ],
+ "credits.plain.art": [
+  {
+   "who": "",
+   "text": "絵とスプライト"
+  }
+ ],
+ "credits.plain.characters": [
+  {
+   "who": "",
+   "text": "キャラクター"
+  }
+ ],
+ "credits.plain.music": [
+  {
+   "who": "",
+   "text": "音楽"
+  }
+ ],
+ "credits.plain.sound": [
+  {
+   "who": "",
+   "text": "音響"
+  }
+ ],
+ "credits.plain.programming": [
+  {
+   "who": "",
+   "text": "プログラム"
+  }
+ ],
+ "credits.plain.systems": [
+  {
+   "who": "",
+   "text": "システム"
+  }
+ ],
+ "credits.plain.ui": [
+  {
+   "who": "",
+   "text": "インターフェース"
+  }
+ ],
+ "credits.plain.qa": [
+  {
+   "who": "",
+   "text": "テスト"
+  }
+ ],
+ "credits.plain.special-thanks": [
+  {
+   "who": "",
+   "text": "ありがとう"
+  }
+ ]
+}

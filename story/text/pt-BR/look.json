@@ -1,0 +1,2171 @@
+{
+ "look.keep.throne-empty": [
+  {
+   "who": "",
+   "text": "Um trono de obsidiana de encosto alto repousa no estrado empoeirado, com braços talhados frios ao toque."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Meu trono. Curioso... parecia ter o dobro da altura. Sentei ali por séculos e nunca notei como a pedra era dura."
+  }
+ ],
+ "look.keep.banner-torn": [
+  {
+   "who": "",
+   "text": "Um longo estandarte violeta pende rasgado ao meio, com os chifres prateados desfiados pela umidade."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Meu velho estandarte de guerra, corroído pelo tempo e pelas correntes de ar. Ainda bem — meu avental tem costura melhor mesmo."
+  }
+ ],
+ "look.keep.armour-rack": [
+  {
+   "who": "",
+   "text": "Dez armaduras negras idênticas estão aparafusadas num suporte de ferro, cada couraça forjada no mesmo molde rígido."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Um só tamanho para todos, pois só a minha estatura importava. Não admira que ninguém ficasse dentro delas."
+  }
+ ],
+ "look.keep.long-kitchen-table": [
+  {
+   "who": "",
+   "text": "Uma mesa de carvalho marcada para sessenta pessoas se estende pela cozinha do porão, vazia exceto por tigelas frias."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Sessenta lugares, e nunca fiz uma refeição sequer aqui embaixo. Hoje cinco cadeiras no Solar do Nabo parecem mais cheias que todo este salão."
+  }
+ ],
+ "look.keep.war-map-table": [
+  {
+   "who": "",
+   "text": "Uma imensa mesa de ardósia gravada com reinos conquistados. Num canto empoeirado há um pequeno vale verde carimbado com \"SEM VALOR\"."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "\"Sem valor\"?! Hmph! Claramente meus antigos cartógrafos nunca provaram uma Torta de Mel nem viram uma rede de canais decente!"
+  }
+ ],
+ "look.keep.brazier-cold": [
+  {
+   "who": "",
+   "text": "Um imponente braseiro de ferro negro jaz sufocado de cinzas cinzentas, frio há cem invernos."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Carvão morto e ferro. As gaiolas de brasa da Ember aquecem com o dobro de limpeza — e ninguém nunca se reuniu em volta deste para conversar."
+  }
+ ],
+ "look.keep.portrait-frame-empty": [
+  {
+   "who": "",
+   "text": "Uma moldura dourada encosta na parede, com a tela arrancada e uma placa de latão escurecida abaixo: \"IMPERATRIZ ARABELLA\"."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Moldura vazia, nome pesado. Ótimo — eu detestava posar imóvel para pintores da corte mesmo. Nunca acertavam os chifres."
+  }
+ ],
+ "look.keep.candelabra": [
+  {
+   "who": "",
+   "text": "Um alto candelabro de ferro ergue-se imóvel sob rios espessos de cera pálida empoçados pelas lajes."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Sebo desperdiçado, queimando num salão vazio para ninguém. A única lanterna partilhada da Lumi envergonha dez desses."
+  }
+ ],
+ "look.vault.workbench-abandoned": [
+  [
+   {
+    "who": "",
+    "text": "Uma pequena bancada de carvalho chamuscada fica escondida atrás de caixotes altos de latão — a primeiríssima bancada da Ember."
+   },
+   {
+    "who": "Arabella",
+    "face": "sadness",
+    "text": "Menor que a bancada da forja lá em cima, sulcada fundo pela lima de uma aprendiz. Ela começou aqui muito antes de fugir."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Uma pequena bancada de carvalho chamuscada fica escondida atrás de caixotes altos de latão — a primeiríssima bancada da Ember."
+   },
+   {
+    "who": "Ember",
+    "face": "blush",
+    "text": "Uau, esqueci que essa velharia ainda estava aqui! Montei minha primeira válvula de alavanca nessa tábua quando mal alcançava a morsa."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Encaixes firmes, perna torta. Claramente suas tolerâncias melhoraram depois que eu apareci."
+   }
+  ]
+ ],
+ "look.vault.blueprint-wall": [
+  [
+   {
+    "who": "",
+    "text": "Uma parede inteira de alvenaria está coberta de projetos brilhantes em latão — cada folha carimbada com \"REPROVADO\" em tinta vermelha viva."
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "Cada carimbo traz a própria caligrafia dela! Ninguém em Copperfall rejeitou isto — ela se julgou antes que outro pudesse."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Uma parede inteira de alvenaria está coberta de projetos brilhantes em latão — cada folha carimbada com \"REPROVADO\" em tinta vermelha viva."
+   },
+   {
+    "who": "Ember",
+    "face": "sadness",
+    "text": "Heh... eu mesma comprei esse carimbo vermelho. Achei que, se eu chamasse de sucata primeiro, Rivet não poderia."
+   },
+   {
+    "who": "Arabella",
+    "face": "determined",
+    "text": "Arranque metade disso da parede quando sairmos — aquela válvula de engrenagem dupla à esquerda é brilhante."
+   }
+  ]
+ ],
+ "look.vault.numbered-shelf": [
+  [
+   {
+    "who": "",
+    "text": "Prateleiras de ferro se estendem na penumbra, cada nicho numerado a giz em ordem, do 1 até o 98."
+   },
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "Noventa e oito nichos de começos reluzentes inacabados. Cinco anos escondendo genialidade atrás de uma tampa solta."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Prateleiras de ferro se estendem na penumbra, cada nicho numerado a giz em ordem, do 1 até o 98."
+   },
+   {
+    "who": "Ember",
+    "face": "worry",
+    "text": "Noventa e oito ideias pela metade... Acho que finalmente posso transformar tudo em peça de reposição pro vale, em vez de fantasmas."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Ótimo. Comece pelo nicho quarenta e dois — aquela carcaça de bomba pertence ao meu terraço sul."
+   }
+  ]
+ ],
+ "look.vault.spring-barrel": [
+  [
+   {
+    "who": "",
+    "text": "Um robusto barril de carvalho transborda de molas de aço de toda bitola, lubrificadas e à espera."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Bom aço temperado, sem um grão de ferrugem. Ela continuou lubrificando as peças mesmo jurando que tinha desistido."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Um robusto barril de carvalho transborda de molas de aço de toda bitola, lubrificadas e à espera."
+   },
+   {
+    "who": "Ember",
+    "face": "joy",
+    "text": "Ei, meu barril da sorte! Metade das entranhas de Sprocket saiu direto dessa tina!"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "E ainda assim você quase lançou uma em órbita durante a montagem. Cuidado com a tensão."
+   }
+  ]
+ ],
+ "look.vault.cooling-trough": [
+  [
+   {
+    "who": "",
+    "text": "Uma estreita calha de têmpera em pedra jaz seca como osso junto a uma chaminé fria, a borda tomada de crosta mineral."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Seca há tempos. Nada forjado aqui embaixo tocou água fria em anos."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Uma estreita calha de têmpera em pedra jaz seca como osso junto a uma chaminé fria, a borda tomada de crosta mineral."
+   },
+   {
+    "who": "Ember",
+    "face": "neutral",
+    "text": "Eu temperava protótipos aqui às três da manhã pra ninguém ouvir o chiado. É bom trabalhar lá em cima à luz do dia de novo."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Naturalmente — trabalhar no escuro arruína tanto as soldas quanto o horário do jantar."
+   }
+  ]
+ ],
+ "look.vault.first-doll": [
+  [
+   {
+    "who": "",
+    "text": "Sobre um pano de veludo repousa o Protótipo nº 1: uma pequena boneca mecânica de latão, bochechas pintadas e uma asa de cobre faltando."
+   },
+   {
+    "who": "Arabella",
+    "face": "sadness",
+    "text": "Número Um. Ela queria construir companhia muito antes de sonhar em criar Sprocket."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Sobre um pano de veludo repousa o Protótipo nº 1: uma pequena boneca mecânica de latão, bochechas pintadas e uma asa de cobre faltando."
+   },
+   {
+    "who": "Ember",
+    "face": "blush",
+    "text": "Ei, não ri não — fiz o nº 1 no meu primeiro mês sozinha depois de deixar Copperfall. Nunca consegui equilibrar a segunda asa."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Não estou rindo. Traga-o lá para cima depois — equilibramos essa asa em vinte minutos."
+   }
+  ]
+ ],
+ "look.shrine.drowned-lantern": [
+  [
+   {
+    "who": "",
+    "text": "Meio soterrada no lodo repousa uma velha lanterna de vigília em latão, vidro turvo e pavio afogado no frio há muito tempo."
+   },
+   {
+    "who": "Arabella",
+    "face": "sadness",
+    "text": "Uma lanterna de vigília que queimou até o silêncio. Jamais deixarei a da Lumi acabar assim."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Meio soterrada no lodo repousa uma velha lanterna de vigília em latão, vidro turvo e pavio afogado no frio há muito tempo."
+   },
+   {
+    "who": "Lumi",
+    "face": "sadness",
+    "text": "Ah... outra pessoa guardava a noite aqui antes de eu nascer. Que histórias será que ela carregava..."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Deixe-a descansar, Lumi. A nossa continua acesa — e não vai tomar mais nenhuma palavra sua."
+   }
+  ]
+ ],
+ "look.shrine.offering-bowl": [
+  [
+   {
+    "who": "",
+    "text": "Uma tigela rasa de pedra apara gotas límpidas da nascente. Flutuando lá dentro há uma pétala branca, fresca e intacta."
+   },
+   {
+    "who": "Arabella",
+    "face": "surprise",
+    "text": "Uma pétala fresca abaixo da comporta mais funda? Alguém ainda lembra de visitar — mesmo tendo esquecido o porquê."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Uma tigela rasa de pedra apara gotas límpidas da nascente. Flutuando lá dentro há uma pétala branca, fresca e intacta."
+   },
+   {
+    "who": "Lumi",
+    "face": "surprise",
+    "text": "Ah... uma pétala de flor-da-lua. Minha mão sabe dobrar o caule desse jeitinho, mas não me lembro de tê-la deixado aqui..."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Então deixe uma segunda esta noite, e escreva meu nome ao lado para que fique."
+   }
+  ]
+ ],
+ "look.shrine.stone-bench": [
+  [
+   {
+    "who": "",
+    "text": "Um banco estreito de calcário pálido exibe um desgaste fundo bem no centro, esculpido por alguém que se sentou ali noite após noite."
+   },
+   {
+    "who": "Arabella",
+    "face": "sadness",
+    "text": "Gasto e liso num único ponto. Sem espaço para dois — até agora."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Um banco estreito de calcário pálido exibe um desgaste fundo bem no centro, esculpido por alguém que se sentou ali noite após noite."
+   },
+   {
+    "who": "Lumi",
+    "face": "sleepy",
+    "text": "Que curiosa a familiaridade desta pedra... Meus ombros se lembram de encostar bem naquele pilar."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Levante-se — calcário úmido estraga as juntas. O degrau da minha varanda é muito melhor para sentar."
+   }
+  ]
+ ],
+ "look.shrine.mural-fragment": [
+  [
+   {
+    "who": "",
+    "text": "Sob o musgo descascado revela-se um afresco desbotado: uma pequena figura alada erguendo a primeira chama de vigília contra um muro de noite."
+   },
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "Tão pequena, segurando sozinha a escuridão de um vale inteiro. Corajosa feito uma tola — igualzinha a ela."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Sob o musgo descascado revela-se um afresco desbotado: uma pequena figura alada erguendo a primeira chama de vigília contra um muro de noite."
+   },
+   {
+    "who": "Lumi",
+    "face": "joy",
+    "text": "Que lindo... veja como as mãos dela estão firmes. Talvez eu nem estivesse com medo quando peguei a lamparina..."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Você teve coragem por dez. Mas, de agora em diante, dois pares de mãos a seguram."
+   }
+  ]
+ ],
+ "look.shrine.coral-pillar": [
+  [
+   {
+    "who": "",
+    "text": "Coral pálido de água doce escala uma coluna esculpida da cisterna, transformando velhos entalhes em delicada renda rosada."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Pedra e concha viva crescendo juntas na escuridão. Até uma ruína afogada se recusa a permanecer morta."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Coral pálido de água doce escala uma coluna esculpida da cisterna, transformando velhos entalhes em delicada renda rosada."
+   },
+   {
+    "who": "Lumi",
+    "face": "joy",
+    "text": "Ah... ouça bem e a água sussurra pelos buraquinhos. Parece uma velha canção de ninar..."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Hmph. Mera ressonância fluida em calcário poroso. ...Fique um instante, se quiser ouvir."
+   }
+  ]
+ ],
+ "look.shrine.first-lamp": [
+  [
+   {
+    "who": "",
+    "text": "Sobre o altar seco repousa a Primeira Lamparina, seu antigo bojo de latão gravado com dois pavios gêmeos feitos para arder juntos."
+   },
+   {
+    "who": "Arabella",
+    "face": "determined",
+    "text": "Dois pavios desde o princípio. Ninguém jamais deveria fazer vigília noturna sozinho."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Sobre o altar seco repousa a Primeira Lamparina, seu antigo bojo de latão gravado com dois pavios gêmeos feitos para arder juntos."
+   },
+   {
+    "who": "Lumi",
+    "face": "joy",
+    "text": "Duas tigelinhas para o óleo, lado a lado... Como fico feliz que você tenha descido até aqui comigo, Arabella."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "P-pare de ficar poética num porão úmido! Vamos subir para onde estão as estrelas."
+   }
+  ]
+ ],
+ "look.farm.scarecrow": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "early",
+   "text": "Um saco de palha num pau. Sentinela patético — vou pintar sobrancelhas mais severas nele."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "mid",
+   "text": "Alguém amarrou uma fita de dente-de-leão na gola dele quando não olhei. ...Deixe. Espanta os corvos."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "late",
+   "text": "Continua de guarda em toda estação, meio torto e profundamente respeitado pelo vale inteiro."
+  }
+ ],
+ "look.farm.crow": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "tag": "early",
+   "text": "Xô, ladrão emplumado! Encoste em uma Fruta-do-Sol e eu faço de você enfeite de chapéu!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "mid",
+   "text": "O mesmo corvo atrevido na minha cerca de novo. Pois bem — fique com os besouros, NÃO com o milho."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "late",
+   "text": "Agora ele me cumprimenta antes de furtar uma minhoca da vala. Até os corvos daqui respeitam hierarquia."
+  }
+ ],
+ "look.farm.frog": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "early",
+   "text": "Um sapo verde e gordo encarando o fundo da minha alma na vitória-régia. Anfíbio insolente."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "mid",
+   "text": "Sempre na mesmíssima pedra toda tarde. Suponho que nós dois apreciamos um lago bem cuidado."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "late",
+   "text": "Bom dia, velho sentinela. ...Ninguém me viu cumprimentando um sapo de lago."
+  }
+ ],
+ "look.farm.mailbox": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "tag": "early",
+   "text": "Uma caixa de madeira feita só para trazer decretos arrogantes do Conselho e palpites não solicitados."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "mid",
+   "text": "Agora é só troca de sementes, anéis de vedação e bilhetes com mel. Correspondência até tolerável."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "late",
+   "text": "Sempre tem um leve cheiro de mel de trevo, óleo de latão ou pétalas de geada. É a primeira coisa que olho de manhã."
+  }
+ ],
+ "look.farm.bench": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "early",
+   "text": "Um banco de madeira à beira do lago. Quem neste mundo tem tempo para sentar e ficar olhando a água?"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "mid",
+   "text": "Surpreendentemente confortável quando as tarefas da tarde acalmam. Cabem dois, se alguém insistir."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "late",
+   "text": "Meu canto favorito no Solar do Nabo — ainda mais quando alguém quieto se senta ao meu lado ao entardecer."
+  }
+ ],
+ "look.farm.pond": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "early",
+   "text": "Vinte e quatro quadrados de reservatório. Mal dá uma poça perto dos meus fossos de obsidiana."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "mid",
+   "text": "Aprofundado pelo antigo canal da Gruta e irrigando metade dos meus terraços. Agora sim, um reservatório respeitável."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "late",
+   "text": "Límpido o bastante para refletir cada estrela do céu de Lumi — e meu próprio reflexo, com chifres, asas e tudo."
+  }
+ ],
+ "look.farm.compost": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "early",
+   "text": "Três slimes úmidos transformando mato em adubo. Estritamente uma unidade industrial de processamento."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "mid",
+   "text": "Eles quicaram na minha bota de novo hoje cedo. Parem de chamá-los de fofos — são trabalhadores produtivos!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "late",
+   "text": "O melhor composto negro de dois reinos. Até jogo uma casca extra de nabo para eles quando Pip não está olhando."
+  }
+ ],
+ "look.farm.old-oak": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "early",
+   "text": "Um carvalho antigo inclinado sobre a encosta norte. Madeira decente, raízes teimosas."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "mid",
+   "text": "Boa sombra nas tardes escaldantes de verão. As raízes dele devem descer direto até a Trilha das Raízes."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "late",
+   "text": "Esta velha árvore viu o Solar vazio por anos. Agora guarda uma fazenda que enfim desperta todo amanhecer."
+  }
+ ],
+ "look.farm.lane": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "early",
+   "text": "A estrada oeste saindo das minhas terras rumo a quatro vizinhos intrometidos e um vendeiro careiro."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "mid",
+   "text": "Terra bem batida agora — cada pedra conhecida de tanto ir e voltar com tigelas de ensopado e lanternas."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "late",
+   "text": "Todo caminho que sai desta fazenda leva direto a alguém que guarda uma xícara quentinha para mim."
+  }
+ ],
+ "look.farm.windmill": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "early",
+   "text": "Velhas pás rangendo, paradas sobre os Degraus do Trevo. Alguém claramente negligenciou a manutenção."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "mid",
+   "text": "Girando firme e constante contra a brisa — farinha nos barris de Saffron e água nos degraus."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "late",
+   "text": "Consigo ouvir essas pás da minha varanda toda manhã. O melhor som do vale inteiro."
+  }
+ ],
+ "look.farm.shy-seed": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "stage-1",
+   "text": "Um torrão de terra comum no vaso de Pip. Estritamente uma amostra de solo, nada mais."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "tag": "stage-2",
+   "text": "Um brotinho verde furou a casca de terra durante a noite. Coisinha teimosa."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "stage-3",
+   "text": "Duas folhas vivas buscando meu parapeito mais ensolarado. Só a coloquei aqui para liberar a prateleira."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "stage-4",
+   "text": "Um caule escuro e ereto sustentando um botão violeta fechado. Levando o tempo que bem entende, como convém."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "stage-5",
+   "text": "Luz dourada espiando entre pétalas escuras — quase pronta para abrir. Eu não vou ficar encarando."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "stage-6",
+   "text": "Carranca da Arabella, brilhando em ouro puro até perceber meu olhar e se fechar num estalo. Flor absurda e perfeita."
+  }
+ ],
+ "look.farm.manor-door": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "tag": "early",
+   "text": "Uma portinha de chalé de madeira onde deveriam erguer-se portões imponentes de obsidiana. Humilhante."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "mid",
+   "text": "Boas tábuas de carvalho, dobradiças lubrificadas, lareira quente esperando lá dentro. Nem parece tão apertado quanto no primeiro dia."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "late",
+   "text": "Solar do Nabo. Minha porta, minha chaleira, meu lar — e sempre destrancada para quatro idiotas específicos."
+  }
+ ],
+ "look.farm.scowl": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "tag": "early",
+   "text": "Uma fileira inteira de botões violeta insolentes se fechando no instante em que me aproximo. Disciplina deplorável."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "mid",
+   "text": "Cada flor se dobrou inteira antes mesmo de minha sombra cruzar o canteiro. Pirraça botânica ridícula."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "late",
+   "text": "Meio fechadas assim que me viro, brilhando em ouro no instante em que desvio o olhar. Pip me conhecia bem demais."
+  }
+ ],
+ "look.sign": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "new",
+   "text": "Tinta fresca, prego torto e DOIS \"O\"s em \"Groove\". Pip está morrendo de medo — deixe aí, tem personalidade."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "ordinary",
+   "text": "\"Arabella Fairy Groove\". Ainda meio torta, ainda orgulhosamente escrita errado e, por algum motivo, impossível imaginar de outro jeito."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "snow",
+   "text": "A neve forma um filete certinho na tábua de cima, deixando os dois \"O\"s pintados brilhando nítidos sobre a estrada."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "visitor",
+   "text": "Vá em frente, estranhe a grafia, viajante — sim, dois \"O\"s, e sim, a Imperatriz dos Nabos ratificou pessoalmente."
+  }
+ ],
+ "look.orchard.old-tree": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "bare",
+   "text": "Galhos escuros e retorcidos contra o frio. Uma velha soberana teimosa esperando o gelo passar."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "leaf",
+   "text": "Folhas verdes espessas e flores rosadas zumbindo de abelhas. Belo vigor de Primavera."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "fruit",
+   "text": "Maçãs vermelhas pesadas vergando cada galho até a minha cesta. ISSO sim é um tributo decente."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "snow",
+   "text": "Neve alva repousando em cada forquilha de musgo. Serena, antiga e imperturbável diante do Inverno."
+  }
+ ],
+ "look.farm.laundry-line": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "tag": "early",
+   "text": "Uma imperatriz demônio prendendo os próprios aventais sujos de lama num barbante feito criada. Inadmissível."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "mid",
+   "text": "Linho limpo estalando seco na brisa do terraço. …Tem um cheiro estranhamente bom de trevo e sol."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "late",
+   "text": "Meus aventais de trabalho, um pano de prato extra e o cachecol emprestado de Pip secando lado a lado. Bem ajeitado."
+  }
+ ],
+ "look.farm.wheelbarrow": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "early",
+   "text": "Uma roda de madeira e dois cabos lascados. Longe de ser uma biga imperial de guerra, mas carrega terra."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "mid",
+   "text": "Ember lubrificou o eixo e reforçou a caçamba. Roda mais macio que metade das carroças da cidade."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "late",
+   "text": "Ainda cheirando a terra fértil e nabos maduros — este velho carrinho carregou metade do Solar do Nabo nas costas."
+  }
+ ],
+ "look.farm.bees": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "tag": "early",
+   "text": "Operárias minúsculas e armadas rondando meu trevo. Deixem meus chifres em paz e manteremos uma trégua."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "mid",
+   "text": "Pequenas trabalhadoras disciplinadas: zero queixas, turnos pontuais e mel dourado puro toda manhã."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "late",
+   "text": "Nem zumbem mais alto quando levanto a tampa. Saffron diz que abelhas reconhecem uma mão firme."
+  }
+ ],
+ "look.farm.butterfly": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "early",
+   "text": "Pare de esvoaçar perto do meu rosto, fiapo fútil de pólen! Minhas asas não têm nada a ver com as suas!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "mid",
+   "text": "Pousou bem no cabo da minha foice e não quis sair. Criaturinha audaz… respeito ousadia."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "late",
+   "text": "Vagando preguiçosa pelo campo compartilhado como se fosse dona da tarde. Vá em frente… há flores de sobra."
+  }
+ ],
+ "look.farm.dressing": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "tag": "spring",
+   "text": "QUEM pendurou guirlandas de margaridas no meu beiral durante a noite?! Pip!! Você não pode emboscar meu telhado com a Primavera!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "spring",
+   "text": "Fitas frescas do prado tremulando na varanda do Solar outra vez. …Pois bem, alegram a madeira. Deixe aí."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "summer",
+   "text": "Amuletos solares de cobre e tranças de pimenta seca no meu corrimão? Obra de Ember — nem sequer bateu!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "summer",
+   "text": "Os sinos de vento de latão de Ember cantam no calor do Verão. Espantam os corvos e destacam bem no carvalho escuro."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "autumn",
+   "text": "Lanternas estreladas de papel e folhas âmbar prensadas na minha varanda? Lumi deve ter passado flutuando depois da meia-noite."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "autumn",
+   "text": "As guirlandas de Outono de Lumi reluzem no crepúsculo pela escada. Fazem voltar para casa ao anoitecer parecer acolhedor."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "tag": "winter",
+   "text": "Ramos de pinheiro prateado e sinos de vidro gelado amarrados com capricho na minha janela? E Bramble dizia detestar firulas!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "winter",
+   "text": "O acabamento de Inverno de Bramble brilha no meu beiral. Nem um nó torto… jamais ousaria tirá-lo."
+  }
+ ],
+ "look.groove.fifth-chair": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Cinco cadeiras firmes alinhadas ao redor da minha mesa — o meu lugar bem no meio dos quatro."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Engraçado como quatro cadeiras pareciam certas antes, e agora qualquer coisa menos de cinco parece meio vazia."
+  }
+ ],
+ "look.groove.kettle": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Uma chaleira pesada de cobre chiando baixo no fogão, sempre mantida morna para qualquer visita inesperada."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Bramble me ensinou o ponto exato da infusão, e Saffron deixou mel bem ao lado. Nunca mais esfria."
+  }
+ ],
+ "look.groove.scowl-vase": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Três hastes de Carranca da Arabella numa jarra de barro — e cada pétala se fechou no instante em que entrei!"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Um brilho dourado espiando pelo canto do olho sempre que viro o rosto. Presente ridículo e teimoso."
+  }
+ ],
+ "look.groove.midwinter-wreath": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Uma coroa de pinheiro e Flores-de-Geada cristalinas sobre a lareira do Solar, fria o bastante para durar o ano inteiro."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Bramble a trançou na manhã do solstício dizendo que só tinha sobras de poda. Naturalmente, pendurei no lugar de honra."
+  }
+ ],
+ "look.groove.long-table": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Carvalho largo, esfregado de ponta a ponta — firme para quatro panelas de ensopado, duas travessas de torta e cinco pares de cotovelos."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Cada arranhão na borda pertence a um jantar em que ninguém foi embora antes da meia-noite."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Antes eu governava um salão de pedra com sessenta lugares e comia sozinha. Esta mesa é duas vezes mais grandiosa."
+  }
+ ],
+ "look.home.saffron-oven": [
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Forno de arco de tijolos feito para manter o calor firme até o amanhecer. Alvenaria respeitável... melhor que as cozinhas do meu antigo palácio."
+   },
+   {
+    "who": "Saffron",
+    "face": "joy",
+    "text": "Construí com o avô do Barnaby! É só manter as cinzas varridas que nunca queima o fundo de uma massa."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "A porta de ferro ainda irradia calor suficiente para secar uma capa encharcada em três minutos cravados."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(Ficar a dois passos destes tijolos lembra suspeitosamente sentar junto à forja de Ember, só que com cheiro de canela.)"
+   }
+  ]
+ ],
+ "look.home.saffron-dough-board": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Tábua de bordo gasta e lisa no centro após vinte anos sovando fornadas matinais."
+   },
+   {
+    "who": "Saffron",
+    "face": "joy",
+    "text": "Melhor exercício do vale, querida. Tente sovar massa de centeio às cinco da manhã e me diga se padaria é trabalho leve!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Nem uma farpa nos veios, e polvilhada com tanta precisão que daria para traçar planos de batalha na farinha."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "(...Embora Saffron provavelmente assasse meus planos de batalha em pãezinhos de jantar.)"
+   }
+  ]
+ ],
+ "look.home.saffron-flour-sack": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Sacos grossos e alvejados de grão moído do vale, empilhados alto o bastante para barricar uma porta."
+   },
+   {
+    "who": "Saffron",
+    "face": "joy",
+    "text": "Metade veio do moinho depois que você e Pip remendaram as velas! A melhor moagem em anos."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Barbante firme de cânhamo com nó de moleiro impecável. Sem umidade, sem carunchos — disciplina de estoque adequada."
+   }
+  ]
+ ],
+ "look.home.saffron-bread-rack": [
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Três prateleiras de crostas douradas esfriando em fileiras militares impecáveis. Ao menos alguém aqui entende de formação."
+   },
+   {
+    "who": "Saffron",
+    "face": "joy",
+    "text": "Vá lá, dê umas batidinhas no fundo daquele pão redondo — se soar oco, já está no ponto da manteiga!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "A padaria inteira cheira a trigo tostado e vapor de trevo. Profundamente injusto com quem tenta manter a dieta."
+   }
+  ]
+ ],
+ "look.home.saffron-honey-pot": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Pote de cerâmica vitrificada transbordando mel espesso de trevo âmbar — ainda morno do sol da tarde."
+   },
+   {
+    "who": "Saffron",
+    "face": "joy",
+    "text": "Esse é o pote das colmeias do pomar! Desde que você limpou os espinheiros, as abelhas não param de se exibir."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Um pegador de madeira repousa na borda, reluzindo em ouro vivo. Contrabando perigoso se Pip avistar."
+   }
+  ]
+ ],
+ "look.home.saffron-cake": [
+  [
+   {
+    "who": "Arabella",
+    "face": "surprise",
+    "text": "Um bolo de mel com especiarias esfriando sob uma redoma de vidro — com uma etiquetinha levando minhas próprias iniciais."
+   },
+   {
+    "who": "Saffron",
+    "face": "joy",
+    "text": "Guarde a bolsa, querida. Esse nunca entra no caderno. Vizinhos não pagam por ensaio de aniversário."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "E-eu insisto em acertar minhas contas! ...Embrulhe metade, então. Estritamente para não ressecar no seu balcão!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "O bolo pelo qual ela se recusa a aceitar um único cobre. Francamente, essa mulher conduz a gentileza como uma emboscada."
+   },
+   {
+    "who": "Saffron",
+    "face": "joy",
+    "text": "Leve uma fatia para o chá em casa, Arabella. Você está com cara de quem pulou o almoço de novo."
+   }
+  ]
+ ],
+ "look.home.vesper-still": [
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Alambique de cobre martelado, polido a ponto de eu conferir meus chifres no reflexo. Ofício alquímico impressionante."
+   },
+   {
+    "who": "Vesper",
+    "face": "joy",
+    "text": "Ember soldou a junta do pescoço de cisne no inverno passado. Não escapa nem um fio de vapor agora."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Ritmo constante de gotas — uma pérola límpida a cada dois segundos. Quase hipnótico se ficar perto demais."
+   }
+  ]
+ ],
+ "look.home.vesper-cask": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Barris de carvalho tostado com datas e notas de safra escritas a giz nas aduelas."
+   },
+   {
+    "who": "Vesper",
+    "face": "smug",
+    "text": "Frutas de outono precisam de escuro silencioso e três estações de paciência. Bem parecido com confiar em uma nova vizinha."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Hmph. Guarde suas metáforas botânicas dentro dos barris, Vesper."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Aros de ferro cravados sem nenhum vazamento. Boa disciplina de adega — até meus antigos vinhateiros aprovariam."
+   }
+  ]
+ ],
+ "look.home.vesper-glass-rack": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Fileiras de frascos esguios pendurados de cabeça para baixo para secar, tilintando suave quando uma carroça passa lá fora."
+   },
+   {
+    "who": "Vesper",
+    "face": "neutral",
+    "text": "Vidro impecável é metade do remédio. Um único grão de poeira arruína um tônico límpido."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Cada rolha ordenada pelo diâmetro do gargalo, da esquerda para a direita. Uma visão capaz de acalmar uma enxaqueca imperial."
+   }
+  ]
+ ],
+ "look.home.vesper-grape-basket": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Cesto fundo de vime repleto de uvas escuras e orvalhadas do vale, ainda cobertas pela névoa pálida da manhã."
+   },
+   {
+    "who": "Vesper",
+    "face": "joy",
+    "text": "Colhidas logo após o primeiro toque do frio — isso concentra a doçura sem deixá-las azedas."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Cascas firmes, sem cabos partidos. (...Espere — eu acabei de pegar uma para testar a acidez? Estritamente controle de qualidade.)"
+   }
+  ]
+ ],
+ "look.home.vesper-flask": [
+  [
+   {
+    "who": "Arabella",
+    "face": "surprise",
+    "text": "Um frasco alto e arrolhado com licor violeta-pálido que reflete a lamparina como água ao crepúsculo."
+   },
+   {
+    "who": "Vesper",
+    "face": "joy",
+    "text": "Uma infusão experimental de casca de Sino-Noturno e mel silvestre. Sem álcool — apenas alivia ombros teimosos."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Rotulado em caligrafia fina: 'Para Depois de Dias Longos.' Não tenho necessidade alguma de licores calmantes. (...Quase nenhuma.)"
+   }
+  ]
+ ],
+ "look.home.vesper-press": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Prensa pesada de fuso de ferro parafusada direto no assoalho, manchada de roxo escuro nas ripas de carvalho."
+   },
+   {
+    "who": "Vesper",
+    "face": "neutral",
+    "text": "Giros lentos, pressão constante. Se apressar a manivela, as sementes racham e amargam."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Alavanca sólida nessa barra transversal. Daria para esmagar placas de armadura nisso aqui se acabassem as uvas."
+   }
+  ]
+ ],
+ "look.home.nerine-pigeonholes": [
+  [
+   {
+    "who": "Arabella",
+    "face": "surprise",
+    "text": "Uma parede de escaninhos de madeira — e o marcado 'Solar do Nabo' está mais abarrotado que metade da vila somada."
+   },
+   {
+    "who": "Nerine",
+    "face": "joy",
+    "text": "Tive que mudar você para um escaninho duplo nesta primavera! Entre as fadas e Copperfall, sua caixa nunca fica vazia!"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "C-correspondência não solicitada!! Um verdadeiro transtorno administrativo! (...Nem ouse diminuir meu escaninho de volta.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Até o de Barnaby só tem faturas. O meu tem trevos prensados, arruelas de latão e uma advertência borrada do Conselho."
+   },
+   {
+    "who": "Nerine",
+    "face": "smug",
+    "text": "A caixa de correio mais querida de toda a minha rota, Vossa Majestade. Admita!"
+   }
+  ]
+ ],
+ "look.home.nerine-mailbag": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Bolsa gasta de couro de sela, remendada duas vezes nos cantos e com leve cheiro de chuva e lacre de cera."
+   },
+   {
+    "who": "Nerine",
+    "face": "joy",
+    "text": "Carregou cada carta do vale sob neve e granizo! Alça leve, fivela de latão — nunca derrubou um pacote sequer!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "A tira da fivela está bem engraxada para abrir com uma só mão em pleno voo. Equipamento de mensageira sensato."
+   }
+  ]
+ ],
+ "look.home.nerine-scales": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Balança minúscula de latão com pesos graduados até o de uma única pena seca."
+   },
+   {
+    "who": "Nerine",
+    "face": "joy",
+    "text": "Tem que pesar justo os pacotes da passagem! Mas nunca cobro a mais quando Pip enfia uma pedrinha numa carta."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Nivelada no zero com perfeição. Fica claro que Nerine confere seus contrapesos bem mais do que o Conselho."
+   }
+  ]
+ ],
+ "look.home.nerine-parcel": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Um embrulho de papel pardo amarrado em barbante firme de cânhamo, chacoalhando suspeitamente como conexões de cobre soltas.",
+    "after": "ember_07"
+   },
+   {
+    "who": "Nerine",
+    "face": "joy",
+    "text": "Sobe para a forja de Rivet antes do pôr do sol — a menos que Sprocket tente trocar por um nabo de novo!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Dobras impecáveis no papel de embrulho e barbante com nó duplo. Disciplina de empacotamento aceitável."
+   }
+  ]
+ ],
+ "look.home.nerine-stamp": [
+  [
+   {
+    "who": "Arabella",
+    "face": "surprise",
+    "text": "Um carimbo postal entalhado junto à almofada violeta-escura — uma pequena folha de nabo cercada por asas."
+   },
+   {
+    "who": "Nerine",
+    "face": "joy",
+    "text": "Mandei gravar um selo novo de latão depois que o Groove abriu! Agora toda carta que sai do vale leva nossa marca!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Gravação nítida, almofada limpa. Muito mais elegante que o leão de cera pomposo do Conselho das Fadas."
+   }
+  ]
+ ],
+ "look.home.nerine-letters": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Uma pilha arrumada de envelopes de saída amarrada com barbante azul, aguardando a carroça matinal da passagem."
+   },
+   {
+    "who": "Nerine",
+    "face": "joy",
+    "text": "Metade é o pessoal escrevendo para casa para se gabar da colheita do vale. O movimento está bombando!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Cera vermelha, linha verde e até uma engrenagem carimbada numa aba. Dá para saber quem escreveu cada carta sem ler o nome."
+   }
+  ]
+ ],
+ "look.home.rivet-anvil": [
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Cento e trinta quilos de aço de forja marcado, preso a um cepo de carvalho — amassado só por trabalho honesto."
+   },
+   {
+    "who": "Rivet",
+    "face": "neutral",
+    "text": "Soa firme em dó sustenido quando o chifre leva golpe limpo. Sobreviveu a três mestres da guilda. Vai sobreviver a mim."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Brilhando como espelho na face de trabalho. Uma bigorna decente impõe mais respeito que metade dos tronos que já vi."
+   }
+  ]
+ ],
+ "look.home.rivet-tool-rack": [
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Tenazes, martelos e talhadeiras pendurados em rígida ordem de tamanho, sem um único ponto de ferrugem."
+   },
+   {
+    "who": "Rivet",
+    "face": "neutral",
+    "text": "Ferreiro que procura martelo no escuro perde a têmpera. Devolva para o gancho certo."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Cada cabo escurecido de óleo de linhaça e suor. Zero ornamento, pura utilidade. Eu aprovo."
+   }
+  ]
+ ],
+ "look.home.rivet-furnace": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Uma fornalha de pedra a carvão brilhando em laranja-cereja no núcleo, rugindo baixo atrás dos registros de ferro."
+   },
+   {
+    "who": "Rivet",
+    "face": "neutral",
+    "text": "Tiragem firme mantém o latão limpo. Quente demais, corrói. Frio demais, a junta mente para você."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "O calor bate como à beira das Marcas de Brasa, só que cheirando a carvão honesto em vez de enxofre."
+   }
+  ]
+ ],
+ "look.home.rivet-gearbox": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Uma carcaça aberta de transmissão de latão, desmontada até os dentes cônicos para inspeção."
+   },
+   {
+    "who": "Rivet",
+    "face": "neutral",
+    "text": "O guincho do portão da passagem espanou um dente na geada. Estou usinando um pinhão de bronze antes do anoitecer."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Olhe esse chanfro na borda da engrenagem — limpo a ponto de fazer Ember assobiar entre os dentes."
+   }
+  ]
+ ],
+ "look.home.rivet-workbench": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Prancha espessa de madeira riscada por limas, limalhas de latão e desenhos de tolerância feitos a giz.",
+    "after": "ember_09"
+   },
+   {
+    "who": "Rivet",
+    "face": "smug",
+    "text": "Aquele esboço a giz no canto? Cópia da folga da válvula da sua Bomba Lunar. A guilda está estudando."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Hmph. Que estudem. Diga-lhes que o segredo é um calço de dois milímetros e gritar com juízes."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Morsa pesada de ferro parafusada rente ao canto da frente — sem uma folga sequer no fuso."
+   }
+  ]
+ ],
+ "look.home.rivet-guild-bell": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Um sino espesso de bronze fundido ao lado da porta, com a corda desfiada e lisa pelo atrito de palmas calejadas."
+   },
+   {
+    "who": "Rivet",
+    "face": "smug",
+    "text": "Um toque para troca de turno. Dois para tempestade na passagem. Três se um aprendiz derrubar a tenaz na tina de têmpera."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Borda sólida de bronze sem nenhuma fissura. Um golpe limpo faria as xícaras tremerem até lá na praça."
+   }
+  ]
+ ],
+ "look.home.maris-desk": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Escrivaninha larga de nogueira soterrada sob conhecimentos de carga, pesos de latão e maços bem amarrados com barbante."
+   },
+   {
+    "who": "Maris",
+    "face": "joy",
+    "text": "Parece bagunça para quem é de fora, mas acho qualquer fatura de seis invernos atrás em cinco segundos cravados!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Posicionada de frente para a janela da praça para que nenhuma carroça passe por Copperfall sem registro. Assento tático."
+   }
+  ]
+ ],
+ "look.home.maris-ledger": [
+  [
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "O Registro Oficial de Exílio do Conselho das Fadas — e ao lado do meu nome há uma coluna a tinta chamada 'Progresso'."
+   },
+   {
+    "who": "Maris",
+    "face": "joy",
+    "text": "Ah, não me fuzile! O Conselho mandou o formulário! Veja o que anotei ali: 'Abriu canais, consertou bomba, apavorou escrivães.'"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "H-hmph!! Acrescente 'logística superior de hortaliças de raiz' logo abaixo antes de fechar o trimestre, mercadora insolente!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "A coluna 'Progresso' ao lado do meu nome ficou sem margem e transbordou para dois bilhetes presos com alfinete."
+   },
+   {
+    "who": "Maris",
+    "face": "smug",
+    "text": "A exilada de melhor desempenho na história da guilda, Arabella. Metade da cidade quer saber se o Conselho tem outras sobrando!"
+   }
+  ]
+ ],
+ "look.home.maris-compass": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Uma bússola pesada de agrimensor em latão, guardada num estojo de mogno forrado de veludo."
+   },
+   {
+    "who": "Maris",
+    "face": "neutral",
+    "text": "Usei para traçar os marcos da passagem quando a estrada ainda era só lama e preces."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "A agulha firma no norte exato sem um tremor. Instrumento útil — muito mais estável que a política do Conselho."
+   }
+  ]
+ ],
+ "look.home.maris-chair": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Cadeira de couro de encosto alto, rangendo de leve após anos reclinada vencendo mercadores teimosos pelo cansaço."
+   },
+   {
+    "who": "Maris",
+    "face": "smug",
+    "text": "Regra número um da pechincha: quem tem a cadeira mais confortável fica com o último cobre."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Macia demais para os padrões de postura imperial... embora eu reconheça seu mérito tático em negociações longas."
+   }
+  ]
+ ],
+ "look.home.maris-inkpot": [
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Um tinteiro baixo de vidro lapidado com base pesada de latão, para que murros furiosos na mesa não o derrubem."
+   },
+   {
+    "who": "Maris",
+    "face": "joy",
+    "text": "Aprendi essa lição depois de uma briga de pedágio no Ano Quatro! Nem uma gota derramada desde então."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Cheio de tinta ferrogálica preta que seca de vez. Ótima tinta para contratos dos quais ninguém tem permissão de escapar."
+   }
+  ]
+ ],
+ "look.home.maris-cabinet": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Arquivo alto e trancado, com molduras de latão alinhadas ao longo de doze gavetas estreitas."
+   },
+   {
+    "who": "Maris",
+    "face": "smug",
+    "text": "Escrituras, aluguéis de barracas, pedágios da ponte e uma gaveta exclusiva para cartas furiosas do Conselho das Fadas."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "A gaveta de baixo está entalada meio dedo aberta, cheia de pergaminhos de lacre vermelho. De quem será a culpa?"
+   }
+  ]
+ ],
+ "look.home.chime-bed": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Uma cama estreita coberta de colcha bem sob o beiral, empilhada com lã macia de retalhos."
+   },
+   {
+    "who": "Chime",
+    "face": "joy",
+    "text": "O melhor canto do sótão! Quando a neve bate nas telhas lá em cima, parece o som de cem escapes de relógio!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Arrumada com esmero, com um pequeno despertador de latão na cabeceira — marcado cedo demais, mesmo para um ferreiro."
+   }
+  ]
+ ],
+ "look.home.chime-chimes": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Tubos finos de bronze suspensos junto à janela do sótão, soprando um suave acorde pentatônico na brisa."
+   },
+   {
+    "who": "Chime",
+    "face": "joy",
+    "text": "Afinei para o vento norte tocar uma quinta quente — avisa que a geada vem antes mesmo de o termômetro cair!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Ressonância limpa e suave, sem nenhum harmônico áspero. Quase me faz esquecer o barulho da rua lá embaixo."
+   }
+  ]
+ ],
+ "look.home.chime-stool": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Um banco alto de relojoeiro de três pés, com o apoio dos pés polido de tanto uso."
+   },
+   {
+    "who": "Chime",
+    "face": "joy",
+    "text": "Três pés nunca bambeiam, nem no assoalho torto do sótão! Sente um minutinho se quiser — só cuidado com a bandeja de rubis!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Na altura exata para apoiar os dois cotovelos retos na bancada. Trabalho artesanal prático."
+   }
+  ]
+ ],
+ "look.home.chime-toolbox": [
+  [
+   {
+    "who": "Arabella",
+    "face": "surprise",
+    "text": "Um estojo de nogueira forrado de feltro verde, com pinças, lupas e chaves mais finas que agulhas de costura."
+   },
+   {
+    "who": "Chime",
+    "face": "joy",
+    "text": "Uma vez perdi uma mola espiral nas frestas do chão e passei duas noites caçando com um ímã e uma vela!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Cada chavinha presa em seu próprio clipe de latão. Faz minha foice crescente parecer um aríete de cerco perto disso."
+   }
+  ]
+ ],
+ "look.home.chime-lamp": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Uma luminária de mesa em latão com cúpula e lente condensadora que projeta um círculo nítido de luz dourada."
+   },
+   {
+    "who": "Chime",
+    "face": "joy",
+    "text": "Foca a chama direto no balanço do relógio sem ofuscar os olhos à meia-noite."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Luz morna e firme, sem piscar. Lumi provavelmente choraria de alegria ao ver uma lente lapidada com tanta perfeição."
+   }
+  ]
+ ],
+ "look.home.chime-music-box": [
+  [
+   {
+    "who": "Arabella",
+    "face": "surprise",
+    "text": "Uma caixinha de cedro com pinos de latão no peitoril — quando Chime gira a chave, uma melodia suave e familiar flutua pelo sótão."
+   },
+   {
+    "who": "Chime",
+    "face": "joy",
+    "text": "Ah, você reconheceu? Montei o cilindro com o som que as comportas do vale murmuram ao anoitecer — e pus um balanço dos sinos da aurora!"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "(...Espere. Essa é a melodia que ecoa antes de eu acordar toda manhã. Por que um punhado de dentes de latão parece lar?)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "O pequeno tambor de latão gira devagar, dedilhando o tema do próprio vale, nota por nota cintilante."
+   },
+   {
+    "who": "Chime",
+    "face": "joy",
+    "text": "Sempre que a passagem fica barulhenta, dou duas voltas na chave e tudo volta direitinho ao compasso."
+   }
+  ]
+ ],
+ "look.farm.puddle": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Água da chuva empoçada no sulco da carroça bem em frente ao meu portão. Nivelamento imperfeito — preciso jogar cascalho antes do anoitecer."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "(Ainda assim… meus chifres ficam notavelmente afiados refletidos contra as nuvens cinzentas.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Um espelho límpido de céu encaixado entre dois paralelepípedos enlameados. Contorne com elegância, sem respingar.",
+    "after": "ember_07"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "(…Embora Sprocket tenha passado bem pelo meio de propósito há cinco minutos só para ver as ondinhas.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "surprise",
+    "text": "Um pardal acabou de pular ali dentro, espirrou água para todo lado e me encarou como se fosse dono da servidão de drenagem."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Ave insolente. No próximo dia seco, vou nivelar esse sulco."
+   }
+  ]
+ ],
+ "look.farm.snow-drift": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Neve compactada pelo vento até a altura do joelho contra a estaca da cerca, limpa como mármore esculpido."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Hmph. Ao menos o inverno entende de linhas arquitetônicas precisas — mesmo insistindo em soterrar a tranca do meu portão."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Neve fofa e fresca, sem uma única pegada sobre a crista. Intocada, silenciosa, de um brilho ofuscante."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(Eu NÃO vou cutucar com a ponta da bota só para ouvir o estalinho. …Só uma cutucada. Estritamente para testar a profundidade.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Bramble afirma que dá para saber de onde o vento vai soprar amanhã pela curva no topo de um monte de neve."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "O meu se curva direto para o galpão de lenha, o que só me diz que preciso de mais uma braçada de bétula seca."
+   }
+  ]
+ ],
+ "look.farm.leaf-pile": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Um monte na altura da cintura de folhas secas do pomar, douradas e carmesim, varridas com capricho à beira da trilha."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(NÃO olhe para isso desse jeito. Uma Imperatriz exilada NÃO sai correndo para mergulhar em folhas secas — mesmo que faça um estalo extraordinário.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Boa cobertura seca para proteger as raízes no inverno. Material puramente agrícola de compostagem."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(…Espere. Pip está olhando? Barnaby está na estrada? Ninguém está vendo. …Não! Mantenha a compostura imperial! Só dê um chutinho na borda.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "Suspeitosamente fundo, suspeitosamente macio, e com cheiro de casca de canela e sol de outono."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(Se alguém perguntar por que há uma folha de bordo presa atrás do meu chifre esquerdo, foi o vento que soprou! Fim do inquérito!)"
+   }
+  ]
+ ],
+ "look.farm.manor-night": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Uma luz âmbar e quente se derramando sobre a geada pela janela da minha própria cozinha."
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "(Por trezentos anos, cada janela atrás de mim pertencia a salões de pedra que nunca se aqueciam. Esta aqui brilha de verdade.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Fumaça subindo fina e reta da chaminé rumo ao céu limpo e escuro. A chaleira ainda canta lá dentro."
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "(Dá para ver a lamparina do Solar do Nabo lá da ponte de baixo. Curioso como uma casa pode ser tão pequena e ainda assim segurar a noite inteira.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Quatro vidraças acesas, duas sombras de ervas secando no peitoril e o degrau da varanda esperando quieto no escuro."
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "(Lar. …Diga só uma vez na sua cabeça, onde ninguém possa ouvir. Lar.)"
+   }
+  ]
+ ],
+ "look.ember.greenhouse": [
+  [
+   {
+    "who": "Arabella",
+    "text": "Estufas frias de vidro ligadas direto à chaminé da forja para aproveitar o calor. Engenharia esperta—mesmo com o vidro cheio de marcas de dedo.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "(Pimentas-de-Fogo e Cebolas-de-Cobre crescendo em puro cascalho... Será que ela repararia se eu estudasse o traçado dos canos?)",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "text": "Quente o bastante sob esses vidros para assar castanha, só com a exaustão da forja da Ember. Não admira que nunca lhe falte tempero para o ensopado.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "look.bramble.doorstep": [
+  [
+   {
+    "who": "Bramble",
+    "text": "Minha encosta não tem nada para você antes da geada, Demônio. Cuide dos seus nabos lá embaixo.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Hospitalidade calorosa como sempre. Fique com seu terraço vazio — eu estava só conferindo a altitude!",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Está gastando bom couro de bota subindo até aqui antes do inverno.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Humf. Quando o frio chegar e você quiser uma vizinha com fogo, lembre quem veio primeiro à sua porta.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Sol demais nessas lajes. Fique dois passos à esquerda — você faz uma sombra decente.",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "Sou uma Imperatriz Demônio deposta, NÃO um guarda-sol portátil!",
+    "face": "anger"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Chá gelado fica melhor quando o vale está quente. Não, ainda não vou oferecer uma xícara.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Eu não pedi essa sua água gelada! Bom dia!",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Continua viva lá embaixo, então. Eu meio que esperava as ervas daninhas vencerem.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "Meus sulcos estão impecáveis e minha foice afiada. Prepare-se para o inverno, Fada da Geada.",
+    "face": "smug"
+   }
+  ]
+ ],
+ "look.bramble.indoors": [
+  [
+   {
+    "who": "Bramble",
+    "text": "Feche a porta, Demônio. Depressa. Está deixando a primavera entrar.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "É uma brisa perfeitamente comum! ...Está bem. Pronto, fechada. Que criatura esquisita você é.",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "As janelas ficam trancadas. A vista pelo vidro é suficiente.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "É o dia mais claro da estação e você está encarando lá fora por trás da cortina. Até eu acho isso dramático!",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Tenho chá gelado, um livro e quatro paredes firmes. A primavera se vira sem minha presença.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Política sensata. Também tentei ignorar a primavera, só que meus nabos se recusaram a colaborar.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Você trouxe grama verde no meu assoalho. Raspe as botas antes de cruzar a soleira.",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "É UMA folhinha de trevo! Francamente, você trata a primavera como um exército de cerco!",
+    "face": "anger"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Não, não vou sair para admirar flores. Me chame quando o lago congelar.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Encantador. Lembre-me de nunca convidá-la para uma inspeção de jardim.",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Você continua subindo até aqui só para me ver sentada dentro de casa. Não sobrou mato para ameaçar?",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "Estou mapeando a encosta alta! Sua cabana trancada apenas fica na linha do mapa!",
+    "face": "blush"
+   }
+  ]
+ ],
+ "look.bramble.farm": [
+  [
+   {
+    "who": "Bramble",
+    "text": "Suas fileiras estão retas. Desci até aqui esperando coisa pior.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "É CLARO que estão retas! Eu já alinhei legiões inteiras — ...Espera. Isso foi um elogio?!",
+    "face": "surprise"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Estou só de passagem. Não ponha a chaleira no fogo.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Eu NÃO ia pôr! (...Onde foi que deixei a segunda xícara?)",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Tudo isso vai congelar um dia. Aproveite enquanto está verde.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Isso é uma ameaça ou uma previsão do tempo?!",
+    "face": "pout"
+   },
+   {
+    "who": "Bramble",
+    "text": "Sim.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Passando pela lagoa rumo à praça. Seus canais não vazam. Trabalho tolerável.",
+    "face": "neutral",
+    "after": "ember_02"
+   },
+   {
+    "who": "Arabella",
+    "text": "'Tolerável'?! Isso é irrigação imperial de precisão! ...E pare de fingir que não desviou o caminho para olhar.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Cores alegres demais neste quintal. Podia ter plantado algo mais discreto.",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "São legumes, não cortinas de luto! Siga andando se meus nabos ofendem seus olhos!",
+    "face": "pout"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Não é visita. Só conferindo o vento da colina de baixo.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Naturalmente. Todo mundo confere o vento bem ao lado dos degraus da minha varanda. Continue, Fada da Geada.",
+    "face": "smug"
+   }
+  ]
+ ]
+}

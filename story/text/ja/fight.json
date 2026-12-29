@@ -1,0 +1,74 @@
+{
+ "fight.level": [
+  {
+   "who": "",
+   "text": "レベル{level}！"
+  }
+ ],
+ "fight.tired_reap": [
+  {
+   "who": "",
+   "text": "気力が足りず刈り取りを出せない――先に食べるか飲もう。"
+  }
+ ],
+ "fight.weak": [
+  {
+   "who": "",
+   "text": "弱点！"
+  }
+ ],
+ "fight.glance": [
+  {
+   "who": "",
+   "text": "装甲：背後から攻撃"
+  }
+ ],
+ "fight.bond_stolen": [
+  {
+   "who": "",
+   "text": "虚ろの灯芯に盗まれた！ 息を吸うときに光るガラスの胸を叩いて取り返そう。"
+  }
+ ],
+ "fight.bond_nobody": [
+  {
+   "who": "",
+   "text": "今は誰も隣を歩いていませんわ。"
+  }
+ ],
+ "fight.bond_distant": [
+  {
+   "who": "",
+   "text": "{who}はまだその技を使えない――先に絆を深めよう。"
+  }
+ ],
+ "fight.bond_used": [
+  {
+   "who": "",
+   "text": "その技は一部屋に一度だけ――鎌に頼ろう！"
+  }
+ ],
+ "fight.too_tired": [
+  {
+   "who": "",
+   "text": "疲れすぎている。"
+  }
+ ],
+ "fight.wrath_low": [
+  {
+   "who": "",
+   "text": "憤怒ゲージがまだ満タンではない――振り続けよう！"
+  }
+ ],
+ "fight.link": [
+  {
+   "who": "",
+   "text": "連携攻撃！"
+  }
+ ],
+ "fight.flare": [
+  {
+   "who": "",
+   "text": "魔炎！"
+  }
+ ]
+}

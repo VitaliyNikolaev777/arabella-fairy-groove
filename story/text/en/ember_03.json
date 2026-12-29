@@ -1,0 +1,81 @@
+{
+ "ember_03.again": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Up on the top terrace, the stone arch north of the spring. I'll catch up the second you step inside. Can't have you smashing my... the Grotto."
+  }
+ ],
+ "ember_03.start": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "If you explore the Sunken Grotto up north, I dropped my Gear-Fairy blueprint down there!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Dropped it. In a flooded ruin. You."
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "It happens! Slippery hands! The arch is on your top terrace, past the spring. The old sluice wheels still work: turn one and the water moves somewhere else."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tch. Fine. I will fetch your scrap of paper. You are coming with me, and you are carrying the hammer."
+  },
+  {
+   "who": "",
+   "text": "The Sunken Grotto is the stone arch on the top terrace, north of the spring. Ember will join you inside."
+  }
+ ],
+ "ember_03.goal_grotto": [
+  {
+   "who": "",
+   "text": "Find the Gear-Fairy blueprint in the Sunken Grotto, north of the spring."
+  }
+ ],
+ "ember_03.found": [
+  {
+   "who": "",
+   "text": "A brass tube, corked and waxed, standing upright on a dry shelf. Not a drop on it."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Dropped. Behind three locked sluices and a pressure seal. You are a terrible liar, forge-fairy."
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "...Okay. Yeah. I hid it."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "I wanted to know if anybody'd bother. Three wheels, all that water. Most folks turn round at the first one."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "I do not 'turn round'. And your sluice sequence was sloppy: the second wheel does the work of two."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Heh. See, THAT's why. It's a Gear-Fairy. I can't build it yet. But when I can, I want you on the other wrench."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Why is my face warm. It is a cistern. It is cold in here.) ...Hmph. We shall see if your tolerances improve."
+  },
+  {
+   "who": "",
+   "text": "You got the Gear-Fairy blueprint. Ember can now walk with you: she staggers enemies with her hammer.  ♥ Ember: 3"
+  }
+ ]
+}

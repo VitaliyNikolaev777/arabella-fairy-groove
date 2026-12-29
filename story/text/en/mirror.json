@@ -1,0 +1,28 @@
+{
+ "mirror.true": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "on",
+   "text": "Tall obsidian horns, sweeping dark wings, full imperial stature — ah, THAT is the silhouette realms used to kneel to!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "on",
+   "text": "Unsealing the true form for a brisk afternoon stroll! Let the valley remember its sovereign!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "off",
+   "text": "Back to compact gardening height and glittery wings — strictly because the cottage rafters sit scandalously low!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "off",
+   "text": "Tucking the imperial grandeur away for now. Easier to weed radishes without stooping six feet."
+  }
+ ]
+}

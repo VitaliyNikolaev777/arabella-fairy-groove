@@ -1,0 +1,237 @@
+{
+ "bench.pip": [
+  [
+   {
+    "who": "Pip",
+    "face": "sleepy",
+    "text": "Look at that dragon-shaped cloud drifting right over the windmill..."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Its wings are lopsided. ...Still, nice breeze off the pond."
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "face": "neutral",
+    "text": "Sometimes it's nice not to pull a single weed or dig a single furrow for five minutes."
+   },
+   {
+    "who": "Arabella",
+    "face": "sleepy",
+    "text": "Don't tell anyone I agreed with that. Just sit."
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "face": "joy",
+    "text": "You can hear the water singing in your east canal from all the way over here."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Steady grade, zero silt. ...It is a peaceful sound."
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "face": "sleepy",
+    "text": "My feet feel so light when I dangle them by the water with you."
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "Stay as long as you like, Pip. The turnips can wait five minutes."
+   }
+  ]
+ ],
+ "bench.ember": [
+  [
+   {
+    "who": "Ember",
+    "face": "sleepy",
+    "text": "Weird sitting somewhere without a hammer rattling or a boiler hissing... kinda nice, actually."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Your shoulders dropped two inches the second you sat down. Breathe, Ember."
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "face": "neutral",
+    "text": "Look at those ripples hitting the bank — almost the exact rhythm of a balanced flywheel."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Only you would turn a quiet pond into valve timing. Sit still."
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "face": "sleepy",
+    "text": "Hey... remember when you couldn't even say 'please' to open my latch?"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Silence on the bench, co-inventor. Look at the water instead."
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "face": "joy",
+    "text": "Not one thing to bolt, fix, or prove for ten whole minutes. Best break in the valley."
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "You earned it. Rest your hands awhile."
+   }
+  ]
+ ],
+ "bench.lumi": [
+  [
+   {
+    "who": "Lumi",
+    "face": "sleepy",
+    "text": "Ah... listen to the reeds whispering against the bank. No words needed at all."
+   },
+   {
+    "who": "Arabella",
+    "face": "sleepy",
+    "text": "...No. None at all."
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "face": "neutral",
+    "text": "The pond holds the sky so cleanly when the wind rests. Even the horns of your constellation shine in it."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Quiet, lantern girl. Let the water stay still."
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "face": "joy",
+    "text": "I don't even have to write this moment down. I know I will still have it tomorrow.",
+    "after": "lumi_09"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "Good. Then just lean back and watch the ripples with me."
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "face": "sleepy",
+    "text": "How warm your cloak feels when the evening mist rises off the pond..."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Sit closer if the damp bites. I am not moving yet."
+   }
+  ]
+ ],
+ "bench.bramble": [
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "Nothing to fix. Nobody shouting. Good bench."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Adequate bench. Quiet afternoon."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "sleepy",
+    "text": "You sat still for four full minutes before checking your sickle. New record."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "I was listening to the frog. Stop keeping count."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "Cool breeze off the creek today. Reminds me of early autumn before the frost."
+   },
+   {
+    "who": "Arabella",
+    "face": "sleepy",
+    "text": "Mm. Good weather for sitting without a schedule."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "joy",
+    "text": "Peaceful out here. Don't tell anyone we wasted ten whole minutes doing nothing."
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "Not a word. Just stay till the shadow reaches the lily pad."
+   }
+  ]
+ ],
+ "bench.alone": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "(Wind in the clover, water ticking through the sluice gate... Strange how quiet my head gets here.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "(Not one general waiting for orders. Not one petition to reject. Just ripples on a pond.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(I used to think sitting still meant losing ground. Now my shoulders actually unclench.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(The frog blinked at me, the turnips are watered, and nobody needs rescuing for five minutes.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "after": "ending_good",
+   "text": "(I slammed the road back to an empire shut — for a pond bench, a turnip patch, and four stubborn fairies. Best trade I ever made.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "after": "ending_good",
+   "text": "(Quiet light across the Groove. Everything I need is within walking distance of this bench.)"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "alone.pip": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Ei, espere — você vai descer lá sem mim? Tem certeza mesmo, Arabella?"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Fique na superfície, Pip. Esta incumbência é somente minha. Eu voltarei."
+  }
+ ],
+ "alone.ember": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Opa, calma aí — vai deixar o martelo pra trás? Certeza que não quer reforço lá embaixo?"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Espere na forja, Ember. Algumas portas precisam ser abertas a sós."
+  }
+ ],
+ "alone.lumi": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Ah… você deseja caminhar no escuro sozinha? Por favor, tome cuidado, Arabella."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Mantenha sua lanterna aquecida aqui em cima, Lumi. Não vou demorar."
+  }
+ ],
+ "alone.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Vai sozinha. Não vou discutir, mas espero você de volta antes do anoitecer."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Naturalmente. Aguarde na superfície até eu concluir isto."
+  }
+ ]
+}

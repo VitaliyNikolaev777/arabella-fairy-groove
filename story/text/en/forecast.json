@@ -1,0 +1,34 @@
+{
+ "forecast": [
+  {
+   "who": "",
+   "tag": "sun",
+   "text": "Tomorrow: Clear skies and a steady breeze — strong sails for windmills and bright sun across every terrace."
+  },
+  {
+   "who": "",
+   "tag": "rain",
+   "text": "Tomorrow: Gentle valley rain from dawn till dusk — every open bed waters itself and reservoirs fill to the rim."
+  },
+  {
+   "who": "",
+   "tag": "snow",
+   "text": "Tomorrow: Soft winter snow across the hills — bank your braziers near tender beds and let Frostblooms shine."
+  },
+  {
+   "who": "",
+   "tag": "frost",
+   "text": "Tomorrow: Hard overnight frost — unprotected tender crops will blacken unless sheltered under glass or warm cages."
+  },
+  {
+   "who": "",
+   "tag": "still",
+   "text": "Tomorrow: Dead-calm air from sunrise to sunset — unupgraded Windmill Pumps will stand idle all day."
+  },
+  {
+   "who": "",
+   "tag": "storm",
+   "text": "Tomorrow: Heavy mountain squall sweeping the ridge — full rain for the beds, high gusts, and slick stones by the creek."
+  }
+ ]
+}

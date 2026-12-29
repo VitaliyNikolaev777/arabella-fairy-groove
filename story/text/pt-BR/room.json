@@ -1,0 +1,323 @@
+{
+ "room.rootway-1.goal": [
+  {
+   "who": "",
+   "text": "Trilha das Raízes, 1º piso. Elimine os slimes."
+  }
+ ],
+ "room.rootway-1.goal_clear": [
+  {
+   "who": "",
+   "text": "Trilha das Raízes, 1º piso."
+  }
+ ],
+ "room.rootway-1.goal_roots": [
+  {
+   "who": "",
+   "text": "Siga as raízes cinzentas pela escada ao fundo do 1º piso."
+  }
+ ],
+ "room.rootway-1.goal_scoop": [
+  {
+   "who": "",
+   "text": "Enfraqueça os slimes e recolha-os na cesta. {caught} / 3"
+  }
+ ],
+ "room.rootway-1.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "De levinho! Dê uns tapinhas até ficarem molengas e pegue com a cesta! Tá indo muito bem!"
+  }
+ ],
+ "room.rootway-1.need_down": [
+  {
+   "who": "",
+   "text": "Raízes da grossura de um braço se enroscaram e fecharam a descida."
+  }
+ ],
+ "room.rootway-1.need_crack": [
+  {
+   "who": "",
+   "text": "Sai ar quente de uma fenda na parede leste. Estreita e quente demais para se arriscar sem motivo."
+  }
+ ],
+ "room.rootway-1.glowcaps": [
+  {
+   "who": "",
+   "text": "+2 Cogumelos-Brilho. Amanhã já terão crescido de novo."
+  }
+ ],
+ "room.rootway-2.goal": [
+  {
+   "who": "",
+   "text": "2º piso. Raízes cinzentas bloqueiam a escada. Use a Ceifa junto delas (segure o ataque e solte)."
+  }
+ ],
+ "room.rootway-2b.goal": [
+  {
+   "who": "",
+   "text": "2º piso. As raízes ficam mais cinzentas ao fundo."
+  }
+ ],
+ "room.rootway-3.need": [
+  {
+   "who": "",
+   "text": "Raízes cinzentas fecham a passagem."
+  }
+ ],
+ "room.rootway-3.goal": [
+  {
+   "who": "",
+   "text": "Chapéu-Praga. Fique de olho nos círculos no chão e saia de dentro antes do impacto."
+  }
+ ],
+ "room.rootway-3.goal_done": [
+  {
+   "who": "",
+   "text": "Toca do Chapéu-Praga. As raízes voltaram a ficar verdes."
+  }
+ ],
+ "room.hollow-1.goal": [
+  {
+   "who": "",
+   "text": "Trilha dos lobos sob a Trilha das Raízes."
+  }
+ ],
+ "room.hollow-1.goal_alone": [
+  {
+   "who": "",
+   "text": "Lobos-da-floresta no escuro. Ela passou aqui sozinha."
+  }
+ ],
+ "room.hollow-2.goal": [
+  {
+   "who": "",
+   "text": "Fundo Oco. Ervas arrancadas e um raio de luz."
+  }
+ ],
+ "room.hollow-2.goal_pip": [
+  {
+   "who": "",
+   "text": "A parte mais funda da Trilha das Raízes, cheia de ervas descartadas. Pip está sentada em silêncio no escuro."
+  }
+ ],
+ "room.shrine-1.goal": [
+  {
+   "who": "",
+   "text": "Salão escuro da cisterna. Os Gorros-Noturnos ficam invisíveis até roçar a luz da lanterna."
+  }
+ ],
+ "room.shrine-2.goal": [
+  {
+   "who": "",
+   "text": "Pavio Oco. Se alcançar você, rouba algo. Para recuperar, ataque o peito de vidro dele enquanto inspira."
+  }
+ ],
+ "room.shrine-2.goal_done": [
+  {
+   "who": "",
+   "text": "A Primeira Lâmpada. Dá para ler bem a inscrição na parede."
+  }
+ ],
+ "room.vault-1.goal": [
+  {
+   "who": "",
+   "text": "Fileiras de carcaças de latão inacabadas na penumbra. Cada autômato desperta assim que Arabella passa."
+  }
+ ],
+ "room.vault-2.goal": [
+  {
+   "who": "",
+   "text": "A ala mais funda do cofre. Algo enorme e inacabado solta vapor com um chiado no escuro à frente."
+  }
+ ],
+ "room.vault-3.goal": [
+  {
+   "who": "",
+   "text": "Inacabado nº 99. A linha no chão é o punho, o círculo é vapor e os círculos menores são engrenagens."
+  }
+ ],
+ "room.vault-3.goal_done": [
+  {
+   "who": "",
+   "text": "Última ala. Engrenagens soltas e silêncio."
+  }
+ ],
+ "room.snowfield.need": [
+  {
+   "who": "",
+   "text": "Um manto branco fechou o caminho atrás dela. Para voltar é preciso atravessar a alcateia."
+  }
+ ],
+ "room.snowfield.goal": [
+  {
+   "who": "",
+   "text": "Nevasca. Fique perto dos braseiros. Longe deles o frio machuca."
+  }
+ ],
+ "room.snowfield.goal_together": [
+  {
+   "who": "",
+   "text": "Costas com costas. Vençam a alcateia."
+  }
+ ],
+ "room.snowfield.cold": [
+  {
+   "who": "",
+   "text": "O frio da nevasca atravessa a lã. Chegue perto de um braseiro."
+  }
+ ],
+ "room.grotto-1.need": [
+  {
+   "who": "",
+   "text": "Uma porta baixa, bem fechada. Algo cantarola lá dentro, como água se lembrando de uma melodia."
+  }
+ ],
+ "room.grotto-1.goal": [
+  {
+   "who": "",
+   "text": "Gruta Submersa. As rodas das velhas comportas ainda movem a água."
+  }
+ ],
+ "room.grotto-2.spring": [
+  {
+   "who": "",
+   "text": "Lá em cima, a vazão da nascente dobra."
+  }
+ ],
+ "room.grotto-2.goal": [
+  {
+   "who": "",
+   "text": "Galeria das comportas. Cada roda passa água de um tanque para outro."
+  }
+ ],
+ "room.grotto-2.goal_done": [
+  {
+   "who": "",
+   "text": "Galeria das comportas. A mais baixa está aberta."
+  }
+ ],
+ "room.grotto-3.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Ah... a lanterna revela uma inscrição naquela pedra. É a próxima nota da melodia."
+  }
+ ],
+ "room.grotto-3.goal": [
+  {
+   "who": "",
+   "text": "Ala silenciosa. Ouça a água e bata nas pedras na mesma ordem."
+  }
+ ],
+ "room.grotto-3.goal_done": [
+  {
+   "who": "",
+   "text": "Ala silenciosa. As pedras ainda cantarolam."
+  }
+ ],
+ "room.frost-1.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Empurre os cristais de gelo de leve. Sem pressa."
+  }
+ ],
+ "room.frost-1.bramble_broke": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Se bater, quebra. Aí volta a crescer onde estava. Empurre. De leve."
+  }
+ ],
+ "room.frost-1.bramble_counts": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Já foram {n} cristais. Estou contando. O chá continua quente, se quiser pensar."
+  }
+ ],
+ "room.frost-1.goal": [
+  {
+   "who": "",
+   "text": "Caverna de Geada. Deslize cada cristal até uma placa. Se bater em um, ele quebra e o salão volta ao início."
+  }
+ ],
+ "room.frost-den.chest": [
+  {
+   "who": "",
+   "text": "120 Orvalho e 4 sementes de Cenoura de Geada"
+  }
+ ],
+ "room.frost-den.goal": [
+  {
+   "who": "",
+   "text": "Toca dos lobos. Não é preciso lutar aqui."
+  }
+ ],
+ "room.frost-2.goal": [
+  {
+   "who": "",
+   "text": "Salão interno. Dois cristais, duas placas."
+  }
+ ],
+ "room.frost-3.shrine": [
+  {
+   "who": "",
+   "text": "O santuário de cristal ressoa límpido. Atrás dele, uma antiga porta de pedra da fortaleza segue selada. Por ora."
+  }
+ ],
+ "room.frost-3.goal": [
+  {
+   "who": "",
+   "text": "Santuário de cristal."
+  }
+ ],
+ "room.warden-1.goal": [
+  {
+   "who": "",
+   "text": "Escada da guardiã. Arrumada, varrida e usada todo dia."
+  }
+ ],
+ "room.keep.goal": [
+  {
+   "who": "",
+   "text": "Cidadela Subterrânea, piso {n}."
+  }
+ ],
+ "room.keep.goal_winch": [
+  {
+   "who": "",
+   "text": "Correntes de ferro interligadas. Cada giro da manivela ergue uma grade e baixa sua gêmea."
+  }
+ ],
+ "room.keep.box": [
+  {
+   "who": "",
+   "text": "{what}  +{dew} Orvalho"
+  }
+ ],
+ "room.keep.ask": [
+  {
+   "who": "",
+   "text": "A escada para a Cidadela Subterrânea leva ao fim da história de Arabella. Tudo o que ainda espera por terminar no vale — amizades, promessas, canteiros por cuidar — ficará como está assim que ela descer."
+  }
+ ],
+ "room.keep.ask_answers": [
+  {
+   "who": "",
+   "text": "Ainda não"
+  },
+  {
+   "who": "",
+   "text": "Descer"
+  }
+ ],
+ "room.keep.ask_open": [
+  {
+   "who": "",
+   "text": "A passagem está aberta. Atravesse."
+  }
+ ]
+}

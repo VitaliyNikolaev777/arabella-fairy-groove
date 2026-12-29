@@ -1,0 +1,302 @@
+{
+ "remind.pip_05": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Those grey blighted roots still lead deeper down the Rootway, Arabella. I've got my hoe ready whenever you are!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "I have not forgotten. Sharpen your nerve — we are cutting that rot out at the source."
+  }
+ ],
+ "remind.pip_06": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "My cuttings are waiting in their tray! As soon as you craft the pots, timber frames, and glass panes, we can set the cold frame!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I am sourcing the components to exact specification. Keep your cuttings damp until I return."
+  }
+ ],
+ "remind.pip_07": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "The sun's still moving and the Clover Steps aren't harvested yet! Let's get the Star Corn and Pearl Peas in before dusk!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Saffron will have her flour before sunset. Stop chattering and work the next terrace!"
+  }
+ ],
+ "remind.pip_09": [
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "Ooh, looking for wild flowers? Thistles grow on the Common, daisies by my bench, and dandelions down in the deep hollow!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Three places, three flowers. Good.) I am merely cataloguing local flora! Do not follow me!"
+  }
+ ],
+ "remind.ember_04": [
+  {
+   "who": "Ember",
+   "face": "sleepy",
+   "text": "Heh, stomach's still rumbling louder than my bellows... Remember, Spiced Stew before the forge bell rings!"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Do not dare chew on stale bread again! Stay off the anvil until I bring that bowl!"
+  }
+ ],
+ "remind.ember_05": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Too hot to fire the Steam Pump prototype in daylight. Meet me back at the workshop after dark and we'll wrestle that gauge!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "After dark, wrench ready. Do not touch the relief valves without me."
+  }
+ ],
+ "remind.ember_06": [
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Still need three warm cinder cores from the Rootway vents! Don't dawdle on the run back or they'll go cold grey!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Three hot cores, delivered before they dim. Consider it handled."
+  }
+ ],
+ "remind.ember_07": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Gear-Fairy No. 1 is half-dressed on the bench! Drop by the tree forge whenever you're ready for the next build step!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Perfection cannot be rushed. Keep the furnace warm — we finish it soon."
+  }
+ ],
+ "remind.ember_08": [
+  {
+   "who": "Chime",
+   "face": "worry",
+   "text": "Ember still hasn't come back up from the scrap vault under the forge! I can hear old gears grinding down there..."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Stay clear of the trapdoor, apprentice. I am heading down to drag her out myself."
+  }
+ ],
+ "remind.ember_09": [
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Moon Pump's still missing a few pieces on the bench — farm oils, vault brass, and dungeon parts. Once it's packed, we roll to Copperfall!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Not a single bolt will be substandard. Wait here while I finish gathering the rest."
+  }
+ ],
+ "remind.lumi_04": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... remember, fireflies drift toward freshly watered rows after dusk. Lead them into all five jars when you have a quiet evening."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Wet trails, five jars, zero wasted water. I know the drill, lantern girl."
+  }
+ ],
+ "remind.lumi_05": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "The four watch posts in my yard at the Observatory are still waiting for flame, Arabella. One stands in each corner."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I have not forgotten! Give me a moment to catch my breath and every corner of your yard will shine again."
+  }
+ ],
+ "remind.lumi_06": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "The loose pages are stacked and waiting. Once you press Nightbell ink, we have eight journals left to stitch and bind."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Eight neat spines, zero crooked seams. I will bring fresh ink shortly."
+  }
+ ],
+ "remind.lumi_07": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "The telescope still waits for a ground lens from Ember and fine brass gears from Chime. No hurry... the stars will wait."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "I do not keep the sky waiting. I will collect both parts and align it properly."
+  }
+ ],
+ "remind.lumi_08": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "The lowest sluice in the Sunken Grotto leads down to the drowned shrine. Stay inside the lit rooms when we go back."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "We drain the dark and take answers off that shrine wall. Ready your lamp."
+  }
+ ],
+ "remind.lumi_09": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Star Corn, Moon Cabbage, Frostbloom dew, and a cinder core... bring the Star Oil to the conservatory whenever you are ready."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "I am finishing the blend. Keep that lantern from burning one more memory until I return."
+  }
+ ],
+ "remind.bramble_04": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Three jars of winter preserves — pickled carrots, onions, or Heart Beet jam. Bring them to Moss & Key when your scullery is done."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Three spotless jars, and Barnaby's coin purse will tremble. Wait outside the counter."
+  }
+ ],
+ "remind.bramble_05": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "The sky is heavy, yet the first true blizzard hasn't broken yet. Keep your winter stores latched until the wind turns white."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "My larder is fortified. Let the snow and the wolves try their luck whenever they dare."
+  }
+ ],
+ "remind.bramble_06": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "The snow orchard by the bridge still waits: six Frostbloom trees, three braziers, and neither spoiling the other."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Simple spatial warfare. I will lay out the plot cleanly before sundown."
+  }
+ ],
+ "remind.bramble_07": [
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "Heh-choo... Rootway glowcaps and one frost lily for Vesper, then a snow-crystal veil. Please hurry before spring finishes me."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Stay under your quilts and stop sniffling! I am fetching the ingredients right now."
+  }
+ ],
+ "remind.bramble_08": [
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "The warden's stair beneath the Frost Cavern is unlocked. If you want the whole truth, walk down to the gate hall."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Oh, I am walking down. And you had better be standing there when I arrive."
+  }
+ ],
+ "remind.bramble_09": [
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "Frost crystal, a brass ingot, and the horn chip. The gate lock is thinning by the hour — bring the seal to the hall."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Hold the line until I finish forging it. I am not letting that door break open."
+  }
+ ],
+ "remind.all_06": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh! We're all still coming to Turnip Manor once winter hits and you've cooked all four of our favourite dishes, right?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Honey Tart, Spiced Stew, Starlight Soup, Frost Tea — yes! Stop poking into my larder logistics!"
+  }
+ ],
+ "remind.finale": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "The iron gate at the foot of the Underkeep stands open, and my own Shadow waits behind it."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Pack the lunch basket, check the sickle, and settle this when I am ready."
+  }
+ ],
+ "remind.underkeep": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "The Underkeep stands open behind the Frost Cavern shrine, waiting for me to finish the descent."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Whenever my basket is packed and my sickle sharp, I go down and settle the gate."
+  }
+ ]
+}

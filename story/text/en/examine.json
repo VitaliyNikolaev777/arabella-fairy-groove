@@ -1,0 +1,448 @@
+{
+ "examine": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "shy-seed-1",
+   "text": "A lump of dirt in a pot. Pip swears it is 'shy'. Strictly a soil sample, nothing more."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "tag": "shy-seed-2",
+   "text": "Wait... a tiny green curl poked up! Not that I was checking on it every morning."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "shy-seed-3",
+   "text": "Two sturdy leaves already. I moved it into the sunbeam purely for shelf clearance."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "shy-seed-4",
+   "text": "A slender dark stem with a single tight bud. Stubborn little thing — takes after its owner."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "shy-seed-5",
+   "text": "Gold edges peeking through dark violet petals... almost ready to open. Take your time."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "shy-seed-6",
+   "text": "Arabella's Scowl, in full bloom — until it caught me looking and shut its petals. Ridiculous flower."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "tag": "bed",
+   "text": "Far softer than an obsidian slab. Not that I have grown attached to feather quilts!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "reflection",
+   "text": "Dread horns, fierce gaze... and glittery fairy wings. The Council has a cruel sense of humour."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "scarecrow",
+   "text": "Straw sentinel holding the perimeter. Lacks my terrifying presence, yet serves adequately."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "wishing-well",
+   "text": "Twelve tiles of clean water supply. Wishes are for fools — practical hydraulics do the real work."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "tag": "gate",
+   "text": "Heavy iron bound in frost and ancient stone. The road back to everything I used to be."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "telescope",
+   "text": "Polished brass and ground star-glass. Points straight at the Greater Arabella whenever I nudge it."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "tag": "ninety-nine",
+   "text": "Half-built frames of gleaming brass. So much brilliance stopped one screw short of being judged."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "tea-table",
+   "text": "Two porcelain cups, never hurried. Somehow I learned how to sit still right here."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "pip-hat",
+   "text": "Pip's spare sunhat, dusted in pollen and dandelion fluff. Impossible to stay angry near it."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "windmill",
+   "text": "Broad sails turning over the clover steps. Grain milled, terraces watered — proper engineering."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "beehive",
+   "text": "Busy little winged labourers producing sweet gold. Respect their space and they respect yours."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "oven",
+   "text": "Saffron's brick oven smells permanently of warm honey and crusts. Dangerous to my dignity."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "notice-board",
+   "text": "Fair dates, seed arrivals, lost mittens. Small valley news — and somehow I read every slip."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "valley-map",
+   "text": "Turnip Manor, four neighbours, four deep shrines, and one winding creek. My whole domain now."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "sluice",
+   "text": "A proper sluice gate. Open one wing, shut the other, and the whole hill obeys my thumb."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "reservoir",
+   "text": "Deep stone basin hoarding rain against dry weeks. Foresight carved in masonry — I approve."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "steam-pump",
+   "text": "A roaring iron beast that shoves water up two terraces. Feed it firewood and stand clear of the valves."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "turbine-pump",
+   "text": "Runs on canal current alone, zero fuel, forty tiles of reach. Now THAT is ruthless efficiency."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "moon-pump",
+   "text": "Two names stamped in brass, humming through the dark. Not a single dry furrow left on my land."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "flywheel",
+   "text": "Heavy spun brass storing yesterday's push for still mornings. Stubbornness turned into momentum."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "filter",
+   "text": "Three chambers of sand, charcoal, and fine mesh. Turns muddy runoff into star-grade produce."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "footbridge",
+   "text": "Sturdy planks over the creek. I could hop it easily, obviously — the bridge is strictly for the cart."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "workbench",
+   "text": "Ember's brass latch still shines on the vise. Amazing what one humiliating 'please' unlocked."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "forge",
+   "text": "Banked coals, never allowed to die cold. It smells of hot iron and stubbornness."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "anvil",
+   "text": "Good steel, scored by a thousand impatient blows. She hits first and measures second. I respect it."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "tag": "boiler",
+   "text": "It is humming slightly off-key. Boilers have no business humming. Remind me to check that gasket."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "seed-shelf",
+   "text": "Every seed packet labelled in tidy little loops, with encouraging doodles in the corners. Ridiculous."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "pepper-rack",
+   "text": "Drying Firepeppers in neat red rows. My eyes are watering strictly from airborne capsaicin particles!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "wardrobe",
+   "text": "I would never snoop in a neighbour's wardrobe. ...Wait. Every single cloak in there is identical."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "fountain",
+   "text": "Clockwork fish circling a brass basin. They keep better formation than half my old vanguard."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "market-stall",
+   "text": "Copperfall guild prices. Highway robbery in polished brass — though I suppose the threads are immaculate."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "crystal",
+   "text": "Sharp blue frost-stone, humming with quiet cold. Push gently, or it shatters to spite you."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "tag": "armchair",
+   "text": "Deeply worn along one armrest, a neat quilt folded over the back. Someone sat alone here far too long."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "tall-clock",
+   "text": "Slow, unhurried brass pendulum. Nothing in this entire valley is in a rush except me."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "hearth",
+   "text": "A warm, well-kept hearth. Naturally my chimney at Turnip Manor draws twice as cleanly."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "guest-bed",
+   "text": "Someone else's bed. Neat quilt, plump pillow, none of my business. I have a perfectly good bed at home."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "cold-frame",
+   "text": "Glass panes angled right into the sunbeam. Pip's bench sits on the left, mine on the right."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "sprocket",
+   "text": "Brass wings humming softly, watering can held level. ...Adequate work, Sprocket."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "eyepiece",
+   "text": "Ember's hand-ground star glass, crystal clear. The Greater Arabella shines straight through it."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "iron-cage",
+   "text": "Heavy iron ribs built to hold live cinder cores. Keeps the chill off two full tiles of soil."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "glowcaps",
+   "text": "Pale blue Rootway fungi, faintly humming. Useful for bookbinder's ink and Vesper's dreadful tonics."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "frost-lily",
+   "text": "Cold, translucent petals that refuse to melt in my palm. Smells cleanly of high winter snow."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "windmill-derelict",
+   "text": "Split sails and seized millstones. No wonder Saffron ran out of flour — this place needs command."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "windmill-restored",
+   "text": "Broad sails turning crisp against the breeze, grinding golden flour for the whole valley."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "orchard-plot",
+   "text": "Silver Frostbloom trees and warm braziers sharing one snowbound slope without a single wilted petal."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "bookshelf",
+   "text": "Eight freshly stitched journals in neat violet ink. Not one crooked seam — I checked."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "flour-sack",
+   "text": "Plump sack of fresh terrace grain. Saffron's oven will not go cold again on my watch."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "mailbox",
+   "text": "Council decrees, guild seals, and Nerine's damp fingerprints. Never anything quiet inside."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "handcart",
+   "text": "Stout oak wheels built to haul an entire terrace harvest in one ruthless trip."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "compost",
+   "text": "Three rescued Sprout Slimes turning scraps into black gold. They are labourers, NOT pets!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "bench",
+   "text": "Weathered oak facing the square. Rumour says half the valley dreams of retiring into one of these."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "tag": "rootway-door",
+   "text": "The hollow stump west of my field. Damp moss, pale spores, and slimes waiting underneath."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "grotto-door",
+   "text": "Old stone arch north of the spring. Built long ago by two friends who wanted nobody's cup dry."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "frost-door",
+   "text": "Rime-choked cave mouth on the upper east slope. Cold enough to bite through wool."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "tag": "keep-door",
+   "text": "Black ashlar masonry buried under the ice. The back stair to everything I used to command."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "portcullis",
+   "text": "Heavy iron teeth barring the corridor. Find its linked winch and it rises like clockwork."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "winch",
+   "text": "Oiled iron drum and chain. Turning it lifts one gate while dropping its neighbour."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "tag": "automaton-dormant",
+   "text": "A silent brass shell, stopped one bolt short of finished. Step past it and the gears may wake."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "tag": "scrap-heap",
+   "text": "Bent cogs, half-turned shafts, chalked numbers. Five years of hiding from a single bad day."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "tag": "weed-heap",
+   "text": "Pulled thistles and cast-off dandelions piled in the dark. Nobody belongs down here."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "tag": "shrine-wall",
+   "text": "Ancient letters cut deep into wet stone: a lone watch-flame eats memory. A shared flame eats none."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "sluice-wheel",
+   "text": "Heavy stone-geared valve wheel. Turn it and the whole flooded cistern shifts at my command."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "shrine-lamp",
+   "text": "The First Lamp, quiet at last. Two flames braided into one, burning bright without taking a thing."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "tag": "warden-stair",
+   "text": "Bramble's private descent from the Chalet straight to the iron gate. Quiet stone, long vigils."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "valley-valve",
+   "text": "Main brass trunk valve from the Moon Pump. One crisp turn feeds an entire neighbour's farm."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "shared-lantern",
+   "text": "Gold and twilight violet burning side by side. Not a single Nightcap dares cross its ring."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "field-sign",
+   "text": "Painted wooden marker between Turnip Manor and Sunleaf Farm: 'Arabella's Scowl — Do Not Stare'."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "tea-set",
+   "text": "Two matched porcelain cups on a cold-glazed tray. Both of them warm, both of them used."
+  }
+ ]
+}

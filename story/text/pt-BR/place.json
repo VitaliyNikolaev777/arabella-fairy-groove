@@ -1,0 +1,38 @@
+{
+ "place.note_long_table": [
+  {
+   "who": "",
+   "text": "A Mesa Longa: a lareira está pronta quando ela estiver."
+  }
+ ],
+ "place.note_nothing": [
+  {
+   "who": "",
+   "text": "Nada aqui digno de atenção imperial."
+  }
+ ],
+ "place.note_not_indoors": [
+  {
+   "who": "",
+   "text": "Dentro de casa, não. As ferramentas são para o campo."
+  }
+ ],
+ "place.note_not_here": [
+  {
+   "who": "",
+   "text": "Guarde a ferramenta. Este quintal é do vizinho."
+  }
+ ],
+ "place.note_saved": [
+  {
+   "who": "",
+   "text": "Jogo salvo. Arabella acordará no Solar."
+  }
+ ],
+ "place.notices": [
+  {
+   "who": "",
+   "text": "Avisos da Guilda, uma luva perdida, preços do pedágio e um cartaz da feira feito à mão. As asas de alguém lembram demais as dela."
+  }
+ ]
+}

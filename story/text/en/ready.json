@@ -1,0 +1,136 @@
+{
+ "ready.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Morning, Arabella! I've got something big to ask you — come find me when you can!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Psst! Drop by Sunleaf Farm today! I need my favourite farming partner!"
+  },
+  {
+   "who": "Pip",
+   "text": "Ooh, Arabella! Come over to Sunleaf Farm today — I've got something super important to show you!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Hey, hey! Don't run off too far — swing by Sunleaf Farm when you've got a minute today!",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "Psst! Today's the day! Catch me by the potting bench whenever you're free, partner!",
+   "face": "blush"
+  },
+  {
+   "who": "Pip",
+   "text": "Arabella!! My sleeves are rolled up and everything's ready — come find me today, okay?!",
+   "face": "joy"
+  }
+ ],
+ "ready.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Yo, Arabella! Swing by Copperwheel Forge today — got a project with your name on it!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Hey, Your Majesty! Come find me at the forge when you've got a free hand!"
+  },
+  {
+   "who": "Ember",
+   "text": "Hey, boss! Drop by Copperwheel Forge today — I've got the bench cleared and a job for two!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Good timing, majesty! Come over to Copperwheel Forge when your boots are free — you'll want to see this!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "Alright, co-inventor — today's the day! Bring your sharpest eyes and meet me at the anvil!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Yo! Got everything lined up and humming! Track me down today before the furnace cools!",
+   "face": "joy"
+  }
+ ],
+ "ready.lumi": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ah... come find me after dusk, Arabella. I have something quiet to ask of you."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "My lantern has been thinking of you. Come and talk to me by its light, whenever you are ready."
+  },
+  {
+   "who": "Lumi",
+   "text": "Ah... the sky is just right today, Arabella. Would you come up to Twilight Observatory?",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "I have laid everything out at Twilight Observatory. Come find me there when your chores are done.",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "Today is the day I spoke of... come find me under the lantern when you have a quiet hour.",
+   "face": "blush"
+  },
+  {
+   "who": "Lumi",
+   "text": "Oh, Arabella — everything is finally ready. Come talk to me today, whenever your feet bring you round.",
+   "face": "joy"
+  }
+ ],
+ "ready.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Come by the Chalet today. There is a matter I would rather discuss in person."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "When you finish your rows, find me. Kettle's on, and I have work for two."
+  },
+  {
+   "who": "Bramble",
+   "text": "Come up to Frostbloom Chalet today. Everything is set.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "I have something that needs two pairs of hands at Frostbloom Chalet. Today.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Today is the day. Do not keep the tea waiting, Arabella.",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "Finish your morning work and come find me. It is time.",
+   "face": "neutral"
+  }
+ ],
+ "ready.note": [
+  {
+   "who": "",
+   "text": "{name} has something on her mind. Talk to her when the time is right."
+  }
+ ]
+}

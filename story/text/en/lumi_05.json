@@ -1,0 +1,198 @@
+{
+ "lumi_05.start": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Arabella... oh, forgive me for coming uninvited. My lantern is down to a spark, and the things in the hedges followed me the moment my yard went dark."
+  },
+  {
+   "who": "Lumi",
+   "face": "blush",
+   "text": "I did not mean to bring trouble to your gate — only your field still had our star lanterns burning, and I had nowhere else to stand."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Your wick is barely breathing — and you walked all the way down here in the dark alone?! Get inside the lantern circle at once!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Stay behind my shoulder and keep that glass shielded! Whatever crawled out of the hedges gets to meet my sickle at the fence!"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Be careful, Arabella... if they crowd the flame, it will go out for good."
+  },
+  {
+   "who": "",
+   "text": "Hold the Manor field and defend Lumi through three waves of creatures."
+  }
+ ],
+ "lumi_05.waves": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Hold on... more eyes in the hedge. Stay near my light, Arabella."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Back off, you overgrown shadows! This field is guarded!"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Just one wave left... I can almost feel the wick catching..."
+  }
+ ],
+ "lumi_05.hollow": [
+  {
+   "who": "",
+   "text": "The Observatory yard stands silent and pitch-black — a place that is never dark. In each of the four corners, a tall iron watch post with violet glass waits cold."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Every corner gone cold... I have never seen my own yard like this. Keep your step steady, Arabella."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Stay right behind me. Four posts, four corners — starting with the nearest one right now."
+  }
+ ],
+ "lumi_05.forgot": [
+  {
+   "who": "",
+   "text": "The fourth watch post catches fire. Lumi's lantern flares bright gold, driving the last shadows back into the trees.",
+   "sting": "sad"
+  },
+  {
+   "who": "",
+   "text": "Lumi turns to Arabella, blinking slowly, her expression polite and entirely blank."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Thank you, um... forgive me. Arabella. Of course. Arabella.",
+   "pose": "sad",
+   "emote": "dots"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "(She forgot me. Why does that feel worse than a sword?) ...Don't you dare do that again, lantern girl.",
+   "pose": "surprise",
+   "emote": "broken-heart"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... forgive my woolly head. New moons always leave me a little foggy. I am quite alright now.",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "Lumi smiles as gently as ever, tucking a strand of hair behind her ear. Arabella does not smile back."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Do not brush it off. Walk home with me. Tonight I am watching the lantern.",
+   "pose": "resolve"
+  }
+ ],
+ "lumi_05.dome": [
+  {
+   "who": "",
+   "text": "New moon. High under the Twilight Observatory dome, the great watch-lantern gutters down to a single trembling thread of flame."
+  },
+  {
+   "who": "",
+   "text": "Every light Lumi keeps is lit from it: the lantern in her hand, and the four watch posts in the corners of her yard. One by one, the posts go dark."
+  },
+  {
+   "who": "",
+   "text": "Down the hill, the only lit ground left in the valley is the Manor field and its star lanterns. Cradling her failing wick, she walks there."
+  }
+ ],
+ "lumi_05.wave2": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Hold on... more eyes in the hedge. They are circling back toward the light."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Back off, you overgrown shadows! This field is guarded — come on, second wave!"
+  }
+ ],
+ "lumi_05.wave3": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Just one wave left... hold steady, Arabella — I can almost feel the wick catching again!"
+  }
+ ],
+ "lumi_05.after": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Thank goodness... the wick caught again, just barely. Yet a single hand-lantern will not hold the night on its own."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Then stop speaking in riddles and tell me plainly what will hold it. Name the target."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "The four watch posts in my yard at the Observatory — one iron post in each corner — all went dark tonight. Each needs a flame carried to it by hand so the circuit wakes."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Four iron posts in your yard? Simple enough. I will do the lighting. You keep your glass out of the wind. Walk."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "...Thank you, Arabella. Stay close — it is very dark up at the Observatory without them."
+  }
+ ],
+ "lumi_05.goal_road": [
+  {
+   "who": "",
+   "text": "Light the four dark watch posts in the Observatory yard. Take the west road to the Twilight Observatory."
+  }
+ ],
+ "lumi_05.not_here": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Ah... my lantern is guttering. Stay near your field tonight, Arabella. Please."
+  }
+ ],
+ "lumi_05.goal_waves": [
+  {
+   "who": "",
+   "text": "Three waves out of the dark. Keep them off Lumi's lantern."
+  }
+ ],
+ "lumi_05.goal_posts": [
+  {
+   "who": "",
+   "text": "Light the four dark watch posts in the Observatory yard: {n} of 4"
+  }
+ ],
+ "lumi_05.reward": [
+  {
+   "who": "",
+   "text": "All four watch posts burn bright. Travelling valley roads after dark now takes a quarter of the time."
+  }
+ ]
+}

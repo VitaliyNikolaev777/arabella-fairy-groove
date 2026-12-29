@@ -1,0 +1,250 @@
+{
+ "bramble_10.start": [
+  {
+   "who": "",
+   "text": "冬至の夜、雪の果樹園。銀の星の下で、霜花のつぼみがひとつ、ほころび始めた。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "真冬の花が開くのは十年に一度きり。夜明けまで、花びらに雪を積もらせるな。火鉢は腕一本ぶん離しておけ。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "雪を払い、熱をずらし、お茶を注ぎ、じっと座る。寝ずの番の仕方くらい、心得ていますわ。",
+   "pose": "calm"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "いい。夜は長い。開くのを見届けよう。",
+   "pose": "joy"
+  }
+ ],
+ "bramble_10.vigil": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "東の枝の雪が重い。軽く払え。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "済みましたわ。花びら一枚、傷めていませんことよ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "火鉢が一歩近い。縁が溶ける前に引け。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "一歩下げて。…これでよし。冬でさえ、正しい間隔には従うのですわ。"
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "淹れたてだ。まだ温かい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "…ありがとう。今夜は、静かね。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "いい静けさだ。次に雪が積もるまで、隣に座れ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "どこへも行きませんわ。"
+  }
+ ],
+ "bramble_10.report": [
+  {
+   "who": "",
+   "text": "夜明けの灰色が差す前に、ブランブルは外套から評議会の羊皮紙を一枚とペンを取り出した。",
+   "sting": "comic"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "番人の辞表と、最後の報告書だ。アラベラについての報告だから、結びの一文は口述していい。",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "一字一句このとおりに書きなさい。「対象は相変わらず鼻持ちならない」",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "ブランブルはペンを浸し、紙の下にずっと短い何かを書くと、見せもせずに封蝋を押した。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "ちょっと！　短すぎますわ！　本当は何と書きましたの？",
+   "pose": "blush",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "公務だ。詮索するな。",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "（にやりとしている。何を書いたにせよ、聞いたことを後悔しそうですわ）"
+  }
+ ],
+ "bramble_10.vow": [
+  {
+   "who": "",
+   "text": "最初の光が果樹園に届く。真冬の花が大きく開き、雪の中で淡い青に輝く水晶の星となった。",
+   "sting": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "冬は静かで、ひとりで過ごすものだと思っていた。アラベラがいる方がいい。そうわかった。",
+   "pose": "tender",
+   "emote": "heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "…大げさにしないでちょうだい、ブランブル。冬のお茶は、誰かと飲む方がおいしい。それだけよ。",
+   "pose": "blush"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "なら戸に鍵はかけない。やかんは満たしておく。番人はもういない。私たちだけだ。",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "わたくしたちだけ。…二杯目をよこしなさい、友よ。",
+   "pose": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "そう呼んだことは誰にも言うな。"
+  }
+ ],
+ "bramble_10.reward": [
+  {
+   "who": "",
+   "text": "ブランブルが、珍しい真冬の花の種の小袋をアラベラの手に握らせる。十年に一度しか生まれない霜の花だ。"
+  }
+ ],
+ "bramble_10.task": [
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "北側の花びらに雪が積もっている。茎が曲がる前に払って。"
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "払いましたわ、羽根のように軽く。結晶の花びらには傷ひとつありませんことよ。"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "東の火鉢が縁を溶かしている。一マス後ろ、雪の中へ下げて。"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "一マス後ろ、靴の幅まできっちり測りましたわ。霜はぱりっとしたままですわよ。"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "sleepy",
+    "text": "やかんの音が止んだ。縁に霜が張る前に、二杯注いで。"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "なみなみ二杯、蒸らし時間も完璧ですわ。指がかじかむ前にお取りなさい。"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "夜明けまで、もう直すものはない。隣に座って。咲くのを見よう。"
+   },
+   {
+    "who": "Arabella",
+    "face": "sleepy",
+    "text": "…ええ、喜んで。今夜は、ほかに行く場所なんてないもの。"
+   }
+  ]
+ ],
+ "bramble_10.call": [
+  {
+   "who": "Bramble",
+   "text": "今夜だ。果樹園のつぼみは冬じゅう閉じていたが、真夜中を過ぎればもう持たない。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "十年ごとの寝ずの番を、ずっと一人でしてきた。……今回ばかりは、そうしたくない。私の庭まで一緒に来てくれ。",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "（口に出して頼んだわ。眉を凍らせもせずに。）ふふん。霜の妖精からの招集にしては、ずいぶん丁寧ですこと。",
+   "face": "blush"
+  },
+  {
+   "who": "Arabella",
+   "text": "案内しなさい、ブランブル。辛抱強さはわたくしが持っていきますわ――お茶は約束通り、あなたの役目ですのよ。",
+   "face": "determined"
+  }
+ ],
+ "bramble_10.not_winter": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "蕾は冬至まで開かない。冬の果樹園で待つ——手ぶらで来て。やかんの火は落とさずにおく。"
+  }
+ ],
+ "bramble_10.too_early": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "咲くのは夜。18時を過ぎたらまた来て。"
+  }
+ ],
+ "bramble_10.note_home": [
+  {
+   "who": "",
+   "text": "ブランブルが雪の中を家まで送ってくれた。十一時半、もう寝る時間だ。"
+  }
+ ],
+ "bramble_10.note_morning": [
+  {
+   "who": "",
+   "text": "果樹園から霜花がさらに3つ"
+  }
+ ]
+}

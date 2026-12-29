@@ -1,0 +1,269 @@
+{
+ "ember_07.start": [
+  {
+   "who": "",
+   "text": "Ember unrolls the waxed blueprint from the Sunken Grotto across the tree forge table."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Yo, look at it! We've finally got the brass, the springs, and the nerve. Time to build Gear-Fairy No. 1!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "An automated clockwork minion to tend my fields? Now you are speaking my native language.",
+   "pose": "joy"
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Three stages, one day each: cast the gears, wind the mainspring, tune the wings. No rushing this one.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Then light the furnace. Let us forge a servant worthy of Turnip Manor.",
+   "pose": "resolve"
+  }
+ ],
+ "ember_07.day1": [
+  {
+   "who": "",
+   "text": "Twelve tiny brass gears gleam on the cooling rack, every tooth cut crisp and clean."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "WHOA!! Look at that mesh! Not a single burr! Your hammer timing's scary good, Arabella!",
+   "pose": "joy",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Precision is merely discipline with a heavier tool. Tomorrow, the spring.",
+   "pose": "joy"
+  }
+ ],
+ "ember_07.day2": [
+  {
+   "who": "",
+   "text": "The coiled steel mainspring clicks into its brass housing with a tight, musical hum."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Whew! One click further and that spring would've launched into orbit. Nice steady hands!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "My hands are always steady. Come on, only the wings remain.",
+   "pose": "blush"
+  }
+ ],
+ "ember_07.day3": [
+  {
+   "who": "",
+   "text": "Filigree copper wings buzz in clean harmony. Two tiny glass eyes blink awake on the workbench.",
+   "sting": "triumph"
+  },
+  {
+   "who": "",
+   "text": "The little clockwork fairy hovers an inch off the wood and lets out a bright brass chirp."
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "It's flying... it's actually flying! We didn't drop a single tolerance!",
+   "pose": "surprise"
+  }
+ ],
+ "ember_07.name": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Zero effort, maximum sparkle!",
+   "sting": "comic",
+   "pose": "joy",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A terrifying construct of brass and steel demands a name that commands respect. Pick wisely.",
+   "pose": "joy"
+  },
+  {
+   "choice": [
+    {
+     "text": "Dread Harvester Mark One.",
+     "tag": "dread",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "Dread Harvester Mark One. Let the weeds tremble at its buzzing."
+      },
+      {
+       "who": "Ember",
+       "face": "joy",
+       "text": "Pfft! Too many syllables! Look, it already likes 'Sprocket' better!"
+      }
+     ]
+    },
+    {
+     "text": "Sprocket.",
+     "tag": "sprocket",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "blush",
+       "text": "...Fine. Sprocket. It is short and easy to bark across a field.",
+       "pose": "blush"
+      },
+      {
+       "who": "Ember",
+       "face": "joy",
+       "text": "YES!! Sprocket it is! Even you couldn't resist!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "The gear-fairy darts straight over to Arabella's shoulder and chirps proudly at her horn."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Heh! Sprocket picked its boss already!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "A wise machine recognizes authority immediately.",
+   "pose": "blush"
+  }
+ ],
+ "ember_07.end": [
+  {
+   "who": "",
+   "text": "Sprocket bobs along behind Arabella down the garden path, chirping softly at every step.",
+   "sting": "comic"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "It is following me. Why is it following me. ...Fine. It may carry the watering can.",
+   "pose": "surprise",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "",
+   "text": "Sprocket lifts the watering can with a triumphant double-chirp and zooms toward the turnips."
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "...Wait a second. It's done. I finished something. First thing I've finished in years.",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(She looks like she just saw a miracle.) Hmph. Naturally it is finished. I was supervising.",
+   "pose": "blush"
+  }
+ ],
+ "ember_07.walk": [
+  [
+   {
+    "who": "",
+    "text": "Ember will not hear of brass filings in a turnip field. She steers Arabella straight up the lane to Copperwheel Forge, and clears the workbench before Arabella finishes objecting."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Ember barely lets Arabella finish the sentence before pointing up the hill with a spanner. They walk back to Copperwheel Forge together, Ember rattling an oil can the whole way."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "By the third sitting, Arabella does not even pretend to argue. She falls straight into step beside Ember up the lane to Copperwheel Forge, where the lamp over the bench is already warm."
+   }
+  ]
+ ],
+ "ember_07.pilot": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Tch — she is nose-heavy on the climb and drifting port! Shift the little oil can two notches aft and trim the tail vane!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Hah!! Didn't even blink before calling the trim! Spoken like a real pilot, partner!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "...Obviously. Poor balance off the bench is a crime against good brass. Now hand me the screwdriver before she clips your rafters."
+  }
+ ],
+ "ember_07.note_tomorrow": [
+  {
+   "who": "",
+   "text": "Let that fresh brass cool and set overnight. Come back to the forge tomorrow."
+  }
+ ],
+ "ember_07.goal_unfinished": [
+  {
+   "who": "",
+   "text": "Gear-Fairy No. 1 is not finished. Find Ember to go on with it."
+  }
+ ],
+ "ember_07.goal_tomorrow": [
+  {
+   "who": "",
+   "text": "Gear-Fairy No. 1: find Ember tomorrow for the next part."
+  }
+ ],
+ "ember_07.done": [
+  {
+   "who": "",
+   "text": "Sprocket now hovers proudly over Turnip Manor, watering up to twelve dry beds and harvesting twelve ripe crops each morning."
+  }
+ ],
+ "ember_07.cast_title": [
+  {
+   "who": "",
+   "text": "Cast the gears"
+  }
+ ],
+ "ember_07.cast_how": [
+  {
+   "who": "",
+   "text": "Bring the hammer down as the mark crosses the green."
+  }
+ ],
+ "ember_07.spring_title": [
+  {
+   "who": "",
+   "text": "Wind the mainspring"
+  }
+ ],
+ "ember_07.spring_how": [
+  {
+   "who": "",
+   "text": "Tight enough to hum, not so tight it lets go."
+  }
+ ]
+}

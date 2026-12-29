@@ -1,0 +1,193 @@
+{
+ "ember_08.start": [
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Oh! Oh! Is this Copperwheel Forge?! Master Rivet and Judge Maris sent me with an official seal for Ember!",
+   "sting": "shock"
+  },
+  {
+   "stage": "enter",
+   "who": "Nerine",
+   "side": "right"
+  },
+  {
+   "who": "Nerine",
+   "face": "joy",
+   "text": "Delivered her right to the door! Copperfall Guild invitation, wax intact. Gotta dash!"
+  },
+  {
+   "stage": "exit",
+   "who": "Nerine",
+   "side": "right"
+  },
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "They want Ember back at the hall to present a masterwork! Everyone in Copperfall still talks about her valve math!"
+  },
+  {
+   "who": "",
+   "text": "Ember's smile vanishes. She drops her hammer on the bench, turns without a word, and slips down the cellar trapdoor."
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "left"
+  },
+  {
+   "who": "Chime",
+   "face": "surprise",
+   "text": "Wh-wait! Did I say something wrong?! She didn't even open the envelope!",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "You said nothing wrong, apprentice. Leave the letter on the anvil and wait outside.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "I am going down into that cellar myself."
+  }
+ ],
+ "ember_08.vault": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "(Rows upon rows of brass frames. Pumps, walkers, clockwork birds... ninety-nine machines, and not a single one finished.)",
+   "sting": "mystery",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Every plate polished, every gear cut clean, and stopped one screw short of the end. Why?)",
+   "pose": "sad"
+  },
+  {
+   "who": "",
+   "text": "Down the aisle, half-built automatons whirr awake in the dark, their glass lamps flaring red."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "(Scrap metal guarding a secret. Out of my way.)",
+   "pose": "resolve"
+  }
+ ],
+ "ember_08.boss": [
+  {
+   "who": "",
+   "text": "In the deepest bay stands a towering brass hulk with one arm unbolted and '99' chalked across its chest.",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "Its boiler roars to life, venting angry steam across the vault floor."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Unfinished Number Ninety-Nine. Let us see what she left half-built.",
+   "pose": "resolve"
+  }
+ ],
+ "ember_08.after": [
+  {
+   "who": "",
+   "text": "The brass giant collapses in a clatter of loose gears. Ember sits on the stone stairs above, elbows on her knees.",
+   "sting": "sad"
+  },
+  {
+   "who": "Ember",
+   "face": "sadness",
+   "text": "Saw them all, huh? Ninety-nine brilliant starts. Every single one parked down here before the final bolt.",
+   "pose": "sad"
+  },
+  {
+   "who": "Ember",
+   "face": "sadness",
+   "text": "If it's never done, it's never bad. Pretty smart, huh? ...Don't look at me like that.",
+   "emote": "broken-heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "I am looking at ninety-nine cowards in brass. And one engineer who is better than all of them.",
+   "pose": "anger",
+   "emote": "flame"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "You weren't in that hall, Arabella. When my trial pump stalled, the whole guild went quiet. I couldn't breathe. I just ran."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "I know that trick, Ember. Never let anyone see you fail. Keep everyone too far back to judge you.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "It is a miserable way to live, and you already broke it when we built Sprocket.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "...You're really not letting me hide down here, are you?",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "No. Pick up your chalk. We are taking these rare parts upstairs, and we are answering that guild letter.",
+   "pose": "calm"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "...Alright. One last machine. Finished, this time.",
+   "pose": "sad"
+  }
+ ],
+ "ember_08.reward": [
+  {
+   "who": "",
+   "text": "You recovered the Pressure Heart — the one finished piece at the core of Unfinished No. 99."
+  }
+ ],
+ "ember_08.walk": [
+  {
+   "who": "",
+   "text": "Ember shakes her head and refuses to speak out in the open field. They walk all the way up the lane to Copperwheel Forge without her mentioning a single valve, gasket, or brass gear."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Sorry, majesty... just needed four walls and my own bench before I opened my mouth. Come on inside."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Three hundred yards uphill and she did not brag about a single boiler. Something at this forge is badly wrong.)"
+  }
+ ],
+ "ember_08.goal_follow": [
+  {
+   "who": "",
+   "text": "Ember slipped down the cellar trapdoor at Copperwheel Forge. Follow her into the scrap vault — alone."
+  }
+ ],
+ "ember_08.done": [
+  {
+   "who": "",
+   "text": "Amid the fallen brass plates gleams the single completed core of No. 99: a Pressure Heart, ready for one true masterwork."
+  }
+ ]
+}

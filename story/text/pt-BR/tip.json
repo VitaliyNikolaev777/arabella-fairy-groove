@@ -1,0 +1,154 @@
+{
+ "tip": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Um canal aberto rega todo solo arado nas duas margens automaticamente — pare de carregar regadores feito plebeia."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Canais sem saída ficam estagnados e criam Slimes-Nascente! Dê a todo canal um circuito ou escoadouro limpo."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Agache no instante em que o inimigo golpear para acertar uma Guarda perfeita e deixá-lo escancarado."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Segure o ataque para carregar o Ceifar Crescente — corta inimigos ao redor ou colhe nove quadrados de uma vez."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Um bônus de comida e um de bebida funcionam juntos. Ponha ambos na cesta de almoço antes de descer."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Pratos cozidos estragam em três dias, mas conservas de inverno duram para sempre. Planeje sua despensa."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Água vence fogo, fogo vence broto e broto vence água — passe óleo na foice para tirar proveito disso."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Luz fere Gorros-Noturnos e Lobos da Meia-Noite. Geada desacelera atacantes velozes na hora."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Você não pode ser atingida no meio do salto. Pule direto sobre canais, espinhos no chão e golpes rasteiros."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Desmaiar não encerra a campanha, mas esvazia sua cesta de almoço. Coma ANTES de a Vida bater no chão."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Fogos-fátuos no subsolo permitem salvar, cozinhar pratos simples, trocar de companheira e viajar entre chamas acesas."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Bordas de cardo plantadas nas margens da lavoura mantêm slimes noturnos longe dos seus nabos."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "A geada mata cultivos desprotegidos à noite do fim do Outono ao Inverno. Instale Braseiros ou plante raízes resistentes."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Flores-de-Geada murcham perto de Braseiros e só bebem água de degelo limpa — dê a elas seu próprio espaço frio."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Um canal congelado no Inverno serve de caminho sólido. Até o gelo se curva ao meu trajeto."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Dividir o prato favorito de uma companheira na expedição dobra a cura nela e a conquista bem mais depressa."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Cada fada que alcança o coração 5 e o coração 10 dessela outro segmento da minha barra de Ira."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Toda masmorra tem rota solo, embora companheiras abram atalhos engenhosos e salas extras."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Vigor alimenta ferramentas e o Ceifar — beba Caldo de Ervilha-Pérola ou Chá Gelado de Geada para golpear o dia todo."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Repolho-da-Lua só desperta se plantado ao anoitecer. Não desperdice sementes tentando semear ao meio-dia."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Lanternas estelares lançam círculos amplos de luz que mantêm Gorros-Noturnos longe dos cultivos noturnos."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Drenar o Pântano Baixo para o riacho leste revela a terra escura mais fértil do Solar do Nabo."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Construa um reservatório para guardar água de chuva para três manhãs secas seguidas."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "O mercado de Copperfall vende toda peça hídrica por um Orvalho salgado, assim nenhum plano de irrigação trava atrás de corações."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Não há prazo nessa sentença do Conselho. As estações se repetem para sempre, e todo final continua alcançável."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Aprimore sua cesta de almoço na Musgo & Chave para carregar até oito pilhas de rações quentes."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Caminhos aceleram a caminhada pela fazenda. Assente pedras limpas entre os terraços e poupe meia hora por dia."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Inimigos blindados riem de cortes frontais — pule para as costas deles ou traga o martelo da Ember para rachar a carapaça."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Geleia de Beterraba-Coração coloca você de pé uma vez se um chefe acertar um golpe fatal."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Examine a semente tímida no meu parapeito conforme Pip se aproxima — estritamente como marco botânico, ora!"
+  }
+ ]
+}

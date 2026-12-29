@@ -1,0 +1,149 @@
+{
+ "bramble_05.start": [
+  {
+   "who": "",
+   "text": "Deep winter. The Manor larder door hangs splintered, and thick red-furred tracks vanish into a rising blizzard.",
+   "sting": "shock"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Russet Wolves! They raided my winter stores while the wind drowned out the latch!",
+   "pose": "anger"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Bramble's chalet is ten minutes east. ...No. I do not run knocking on doors for help like a helpless chick.)",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "My larder, my sickle. I am getting those stores back myself.",
+   "pose": "resolve"
+  }
+ ],
+ "bramble_05.lost": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(White in every direction. My wings are stiff with rime, and I cannot even see the tree line.)",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "(Keep moving. Stop and freeze. Stupid pride — just find the tracks and keep moving.)",
+   "pose": "resolve"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Yellow eyes in the drift. More than two. Fine. Come on, then.)",
+   "pose": "sad"
+  }
+ ],
+ "bramble_05.arrive": [
+  {
+   "who": "",
+   "text": "A sharp chime cuts the gale. Blue crystal erupts between Arabella and the lunging pack, freezing the lead wolf mid-leap.",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "You left your gate unlatched in a whiteout. Step back to back.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Bramble?! How did you even find me in this-- never mind! Watch my left flank!",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "I have it. Swing your sickle.",
+   "pose": "joy"
+  }
+ ],
+ "bramble_05.cave": [
+  {
+   "who": "",
+   "text": "The blizzard howls past the mouth of an ice cave. Inside, one small Heat Brazier paints blue frost with amber light.",
+   "sting": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "You didn't panic. Impressive. Next time, knock on my door first.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I had it handled! ...Mostly. Move closer, the brazier is small and I am not sentimental, I am cold.",
+   "pose": "blush",
+   "emote": "snowflake"
+  },
+  {
+   "who": "",
+   "text": "Bramble shifts three inches closer without comment and wraps a heavy wolf-pelt cloak over Arabella's shoulders."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Hey-- what about you?",
+   "pose": "surprise"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Frost fairy. Cold is my furniture. You are shivering."
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "Winter used to be my quiet season by choice. Empty hills, no footsteps, no voices. I liked it that way.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "...Used to be? What changed?",
+   "pose": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Duties change a quiet house into a post. Drink your tea before it skins over.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "(She didn't answer. ...And she still walked into a blizzard for me.) ...Fine. Pass the cup.",
+   "pose": "calm"
+  }
+ ],
+ "bramble_05.note_beside": [
+  {
+   "who": "",
+   "text": "Bramble steps into formation beside her, and the whiteout chill loosens its grip."
+  }
+ ],
+ "bramble_05.reward": [
+  {
+   "who": "",
+   "text": "The winter stores sit safely back in the cellar. Bramble hung a heavy wolf-pelt cloak by the door — blizzard cold no longer drains her."
+  }
+ ]
+}

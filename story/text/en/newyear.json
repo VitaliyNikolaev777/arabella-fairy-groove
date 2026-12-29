@@ -1,0 +1,185 @@
+{
+ "newyear": [
+  [
+   {
+    "who": "",
+    "text": "The first dawn of a new year sits crisp on the porch steps. Cold air bites clean through the crack under the manor door.",
+    "tag": "1"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Hmph. Another calendar cycle begins, and the Council still has not had the decency to send an apology. Let us inspect the perimeter.",
+    "tag": "1"
+   },
+   {
+    "who": "",
+    "text": "She pulls the door open and nearly trips over a neat wicker bundle tucked square against the threshold.",
+    "tag": "1"
+   },
+   {
+    "who": "",
+    "text": "Inside: a honey-glazed loaf still faintly warm from Saffron's oven, a stiff new boot-brush from Barnaby, and a single pressed dandelion taped beneath the brass knocker.",
+    "tag": "1"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "W-what is this?! Unsolicited threshold tribute?! ...The loaf is not even stale. And somebody tied the dandelion stem with green thread.",
+    "tag": "1"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "(One year in this mud-patch, and the valley leaves breakfast on a demon's step. ...Fine. I shall eat it. Strictly so it does not freeze.)",
+    "tag": "1"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Year two opens in quiet silver frost. Before Arabella even reaches the latch, something taps politely against the bottom panel of the door.",
+    "tag": "2"
+   },
+   {
+    "who": "",
+    "text": "Sprocket sits upright on the welcome mat with a brass bow crooked round one antenna, guarding a small semicircle of parcels.",
+    "tag": "2"
+   },
+   {
+    "who": "",
+    "text": "A cold flask of Frosted Tea with Bramble's initials scratched on the lid. A rolled star-chart from Lumi. A dried Sunberry wreath from Pip. A neat card from Barnaby reading: Turnip Manor, Year Two.",
+    "tag": "2"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "I did NOT authorise a morning parade on my doorstep! Sprocket, stop saluting with a spanner — you are going to chip the paint!",
+    "tag": "2"
+   },
+   {
+    "who": "",
+    "text": "Sprocket gives one triumphant chirp, nudges the tea flask toward her boot, and trundles back toward the shed.",
+    "tag": "2"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "(Four parcels, one grease-goblin, and not a single eviction notice in sight. ...This valley has an alarming habit of digging roots into stone.)",
+    "tag": "2"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "The third new year breaks pale gold over the terraces. Four distinct sets of footprints cross the fresh frost on the lane and vanish toward the village.",
+    "tag": "3"
+   },
+   {
+    "who": "",
+    "text": "Leaning against the gatepost is a hand-carved oak signboard, brass-cornered and freshly varnished: TURNIP MANOR — KEEP OUT, UNLESS YOU BROUGHT TEA.",
+    "tag": "3"
+   },
+   {
+    "who": "",
+    "text": "Beside her own chair on the porch, someone has quietly set four extra stools in a tidy row, plus a small pot holding a blooming Midwinter flower.",
+    "tag": "3"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "T-the nerve!! Vandalising my gatepost with insolent carpentry! Look at those brass corners — Ember riveted them, Pip painted the letters, and Bramble clearly wrote the tea clause!",
+    "tag": "3"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "And Lumi set the stools out so the morning sun hits all five seats at once. Honestly, is there no respect for sovereign solitude left in this realm?!",
+    "tag": "3"
+   },
+   {
+    "who": "Arabella",
+    "face": "tearful-smile",
+    "text": "(...Leave the sign up. And put the big kettle on. Five chairs take a lot of tea.)",
+    "tag": "3"
+   }
+  ]
+ ],
+ "newyear.note": [
+  {
+   "who": "",
+   "text": "From the bundle: {dew} Dew and two jars of honey."
+  }
+ ],
+ "newyear.quiet": [
+  [
+   {
+    "who": "",
+    "text": "Morning of a new year. On the doorstep waits a small bundle tied with plain string, and there is nobody in sight."
+   },
+   {
+    "who": "Arabella",
+    "text": "Left before sunrise without so much as a signature. This valley has no manners whatsoever.",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "(...They remembered the door, though. I suppose that counts for something.)",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "First dawn of a fresh year. Clean snow melts off the eaves, and a neat string-tied parcel sits right on the welcome mat."
+   },
+   {
+    "who": "Arabella",
+    "text": "No boot prints left on the gravel. Whoever dropped this off moves faster than a scout.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "Tch. Anonymous New Year's tribute. Very well — I shall accept it in the spirit of sovereign taxation.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "(Good weight to it, too. Happy New Year, valley.)",
+    "face": "tearful-smile"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "A crisp New Year's morning breaks over Turnip Manor. Beside the door rests a modest bundle bound in brown twine, the lane empty beyond the gate."
+   },
+   {
+    "who": "Arabella",
+    "text": "Not even a knock! Just quiet doorstep charity while I was lacing my boots!",
+    "face": "pout"
+   },
+   {
+    "who": "Arabella",
+    "text": "(Still... fresh air, clear fields ahead, and a full pantry to start the turn. I have had far worse mornings.)",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Dawn of a new year. Before Arabella even unlatches the shutter, she spots a tidy twine-bound parcel resting square on the porch step."
+   },
+   {
+    "who": "Arabella",
+    "text": "Hah. Another unmarked offering on Turnip Manor's threshold. At least the valley knows where its ruler lives.",
+    "face": "smug"
+   },
+   {
+    "who": "Arabella",
+    "text": "(Time to put the kettle on and plan the spring rows. Let us see what this turn brings.)",
+    "face": "blush"
+   }
+  ]
+ ]
+}

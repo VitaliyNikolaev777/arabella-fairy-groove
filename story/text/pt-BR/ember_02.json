@@ -1,0 +1,217 @@
+{
+ "ember_02.start": [
+  {
+   "who": "Ember",
+   "text": "Opa! Chegou na hora — eu tinha toda uma aula de mestre pronta para te mostrar como se cava um canal de verdade!",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Espera... peraí. Você já cavou um?! Margens retas, correnteza limpa, sem desperdiçar uma poça?!",
+   "face": "surprise"
+  },
+  {
+   "who": "Ember",
+   "text": "Tsc — roubou meu grande momento de professora bem debaixo do meu nariz! Tá, segura isso aqui um segundo. Meu aspersor não para de perder pressão e não consigo ver o porquê.",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "E-espera, dá licença! Sua junta de entrada está dois milímetros fora do lugar. ...Não que eu esteja empolgada com isso nem nada!",
+   "face": "surprise"
+  },
+  {
+   "who": "Ember",
+   "text": "Dois milí — sem chance. Beleza, sabichona, me mostra.",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "Três coisas para ajustar: a válvula, o bico e a junta. O ponteiro tem que firmar no verde.",
+   "face": "joy"
+  }
+ ],
+ "ember_02.read": [
+  {
+   "who": "Arabella",
+   "text": "(Uma cabeça de latão pequena assim pede um fluxo firme e medido. Aberta demais, o tranco martela a carcaça. Quase fechada, a água míngua.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Um leque largo despeja toda a pressão de uma vez, e um jato único prende tudo lá dentro. Um aspersor precisa de um borrifo fino e uniforme.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Há — exatamente como eu disse. A junta está dois milímetros saliente no colar. Se deixar assim, chia. Se dobrar, nada encaixa.)",
+   "face": "smug"
+  }
+ ],
+ "ember_02.end": [
+  {
+   "who": "Ember",
+   "text": "Uau — cravado no meio do verde!! Você leu mesmo os meus desenhos! A maioria das fadas só encara as engrenagens e espirra.",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "Li? Ora, faça-me o favor. Eu não precisava de tinta no papel para notar folga malfeita numa válvula.",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "Eu pilotava e cuidava da minha própria grande máquina de guerra de onde vim — um engenho que me teria matado por uma vedação frouxa. A gente aprende a ouvir uma junta ruim dormindo. ...A articulação é engenhosa, até. Suponho.",
+   "face": "neutral"
+  },
+  {
+   "who": "Ember",
+   "text": "Para tudo — você ENTENDE mesmo de oficina?! Folgas reais, vedação, pressão, tudo?! Ninguém mais neste vale inteiro sabe nem de que lado se segura uma chave!",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "...E ninguém nunca confere o meu trabalho, também. De verdade. Você — quer dizer, faz isso de novo qualquer dia?",
+   "face": "worry"
+  },
+  {
+   "who": "Ember",
+   "text": "Toma, leve estes dois Aspersores para seus campos. Se precisar de mais, eu faço a preço de custo para você.",
+   "face": "smug"
+  }
+ ],
+ "ember_02.valve": [
+  {
+   "who": "",
+   "text": "Válvula de entrada"
+  }
+ ],
+ "ember_02.valve_answers": [
+  {
+   "who": "",
+   "text": "Toda aberta"
+  },
+  {
+   "who": "",
+   "text": "Voltar meia volta"
+  },
+  {
+   "who": "",
+   "text": "Quase fechada"
+  }
+ ],
+ "ember_02.valve_gauge": [
+  {
+   "who": "",
+   "text": "A agulha dispara até o vermelho e o cano treme."
+  },
+  {
+   "who": "",
+   "text": "A agulha para um pouco mais perto do verde."
+  },
+  {
+   "who": "",
+   "text": "A agulha mal sobe. Falta água."
+  }
+ ],
+ "ember_02.nozzle": [
+  {
+   "who": "",
+   "text": "O bico"
+  }
+ ],
+ "ember_02.nozzle_answers": [
+  {
+   "who": "",
+   "text": "Leque aberto"
+  },
+  {
+   "who": "",
+   "text": "Crivo fino"
+  },
+  {
+   "who": "",
+   "text": "Jato único"
+  }
+ ],
+ "ember_02.nozzle_gauge": [
+  {
+   "who": "",
+   "text": "A pressão escapa assim que se acumula."
+  },
+  {
+   "who": "",
+   "text": "A agulha para um pouco mais perto do verde."
+  },
+  {
+   "who": "",
+   "text": "A agulha sobe sem parar. Aperto demais."
+  }
+ ],
+ "ember_02.gasket": [
+  {
+   "who": "",
+   "text": "A junta"
+  }
+ ],
+ "ember_02.gasket_answers": [
+  {
+   "who": "",
+   "text": "Deixar como Ember pôs"
+  },
+  {
+   "who": "",
+   "text": "Encaixar 2 mm mais fundo"
+  },
+  {
+   "who": "",
+   "text": "Usar duas"
+  }
+ ],
+ "ember_02.gasket_gauge": [
+  {
+   "who": "",
+   "text": "Um chiado fino. A agulha cai, igualzinho a antes."
+  },
+  {
+   "who": "",
+   "text": "A agulha para um pouco mais perto do verde."
+  },
+  {
+   "who": "",
+   "text": "Agora não fecha de jeito nenhum."
+  }
+ ],
+ "ember_02.no_first": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Hehe. Esse não."
+  }
+ ],
+ "ember_02.no_last": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Errou! Tenta de novo, majestade."
+  }
+ ],
+ "ember_02.tuned": [
+  {
+   "who": "",
+   "text": "A agulha se firma bem no centro. O aspersor começa a girar sem um ruído."
+  }
+ ],
+ "ember_02.reward": [
+  {
+   "who": "",
+   "text": "Ember deu dois Aspersores. Agora custam 40 de Orvalho na bancada.  ♥ Ember: 2"
+  }
+ ],
+ "ember_02.goal_sprinkler": [
+  {
+   "who": "",
+   "text": "Ponha um Aspersor junto a um canal ou cano com água e are a terra ao redor."
+  }
+ ]
+}

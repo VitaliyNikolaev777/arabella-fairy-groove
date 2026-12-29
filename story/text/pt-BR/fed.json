@@ -1,0 +1,82 @@
+{
+ "fed.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "love",
+   "text": "Torta de Mel no meio da luta?! Ah, agora eles tão ENCRENCADOS de verdade!!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "like",
+   "text": "Mmm, que delícia! Valeu, Arabella — de volta à luta!"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "dislike",
+   "text": "Argh — picante! Er, obrigada! Engolindo rapidinho!"
+  }
+ ],
+ "fed.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "love",
+   "text": "Ensopado Picante!! UAU, a todo vapor — segura esse martelo!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "like",
+   "text": "Baita combustível! Bora voltar a marretar!"
+  },
+  {
+   "who": "Ember",
+   "face": "pout",
+   "tag": "dislike",
+   "text": "Eca, sem sal — tanto faz, caloria é caloria!"
+  }
+ ],
+ "fed.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "love",
+   "text": "Sopa Luz-Estelar... ah, minha lanterna já está brilhando mais forte."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "like",
+   "text": "Hum, quentinha e suave. Obrigada, Arabella."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "dislike",
+   "text": "Ah... bem forte na língua. Mesmo assim, obrigada."
+  }
+ ],
+ "fed.bramble": [
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "tag": "love",
+   "text": "Chá Gelado de Geada. Temperatura exata. Agora afaste-se e observe."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "like",
+   "text": "Boa ração. Segura o frio."
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "tag": "dislike",
+   "text": "Horrível. Nunca mais ponha isso na cesta. ...Certo, eu comi."
+  }
+ ]
+}

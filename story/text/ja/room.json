@@ -1,0 +1,323 @@
+{
+ "room.rootway-1.goal": [
+  {
+   "who": "",
+   "text": "根の道、第1層。スライムを一掃しよう。"
+  }
+ ],
+ "room.rootway-1.goal_clear": [
+  {
+   "who": "",
+   "text": "根の道、第1層。"
+  }
+ ],
+ "room.rootway-1.goal_roots": [
+  {
+   "who": "",
+   "text": "灰色の根をたどって下へ。第1層の奥の階段だ。"
+  }
+ ],
+ "room.rootway-1.goal_scoop": [
+  {
+   "who": "",
+   "text": "スライムを弱らせて、かごですくおう：{caught} / 3"
+  }
+ ],
+ "room.rootway-1.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "そっと、そーっとだよ！ ふにゃふにゃになるまでポコポコして、それからすくうの！ じょうずじょうず！"
+  }
+ ],
+ "room.rootway-1.need_down": [
+  {
+   "who": "",
+   "text": "彼女の腕ほども太い根が絡み合い、下への道をふさいでいる。"
+  }
+ ],
+ "room.rootway-1.need_crack": [
+  {
+   "who": "",
+   "text": "東の壁の裂け目から熱い空気が吹き出している。狭すぎるし、熱すぎる。理由もなく入る場所ではない。"
+  }
+ ],
+ "room.rootway-1.glowcaps": [
+  {
+   "who": "",
+   "text": "ヒカリ茸＋2。明日にはまた生えている。"
+  }
+ ],
+ "room.rootway-2.goal": [
+  {
+   "who": "",
+   "text": "第2層。灰色の根が階段をふさいでいる。そばで刈り取りを放てば切り開ける（攻撃を長押しして離す）。"
+  }
+ ],
+ "room.rootway-2b.goal": [
+  {
+   "who": "",
+   "text": "第2層。奥へ行くほど根が灰色になる。"
+  }
+ ],
+ "room.rootway-3.need": [
+  {
+   "who": "",
+   "text": "灰色の根が先への道をふさいでいる。"
+  }
+ ],
+ "room.rootway-3.goal": [
+  {
+   "who": "",
+   "text": "枯れ傘：床の輪を見て、落ちてくる前にその場を離れよう。"
+  }
+ ],
+ "room.rootway-3.goal_done": [
+  {
+   "who": "",
+   "text": "枯れ傘のうろ。根は緑を取り戻した。"
+  }
+ ],
+ "room.hollow-1.goal": [
+  {
+   "who": "",
+   "text": "根の道の下、狼の通り道。"
+  }
+ ],
+ "room.hollow-1.goal_alone": [
+  {
+   "who": "",
+   "text": "闇の中に森オオカミ。あの子は一人でここを通ったのだ。"
+  }
+ ],
+ "room.hollow-2.goal": [
+  {
+   "who": "",
+   "text": "深いうろ。抜かれた雑草と、ひと筋の光。"
+  }
+ ],
+ "room.hollow-2.goal_pip": [
+  {
+   "who": "",
+   "text": "根の道の最も低いうろ。捨てられた雑草が積み上がっている。ピップは暗がりで静かに座っている。"
+  }
+ ],
+ "room.shrine-1.goal": [
+  {
+   "who": "",
+   "text": "灯りのない貯水池の広間――夜傘は、ランタンの光の縁に触れるまで見えずに潜んでいる。"
+  }
+ ],
+ "room.shrine-2.goal": [
+  {
+   "who": "",
+   "text": "虚ろの灯芯：伸ばした手が当たると何かを奪われる。息を吸っている間にガラスの胸を叩いて取り返そう。"
+  }
+ ],
+ "room.shrine-2.goal_done": [
+  {
+   "who": "",
+   "text": "最初の灯。壁の彫り文字がはっきり読める。"
+  }
+ ],
+ "room.vault-1.goal": [
+  {
+   "who": "",
+   "text": "作りかけの真鍮の殻が薄闇に並ぶ――アラベラが通り過ぎたとたん、自動人形が一体ずつ目を覚ます。"
+  }
+ ],
+ "room.vault-2.goal": [
+  {
+   "who": "",
+   "text": "蔵の最深部。前方の闇で、巨大な未完成の何かが蒸気を噴いている。"
+  }
+ ],
+ "room.vault-3.goal": [
+  {
+   "who": "",
+   "text": "未完成九十九号：床の線は拳、輪は蒸気、小さな輪は歯車だ。"
+  }
+ ],
+ "room.vault-3.goal_done": [
+  {
+   "who": "",
+   "text": "最後の区画。散らばった歯車と、静けさ。"
+  }
+ ],
+ "room.snowfield.need": [
+  {
+   "who": "",
+   "text": "白い闇が背後で閉じた。戻る道はない。群れを突破するしかない。"
+  }
+ ],
+ "room.snowfield.goal": [
+  {
+   "who": "",
+   "text": "ホワイトアウト。火鉢のそばにいよう。離れると寒さが牙をむく。"
+  }
+ ],
+ "room.snowfield.goal_together": [
+  {
+   "who": "",
+   "text": "背中合わせ。群れを片づけよう。"
+  }
+ ],
+ "room.snowfield.cold": [
+  {
+   "who": "",
+   "text": "白い吹雪の冷気は毛織りも突き抜ける。暖火鉢のそばへ。"
+  }
+ ],
+ "room.grotto-1.need": [
+  {
+   "who": "",
+   "text": "低い扉が固く閉ざされている。奥で何かが低く鳴っている。水が旋律を思い出しているように。"
+  }
+ ],
+ "room.grotto-1.goal": [
+  {
+   "who": "",
+   "text": "沈みの洞窟。古い水門の輪は今も水を動かす。"
+  }
+ ],
+ "room.grotto-2.spring": [
+  {
+   "who": "",
+   "text": "はるか上で、泉が2倍の勢いで流れだす。"
+  }
+ ],
+ "room.grotto-2.goal": [
+  {
+   "who": "",
+   "text": "水門の回廊。輪を回すたび、水が水槽から別の水槽へ移る。"
+  }
+ ],
+ "room.grotto-2.goal_done": [
+  {
+   "who": "",
+   "text": "水門の回廊。いちばん下の水門は開いている。"
+  }
+ ],
+ "room.grotto-3.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "ああ…ランタンがあの石の彫り文字を照らしているわ。旋律の次は、あそこね。"
+  }
+ ],
+ "room.grotto-3.goal": [
+  {
+   "who": "",
+   "text": "静かな棟。水の音を聴き、同じ順番で石を叩こう。"
+  }
+ ],
+ "room.grotto-3.goal_done": [
+  {
+   "who": "",
+   "text": "静かな棟。石はまだ鳴り続けている。"
+  }
+ ],
+ "room.frost-1.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "氷の結晶をそっと押そう。急がなくていい。"
+  }
+ ],
+ "room.frost-1.bramble_broke": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "叩けば割れる。そして元の場所にまた生える。押して。そっと。"
+  }
+ ],
+ "room.frost-1.bramble_counts": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "これで結晶{n}個。数えている。お茶はまだ温かい。考えたいなら、どうぞ。"
+  }
+ ],
+ "room.frost-1.goal": [
+  {
+   "who": "",
+   "text": "霜の洞窟。氷の結晶を滑らせてプレートに載せよう。叩くと砕けて、広間が元に戻る。"
+  }
+ ],
+ "room.frost-den.chest": [
+  {
+   "who": "",
+   "text": "120デューと霜ニンジンの種4つ"
+  }
+ ],
+ "room.frost-den.goal": [
+  {
+   "who": "",
+   "text": "狼の巣穴。ここでは何とも戦わなくていい。"
+  }
+ ],
+ "room.frost-2.goal": [
+  {
+   "who": "",
+   "text": "奥の広間。結晶2つに、プレート2枚。"
+  }
+ ],
+ "room.frost-3.shrine": [
+  {
+   "who": "",
+   "text": "結晶の祠が澄んだ音を響かせる。その奥で、城の石積みの古い扉は閉ざされたままだ――今のところは。"
+  }
+ ],
+ "room.frost-3.goal": [
+  {
+   "who": "",
+   "text": "結晶の祠。"
+  }
+ ],
+ "room.warden-1.goal": [
+  {
+   "who": "",
+   "text": "番人の階段。整って、掃き清められ、毎日使われている。"
+  }
+ ],
+ "room.keep.goal": [
+  {
+   "who": "",
+   "text": "地下城、第{n}層。"
+  }
+ ],
+ "room.keep.goal_winch": [
+  {
+   "who": "",
+   "text": "連動する鉄の鎖：巻き上げ機を回すたび、落とし格子が一つ上がり、対のもう一つが下りる。"
+  }
+ ],
+ "room.keep.box": [
+  {
+   "who": "",
+   "text": "{what}  ＋{dew}デュー"
+  }
+ ],
+ "room.keep.ask": [
+  {
+   "who": "",
+   "text": "地下城へ続く階段は、アラベラの物語の結末へと通じている。谷にやり残したことがあるなら――友情も、約束も、手入れの済んでいない畝も――下りたそのときのままになる。"
+  }
+ ],
+ "room.keep.ask_answers": [
+  {
+   "who": "",
+   "text": "まだ行かない"
+  },
+  {
+   "who": "",
+   "text": "下りる"
+  }
+ ],
+ "room.keep.ask_open": [
+  {
+   "who": "",
+   "text": "道は開いた。進もう。"
+  }
+ ]
+}

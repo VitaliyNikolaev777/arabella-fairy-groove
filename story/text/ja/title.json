@@ -1,0 +1,132 @@
+{
+ "title.quote": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "この羽は事務手続き上の誤りですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "ご覧なさい、これが帝国式カブ兵站ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "わたくしの角は、かわいくなどありませんわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "あの芽に微笑んでなどいませんわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "カボチャとて、正しい指揮系統には従いますのよ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "友情など、ただの戦術的同盟ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "お茶を勧めるのはおやめなさい。わたくしの鎌と向き合いなさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "季節は四つ、怠け者はゼロ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "残るのは、あくまで収穫のためですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "かつては軍団を率いた身。…さあ、じょうろを取ってちょうだい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "cleared",
+   "text": "残るのは収穫のため。…それと、たぶん、みんなのため。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "cleared",
+   "text": "羽はこのままにしますわ。あくまで空力バランスのためですのよ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "cleared",
+   "text": "グルーヴへお帰りなさい。カブを踏まないように。"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "cleared",
+   "text": "頑固な友が四人、非の打ちどころのない谷がひとつ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "cleared",
+   "text": "やかんは温まっていますわ。…変な空気にしないでちょうだい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "cleared",
+   "text": "収穫へ追放。残ったのは、自分の意志。"
+  }
+ ],
+ "title.quote.groove": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Oは二つ。帝国として批准済みですわ。ようこそ、グルーヴへ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "門は封じられ、やかんは温まっていますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "収穫のために残るのですわ。…それと、頑固なご近所全員のために。"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "魔の力は満ち、畑も満ち、後悔はゼロですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "隠居した女帝に、水路を磨き上げる手を休める日はありませんわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "食卓に椅子を五つ。どの季節も、ずっと。"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "カブ屋敷こそ、はじめからわたくしの家だったのね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "鎌は鋭く、羽は輝く。今日も良い朝ですわ。"
+  }
+ ]
+}

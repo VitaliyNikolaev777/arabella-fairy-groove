@@ -1,0 +1,80 @@
+{
+ "pip_01.start": [
+  {
+   "who": "Arabella",
+   "text": "Hmph. A prickly nuisance right in the middle of my new domain. That is a thistle, and thistles are weeds. Time to cut it down.",
+   "face": "pout"
+  },
+  {
+   "who": "Pip",
+   "text": "Ooh, you must be Arabella! Your little horns look super cute with those wings! Wait, wait — don't cut that one! It's not a weed, it's just shy!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "T-they are NOT cute! And who gave you leave to interrupt a sovereign purge? Thistles are weeds. Weeds get purged.",
+   "face": "blush"
+  },
+  {
+   "who": "Pip",
+   "text": "Nooo! Dig it up with your hoe and move it to the edge of your field instead!",
+   "face": "worry"
+  },
+  {
+   "who": "Pip",
+   "text": "A thistle hedge keeps the slimes off your crops! They hate poking their squishy noses on the spines!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "...A defensive perimeter that grows itself. Tch. Fine. Strictly as fortification.",
+   "face": "smug"
+  }
+ ],
+ "pip_01.count": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Dig the thistles up with your hoe and replant them at the field's edge! {n} of 3 so far!"
+  }
+ ],
+ "pip_01.done": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "You moved every single one! See? They look so proud over there!"
+  },
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "Here. This one's for your windowsill. It isn't dead, it's just shy. Promise you'll keep it?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(My horns are dread symbols of underworld dominion!) H-hmph. I'll keep your ridiculous pot. Strictly as a soil sample."
+  },
+  {
+   "who": "",
+   "text": "Pip gave you the shy seed, six Golden Glow Turnip seeds and four Sunberry seeds.  ♥ Pip: 1"
+  }
+ ],
+ "pip_01.goal_replant": [
+  {
+   "who": "",
+   "text": "Replant thistles at the field edge: {n} / 3"
+  }
+ ],
+ "pip_01.goal_tell": [
+  {
+   "who": "",
+   "text": "Tell Pip the thistles are replanted."
+  }
+ ],
+ "pip_01.goal_farm": [
+  {
+   "who": "",
+   "text": "Till soil with the Hoe, plant seeds, and bring water from the pond with the Canal shovel."
+  }
+ ]
+}

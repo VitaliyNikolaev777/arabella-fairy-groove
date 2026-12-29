@@ -1,0 +1,338 @@
+{
+ "game.pip_06": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "win",
+   "text": "Ooh, sun all day long!! My cuttings are going to love it here!"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "fail",
+   "text": "Uh-oh, the roof shadow hits right there! Let's shift it into the sun!"
+  }
+ ],
+ "game.ember_07.cast": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "win",
+   "text": "WHOA, dead-centre strike!! Look at those crisp brass teeth!"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "fail",
+   "text": "Oof, clipped the mould! Scrap that gear and pour it hot again!"
+  }
+ ],
+ "game.ember_07.spring": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "win",
+   "text": "Locked in the sweet spot!! Hear that clean hum?"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "tag": "fail",
+   "text": "Whoa — over-wound! Duck!! Good thing I forged a spare coil!"
+  }
+ ],
+ "game.ember_07.wings": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "win",
+   "text": "Pure harmony!! Those copper wings sing like a tuning fork!"
+  },
+  {
+   "who": "Ember",
+   "face": "pout",
+   "tag": "fail",
+   "text": "Yikes, buzzes like an angry hornet! Back to the pitch gauge!"
+  }
+ ],
+ "game.lumi_06": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "win",
+   "text": "Ah... every page flush and neat. How lovely your stitches are."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "tag": "fail",
+   "text": "Oh dear, the spine leaned a little crooked... let us re-thread gently."
+  }
+ ],
+ "game.lumi_07": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "win",
+   "text": "There they are — every star sharp as silver pins!"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "fail",
+   "text": "Mm... still a misty blur. Turn the brass ring just a whisper more."
+  }
+ ],
+ "game.bramble_06": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "tag": "win",
+   "text": "Every tender bed warm, not a single Frostbloom scorched. Clean work."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "fail",
+   "text": "Something on that grid will not see spring. Move a brazier."
+  }
+ ],
+ "game.pip_09": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "win",
+   "text": "Past the counter unseen. Stealth of a shadow empress."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "fail",
+   "text": "Tch — he looked round! Act natural and try again!"
+  }
+ ],
+ "game.ember_09": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "win",
+   "text": "Seated clean!! Not a hairline of play in that joint!"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "fail",
+   "text": "Binds on the collar — pull it back and re-seat it!"
+  }
+ ],
+ "game.sun_grid.title": [
+  {
+   "who": "",
+   "text": "Where does the cold frame go?"
+  }
+ ],
+ "game.sun_grid.how": [
+  {
+   "who": "",
+   "text": "Watch the roof's shadow through the day. Set the frame where the sun never leaves.\n{interact} set it down"
+  }
+ ],
+ "game.timing.buttons": [
+  {
+   "who": "",
+   "text": "{how}\n{use} or {interact} strike"
+  }
+ ],
+ "game.timing.score": [
+  {
+   "who": "",
+   "text": "{hits} of {need} done   ·   {left} tries left"
+  }
+ ],
+ "game.hold.buttons": [
+  {
+   "who": "",
+   "text": "{how}\nHold {use}, let go in the green"
+  }
+ ],
+ "game.hold.tries": [
+  {
+   "who": "",
+   "text": "{tries} tries"
+  }
+ ],
+ "game.pitch.title": [
+  {
+   "who": "",
+   "text": "Tune the wings"
+  }
+ ],
+ "game.pitch.how": [
+  {
+   "who": "",
+   "text": "Slide the pitch until the fork stops shaking, and hold it there.\n{up} / {down} or the stick"
+  }
+ ],
+ "game.pitch.count": [
+  {
+   "who": "",
+   "text": "Wing {n} of 2{holding}   ·   {seconds} s"
+  }
+ ],
+ "game.pitch.holding": [
+  {
+   "who": "",
+   "text": "   ·   holding"
+  }
+ ],
+ "game.stitch.title": [
+  {
+   "who": "",
+   "text": "Stitch the spine"
+  }
+ ],
+ "game.stitch.how": [
+  {
+   "who": "",
+   "text": "Follow the thread: press each direction in turn."
+  }
+ ],
+ "game.rings.title": [
+  {
+   "who": "",
+   "text": "Bring the sky into focus"
+  }
+ ],
+ "game.rings.how": [
+  {
+   "who": "",
+   "text": "{left} / {right} turn the outer ring   ·   {up} / {down} turn the inner ring"
+  }
+ ],
+ "game.constellation.title": [
+  {
+   "who": "",
+   "text": "Name a constellation"
+  }
+ ],
+ "game.constellation.how": [
+  {
+   "who": "",
+   "text": "Join seven stars, any seven.   {interact} pick   ·   {hop} undo"
+  }
+ ],
+ "game.orchard.title": [
+  {
+   "who": "",
+   "text": "Lay out the snow orchard"
+  }
+ ],
+ "game.orchard.how": [
+  {
+   "who": "",
+   "text": "Put 6 Frostbloom trees and 3 braziers on the empty squares.   {use} tree   ·   {brace} brazier   ·   {hop} clear   ·   {interact} done\nThe turnips are tender beds: every one must be inside a brazier's glow (two steps from it), or it freezes.\nNo tree may stand inside a glow, or it scorches. A tree in the wrong place turns red, a cold bed stays blue."
+  }
+ ],
+ "game.orchard.count": [
+  {
+   "who": "",
+   "text": "Trees {trees} of 6   ·   Braziers {braziers} of 3"
+  }
+ ],
+ "game.orchard.ready": [
+  {
+   "who": "",
+   "text": "Everything is in place: press {interact}."
+  }
+ ],
+ "game.orchard.wrong": [
+  {
+   "who": "",
+   "text": "Beds still cold: {cold}   ·   Trees scorching: {hot}"
+  }
+ ],
+ "game.sneak.title": [
+  {
+   "who": "",
+   "text": "Borrow the Bloom Roll"
+  }
+ ],
+ "game.sneak.how": [
+  {
+   "who": "",
+   "text": "Hold right to creep along the stalls\nStand still whenever Barnaby turns round"
+  }
+ ],
+ "game.sneak.looking": [
+  {
+   "who": "",
+   "text": "He is looking. Do not breathe."
+  }
+ ],
+ "game.sneak.turning": [
+  {
+   "who": "",
+   "text": "He is turning round..."
+  }
+ ],
+ "game.sneak.away": [
+  {
+   "who": "",
+   "text": "His back is turned. Go."
+  }
+ ],
+ "game.sow.title": [
+  {
+   "who": "",
+   "text": "The shared field"
+  }
+ ],
+ "game.sow.how": [
+  {
+   "who": "",
+   "text": "{use} or {interact} to sow the next tile"
+  }
+ ],
+ "game.sow.count": [
+  {
+   "who": "",
+   "text": "{sown} of {all}"
+  }
+ ],
+ "game.vigil.title": [
+  {
+   "who": "",
+   "text": "The solstice vigil"
+  }
+ ],
+ "game.vigil.how": [
+  {
+   "who": "",
+   "text": "Do what the night asks, with the direction shown"
+  }
+ ],
+ "game.vigil.tasks": [
+  {
+   "who": "",
+   "text": "Brush the snow from the bud"
+  },
+  {
+   "who": "",
+   "text": "Move the brazier a step"
+  },
+  {
+   "who": "",
+   "text": "Pour the tea"
+  },
+  {
+   "who": "",
+   "text": "Sit"
+  }
+ ],
+ "game.vigil.count": [
+  {
+   "who": "",
+   "text": "{n} of {rounds}"
+  }
+ ]
+}

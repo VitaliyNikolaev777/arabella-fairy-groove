@@ -1,0 +1,237 @@
+{
+ "all_06.invite": [
+  {
+   "who": "",
+   "text": "Midwinter dusk at Turnip Manor. Four simmering pots line the scullery hearth."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Honey Tart, Spiced Stew, Starlight Soup, Frost Tea. Four recipes on one stove. Why am I sweating like I am marching on a fortress?)",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A winter banquet is merely a high-complexity supply exercise. Every neighbour fed, every shelf balanced.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Table cleared, chairs squared, five bowls set. ...They had better arrive on time.",
+   "pose": "calm"
+  }
+ ],
+ "all_06.table": [
+  {
+   "who": "",
+   "text": "Snow taps at the Manor windows as all four neighbours file in, each carrying a warm dish in her arms.",
+   "sting": "tender"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Gasp!! Wait — I brought Honey Tarts, and you already baked one?!",
+   "pose": "surprise",
+   "emote": "sparkle"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "WHOA!! Spiced Stew on the stove AND the stew I brought in my pot! We've got double fuel tonight!",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... Starlight Soup, and Frost Tea beside it. You cooked every single one of our favourites, Arabella.",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "And look at the table. Five plates, five spoons, five chairs pulled straight. Nobody asked you to set five.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Curse her sharp eyes! I didn't even notice I set a chair for myself between them!)",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I-it is symmetry! Four chairs leaves an uneven edge! And cooking four dishes was purely a stress test of my stove!"
+  },
+  {
+   "stage": "exit",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Heh! Best 'stress test' I've smelled all year! Pass the ladle, co-inventor!"
+  },
+  {
+   "stage": "exit",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh, look how warm it is in here! Even Bramble's cheeks are pink!",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "blush",
+   "text": "It is the stove. Don't tell anyone I stayed for seconds.",
+   "pose": "blush"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "I shall have to write tonight down twice, so not a single spoonful escapes."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Stop chattering and eat before the soup cools! ...Wait. Pass me a slice of that tart, Pip."
+  },
+  {
+   "stage": "exit",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Coming right up! Best winter dinner ever!"
+  },
+  {
+   "who": "",
+   "text": "Outside, snow buries the yard. Inside Turnip Manor, the long table stays lit well past midnight."
+  }
+ ],
+ "all_06.notes": [
+  {
+   "who": "Letter",
+   "text": "Arabella!! Winter dinner at Turnip Manor!! I'm bringing Honey Tarts, and don't say you aren't cooking because we ALL know you are!! — Pip",
+   "sting": "comic"
+  },
+  {
+   "who": "Letter",
+   "text": "Yo, Your Majesty! Heard you're firing up the big stove this winter. Bringing Spiced Stew — save me a chair near the hearth! — Ember"
+  },
+  {
+   "who": "Letter",
+   "text": "Dear Arabella, a winter evening at Turnip Manor sounds ever so warm. I shall bring Starlight Soup to set beside whatever you cook. — Lumi"
+  },
+  {
+   "who": "Letter",
+   "text": "Winter. Your table. I am bringing Frost Tea. Do not pretend this was not your idea. — Bramble"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Four notes shoved under my door in one morning?!) T-they invited themselves! Fine! I will cook all four dishes just to prove my kitchen outranks theirs!",
+   "pose": "blush",
+   "emote": "shock-lines"
+  }
+ ],
+ "all_06.after": [
+  {
+   "who": "",
+   "text": "Midnight settles over Turnip Manor. Five empty bowls sit stacked neatly beside the cooling hearth.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "(Not a single crumb left, and nobody left before midnight. ...I suppose five chairs look right at this table after all.)",
+   "pose": "tender"
+  }
+ ],
+ "all_06.goal_cook": [
+  {
+   "who": "",
+   "text": "The Long Table: on a winter day, go to the hearth in the Manor and cook the dinner."
+  }
+ ],
+ "all_06.done": [
+  {
+   "who": "",
+   "text": "Nobody mentioned the five chairs, and nobody left before midnight. Arabella gains +4 Health — and every neighbour now carries something deeper to share."
+  }
+ ]
+}

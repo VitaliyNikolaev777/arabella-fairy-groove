@@ -1,0 +1,151 @@
+{
+ "pip_10.start": [
+  {
+   "who": "",
+   "text": "Morning sun hits the Manor windowsill. The shy seed's pot holds a dark-violet bloom edged in gold.",
+   "sting": "tender"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Gasp!! Arabella, look!! It opened!!",
+   "pose": "surprise",
+   "emote": "flower"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "That... is not in your almanac. I checked every page.",
+   "pose": "surprise"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "It's brand new! And look at all the seeds in the pod! Let's sow the whole strip between our two farms!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "A shared field, then. Bring your hoe. We have forty rows to turn.",
+   "pose": "calm"
+  }
+ ],
+ "pip_10.rows": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Remember when you tried to chop my thistles on your very first morning?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "They were trespassing. And now they guard half my fence line."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "And the slimes in the basket! You looked like you were carrying live coal!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "They make exceptional fertiliser. Stop giggling and keep your row straight."
+  },
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "You never made me feel like a weed, Arabella. Not once."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Because you never were one, Pip. Finish your furrow."
+  }
+ ],
+ "pip_10.name": [
+  {
+   "who": "",
+   "text": "The last seed settles into dark earth. Behind them, the potted bloom folds its petals shut the instant Arabella looks at it.",
+   "sting": "comic"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Wait. It closed the moment I turned round. Why is it hiding from me?",
+   "pose": "surprise"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hehe!! It only opens when nobody is watching! I know what to name it!",
+   "pose": "joy"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "Arabella's Scowl!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "A-Arabella's WHAT?! You cannot name an undiscovered botanical species after my face!",
+   "pose": "blush",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Too late! First of my kind gets naming rights! It's grumpy on the outside and pure gold inside!"
+  }
+ ],
+ "pip_10.vow": [
+  {
+   "who": "",
+   "text": "A warm spring breeze sweeps across the newly sown field between Turnip Manor and Sunleaf Farm.",
+   "sting": "tender"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Arabella! You're my absolute favourite farming partner, even when you pretend you're grumpy!",
+   "pose": "tender",
+   "emote": "heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I-I am NOT pretending to be grumpy! ...Though I suppose you aren't the worst farming partner in this meadow.",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Does that mean we're real friends? Forever and ever?",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Yes, Pip. Real friends. Now let's water this ridge before sunset.",
+   "pose": "tender"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Last one to the canal owes the other a honey tart!!"
+  }
+ ],
+ "pip_10.reward": [
+  {
+   "who": "",
+   "text": "The shared field blooms in secret. Every few days, fresh bunches of Arabella's Scowl head straight to market on their own."
+  }
+ ],
+ "pip_10.note_morning": [
+  {
+   "who": "",
+   "text": "Pip sold the Scowl blooms: +150 Dew"
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "bramble_10.start": [
+  {
+   "who": "",
+   "text": "Winter solstice night in the snow orchard. Beneath silver stars, a single Frostbloom bud begins to part."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "A midwinter bloom opens only once in ten years. Keep the snow off its petals and the braziers at arm's length until dawn.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Brush the snow, shift the heat, pour the tea, and sit still. I know how to keep a vigil.",
+   "pose": "calm"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Good. The night is long. Let us watch it open.",
+   "pose": "joy"
+  }
+ ],
+ "bramble_10.vigil": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Snow is heavier on the east branch. Brush it lightly."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Done. Not a petal bruised."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "The brazier is one step too close. Pull it back before the rim melts."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "One step back. There. Even winter obeys proper spacing."
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "Fresh cup. Still warm."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "...Thank you. It is quiet out here tonight."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "A good quiet. Sit beside me until the next drift."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "I am not going anywhere."
+  }
+ ],
+ "bramble_10.report": [
+  {
+   "who": "",
+   "text": "Before the grey of dawn, Bramble takes a single sheet of Council parchment and a pen from her coat.",
+   "sting": "comic"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "My resignation as warden, and my final report. Since it is about you, you may dictate the closing line.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Write this, word for word: 'Subject remains insufferable.'",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "Bramble dips her pen, writes something much shorter across the bottom, and seals the wax without showing it."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Hey! That was way too short! What did you actually write?",
+   "pose": "blush",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Official business. Don't pry.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(She is smirking. Whatever she wrote, I am going to regret asking.)"
+  }
+ ],
+ "bramble_10.vow": [
+  {
+   "who": "",
+   "text": "First light touches the orchard. The Midwinter Bloom opens wide, a crystal star glowing pale blue in the snow.",
+   "sting": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "I used to think winter was meant to be quiet and solitary. Turns out it's better with you here.",
+   "pose": "tender",
+   "emote": "heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "...Don't make a big deal out of it, Bramble. Winter tea is just better with company.",
+   "pose": "blush"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Then my door stays unlocked, and the kettle stays full. No more wardens. Just us.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Just us. ...Pass the second cup, friend.",
+   "pose": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Don't tell anyone you called me that."
+  }
+ ],
+ "bramble_10.reward": [
+  {
+   "who": "",
+   "text": "Bramble presses a pouch of rare Midwinter Bloom seeds into Arabella's hand — frost flowers born only once a decade."
+  }
+ ],
+ "bramble_10.task": [
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "Heavy drift on the northern petals. Brush it off before the stem bends."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Cleared, feather-light. Not a single crystal petal scratched."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "The east brazier is thawing the rim. Shift it one tile back into the snow."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "One tile back, measured to the boot. Frost stays crisp."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "sleepy",
+    "text": "Kettle has stopped singing. Pour two cups before the frost skins the rim."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Two full cups, exact steep. Take yours before your fingers go stiff."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "Nothing left to fix until dawn. Sit beside me and watch it open."
+   },
+   {
+    "who": "Arabella",
+    "face": "sleepy",
+    "text": "...Gladly. Nowhere else I need to be tonight."
+   }
+  ]
+ ],
+ "bramble_10.call": [
+  {
+   "who": "Bramble",
+   "text": "It is tonight. The bud in my orchard has held all winter, and it will not stay shut past midnight.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "Every ten years I keep that watch alone. ...This once, I would rather not. Walk back to my yard with me.",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(She asked out loud. Without freezing my eyebrows first.) Hmph. A summons from the Frost Fairy, and almost politely put.",
+   "face": "blush"
+  },
+  {
+   "who": "Arabella",
+   "text": "Lead on, Bramble. I will bring my patience — you promised there would be tea.",
+   "face": "determined"
+  }
+ ],
+ "bramble_10.not_winter": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "The bud refuses to open before the solstice. Meet me in the winter orchard — and bring nothing; I will have the kettle banked."
+  }
+ ],
+ "bramble_10.too_early": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "It opens at night. Come back after six."
+  }
+ ],
+ "bramble_10.note_home": [
+  {
+   "who": "",
+   "text": "Bramble walked her home through the snow. Half past eleven: time for bed."
+  }
+ ],
+ "bramble_10.note_morning": [
+  {
+   "who": "",
+   "text": "3 more Frostblooms from the orchard"
+  }
+ ]
+}

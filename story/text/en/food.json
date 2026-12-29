@@ -1,0 +1,75 @@
+{
+ "food.note_nothing_known": [
+  {
+   "who": "",
+   "text": "Nothing she knows how to cook yet. Bring ingredients and try."
+  }
+ ],
+ "food.new_dish": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hmph. Obviously that would work. {dish}: I shall write it down. For efficiency."
+  }
+ ],
+ "food.try_new": [
+  {
+   "who": "",
+   "text": "Something in the bag might go together. Worth a try."
+  }
+ ],
+ "food.note_missing": [
+  {
+   "who": "",
+   "text": "Not enough ingredients."
+  }
+ ],
+ "food.note_cooked": [
+  {
+   "who": "",
+   "text": "Cooked {dish}"
+  }
+ ],
+ "food.note_cooked_two": [
+  {
+   "who": "",
+   "text": "Cooked {dish}: two portions, with a cup of flour"
+  }
+ ],
+ "food.note_basket_empty": [
+  {
+   "who": "",
+   "text": "Empty lunch basket. Cook real rations at Turnip Manor before marching underground."
+  }
+ ],
+ "food.note_jar": [
+  {
+   "who": "",
+   "text": "{dish}: {n} alight!"
+  }
+ ],
+ "food.note_jar_missed": [
+  {
+   "who": "",
+   "text": "{dish} burst on the ground."
+  }
+ ],
+ "food.note_favourite": [
+  {
+   "who": "",
+   "text": "{who} got her favourite!"
+  }
+ ],
+ "food.note_shared": [
+  {
+   "who": "",
+   "text": "Shared with {who}."
+  }
+ ],
+ "food.note_on_her_mind": [
+  {
+   "who": "",
+   "text": "She has something on her mind."
+  }
+ ]
+}

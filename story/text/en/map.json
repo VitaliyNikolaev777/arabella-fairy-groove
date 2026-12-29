@@ -1,0 +1,26 @@
+{
+ "map.note_toll": [
+  {
+   "who": "",
+   "text": "The Copperfall road has a toll of {toll} Dew."
+  }
+ ],
+ "map.note_paid": [
+  {
+   "who": "",
+   "text": "Dropped {toll} Dew into the brass toll box. The mountain road to Copperfall stands open for good."
+  }
+ ],
+ "map.here": [
+  {
+   "who": "",
+   "text": "{place}: Arabella is here.   {button}  Stay   ·   {clock}"
+  }
+ ],
+ "map.walk": [
+  {
+   "who": "",
+   "text": "{place}: {minutes} minutes by road.   {button}  Walk there   ·   {back}  Stay   ·   {clock}"
+  }
+ ]
+}

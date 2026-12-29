@@ -1,0 +1,132 @@
+{
+ "join.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Oba, uma expedição?! Enxada limpinha e lanchinhos prontos! Pode puxar a fila, Arabella!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Tô dentro! Eu prendo os malvadinhos nas vinhas enquanto você faz a parte vapt-vupt da Foice!"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "Eba!! Parceiras de roça na patrulha! Se cuidem, masmorras, lá vamos nós!"
+  }
+ ],
+ "join.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Opa, finalmente! Meu martelo já estava entediado! Só apontar o que precisa rachar!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Logo atrás de você, co-inventora! Paredes rachadas e pragas blindadas não têm a menor chance!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Heh, não precisa dizer mais nada! Bora fazer voar umas faíscas!"
+  }
+ ],
+ "join.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah… será um prazer caminhar com você. Minha lanterna vai mantê-la segura no escuro."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Siga à frente, Arabella. Onde quer que as sombras se juntem, nossa luz responderá."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Que bom… uma caminhada tranquila juntas. Fique dentro do meu círculo se se cansar."
+  }
+ ],
+ "join.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Pois bem. Fique fora da minha linha de geada e tente acompanhar."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Cajado pronto. Vejamos o que acha que aguenta o Inverno."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Cubro seu flanco. Não avance sem olhar."
+  }
+ ],
+ "join.ask.pip": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Preciso de uma... uma coletora. Para reconhecimento. Você serve."
+  }
+ ],
+ "join.ask.ember": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Quero quebrar algo com muito barulho. Você tem um martelo."
+  }
+ ],
+ "join.ask.lumi": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Lá embaixo é escuro e você tem uma lanterna. Só por isso."
+  }
+ ],
+ "join.ask.bramble": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Venha comigo. Ou não. Só peço uma vez."
+  }
+ ],
+ "join.leave.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Tá! Vou ver as mudinhas. É só chamar!"
+  }
+ ],
+ "join.leave.ember": [
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Então, de volta à forja. Não quebre nada sem mim!"
+  }
+ ],
+ "join.leave.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Então vou vigiar do campo. Boa noite, Arabella."
+  }
+ ],
+ "join.leave.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Como quiser. O chá vai estar quente."
+  }
+ ],
+ "join.note": [
+  {
+   "who": "",
+   "text": "{button}: falar com ela de qualquer lugar"
+  }
+ ]
+}

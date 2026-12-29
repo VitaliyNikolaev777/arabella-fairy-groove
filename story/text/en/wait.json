@@ -1,0 +1,960 @@
+{
+ "wait.pip": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Well? Have any slimes invaded, or do your gourds require another crisis speech? I have a schedule."
+   },
+   {
+    "who": "Pip",
+    "face": "joy",
+    "text": "Nope! Everything's sunny today! Though I wouldn't say no to just chatting with you for a bit!"
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "Chatting?! With zero tactical objective?! You are sabotaging my itinerary on purpose!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "State your botanical emergency, Pip. My sickle and hoe are already out."
+   },
+   {
+    "who": "Pip",
+    "face": "smug",
+    "text": "No emergencies! Just a giant craving for something sweet — maybe a Honey Tart if you're baking later?"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Tch! Demanding pastries when there isn't even a crisis! Unbelievable! ...I'll see what's in the larder."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "If you need another root cleared or a bed dug, speak now while I have twenty spare minutes."
+   },
+   {
+    "who": "Pip",
+    "face": "joy",
+    "text": "Ooh, nothing's broken! How about we just go for a walk together instead? No chores, just exploring!"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "A leisure stroll?! In the middle of my workday?! ...Fine! Strictly as field reconnaissance!"
+   }
+  ]
+ ],
+ "wait.ember": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Any exploding boilers or crooked gaskets today, forge-fairy? I cleared an hour on my slate."
+   },
+   {
+    "who": "Ember",
+    "face": "joy",
+    "text": "Heh, all gauges are green! Swing by and shoot the breeze sometime — not everything has to be on fire!"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Wasting a perfectly cleared afternoon on idle banter?! Your scheduling discipline is appalling!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "I brought my wrench. What machine is misbehaving today?"
+   },
+   {
+    "who": "Ember",
+    "face": "smug",
+    "text": "Machines are purring, Your Majesty. My stomach's the one rattling — got any hot Spiced Stew on you?"
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "You summoned me to my own inconvenience for SOUP?! ...Wait there, I am checking the stove."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Don't tell me I walked all the way to the forge and you don't even have a blueprint for me."
+   },
+   {
+    "who": "Ember",
+    "face": "joy",
+    "text": "Still sketching the next one! Take me along on a dungeon run first — hammering slimes always clears my head!"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Hmph. Fine! Turning my schedule into your creative warmup... bring your hammer."
+   }
+  ]
+ ],
+ "wait.lumi": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Well, lantern girl? Any drowned shrines, dimming posts, or missing pages requiring my intervention?"
+   },
+   {
+    "who": "Lumi",
+    "face": "joy",
+    "text": "Ah... none tonight. The stars are quite peaceful. You may simply sit and talk with me awhile, if you wish."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Simply sit?! Do you have any idea how many rows I postponed for this?! ...Fine. Five minutes."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "If you have another nocturnal task, give me the details so I can finish it before moonset."
+   },
+   {
+    "who": "Lumi",
+    "face": "sleepy",
+    "text": "No tasks at all... though a warm bowl of Starlight Soup shared on the step would be ever so lovely."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "I am not a midnight soup kitchen! ...Tch. Don't move, I still have Star Corn left."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "You look entirely too serene. Does nothing in this observatory need fixing today?"
+   },
+   {
+    "who": "Lumi",
+    "face": "joy",
+    "text": "Nothing at all. Only a lantern that would love to walk beside you next time you venture out."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Ridiculous. Rearranging my patrol calendar just to walk a lamp... very well, stay ready."
+   }
+  ]
+ ],
+ "wait.bramble": [
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Wolves? Cracked ice? Rogue merchants? Speak up, Frost Fairy — I have a full day ahead."
+   },
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "Nothing is wrong. Sit down, say a few words, and stop treating neighbours like a checklist."
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "A checklist?! I run a disciplined estate! You are deliberately derailing my timetable!"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "State your winter crisis. I brought my cloak and my sickle."
+   },
+   {
+    "who": "Bramble",
+    "face": "smug",
+    "text": "No crisis. Though a fresh pot of Frost Tea wouldn't hurt, if you happen to remember how to steep it."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Unbelievable! Mocking my tea-steeping on a busy morning! ...Keep your cups clean."
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Is the cavern quiet, or am I wasting boot leather walking all the way up to your chalet?"
+   },
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "Quiet. Bring me along next time you go underground anyway. Good company beats waiting indoors."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(Did she just call me 'good company'?!) Hmph! Fine — disrupting my solo route for nothing!"
+   }
+  ]
+ ],
+ "wait.season.pip": [
+  [
+   {
+    "who": "Pip",
+    "text": "Ooh, I've got the best plan for us, Arabella — only the soil won't wake up for it till {season}! Promise you'll come find me then, okay?",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Shh, don't tell the sprouts yet! My big idea really needs {season} weather to work — we'll tackle it the second {season} rolls in!",
+    "face": "worry"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Oh, Arabella! I've got a brand-new meadow plan tucked in my apron, only it needs {season} dirt to really sing!",
+    "face": "joy"
+   },
+   {
+    "who": "Pip",
+    "text": "Come grab me when {season} rolls in, okay? I'll bring extra twine!",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Hehe, no peeking yet! Whatever I'm cooking up for us two won't wake up until {season}!",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "I wrote down a whole list of things we have to do together in {season}, Arabella! Well, mostly doodles of sprouts, but still!",
+    "face": "joy"
+   },
+   {
+    "who": "Pip",
+    "text": "Don't forget to find me once {season} gets here!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "The seeds I've got in mind for us are stubborn little sleepers — they won't budge a sprout until {season}. Let's meet up then!",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "wait.season.ember": [
+  [
+   {
+    "who": "Ember",
+    "text": "Got a wild build brewing in my head, majesty, but the brass won't cooperate until {season}. Catch me when the season turns, yeah?",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "I've got a big build lined up for the two of us, majesty, but it only works in {season}. Save your hammer arm and catch me then.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Hold that thought, boss — I sketched a serious piece of work for the two of us, only it needs {season} weather to run right.",
+    "face": "smug"
+   },
+   {
+    "who": "Ember",
+    "text": "Swing by Copperwheel Forge once {season} turns up and we'll get our hands dirty!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Yeah, I've got a proper forge job earmarked for you, majesty, just not yet. {season}'s when the parts line up.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Keep your sleeves rolled up for {season}, partner! Got something loud in mind, and I want you on the other wrench!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Ugh, wish I could start today, honest — only this build refuses to cooperate before {season}. Catch me when the season flips, yeah?",
+    "face": "pout"
+   }
+  ]
+ ],
+ "wait.season.lumi": [
+  [
+   {
+    "who": "Lumi",
+    "text": "Ah... there is something I meant to show you, Arabella, though the sky only opens for it in {season}. Shall we wait until then?",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Ah... I tucked a ribbon in my notes for something we ought to do together in {season}. When the air turns, come find me under the lantern.",
+    "face": "sleepy"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Ah... I have been keeping a quiet task aside for the two of us, Arabella. It only belongs to {season}, I am afraid.",
+    "face": "neutral"
+   },
+   {
+    "who": "Lumi",
+    "text": "When {season} arrives, would you meet me at Twilight Observatory?",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Mm... there is a page in my almanac marked solely for {season}. Everything before then is just waiting politely for the right sky.",
+    "face": "sleepy"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "I would like your company for something in {season}, Arabella... if you are not too busy commanding turnips by then.",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Not yet, I think. The air has to turn toward {season} before we can begin. Come find my lantern when it does.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "wait.season.bramble": [
+  [
+   {
+    "who": "Bramble",
+    "text": "There is a matter for {season}. No point talking about it now — come back when {season} arrives.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Save your breath till {season}. What I need from you only happens then.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "I have a job for two, and it belongs to {season}. No sense talking it to death beforehand.",
+    "face": "neutral"
+   },
+   {
+    "who": "Bramble",
+    "text": "Come up to Frostbloom Chalet when {season} arrives.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Not this season. {season}. You will know why when we get there.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "There is something I would trust to your hands in {season}. Do not look so surprised. Just come back then.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Keep your farm standing until {season}. We have work to do once the weather turns.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "wait.quiet.pip": [
+  [
+   {
+    "who": "Pip",
+    "text": "Oh, hey Arabella! Nothing urgent at all — I was just sorting my stray seed envelopes and humming to the potting bench!",
+    "face": "joy"
+   },
+   {
+    "who": "Pip",
+    "text": "Stick around a minute if you want! The kettle's still warm and I haven't even told you which cloud looked like a turnip today!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "No chores, no fuss — just a nice quiet visit! Honestly, it's lovely when you drop by without a single crisis chasing your heels!",
+    "face": "joy"
+   },
+   {
+    "who": "Arabella",
+    "text": "I was merely patrolling the lane! ...Though I suppose I can spare five minutes for tea. Strictly to check your fence line.",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Hehe, look at us — two neighbours standing in the dirt with nowhere to rush off to! Want to sit on the bench and watch the bees?",
+    "face": "blush"
+   },
+   {
+    "who": "Arabella",
+    "text": "(Nothing needs fixing. Nothing is on fire. Strange how peaceful that feels.) Very well. Five minutes, Pip.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "wait.quiet.bramble": [
+  [
+   {
+    "who": "Bramble",
+    "text": "No errand today. No crisis either. Just tea and a quiet porch.",
+    "face": "neutral"
+   },
+   {
+    "who": "Bramble",
+    "text": "Pull up a chair if you have nothing better to scowl at, Arabella.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "You walked all the way up here with nothing to ask. Rare.",
+    "face": "neutral"
+   },
+   {
+    "who": "Arabella",
+    "text": "A sovereign inspects her neighbouring ridges whenever she pleases. ...Is that kettle still cool enough to pour?",
+    "face": "pout"
+   },
+   {
+    "who": "Bramble",
+    "text": "Two cups ready. Sit.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Nothing needs fixing on my ridge today. Even the wind is behaving.",
+    "face": "neutral"
+   },
+   {
+    "who": "Bramble",
+    "text": "Stay as long as you like. Neither of us has to fill the silence.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "wait.bye.pip.soon": [
+  [
+   {
+    "who": "Pip",
+    "text": "Oh, and don't forget — next season is {season}! Big plan for us two! Bye!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "I'm counting sleeps till {season}, you know! It's the very next season!",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "See you later! And catch me first thing when {season} rolls in, okay?!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Psst — next season's {season}! Save a free morning for me! Okay, bye!",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Off you go, then! Don't forget we're teaming up next season in {season}!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Byeee! My boots are already lined up by the door for {season}!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Remember: {season} is up next! No sneaking off without your farming partner!",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Take care! The minute {season} starts, you and me have meadow business!",
+    "face": "joy"
+   }
+  ]
+ ],
+ "wait.bye.pip.later": [
+  [
+   {
+    "who": "Pip",
+    "text": "My big idea's still napping till {season}. I check on it every morning, just like a seed!",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Keep a little corner of {season} free for me, okay? I know it's ages away — I'm practising patience!",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "No rush at all! Just come find me when {season} finally turns up, okay?!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Bye for now! Plenty of time before {season}, so I'm letting my idea soak like good compost!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "See you! Don't mind me — just tucking a little note in my pocket for {season}!",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Have a good walk! Whenever {season} rolls back round, you're first on my list!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Long way to {season}, I know! That just gives me extra time to get excited about it!",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "Later, Arabella! I'll keep my best plan tucked safe under my hat till {season}!",
+    "face": "joy"
+   }
+  ]
+ ],
+ "wait.bye.ember.soon": [
+  [
+   {
+    "who": "Ember",
+    "text": "Next season, majesty. {season}. You, me, and a whole lot of sparks.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "One more thing — once {season} kicks in, hit the forge. I'm already laying tools out.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "{season}'s up next. Rest that wrench arm — I've got plans for it.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Catch you later, boss! Keep your calendar light once {season} hits!",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Hey — next season is {season}! Don't go forgetting your favourite smith!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Alright, take it easy. Come find me in {season} — the brass will finally be ready.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "See ya! Next turn of the weather brings {season}, and then we're firing up the bench!",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Later! Soon as {season} rolls in, bring your sharpest scowl to Copperwheel Forge!",
+    "face": "joy"
+   }
+  ]
+ ],
+ "wait.bye.ember.later": [
+  [
+   {
+    "who": "Ember",
+    "text": "Don't let me forget: {season}, the two of us, big build. Chalked it on the wall already.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "That job of ours waits for {season}. Long stretch, sure, but good brass takes its time.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Still a ways till {season}, so no sweat. Gives me time to doodle margins all over the draft.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Catch you later! Plenty of days before {season} — try not to wear out your boots first.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "See you round, boss. When {season} rolls back in, I've got a bench with your name on it.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Later! Long road to {season}, which means double the tinkering till we get there!",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Go on, then. Keep {season} in the back of your head — I'm saving my best scrap for it.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Ember",
+    "text": "Bye, majesty! When {season} finally shows its face, we're shaking the rafters!",
+    "face": "smug"
+   }
+  ]
+ ],
+ "wait.bye.lumi.soon": [
+  [
+   {
+    "who": "Lumi",
+    "text": "Rest well. When {season} comes, I hope you will look for my lantern first.",
+    "face": "sleepy"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "After this season comes {season}, Arabella. I have already folded down the corner of the page.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "...Before you go. {season} is next to turn. Please come visit me when it arrives.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Good night, or good day... whichever it is. I am looking forward to {season} with you.",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Mind the path. Next season brings {season}, and I will keep a warm cup waiting.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Oh — when {season} opens, come up to the Observatory. I have kept a quiet hour for us.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Walk gently, Arabella. Next comes {season}, and then I shall have something to show you.",
+    "face": "sleepy"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Until soon... when {season} arrives, my lamp will be right where you left it.",
+    "face": "joy"
+   }
+  ]
+ ],
+ "wait.bye.lumi.later": [
+  [
+   {
+    "who": "Lumi",
+    "text": "If you should find yourself free in {season}... I would be glad. There, I have said it.",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "The sky has a long way to turn before {season}. I will keep your chair beside me until then.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "...And remember we have a quiet errand in {season}. Far off, yes, yet worth waiting for.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Plenty of moons between now and {season}. Do not hurry — I am very good at keeping pages.",
+    "face": "sleepy"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Safe steps home. In {season}, when the light shifts just right, come find me.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Ah, it is a long wait till {season}, is it not? Still, good company makes the year gentle.",
+    "face": "joy"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "I tied a ribbon around my notes for {season}. Far away, so I will not lose my place.",
+    "face": "blush"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Rest well, Arabella. Whenever {season} finally drifts back, my lantern will know.",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "wait.bye.bramble.soon": [
+  [
+   {
+    "who": "Bramble",
+    "text": "When {season} comes, do not make me send a note.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Next season. {season}. Come up to the Chalet.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "{season} comes next. I will need you then. That is all.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Go tend your rows. Find me once {season} starts.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "{season} is next. Bring your patience.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "When {season} arrives, knock once. Kettle will be on.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Remember {season}. Next turn. Do not be late.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Good talk. Come back in {season}, Arabella.",
+    "face": "joy"
+   }
+  ]
+ ],
+ "wait.bye.bramble.later": [
+  [
+   {
+    "who": "Bramble",
+    "text": "{season} is a long way off. Good. You will be less stubborn by then. Perhaps.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "What I have for you waits until {season}. So can you.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Not now. {season}. I will remember if you do not.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Long stretch until {season}. Keep your sickle sharp.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "No hurry. {season} will come round whether you scowl at it or not.",
+    "face": "smug"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Go on. We have business in {season}, not today.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "A few seasons yet until {season}. Save your energy.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "In {season}, then. Plenty of quiet days before that.",
+    "face": "neutral"
+   }
+  ]
+ ]
+}

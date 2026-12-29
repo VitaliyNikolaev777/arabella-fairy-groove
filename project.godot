@@ -1,0 +1,68 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Arabella Fairy Groove"
+config/version="0.23 (build 23)"
+run/main_scene="res://scenes/main.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Godot/app_userdata/Arabella Fairy Groove (Godot trial)"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://export/icon.png"
+
+[autoload]
+
+Prefs="*res://scripts/prefs.gd"
+Defs="*res://scripts/defs.gd"
+Lang="*res://scripts/lang.gd"
+Tex="*res://scripts/tex.gd"
+G="*res://scripts/state.gd"
+Inp="*res://scripts/inp.gd"
+Sfx="*res://scripts/sfx.gd"
+Achieve="*res://scripts/achieve.gd"
+Story="*res://scripts/story.gd"
+Stage="*res://scripts/stage.gd"
+Hud="*res://scripts/hud.gd"
+Tale="*res://story/tale.gd"
+Hearts="*res://story/hearts.gd"
+Hearts67="*res://story/hearts67.gd"
+Hearts89="*res://story/hearts89.gd"
+Finale="*res://story/finale.gd"
+Games="*res://story/games.gd"
+Barks="*res://story/barks.gd"
+Journal="*res://story/journal.gd"
+People="*res://scripts/people.gd"
+Places="*res://scripts/places.gd"
+Shop="*res://scripts/shop.gd"
+Food="*res://scripts/food.gd"
+Day="*res://scripts/day.gd"
+History="*res://scripts/history.gd"
+Feel="*res://scripts/feel.gd"
+Fight="*res://scripts/fight.gd"
+Bench="*res://scripts/bench.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[internationalization]
+
+locale/include_text_server_data=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0, 0.004, 0.118, 1)

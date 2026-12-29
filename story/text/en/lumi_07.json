@@ -1,0 +1,216 @@
+{
+ "lumi_07.start": [
+  {
+   "who": "",
+   "text": "Up in the dome of Twilight Observatory, the great brass telescope sits frozen on its rusted ring."
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "The gears seized last autumn, and the eyepiece cracked. I used to read tomorrow's weather right out of the stars.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A tactical forecasting instrument sitting idle? Unacceptable. What parts are dead?",
+   "pose": "joy"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "A fresh ground lens — Ember has the glass wheel for that — and fine brass teeth from young Chime in Copperfall.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Leave it to me. Wait here with the oil rag.",
+   "pose": "resolve"
+  }
+ ],
+ "lumi_07.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "A star-lens for Lumi's scope? Easy! Ground this blank crystal down to a hair's breadth last week!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "No bubbles, no scratches. Acceptable craftsmanship, forge-fairy.",
+   "pose": "joy"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Heh. Tell Lumi to point it at my chimney if she wants to see real sparks!"
+  }
+ ],
+ "lumi_07.chime": [
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Observatory ring-gears?! Oh, I cut three spares just for practice! Look at the bevel on those teeth!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Surprisingly clean work for an apprentice. Give me the tightest pair.",
+   "pose": "calm"
+  },
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "All yours! Say hi to Ember for me!"
+  }
+ ],
+ "lumi_07.who": [
+  {
+   "who": "",
+   "text": "The telescope glides round on fresh brass teeth. Through the new lens, the autumn sky snaps razor-sharp.",
+   "sting": "sad"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... there they are. Every silver needle in its place.",
+   "pose": "joy"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "This dome has two stools, and two initials cut under the rail. I cannot remember who built it with me.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Don't let her sit in that silence. Give her something new to look at.)",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Forget dusty initials! That empty patch north of the zenith is begging for a proper constellation. Step aside.",
+   "pose": "joy"
+  }
+ ],
+ "lumi_07.stars": [
+  {
+   "who": "",
+   "text": "Arabella traces five bright stars with two sharp points rising neatly above them, and taps the brass chart.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "There. The Greater Arabella. Seven stars, two horns. It is astronomically accurate.",
+   "pose": "joy",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "How lovely. I shall look for her every night, in case I need reminding.",
+   "pose": "tender"
+  },
+  {
+   "who": "",
+   "text": "Lumi opens her newest journal and writes carefully across the top of a clean page: 'Tonight, do not forget.'"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "D-do not put my name in bold ink again! It is strictly a navigational landmark!",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Of course. The brightest landmark in my sky.",
+   "pose": "joy"
+  }
+ ],
+ "lumi_07.chime-visit": [
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Surprise! I hauled the observatory gears straight down to Moss & Key myself so you wouldn't have to pay the Copperfall road toll!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Initiative AND fiscal sense. Tell Master Rivet I said you deserve a raise, apprentice.",
+   "pose": "joy"
+  }
+ ],
+ "lumi_07.indoors": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ember's lens and Chime's ring gears... every piece is here at last. Shall we step inside the dome and bring the telescope back to life?"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Inside at once, before mountain dust settles on that glass. Stand clear and hand me the brass spanner."
+  }
+ ],
+ "lumi_07.goal_parts": [
+  {
+   "who": "",
+   "text": "The telescope needs a lens from Ember and ring gears from Chime (Copperfall, or the Moss & Key yard). Lumi waits indoors at the observatory."
+  }
+ ],
+ "lumi_07.note_parts": [
+  {
+   "who": "",
+   "text": "Lens: {lens}   ·   Gears: {gears}"
+  }
+ ],
+ "lumi_07.lens_got": [
+  {
+   "who": "",
+   "text": "got it"
+  }
+ ],
+ "lumi_07.lens_ask": [
+  {
+   "who": "",
+   "text": "ask Ember"
+  }
+ ],
+ "lumi_07.gears_got": [
+  {
+   "who": "",
+   "text": "got them"
+  }
+ ],
+ "lumi_07.gears_ask": [
+  {
+   "who": "",
+   "text": "ask Chime"
+  }
+ ],
+ "lumi_07.done": [
+  {
+   "who": "",
+   "text": "The brass telescope glides smooth and true. Tomorrow's weather now appears in the menu, and the Greater Arabella shines through the eyepiece."
+  }
+ ],
+ "lumi_07.note_lens": [
+  {
+   "who": "",
+   "text": "Secured Ember's hand-ground star-lens."
+  }
+ ],
+ "lumi_07.note_gears": [
+  {
+   "who": "",
+   "text": "Secured Chime's precision brass ring gears."
+  }
+ ]
+}

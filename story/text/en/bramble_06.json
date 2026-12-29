@@ -1,0 +1,148 @@
+{
+ "bramble_06.start": [
+  {
+   "who": "",
+   "text": "Snow dusts the sheltered plot beside the stone bridge. Six Frostbloom saplings wait beside a rack of warm braziers."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "We share this orchard. Frostbloom trees hate heat. Tender crops die without it.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "So every tender bed stays within two tiles of a brazier, and not a single Frostbloom touches the warm ring.",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Exactly. Place them so neither ruins the other."
+  }
+ ],
+ "bramble_06.wrong": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "That brazier is scorching a Frostbloom. Move it.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tch. A deliberate stress test. Rearranging now.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_06.end": [
+  {
+   "who": "",
+   "text": "Pale winter dawn breaks across the stone bridge. Six silver Frostbloom trees shimmer cleanly beside the warm beds.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Not a single wilted petal, not a single frozen shoot. Clean borders, clean geometry.",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "blush",
+   "text": "Your little horns actually suit the snow. Don't tell anyone I complimented you.",
+   "pose": "tender",
+   "emote": "snowflake"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(She didn't say 'cute'. Why am I oddly flattered?!) H-hmph! Your secret is safe with me.",
+   "pose": "blush",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Good. These trees will bloom every winter now without replanting.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "A permanent yield, and my horns look regal against the white. A productive morning.",
+   "pose": "calm"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "If you say so. Tea is on the stove.",
+   "pose": "joy"
+  }
+ ],
+ "bramble_06.call": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "The ground beside my stone bridge has finally frozen firm enough. I am planting a Frostbloom orchard there today."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Six saplings, with tender beds alongside them that need braziers to survive the cold. I need a second pair of hands. Yours will do."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "'Will do'? What you mean is you require the sharpest spatial tactician in this valley. Lead on, Frost Fairy — I shall make your snow orchard immaculate!"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "If that gets your boots moving. Come."
+  }
+ ],
+ "bramble_06.note_winter": [
+  {
+   "who": "",
+   "text": "The snow orchard can only be laid out in winter."
+  }
+ ],
+ "bramble_06.goal_waiting": [
+  {
+   "who": "",
+   "text": "The snow orchard is waiting. Talk to Bramble."
+  }
+ ],
+ "bramble_06.done": [
+  {
+   "who": "",
+   "text": "The snow orchard stands balanced beside the bridge, sending three fresh Frostblooms to Turnip Manor every third winter morning."
+  }
+ ],
+ "bramble_06.wrong_short": [
+  {
+   "who": "",
+   "text": "Six trees and three braziers, all of them."
+  }
+ ],
+ "bramble_06.wrong_cold": [
+  {
+   "who": "",
+   "text": "Bramble: A tender bed is still out in the cold."
+  }
+ ],
+ "bramble_06.wrong_scorched": [
+  {
+   "who": "",
+   "text": "Bramble: {line}"
+  }
+ ],
+ "bramble_06.note_morning": [
+  {
+   "who": "",
+   "text": "the snow orchard sent 3 Frostblooms"
+  }
+ ]
+}

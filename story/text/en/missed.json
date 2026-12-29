@@ -1,0 +1,86 @@
+{
+ "missed.season.pip": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Tch. {season} slipped straight past, and Pip's matter went with it. Next year, then — when {season} comes round again, I will settle it properly."
+   },
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "(She will still be bouncing by the fence next year, of course. Still... I do not like leaving a promise hanging.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "{season} is over, and I let Pip's business wait too long. Fine — mark it down for next year when {season} returns. An Empress does not forget."
+   }
+  ]
+ ],
+ "missed.season.ember": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Hmph. {season} ended before I ever got round to Ember's little scheme. Next year, then — once {season} rolls back in, we will finish what she had in mind."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "(Knowing that grease-monkey, she will spend the whole year tinkering with the blueprints anyway.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "{season} is gone, and Ember's errand will have to wait until next year. Better keep a spare wrench ready for when {season} comes round again."
+   }
+  ]
+ ],
+ "missed.season.lumi": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Tch. {season} turned on me while I was busy, and Lumi's matter went quiet with it. Next year, when {season} comes back, I will not let it slip again."
+   },
+   {
+    "who": "Arabella",
+    "face": "worry",
+    "text": "(She never complains when you are late — which somehow makes leaving it for next year sting twice as hard.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Another turn past {season}, and Lumi's quiet request waits a year. Noted in ink: next {season}, straight to her lantern without delay."
+   }
+  ]
+ ],
+ "missed.season.bramble": [
+  [
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Hmph. {season} is finished, and whatever Bramble had in mind went with it. Next year, then — when {season} comes round again, I will climb up and hear her out."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "(She is patient as stone, which means she will still remember — and she will definitely make a dry remark about my timing.)"
+   }
+  ],
+  [
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "{season} slipped away before I settled Bramble's business. Very well: next year, the moment {season} returns, it goes straight to the top of my ledger."
+   }
+  ]
+ ]
+}

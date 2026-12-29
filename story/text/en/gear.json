@@ -1,0 +1,77 @@
+{
+ "gear.oil": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Yo, try this sickle oil! One coat gives your blade an element for the whole day — fire, frost, or starlight!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Effective alchemy, yet why is the flask shaped like a chubby daisy with a pink cork?!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Heh! Only glass bottles Barnaby had left! Doesn't hurt the burn rate any!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Dread empress applying battle oil from a flower bottle...) Hmph! Hand it over before anyone looks!"
+  }
+ ],
+ "gear.sickle-brass": [
+  {
+   "who": "",
+   "text": "Ember lifts a gleaming brass-edged sickle off the quenching trough, steam still curling from the crescent curve."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Forged straight from your own dungeon ingots! Heavier bite, cleaner swing — give it a whirl, Your Majesty!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Fine balance. Zero chatter in the tang. My own ore, shaped by a worthy smith."
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Heh! Wait till the Rootway mushrooms meet that edge!"
+  }
+ ],
+ "gear.sickle-moonsteel": [
+  {
+   "who": "",
+   "text": "A pale silver sickle rests on dark wool across the anvil, catching the forge light like a sliver of winter moon."
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "Moonsteel. Finest blade I have ever hammered out. Nothing more I can teach this edge."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "(She isn't even cracking a joke.) ...It feels weightless in my hand, Ember. Thank you."
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "Take care of it, partner. And let it take care of you."
+  }
+ ],
+ "gear.apron": [
+  {
+   "who": "",
+   "text": "Arabella ties the thick woven apron behind her back, testing the reinforced pockets and stout hem."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Wait — it actually fits my shoulders and doesn't snag my wings?!) Hmph! Strictly impact-rated field armour! Nothing cosy about it!"
+  }
+ ]
+}

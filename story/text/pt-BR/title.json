@@ -1,0 +1,132 @@
+{
+ "title.quote": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Estas asas são um erro burocrático."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Contemplem: logística imperial de nabos."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Meus chifres NÃO são fofos!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Eu NÃO estava sorrindo para aquele broto!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Até abóboras obedecem a uma cadeia de comando."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Amizade é meramente uma aliança tática."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Pare de me oferecer chá e enfrente minha Foice!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Quatro estações, zero preguiçosos."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Estou ficando estritamente pela colheita!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Eu comandei legiões. Agora passe o Regador."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "cleared",
+   "text": "Ficando pela colheita. E talvez pela companhia."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "cleared",
+   "text": "Minhas asas ficam. Estritamente por equilíbrio aerodinâmico."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "cleared",
+   "text": "De volta ao Groove. Cuidado com os nabos."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "cleared",
+   "text": "Quatro amigas teimosas, um vale impecável."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "cleared",
+   "text": "A chaleira está quente. Não torne isso estranho."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "cleared",
+   "text": "Exilada para colher. Escolheu ficar."
+  }
+ ],
+ "title.quote.groove": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Dois Os. Ratificados imperialmente. Bem-vindos ao Groove."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "O portão está selado, e a chaleira está quente."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Ficando pela colheita — e por cada vizinho teimoso."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Poder demoníaco pleno, campos cheios, zero arrependimentos."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Uma imperatriz aposentada nunca para de aperfeiçoar seus canais."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Cinco cadeiras à mesa, em todas as estações."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "O Solar do Nabo sempre foi o meu lar."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Foice afiada, asas brilhantes — mais uma bela manhã."
+  }
+ ]
+}

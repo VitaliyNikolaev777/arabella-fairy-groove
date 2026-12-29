@@ -1,0 +1,76 @@
+{
+ "lumi_02.again": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "A porta baixa a oeste do salão alagado. Estarei lá dentro, com a lanterna."
+  }
+ ],
+ "lumi_02.start": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "A Gruta Submersa tem enigmas tranquilos de pedra. Nenhum perigo, só água mansa e velhas canções."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "(Uma masmorra sem armadilhas? Que reino de corações moles é este...) Humf. Mero aquecimento para uma ex-demônia."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Há uma porta baixa no lado oeste do salão alagado. Só abre com uma lanterna de vigia. Vou na frente segurar para você."
+  },
+  {
+   "who": "",
+   "text": "A ala silenciosa da Gruta Submersa abriu. Vá à porta oeste do salão alagado. Gire a roda da comporta para esvaziar o salão e atravesse."
+  }
+ ],
+ "lumi_02.goal_wing": [
+  {
+   "who": "",
+   "text": "Encontre Lumi na ala silenciosa da Gruta Submersa."
+  }
+ ],
+ "lumi_02.solved": [
+  {
+   "who": "",
+   "text": "A última nota paira no ar. Na parede, uma luz pálida preenche os sulcos de uma inscrição."
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Ah... é um registro. “Duas pessoas abriram estas comportas para que todo o vale partilhasse da nascente.” E dois nomes."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "“Pip.” E... “Lumi.” Que lindo. Quem será que ela era?"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Esse é o SEU nome. Você fez isso. Com a fada das ervas daninhas. Como pode não..."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Fiz? ...Hum. A lanterna guarda muita coisa por mim. Deve ter sido um dia feliz."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Ela fala como quem comenta o tempo. Por que isso me dá vontade de bater em alguma coisa?)"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "O antigo canal que vai ao sua lagoa abriu de novo. E tome, uma sopa da qual ainda me lembro. Traga uma tigela qualquer noite."
+  },
+  {
+   "who": "",
+   "text": "A lagoa do Solar agora guarda o dobro de água. Você aprendeu Sopa Luz-Estelar (2 Milhos-Estelares) e ganhou quatro sementes de Milho-Estelar.  ♥ Lumi: 2"
+  }
+ ]
+}

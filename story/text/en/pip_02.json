@@ -1,0 +1,87 @@
+{
+ "pip_02.again": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "They went down the hollow stump by your west field! Weaken them and scoop them up. Gently!"
+  }
+ ],
+ "pip_02.start": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Arabella!! Something awful! Sprout Slimes got into my glasshouse and ate every single seedling!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Slimes. Finally, a problem with a simple solution. I shall reap them to the last drop."
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "NO reaping! They were only hungry! The trail goes down the hollow stump, into the Rootway. We bring them back in a basket."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "I commanded legions. I am not carrying a slime in a basket."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "You're carrying the basket and that's final! Knock the fight out of them, then scoop them up before they wake."
+  },
+  {
+   "who": "",
+   "text": "The Rootway is open: the hollow stump west of the Manor. Hit each slime until it sits dazed, then press the talk button beside it."
+  }
+ ],
+ "pip_02.goal_stump": [
+  {
+   "who": "",
+   "text": "Follow the slime trail down the hollow stump west of the Manor."
+  }
+ ],
+ "pip_02.rescued": [
+  {
+   "who": "",
+   "text": "Three slimes sit in the basket, blinking. One of them leans against Arabella's arm."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "You got them all! And not one squished!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "They were weak. It was not a contest. ...Stop wriggling, you."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "You're carrying it so gently though! Look, it likes you!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "It does NOT like me! It is assessing me for weaknesses! As is proper!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "They can live in a compost pit by your Manor. They'll make the best plant food every morning. And here: Firepepper seeds, for being brave AND gentle."
+  },
+  {
+   "who": "",
+   "text": "A compost pit now stands by the Manor: collect Slime compost there each morning and feed it to a growing crop. You got three Firepepper seeds.  ♥ Pip: 2"
+  }
+ ],
+ "pip_02.goal_peppers": [
+  {
+   "who": "",
+   "text": "Grow Firepeppers. Two of them make a jar of Smoked Pepper Jam in the scullery."
+  }
+ ]
+}

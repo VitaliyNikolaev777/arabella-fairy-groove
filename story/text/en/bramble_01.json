@@ -1,0 +1,38 @@
+{
+ "bramble_01.start": [
+  {
+   "who": "",
+   "text": "Frost on the doorstep. Arabella is kneeling by the path, both hands around a blackened sprout."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "It is nothing. A crop. A unit of produce. I have razed provinces."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "A demon pretending not to care about flowers. Refreshingly honest, in a backwards way."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "I am NOT pretending! Crops are strictly a tactical asset for surviving this ridiculous probation!"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Mm. Frost Carrots. They like the cold. Anything else wants a Heat Brazier within two steps. Ember's bench will build one."
+  },
+  {
+   "who": "",
+   "text": "Bramble gave you six Frost Carrot seeds. Frost comes every night from late autumn to the end of winter.  ♥ Bramble: 1"
+  }
+ ],
+ "bramble_01.goal_carrots": [
+  {
+   "who": "",
+   "text": "Sow Frost Carrots, or build a Heat Brazier at the workbench to keep other crops alive."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "underkeep.locked": [
+  {
+   "who": "",
+   "text": "Atrás do santuário de cristal ergue-se uma pesada porta de fortaleza selada por três brasões escuros: raiz, cisterna e geada."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Trancada a sete chaves. Terei de chegar ao fundo dos três santuários profundos antes que este ferro ceda."
+  }
+ ],
+ "underkeep.enter": [
+  {
+   "who": "",
+   "text": "A antiga porta da cidadela range ao se abrir para degraus de cantaria úmidos que descem rumo à luz azul de tochas."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Espere… reconheço o corte desta escadaria. Argamassa de obsidiana, arandelas de ferro, sete degraus até cada patamar."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Isto não é ruína de fada coisa nenhuma. É a ala externa da minha própria cidadela, soterrada sob a montanha."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Pois bem. Desçamos por aquilo que deixei para trás."
+  }
+ ],
+ "underkeep.floor-2": [
+  {
+   "who": "",
+   "text": "Alabardas enferrujadas e escudos imperiais rachados alinham-se nos suportes silenciosos do segundo andar."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Meu antigo arsenal. Eu inspecionava estas lâminas uma vez por mês e mandava metade dos ferreiros para o fosso."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "…Ember choraria ao ver o estado destes rebites."
+  }
+ ],
+ "underkeep.floor-3": [
+  {
+   "who": "",
+   "text": "Fogões de ferro frios e caldeirões de sopa vazios estendem-se por uma cozinha de pedra cavernosa."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "As cozinhas da cidadela. Governei acima desta sala por séculos e jamais pus os pés aqui embaixo."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "As refeições apenas surgiam em travessas de ouro. Eu nem sequer sabia quem acendia os fogões."
+  }
+ ],
+ "underkeep.floor-4": [
+  {
+   "who": "",
+   "text": "Um longo salão de cantaria se abre sob estandartes púrpuras esfarrapados. Na cabeceira ergue-se um estrado de pedra, vazio."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Meu salão de audiências. Todos ficavam a vinte passos de distância para que ninguém pudesse se aproximar e atacar."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Silencioso, imponente e completamente vazio. Como pude um dia chamar isto de vitória?"
+  }
+ ],
+ "underkeep.floor-5": [
+  {
+   "who": "",
+   "text": "Um vento gelado sussurra pela última escada em espiral. À frente, uma névoa violeta escorre sob imensas portas de ferro."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "A última escada. O salão do portão fica logo adiante — e o que quer que espere atrás dele usa a minha antiga coroa."
+  }
+ ],
+ "underkeep.winch": [
+  {
+   "who": "",
+   "text": "Correntes de ferro gemem no alto. Uma grade levadiça sobe aos estrondos enquanto sua gêmea despenca sobre o arco lateral."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Contrapesos interligados. Ergue-se um, desce o outro — geometria trivial de fortaleza."
+  }
+ ]
+}

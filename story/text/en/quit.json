@@ -1,0 +1,24 @@
+{
+ "quit.confirm": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Retreating already? Did you at least save your ledger first?"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Walking out mid-harvest?! Fine — go rest, then report back at dawn!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Hmph. Very well, dismiss yourself. The turnips and I will still be here when you return."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A strategic pause, I assume. Save your progress before closing the gate."
+  }
+ ]
+}

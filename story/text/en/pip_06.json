@@ -1,0 +1,128 @@
+{
+ "pip_06.start": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh, the autumn wind's getting nippy! Arabella, we should build a glass cold frame right in your yard!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A shelter to keep crops producing past the frost? Finally, an idea with proper return on investment.",
+   "pose": "joy"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "We'll need seed pots, timber frames, and clear panes from the workbench! Then I'll bring my best cuttings to graft!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Very well. Gather your cuttings. I will fabricate the components to exact specification.",
+   "pose": "calm"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Yay! A greenhouse for two! Wait till you see how cosy the sprouts get!"
+  }
+ ],
+ "pip_06.place": [
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "Hold on! Before we bolt it down, look at the Manor's roof shadow. It moves across the yard all day!",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Simple geometry. Put it where the sun hits morning, noon, and afternoon, and nothing steals our light.",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "Place the cold frame where the yard stays sunlit at 9:00, 12:00, and 15:00."
+  }
+ ],
+ "pip_06.seed": [
+  {
+   "who": "",
+   "text": "Pip peers through the Manor window while setting down her tray of cuttings, and freezes with a grin.",
+   "sting": "awkward"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Gasp!! Arabella! The shy seed! It sprouted two new leaves, and you moved it to the sunniest sill!",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "It was blocking my spice shelf. I relocated it for purely ergonomic reasons.",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "I knew you had a soft spot for tiny sprouts!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "D-don't confuse disciplined botanical management with sentimentality, Pip!",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hehe, okay, 'disciplined botanical manager'! Keep up the good work!"
+  }
+ ],
+ "pip_06.end": [
+  {
+   "who": "",
+   "text": "The last glass pane clicks into place. Pip sets a painted wooden tag on the left bench: 'Pip's side'."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "There! Now I have a bench right here whenever the frost tries to bully my seedlings!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(It looks... right, having two names in there.) Hmph. You may keep that half. Rent is payable in rare cuttings.",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Deal!! Wait till spring, I'll pay you in triple!"
+  }
+ ],
+ "pip_06.goal_build": [
+  {
+   "who": "",
+   "text": "Build 4 Clay Pots, a Timber Frame and 6 Glass Panes at Ember's workbench, then find Pip."
+  }
+ ],
+ "pip_06.note_parts": [
+  {
+   "who": "",
+   "text": "Pots {pots} of 4, frame {frame} of 1, panes {panes} of 6"
+  }
+ ],
+ "pip_06.done": [
+  {
+   "who": "",
+   "text": "The glasshouse stands by the Manor pond, with its door on the left. Whatever grows in its nine beds ignores the season and the frost."
+  }
+ ]
+}

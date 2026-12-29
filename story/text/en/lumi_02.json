@@ -1,0 +1,76 @@
+{
+ "lumi_02.again": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "The low door on the west side of the flooded hall. I will be inside, with the lantern."
+  }
+ ],
+ "lumi_02.start": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "The Sunken Grotto holds quiet stone puzzles. No danger, just gentle water and old songs."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "(A dungeon with zero traps? What kind of soft-hearted realm is this...) Hmph. A trivial warm-up for a former demon."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "There is a low door in the flooded hall, on the west side. It only opens to a watch-lantern. I will go ahead and hold it for you."
+  },
+  {
+   "who": "",
+   "text": "The quiet wing of the Sunken Grotto is open: the west door of the flooded hall. Drain the hall with its sluice wheel to cross."
+  }
+ ],
+ "lumi_02.goal_wing": [
+  {
+   "who": "",
+   "text": "Meet Lumi in the quiet wing of the Sunken Grotto."
+  }
+ ],
+ "lumi_02.solved": [
+  {
+   "who": "",
+   "text": "The last note hangs in the air. Along the wall, lines of carving fill with pale light."
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Ah... it is a record. 'These sluices were cut by two, so that the spring might be shared by all the valley.' And two names."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "'Pip.' And... 'Lumi.' How lovely. I wonder who she was."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "That is YOUR name. You built this. With the weed-fairy. How do you not--"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Did I? ...Mm. The lantern keeps a great many things for me. I am sure it was a good day."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(She says it like the weather. Why does that make me want to hit something?)"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "The old channel to your pond is open again. And take this: a soup I can still remember. Bring me a bowl some night."
+  },
+  {
+   "who": "",
+   "text": "The Manor pond now holds twice the water. You learned Starlight Soup (2 Star Corn) and got four Star Corn seeds.  ♥ Lumi: 2"
+  }
+ ]
+}

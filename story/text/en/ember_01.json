@@ -1,0 +1,99 @@
+{
+ "ember_01.latched": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Yo, demon-fairy! That's my workbench by the road. Brass pumps, heat braziers, you name it. Give the latch a rattle if you're curious!"
+  }
+ ],
+ "ember_01.goal_ask": [
+  {
+   "who": "",
+   "text": "Ask the forge-fairy about her workbench."
+  }
+ ],
+ "ember_01.start": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "H-hey, forge-fairy! That workbench of yours. Not that I couldn't hammer a pump together with my bare hands, obviously, but... I need your tools."
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Hehe, hold on! Did I just hear the fearsome ex-demon trying to ask me for a favour? Come on, ask properly. I don't bite!"
+  }
+ ],
+ "ember_01.question": [
+  {
+   "who": "",
+   "text": "What does Arabella say?"
+  }
+ ],
+ "ember_01.answers": [
+  {
+   "who": "",
+   "text": "\"I command you to unlock it.\""
+  },
+  {
+   "who": "",
+   "text": "\"Name your price. Everyone has one.\""
+  },
+  {
+   "who": "",
+   "text": "\"...It would be tactically convenient if it were open.\""
+  },
+  {
+   "who": "",
+   "text": "\"...P-please.\""
+  }
+ ],
+ "ember_01.no_1": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Pfft! Commands don't open latches, your majesty. Try again!"
+  }
+ ],
+ "ember_01.no_2": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Hah! I don't sell favours. Try again!"
+  }
+ ],
+ "ember_01.no_3": [
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "So close I can smell it. One little word. Come on!"
+  }
+ ],
+ "ember_01.please": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "...P-please, Ember. May I use your workbench? I promise I won't break a single valve."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Whoa!! Now THAT'S the spirit of a real crafter! Here's the latch key. My workbench is yours whenever you need it. You know, you're way nicer than you let on."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(W-why does my chest feel so warm?! It's just... satisfaction at securing industrial tooling! Yes!) Hmph! Thank you, Ember."
+  },
+  {
+   "who": "",
+   "text": "You can now build at the workbench. Ember hands over a Lever Pump and six copper pipes.  ♥ Ember: 1"
+  }
+ ],
+ "ember_01.goal_pump": [
+  {
+   "who": "",
+   "text": "Set the Lever Pump beside water, lay pipes from it, and work it each morning. Dig a canal and show Ember."
+  }
+ ]
+}

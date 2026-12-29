@@ -1,0 +1,80 @@
+{
+ "pip_01.start": [
+  {
+   "who": "Arabella",
+   "text": "Humf. Uma praga espinhosa bem no meio do meu novo domínio. Isso é um cardo, e cardos são ervas daninhas. Hora de cortar fora.",
+   "face": "pout"
+  },
+  {
+   "who": "Pip",
+   "text": "Uau, você deve ser a Arabella! Seus chifrinhos ficam super fofos com essas asas! Espera, espera — não corta esse não! Não é mato, ele só é tímido!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "E-eles NÃO são fofos! E quem lhe deu permissão para interromper um expurgo soberano? Cardos são ervas daninhas. Ervas daninhas são eliminadas.",
+   "face": "blush"
+  },
+  {
+   "who": "Pip",
+   "text": "Nãooo! Desenterra com a sua enxada e muda ele para a beirada da plantação!",
+   "face": "worry"
+  },
+  {
+   "who": "Pip",
+   "text": "Uma cerca viva de cardos mantém os slimes longe da sua colheita! Eles odeiam espetar o focinho mole nos espinhos!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "...Um perímetro defensivo que cresce sozinho. Tsc. Está bem. Estritamente como fortificação.",
+   "face": "smug"
+  }
+ ],
+ "pip_01.count": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Arranque os cardos com a enxada e replante na beira da roça! Já foram {n} de 3!"
+  }
+ ],
+ "pip_01.done": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Você mudou todos de lugar! Viu? Olha o orgulho deles ali!"
+  },
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "Aqui. Essa é pro seu parapeito. Não morreu, só é tímida. Promete cuidar dela?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Meus chifres são temíveis símbolos de poder no submundo!) H-humf. Ficarei com esse vaso ridículo. Só como amostra de solo."
+  },
+  {
+   "who": "",
+   "text": "Pip deu a você a sementinha tímida, seis sementes de Nabo Brilho-Dourado e quatro de Fruta-do-Sol.  ♥ Pip: 1"
+  }
+ ],
+ "pip_01.goal_replant": [
+  {
+   "who": "",
+   "text": "Replante cardos na beira da roça: {n} / 3"
+  }
+ ],
+ "pip_01.goal_tell": [
+  {
+   "who": "",
+   "text": "Avise Pip que replantou os cardos."
+  }
+ ],
+ "pip_01.goal_farm": [
+  {
+   "who": "",
+   "text": "Are a terra com a Enxada, plante e traga água da lagoa com a Pá de canal."
+  }
+ ]
+}

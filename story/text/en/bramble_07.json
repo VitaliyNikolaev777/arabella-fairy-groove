@@ -1,0 +1,250 @@
+{
+ "bramble_07.start": [
+  {
+   "who": "",
+   "text": "Spring pollen drifts like yellow dust over Frostbloom Chalet. Bramble lies buried under three quilts, eyes streaming.",
+   "sting": "comic"
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "Heh-choo! ...Go away. Spring is an act of war.",
+   "pose": "calm",
+   "emote": "storm-cloud"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Well, well! Look at the unflappable Frost Fairy, felled by a meadow breeze and two buttercups!",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "Laugh all you like, little demon. Wait until a dandelion lands on your horn.",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(She looks genuinely miserable. Even her crystal staff is drooping.) Tch. Stay in bed. Who in this valley brews medicine?",
+   "pose": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "Vesper... glowcaps and a frost lily... tell her not to gloat...",
+   "pose": "calm"
+  }
+ ],
+ "bramble_07.vesper": [
+  {
+   "who": "Vesper",
+   "face": "joy",
+   "text": "Ah! Severe vernal rhinitis in a winter elemental! Watery eyes, inflamed sinuses, theatrical sneezing — how delightfully textbook.",
+   "sting": "comic"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "You are far too pleased about someone else's misery, apothecary. Can you cure it or not?",
+   "pose": "blush"
+  },
+  {
+   "who": "Vesper",
+   "face": "smug",
+   "text": "Naturally. Glowcaps from the Rootway, one frost lily from the orchard, simmered until it smells faintly of regret."
+  },
+  {
+   "who": "Vesper",
+   "face": "neutral",
+   "text": "It will take three days to settle properly. And tell her a fine snow-crystal veil will block the pollen afterward."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Three days of potion and a veil from my workbench. Fine. Hand over the flask.",
+   "pose": "resolve"
+  }
+ ],
+ "bramble_07.day1": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "First dose, Your Frostiness. Honestly, one puff of clover and you surrender the whole season?",
+   "pose": "joy"
+  },
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "Choo! ...Put the cup down and leave, tyrant.",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "I also stoked your stove and shut the east shutter. Do not thank me.",
+   "pose": "calm"
+  }
+ ],
+ "bramble_07.day2": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Second dose. Plus soup — not spiced, just plain pearl pea broth. Stop scowling at the spoon.",
+   "pose": "calm"
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "Less teasing today. Are you losing your edge?",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Mocking an invalid lacks sporting honour. Drink up before it cools.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.day3": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Third day. Your fever's gone down and you haven't sneezed once since I opened the door.",
+   "pose": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "You came every morning before your own fields. I heard the kettle.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "The chalet is on my patrol route! Lie still while I finish the last steep.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.end": [
+  {
+   "who": "",
+   "text": "Arabella sets the final dark cup and a gossamer snow-crystal veil onto the tea table.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Drink it. All of it. I did not fight mushrooms for you to sip politely.",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Bitter. Effective. ...And this veil is finely cut. You made this yourself?",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Obviously. Now you have zero excuse to hide indoors all spring.",
+   "pose": "blush"
+  },
+  {
+   "who": "Bramble",
+   "face": "blush",
+   "text": "Heh-choo. ...Nobody has ever looked after me before, Arabella.",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Do NOT look at her face. Pretend the kettle is boiling.) Hmph! Did you say something? Must have been the wind!",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Must have been. Put the veil on my hook. We walk tomorrow.",
+   "pose": "joy"
+  }
+ ],
+ "bramble_07.notyet": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Nothing ails me today. Ask again when the valley turns yellow — or better yet, do not ask at all.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Cryptic nonsense as usual. Fine — keep your secret until the season betrays you.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.dose-wait": [
+  {
+   "who": "Bramble",
+   "face": "pout",
+   "text": "One cup a day, Vesper said. Pouring a second before tomorrow will only turn my tongue purple.",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Fine! Obey the apothecary's dosage, then. I will be back at sunrise with the next cup.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.herbs": [
+  {
+   "who": "Vesper",
+   "face": "joy",
+   "text": "A winter fairy felled by spring pollen? Oh, marvellous! Bring me two glowcaps from the Rootway and one frost lily from the hollow."
+  },
+  {
+   "who": "Vesper",
+   "face": "smug",
+   "text": "Keep the lily crisp, mind you — wilted petals make for a terribly dull brew."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Two glowcaps, one frost lily, zero gloating. Wait beside your cauldron.",
+   "pose": "blush"
+  }
+ ],
+ "bramble_07.goal_herbs": [
+  {
+   "who": "",
+   "text": "Bring Vesper 2 Glowcaps (the Rootway) and a Frost Lily (Frost Hollow). She is at Moss & Key on even days."
+  }
+ ],
+ "bramble_07.done": [
+  {
+   "who": "",
+   "text": "Learned Pollen Remedy (2 Dandelions). Wearing the snow-crystal veil, Bramble now walks beside Arabella even in spring."
+  }
+ ],
+ "bramble_07.goal_doses": [
+  {
+   "who": "",
+   "text": "Three doses for Bramble at the Chalet, one a day."
+  }
+ ],
+ "bramble_07.goal_next": [
+  {
+   "who": "",
+   "text": "Pollen Season: dose {n} of 3 given. Bring the next one tomorrow."
+  }
+ ],
+ "bramble_07.note_herbs": [
+  {
+   "who": "",
+   "text": "Glowcaps {glowcaps} of 2, Frost Lily {lily} of 1"
+  }
+ ]
+}

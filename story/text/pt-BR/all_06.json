@@ -1,0 +1,237 @@
+{
+ "all_06.invite": [
+  {
+   "who": "",
+   "text": "Crepúsculo de pleno inverno no Solar do Nabo. Quatro panelas fumegam alinhadas na lareira da cozinha."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Torta de Mel, Ensopado Picante, Sopa Luz-Estelar, Chá Gelado de Geada. Quatro receitas num fogão só. Por que estou suando como se marchasse contra uma fortaleza?)",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Um banquete de inverno é mero exercício logístico de alta complexidade. Cada vizinha alimentada, cada prateleira equilibrada.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Mesa limpa, cadeiras alinhadas, cinco tigelas postas. ...É bom que cheguem na hora.",
+   "pose": "calm"
+  }
+ ],
+ "all_06.table": [
+  {
+   "who": "",
+   "text": "A neve tamborila nas janelas do Solar enquanto as quatro vizinhas entram em fila, cada uma trazendo um prato quentinho nos braços.",
+   "sting": "tender"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Ah!! Peraí — eu trouxe Tortas de Mel e você já assou uma?!",
+   "pose": "surprise",
+   "emote": "sparkle"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "UAU!! Ensopado Picante no fogão E o ensopado que eu trouxe na panela! Hoje temos combustível em dobro!",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... Sopa Luz-Estelar e Chá Gelado de Geada ao lado. Você preparou todos os nossos pratos favoritos, Arabella.",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "E olhem a mesa. Cinco pratos, cinco colheres, cinco cadeiras alinhadas. Ninguém pediu para você pôr cinco.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Malditos olhos afiados! Nem percebi que pus uma cadeira para mim no meio delas!)",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "É-é questão de simetria! Quatro cadeiras deixam uma ponta sobrando! E preparar quatro pratos foi só um teste de resistência do meu fogão!"
+  },
+  {
+   "stage": "exit",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Heh! Melhor “teste de resistência” que já cheirei o ano inteiro! Passe a concha pra cá, coinventora!"
+  },
+  {
+   "stage": "exit",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Nossa, como está quentinho aqui dentro! Até as bochechas da Bramble ficaram rosadinhas!",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "blush",
+   "text": "É o fogão. Não conte a ninguém que eu repeti o prato.",
+   "pose": "blush"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Vou precisar anotar esta noite duas vezes, para não escapar nem uma única colherada."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Parem de tagarelar e comam antes que a sopa esfrie! ...Espere. Me passe uma fatia dessa torta, Pip."
+  },
+  {
+   "stage": "exit",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Saindo na hora! Melhor jantar de inverno de todos!"
+  },
+  {
+   "who": "",
+   "text": "Lá fora, a neve enterra o quintal. Dentro do Solar do Nabo, a mesa longa segue iluminada madrugada adentro."
+  }
+ ],
+ "all_06.notes": [
+  {
+   "who": "Letter",
+   "text": "Arabella!! Jantar de Inverno no Solar do Nabo!! Vou levar Tortas de Mel, e nem venha dizer que não vai cozinhar porque TODO mundo sabe que vai!! —Pip",
+   "sting": "comic"
+  },
+  {
+   "who": "Letter",
+   "text": "E aí, Vossa Majestade! Soube que vai acender o fogãozão neste Inverno. Levo Ensopado Picante — guarde meu lugar perto da lareira! —Ember"
+  },
+  {
+   "who": "Letter",
+   "text": "Querida Arabella, uma noite de Inverno no Solar do Nabo soa tão acolhedora… Levarei Sopa Luz-Estelar para pôr ao lado do que você cozinhar. —Lumi"
+  },
+  {
+   "who": "Letter",
+   "text": "Inverno. Sua mesa. Levo Chá Gelado de Geada. Não finja que a ideia não foi sua. —Bramble"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Quatro bilhetes por baixo da minha porta numa só manhã?!) E-elas se convidaram! Pois bem! Cozinharei os quatro pratos só para provar que minha cozinha supera a delas!",
+   "pose": "blush",
+   "emote": "shock-lines"
+  }
+ ],
+ "all_06.after": [
+  {
+   "who": "",
+   "text": "A meia-noite desce sobre o Solar do Nabo. Cinco tigelas vazias repousam empilhadas ao lado da lareira que esfria.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "(Nem uma migalha sobrou, e ninguém foi embora antes da meia-noite. …Suponho que cinco cadeiras combinam com esta mesa, afinal.)",
+   "pose": "tender"
+  }
+ ],
+ "all_06.goal_cook": [
+  {
+   "who": "",
+   "text": "A Mesa Longa: num dia de inverno, vá até a lareira do Solar e prepare o jantar."
+  }
+ ],
+ "all_06.done": [
+  {
+   "who": "",
+   "text": "Ninguém mencionou as cinco cadeiras. Ninguém saiu antes da meia-noite. Arabella ganha +4 de Vida. Cada vizinha tem algo mais íntimo para contar."
+  }
+ ]
+}

@@ -1,0 +1,649 @@
+{
+ "finale.gate": [
+  {
+   "who": "",
+   "text": "地下城の大いなる鉄の門が、向こう側からうめきを上げて開く。冷たい紫の煙が敷石にあふれ出た。",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "深淵からひれ伏す声の合唱が湧き上がる。「女帝陛下万歳！　黒曜の広間は空のまま。玉座をお取り戻しください！」"
+  },
+  {
+   "who": "",
+   "text": "煙の中から、暗い帝国の絹をまとった長身の影が歩み出る。角に刻み目はなく、瞳は石板のように冷たい。"
+  },
+  {
+   "stage": "enter",
+   "who": "Shadow",
+   "side": "right"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "見よ、その姿を。爪には土、背にはきらきらの粉、手には庭いじりの道具じゃ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "あなた…それはわたくしの声。わたくしの昔の外套。何者ですの？",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "頭の柔い隣人四人の機嫌を取るため、そなたが捨てたすべてじゃ、小さな農婦よ。妾は、かつてのそなた――女帝である。"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "軍団はいまだ跪いておる。門は開いた。鎌を捨て、雑草を置いて、あるべき場所へ戻るがよい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "鎌は、この手から離しませんわ。そしてあなたには、この谷へ一歩たりとも踏み込ませない。",
+   "pose": "resolve"
+  }
+ ],
+ "finale.offer": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "待て、小さき農婦よ。後ろを見てみよ。そなたのためにこの階段を下りてきた妖精など、ひとりもおらぬ。",
+   "sting": "mystery"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "そなたの名もろくに知らぬ野原のために、なぜ血を流す？妾の手を取れ。さすれば黒曜石の玉座は今宵そなたのものじゃ。"
+  },
+  {
+   "who": "",
+   "text": "女帝の影が、手袋に包まれた手を敷居の向こうから差し伸べる。"
+  },
+  {
+   "choice": [
+    {
+     "text": "鎌を構えて戦う。",
+     "tag": "fight",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "determined",
+       "text": "その手は引っ込めなさい。わたくし、ここでの用がまだ済んでおりませんの。",
+       "pose": "resolve"
+      }
+     ]
+    },
+    {
+     "text": "その手を取る。",
+     "tag": "hand",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "sadness",
+       "text": "…いいわ。連れて帰って。",
+       "pose": "sad"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "finale.legion": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "軍団の草むしりを覚えておるか、小さき農婦よ。小さき者、弱き者は残らず追放じゃ！妾の小鬼どもが思い出させてやろう！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "ひとり残らず覚えておりますわ。召喚の輪を掲げなさい――わたくしひとりで斬り抜けてみせますわ！",
+   "pose": "resolve"
+  }
+ ],
+ "finale.forge": [
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "帝国を砕く戦機を造ったお前が、煤だらけの妖精と農園のポンプだと！炎に焼かれろ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "でしたら、この手が何を握れるようになったか、とくとご覧なさい！",
+   "pose": "anger"
+  }
+ ],
+ "finale.night": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "女帝は闇など恐れなんだ！戻るがよい、誰もそなたの名を知らぬ、天井なき虚無へ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "闇はもう、わたくしの主ではありませんわ！出てきて戦いなさい！",
+   "pose": "resolve"
+  }
+ ],
+ "finale.frost": [
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "誰も信じるな。番人はことごとく砕け。氷の上にひとりで立つのじゃ、誰の手も届かぬ場所にな！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "その檻なら一度破っておりますわ！あなたの氷でわたくしは閉じ込められませんことよ！",
+   "pose": "resolve"
+  }
+ ],
+ "finale.pip": [
+  {
+   "who": "",
+   "text": "蔦が召喚の輪を突き破り、影の小鬼たちを無害な葉っぱに変えて絡め取った。アザミの冠をかぶったピップが降り立つ。",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "left"
+  },
+  {
+   "who": "Pip",
+   "face": "anger",
+   "text": "こらーっ！！あたしの友だちを雑草なんて呼ばせないし、小さい子を捨てさせたりもしないよ！あたしがいるかぎり、絶対に！",
+   "pose": "anger",
+   "emote": "flower"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "溝のタンポポ風情が、帝国の閲兵を邪魔立てするか！？"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "「最初のひとり」ですわよ、正確には。いいところに来ましたわ、ピップ！",
+   "pose": "joy"
+  }
+ ],
+ "finale.ember": [
+  {
+   "who": "",
+   "text": "青銅の鍛冶槌が床に叩きつけられ、火柱の壁は無害な火花となって砕け散った。",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "left"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "よう、安っぽい花火はそこまでだ！アラベラは自分の手で月ポンプを組んだんだぜ。アンタなんかガスケット一枚はめられねえだろ！",
+   "pose": "joy",
+   "emote": "flame"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "煤まみれの機械工…そなた、あんなものに教えを乞うたのか？"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "二つの世界で一番の技師ですわ。一息お入れなさい、影――あなたの鍛冶場の出し物は、もうくず鉄ですことよ！",
+   "pose": "joy"
+  }
+ ],
+ "finale.lumi": [
+  {
+   "who": "",
+   "text": "金色と黄昏の紫が暗い広間に花開き、影という影を隅へ追いやる。その中を、ルミがふわりと降りてくる。",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "left"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "ああ…今夜は、誰も暗闇にひとりで座ったりしないわ。わたし、彼女の名前を知っているもの。このランタンが、決して手放さないわ…。",
+   "pose": "calm",
+   "emote": "sparkle"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "その馬鹿げた灯りを消せ！こやつの居場所は闇の中じゃ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "ランタンを高く掲げていて、ルミ。今なら、あの者がはっきり見えますわ。",
+   "pose": "blush"
+  }
+ ],
+ "finale.bramble": [
+  {
+   "who": "",
+   "text": "澄んだ青い結晶の輪が滑る床に噴き出し、影の氷の棘を宙で封じた。ブランブルが前に出る。",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "left"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "お前の冬はただの鍵のかかった扉。彼女は自分の角でこの門を封じ、残ることを選んだ。退け。",
+   "pose": "calm",
+   "emote": "snowflake"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "小さな牢番が囚人をかばうか。泣かせるのう。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "彼女は辞めましたのよ、影。ここにいるのは、わたくしの友人としてですわ。",
+   "pose": "resolve"
+  }
+ ],
+ "finale.crown": [
+  {
+   "who": "",
+   "text": "外側の輪が砕け散る。女帝の影は黒いガラスの双三日月の刃を掲げ、ひとり中央へ進み出た。",
+   "sting": "shock"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "よかろう。雑草どもは脇へ下がらせよ。ここからはそなたと王冠、ふたりきりじゃ。"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "「友人とは資源ですわ」「作物はあくまで戦術的資産ですわ」「わたくしは軍団を率いておりましたのよ！」"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "すべてそなた自身の言葉じゃ、小さき農婦よ！どちらの一振りが重いか、試してみようぞ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "ええ、わたくしの言葉でしたわ。でも、もう違う。来なさい！",
+   "pose": "resolve"
+  }
+ ],
+ "finale.barks": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "遅いわ、小さき農婦！"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "クローバーの中で鈍ったのう！"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "その玩具を捨てて跪け！"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "そなたの太刀筋は残らず知っておる！"
+  },
+  {
+   "who": "Shadow",
+   "face": "fury",
+   "text": "情けは首輪じゃ！引きちぎれ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "あれから、もっといい技を覚えましたのよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "農婦の一撃の重さ、ご覧なさい！"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "あなたは、わたくしが脱ぎ捨てた殻にすぎませんわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "この谷には指一本触れさせませんわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "じっとして、わたくしの話をお聞きなさい！"
+  }
+ ],
+ "finale.reach": [
+  {
+   "who": "",
+   "text": "黒い鎌が砕け散る。女帝の影は片膝をつき、とどめの一撃を待って睨み上げた。",
+   "sting": "tender"
+  },
+  {
+   "who": "",
+   "text": "アラベラは自分の鎌を下ろして歩み寄り、代わりに開いた手を差し伸べた。"
+  },
+  {
+   "who": "Shadow",
+   "face": "wavering",
+   "text": "何をしておる？斬れ。終わらせよ。そなたの勝ちじゃ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "その鎧の奥でなぜ叫んでいたのか、知っていますわ。命じるのをやめたら誰も残ってくれないと、怖くてたまらなかったのでしょう。",
+   "pose": "sad"
+  },
+  {
+   "who": "Shadow",
+   "face": "wavering",
+   "text": "…黙れ。冠を置けば、妾は小さい。そして暗い。誰も、妾など要らぬ。",
+   "emote": "tear"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "後ろをご覧なさい。わたくしを闇から引っぱり出すためだけに、お馬鹿さんが四人も古い城まで来ましたのよ。もう、ひとりで見張らなくていいの。",
+   "pose": "tender",
+   "emote": "heart"
+  },
+  {
+   "who": "",
+   "text": "影はためらい、やがて冷たい手をアラベラの手に重ねた。温かな黄昏の光が広間に満ち、二つの半身は一つになった。"
+  },
+  {
+   "stage": "exit",
+   "who": "Shadow",
+   "side": "right"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "帰りましょう。世話をする畑が待っていますわ。",
+   "pose": "calm"
+  }
+ ],
+ "finale.retreat": [
+  {
+   "who": "",
+   "text": "女帝の影は、外套から煙を立ちのぼらせながら、ひび割れた鉄の扉へとよろめき下がった。",
+   "sting": "mystery"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "強情な小さき農婦め。妾を退けはしたが、錠はまだ緩んだままじゃ。"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "門は開きかけたままじゃ。そなたの野原が静まり、冷えきったとき、鉄の向こうで誰が待っておるか思い出すがよい。"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "そなたは、妾を求めるであろう。"
+  },
+  {
+   "who": "",
+   "text": "影は紫の霧の中へ消えた。門は震えながら半ば閉じ、アラベラがより強くなって戻る日を待っている。"
+  },
+  {
+   "stage": "exit",
+   "who": "Shadow",
+   "side": "right"
+  }
+ ],
+ "finale.again": [
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "また敷居に立ったか、小さき農婦よ。その鎌が妾の冠に釣り合うほど鋭いままか、試しに来たのであろう？"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "指揮官たる者、腕を鈍らせぬよう己の影と手合わせするものですわ。出ていらっしゃい。どれほど速くなったか見せてあげますわ。",
+   "pose": "joy"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "愉快じゃ。刃を上げよ。この一番、刻を計ってやろう。"
+  }
+ ],
+ "finale.stage": [
+  {
+   "who": "",
+   "text": "影の小鬼たちが、女帝を幾重にも固く取り囲む。"
+  },
+  {
+   "who": "",
+   "text": "闇の炎の柱が、冷たい石の上を進んでいく。"
+  },
+  {
+   "who": "",
+   "text": "闇が広間を飲み込む。残るのは、見つめる二つの目だけ。"
+  },
+  {
+   "who": "",
+   "text": "黒い霜が床を覆い、結晶の棘が突き上がる。"
+  },
+  {
+   "who": "",
+   "text": "残るは「王冠」のみ。彼女自身の鎌が、彼女に向けられる。"
+  }
+ ],
+ "finale.fainted": [
+  [
+   {
+    "who": "",
+    "text": "朝の光が屋敷のキルトを横切る。アラベラはあばらを押さえて飛び起きた。"
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "ちっ！自分の影に追い返されるなんて！もっと辛いシチューを詰めて、鎌を研いで——すぐに下へ戻りますわよ！"
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "ベッドの足元には畳まれたマント、そばには温かいお茶。誰かが門の間からここまで、彼女を運び上げたのだ。"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "（また運ばれて…しかも、からかいもせずに帰ったのね。）…ありがとう。次こそ、終わらせるわ。"
+   }
+  ]
+ ],
+ "finale.locked": [
+  {
+   "who": "",
+   "text": "鉄の扉がかすかに震える。だが評議会の最後の召喚状はまだ届いていない。地上の谷には、まだやるべき仕事がある。"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "まだですわ。この錠の向こうで何が待っていようと、わたくしの準備が整うまで待たせておきますわ。"
+  }
+ ],
+ "finale.two": [
+  {
+   "who": "",
+   "text": "息をのむ一瞬、門の間に彼女が二人いた。鉄の冠とキラキラの羽、手のひらと手のひらを重ねて。"
+  },
+  {
+   "who": "",
+   "text": "やがて影は光の中へそっと折りたたまれ、二人が戦った場所には、自らの手を握る妖精がひとり立っていた。"
+  }
+ ],
+ "finale.help.pip": [
+  {
+   "who": "Pip",
+   "text": "根っこよ伸びろ！！そこで止めて！！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "つるさん、ブーツを掴んで！離さないで！！",
+   "face": "anger"
+  },
+  {
+   "who": "Pip",
+   "text": "押さえたよ！！今だ、アラベラ！！",
+   "face": "smug"
+  },
+  {
+   "who": "Pip",
+   "text": "アザミもつるも、ぎゅっと縛って！！",
+   "face": "joy"
+  },
+  {
+   "who": "Pip",
+   "text": "動けないよ！！今のうちに叩いて！！",
+   "face": "joy"
+  }
+ ],
+ "finale.help.ember": [
+  {
+   "who": "Ember",
+   "text": "鉄を食らえ！！その振り下ろし、潰すぜ！！",
+   "face": "anger"
+  },
+  {
+   "who": "Ember",
+   "text": "ハンマー一発！！攻撃を叩き落としたぜ！！",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "ガツンとな！！指に気をつけな、影の陛下！！",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "金床の出番だ！技を砕いたぜ、ボス！！",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "させるかよ！！鍛冶場の鉄を味わいな！！",
+   "face": "anger"
+  }
+ ],
+ "finale.help.lumi": [
+  {
+   "who": "Lumi",
+   "text": "温かい光で傷を癒やして、アラベラ。",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "ランタンの灯りを吸って……支えるわ。",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "柔らかな金色の光を。立っていて……。",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "ひと息だけ――炎で傷をふさぐわ。",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "灯りはあなたのために。力を取り戻して。",
+   "face": "joy"
+  }
+ ],
+ "finale.help.bramble": [
+  {
+   "who": "Bramble",
+   "text": "凍らせた。その一撃は落ちない。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "氷が刃を止めた。前へ出ろ。",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "床は霜で封じた。動け、アラベラ。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "霧氷で止めた。ここでは振らせない。",
+   "face": "anger"
+  },
+  {
+   "who": "Bramble",
+   "text": "霜で閉じた。隙を突け。",
+   "face": "neutral"
+  }
+ ],
+ "finale.ask": [
+  {
+   "who": "",
+   "text": "この門の先に、アラベラの物語の終わりがある。谷にやり残したことは、すべて今のままになる。"
+  }
+ ],
+ "finale.answers": [
+  {
+   "who": "",
+   "text": "まだ行かない"
+  },
+  {
+   "who": "",
+   "text": "門の前に立つ"
+  }
+ ],
+ "finale.goal_after": [
+  {
+   "who": "",
+   "text": "門の間、その後。"
+  }
+ ],
+ "finale.goal_fight": [
+  {
+   "who": "",
+   "text": "女帝の影。その所業はすべて、かつてアラベラがしていたこと。"
+  }
+ ]
+}

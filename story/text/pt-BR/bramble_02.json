@@ -1,0 +1,93 @@
+{
+ "bramble_02.again": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "A boca da caverna na neve, terraço de cima, a leste. Levo o chá."
+  }
+ ],
+ "bramble_02.not_winter": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Volte quando a neve pegar. Tem algo na Caverna de Geada de que talvez goste."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Eu não “gosto” de coisas. Eu as adquiro."
+  }
+ ],
+ "bramble_02.start": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Sementes de Flor-de-Geada. Guardam na Caverna, atrás dos cristais de gelo."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Empurre os cristais de gelo de leve. Sem pressa."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Não me ensine a empurrar gelo! Vou dominar essa caverna com precisão implacável."
+  }
+ ],
+ "bramble_02.way": [
+  {
+   "who": "",
+   "text": "A Caverna de Geada é a boca da caverna no terraço superior, a leste."
+  }
+ ],
+ "bramble_02.way_in_winter": [
+  {
+   "who": "",
+   "text": "A Caverna de Geada fica a leste, no terraço de cima. Só se entra no inverno."
+  }
+ ],
+ "bramble_02.goal_cavern": [
+  {
+   "who": "",
+   "text": "Busque sementes de Flor-de-Geada na Caverna de Geada, a leste no terraço de cima."
+  }
+ ],
+ "bramble_02.note_seeds": [
+  {
+   "who": "",
+   "text": "5 sementes de Flor-de-Geada"
+  }
+ ],
+ "bramble_02.found": [
+  {
+   "who": "",
+   "text": "Um baú pequeno lacrado pelo gelo. Dentro, cinco sementes como cacos de vidro azul."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Empurrou de leve."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Era o plano desde o início. As tentativas anteriores foram... de calibração."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Claro. Flor-de-Geada. Só bebe água de degelo e floresce na neve. Traga as pétalas e mostro pra que servem."
+  },
+  {
+   "who": "",
+   "text": "Você ganhou cinco sementes de Flor-de-Geada. Chá de Geada leva Flor-de-Geada e Mel.  ♥ Bramble: 2"
+  }
+ ],
+ "bramble_02.goal_tea": [
+  {
+   "who": "",
+   "text": "Cultive Flor-de-Geada, prepare Chá de Geada (1 Flor-de-Geada, 1 Mel) e leve a Bramble."
+  }
+ ]
+}

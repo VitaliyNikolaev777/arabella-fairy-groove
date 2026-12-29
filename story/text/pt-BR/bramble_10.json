@@ -1,0 +1,250 @@
+{
+ "bramble_10.start": [
+  {
+   "who": "",
+   "text": "Noite de solstício de inverno no pomar nevado. Sob estrelas prateadas, um único botão de Flor-de-Geada começa a se abrir."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Uma Flor do Solstício só se abre a cada dez anos. Tire a neve das pétalas e mantenha os braseiros à distância de um braço até o amanhecer.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Limpar a neve, regular o calor, servir o chá e ficar quieta. Sei muito bem manter uma vigília.",
+   "pose": "calm"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Ótimo. A noite é longa. Vamos vê-la desabrochar.",
+   "pose": "joy"
+  }
+ ],
+ "bramble_10.vigil": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "A neve pesou mais no galho leste. Escove de leve."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Feito. Nenhuma pétala machucada."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "O braseiro está um passo perto demais. Afaste antes que a borda derreta."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Um passo atrás. Pronto. Até o inverno obedece ao espaçamento correto."
+  },
+  {
+   "who": "Bramble",
+   "face": "sleepy",
+   "text": "Xícara nova. Ainda quente."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "...Obrigada. Está bem silencioso aqui fora esta noite."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Um silêncio bom. Sente-se ao meu lado até a próxima rajada."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "Não vou a lugar nenhum."
+  }
+ ],
+ "bramble_10.report": [
+  {
+   "who": "",
+   "text": "Antes do cinza da alvorada, Bramble tira do casaco uma única folha de pergaminho do Conselho e uma pena.",
+   "sting": "comic"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Minha renúncia como guardiã e meu relatório final. Já que é sobre você, pode ditar a frase final.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Escreva isto, palavra por palavra: “O sujeito continua insuportável.”",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "Bramble molha a pena, escreve algo bem mais curto no rodapé e lacra com cera sem mostrar."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Ei! Isso foi curto demais! O que você escreveu de verdade?",
+   "pose": "blush",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Assunto oficial. Não se intrometa.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Ela está sorrindo de canto. Seja lá o que escreveu, vou me arrepender de perguntar.)"
+  }
+ ],
+ "bramble_10.vow": [
+  {
+   "who": "",
+   "text": "A primeira luz toca o pomar. A Flor do Solstício se abre por inteiro, uma estrela de cristal brilhando em azul-pálido na neve.",
+   "sting": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Eu achava que o inverno era para ser quieto e solitário. Acontece que fica melhor com você aqui.",
+   "pose": "tender",
+   "emote": "heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "...Não faça disso grande coisa, Bramble. Chá de inverno só fica melhor com companhia.",
+   "pose": "blush"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Então minha porta fica destrancada e a chaleira, cheia. Chega de guardiãs. Só nós duas.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Só nós duas. ...Passe a segunda xícara, amiga.",
+   "pose": "tender"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Não conte a ninguém que me chamou assim."
+  }
+ ],
+ "bramble_10.reward": [
+  {
+   "who": "",
+   "text": "Bramble coloca um saquinho de raras sementes de Flor do Solstício na mão de Arabella — flores de geada que nascem só uma vez por década."
+  }
+ ],
+ "bramble_10.task": [
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "Neve pesada nas pétalas do norte. Limpe antes que o caule envergue."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Limpo, leve como pluma. Nenhuma pétala de cristal arranhada."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "O braseiro leste está derretendo a borda. Recue um espaço para a neve."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Um espaço para trás, medido na bota. A geada continua firme."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "sleepy",
+    "text": "A chaleira parou de cantar. Sirva duas xícaras antes que a geada cubra a borda."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Duas xícaras cheias, infusão exata. Pegue a sua antes que seus dedos fiquem duros de frio."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "Nada mais a ajeitar até o amanhecer. Sente-se comigo e veja abrir."
+   },
+   {
+    "who": "Arabella",
+    "face": "sleepy",
+    "text": "...Com prazer. Não há outro lugar onde eu precise estar esta noite."
+   }
+  ]
+ ],
+ "bramble_10.call": [
+  {
+   "who": "Bramble",
+   "text": "É hoje à noite. O botão no meu pomar resistiu o inverno inteiro, e não ficará fechado depois da meia-noite.",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "A cada dez anos eu faço essa vigília sozinha. ...Desta vez, preferia não fazer. Volte comigo até o meu quintal.",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Ela pediu em voz alta. Sem congelar minhas sobrancelhas primeiro.) Humf. Uma convocação da Fada da Geada, e quase educada.",
+   "face": "blush"
+  },
+  {
+   "who": "Arabella",
+   "text": "Mostre o caminho, Bramble. Eu levo a paciência — você prometeu que haveria chá.",
+   "face": "determined"
+  }
+ ],
+ "bramble_10.not_winter": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "O botão só se abre no solstício. Venha ao pomar no inverno. Não traga nada. Deixarei a chaleira no fogo baixo."
+  }
+ ],
+ "bramble_10.too_early": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Abre à noite. Volte depois das seis."
+  }
+ ],
+ "bramble_10.note_home": [
+  {
+   "who": "",
+   "text": "Bramble a acompanhou até em casa pela neve. Onze e meia: hora de dormir."
+  }
+ ],
+ "bramble_10.note_morning": [
+  {
+   "who": "",
+   "text": "Mais 3 Flores-de-Geada do pomar"
+  }
+ ]
+}

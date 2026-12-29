@@ -1,0 +1,28 @@
+{
+ "mirror.true": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "on",
+   "text": "Chifres altos de obsidiana, asas escuras amplas, porte imperial pleno — ah, ESSA é a silhueta diante da qual reinos se ajoelhavam!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "on",
+   "text": "Quebrando o selo da forma verdadeira para um passeio à tarde! Que o vale se lembre de sua soberana!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "off",
+   "text": "De volta à altura compacta de jardinagem e às asas cintilantes — estritamente porque as vigas da cabana são escandalosamente baixas!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "off",
+   "text": "Guardando a grandeza imperial por ora. É mais fácil capinar rabanetes sem me curvar dois metros."
+  }
+ ]
+}

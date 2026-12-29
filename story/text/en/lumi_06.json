@@ -1,0 +1,193 @@
+{
+ "lumi_06.start": [
+  {
+   "who": "",
+   "text": "Winter snow hushes the glass roof of the conservatory. Stacks of loose, worn journal pages lean across Lumi's desk."
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Ah... the old bindings have given way at last. If a breeze gets in, half the valley's stories will scatter like leaves.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Then we re-bind them properly. What do we need? Fresh ink, thread, and sturdy covers?",
+   "pose": "calm"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Nightbell Aubergine and glowcaps make the clearest ink. Cut the pages true, stitch the spine, and press the boards.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "I have kept imperial archives in better order than this. Hand me the needle.",
+   "pose": "joy"
+  }
+ ],
+ "lumi_06.bind": [
+  {
+   "who": "",
+   "text": "The first freshly stitched journal closes with a crisp, satisfying thud, its violet ink still gleaming."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Oh, how neat your stitches are... not a single crooked seam. You have gentler hands than you admit.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "It is basic structural tension. Seven more books to go — pass the next stack.",
+   "pose": "blush"
+  }
+ ],
+ "lumi_06.page": [
+  {
+   "who": "",
+   "text": "A single damp sheet slips from the top pile and lands right beside Arabella's boot. She picks it up and reads it.",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "The demon with the twilight aura is named Arabella. She is kind. Do not forget."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "What... what is this? Why did you have to write my name down so you wouldn't lose it?",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "A lamp kept alone must burn something. Mine burns small things first. A name, a face, a Tuesday.",
+   "pose": "sad"
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "It is only a little oil, Arabella. As long as I write things down fast enough, nothing truly disappears.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "You say that like you misplaced a teacup! That lantern is eating your own mind, piece by piece!",
+   "pose": "anger"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Oh, please don't scowl so fiercely... it has been burning like this for so long, I scarcely notice anymore.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "You wrote that I am KIND? In INK? ...Give me the pen. If you insist on notes, they will at least be accurate.",
+   "pose": "blush",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "",
+   "text": "Arabella scratches a brisk footnote beneath Lumi's neat script and hands the page back without meeting her eyes."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "(It says 'Formidable, punctual, and NOT to be forgotten.' ...There has to be a way to stop that lamp.)",
+   "pose": "resolve"
+  }
+ ],
+ "lumi_06.end": [
+  {
+   "who": "",
+   "text": "Eight freshly bound journals stand straight along the conservatory shelf, spines gleaming in the lamplight."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Every story safe between good covers. You may read any of them whenever you wish, Arabella.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "I intend to. Especially the ones you forgot you wrote.",
+   "pose": "calm"
+  }
+ ],
+ "lumi_06.indoors": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "The ink is made, yet fresh paper hates an outdoor breeze. Come inside the Observatory dome — books ought not to be stitched in the street."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Sensible enough. Lead on — if a stray leaf lands in my paste pot, I am holding the wind personally responsible."
+  }
+ ],
+ "lumi_06.goal_ink": [
+  {
+   "who": "",
+   "text": "Bring Lumi 2 Nightbell Aubergines and 2 Glowcaps (the Rootway) for ink."
+  }
+ ],
+ "lumi_06.note_parts": [
+  {
+   "who": "",
+   "text": "Nightbell Aubergine {aubergines} of 2, Glowcaps {glowcaps} of 2"
+  }
+ ],
+ "lumi_06.ink": [
+  {
+   "who": "",
+   "text": "Nightbell skins and crushed glowcaps strained into luminous violet ink, shimmering faintly in the conservatory dark."
+  }
+ ],
+ "lumi_06.goal_bind": [
+  {
+   "who": "",
+   "text": "Bind the journals: {n} of 8"
+  }
+ ],
+ "lumi_06.done": [
+  {
+   "who": "",
+   "text": "All eight freshly stitched journals now stand on the menu Bookshelf, readable wherever Arabella travels."
+  }
+ ],
+ "lumi_06.cut_title": [
+  {
+   "who": "",
+   "text": "Cut the pages"
+  }
+ ],
+ "lumi_06.cut_how": [
+  {
+   "who": "",
+   "text": "Bring the blade down on the line."
+  }
+ ],
+ "lumi_06.press_title": [
+  {
+   "who": "",
+   "text": "Press the cover"
+  }
+ ],
+ "lumi_06.press_how": [
+  {
+   "who": "",
+   "text": "Firm, and no firmer."
+  }
+ ]
+}

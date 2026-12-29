@@ -1,0 +1,237 @@
+{
+ "all_06.invite": [
+  {
+   "who": "",
+   "text": "真冬の夕暮れ、カブ屋敷。洗い場の炉には、ことこと煮える鍋が四つ並んでいる。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "（ハチミツタルト、スパイスシチュー、星明かりのスープ、霜のお茶。一つのかまどで四品。なぜ砦攻めのように汗をかいていますの？）",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "冬の宴など、高難度の補給演習にすぎませんわ。隣人は全員満腹、棚の在庫は均衡。",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "卓は片づけ、椅子は直角、器は五つ。…時間どおりに来なかったら承知しませんわよ。",
+   "pose": "calm"
+  }
+ ],
+ "all_06.table": [
+  {
+   "who": "",
+   "text": "雪が屋敷の窓を叩く中、四人の隣人がそれぞれ温かい料理を抱えて入ってきた。",
+   "sting": "tender"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "はっ！！　待って――あたしハチミツタルト持ってきたのに、もう焼いてあるの！？",
+   "pose": "surprise",
+   "emote": "sparkle"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "うおおっ！！　かまどにスパイスシチュー、しかもアタシの鍋にもシチュー！　今夜は燃料二倍だぜ！",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "あら…星明かりのスープに、隣には霜のお茶。みんなの好物をひとつ残らず作ってくれたのね、アラベラ。",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "それに食卓だ。皿が五枚、匙が五本、椅子が五脚まっすぐ。五人分にしろとは誰も言っていない。",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "（なんて目ざといの！　皆の間に自分の椅子まで置いていたなんて、気づきもしませんでしたわ！）",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "た、対称性ですわ！　椅子が四脚では端が揃いませんもの！　四品作ったのも、純粋にかまどの負荷試験ですわ！"
+  },
+  {
+   "stage": "exit",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "へへっ！　今年かいだ中で最高の「負荷試験」だぜ！　お玉を回してくれ、共同発明者！"
+  },
+  {
+   "stage": "exit",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "わあ、ここすっごくあったかい！　ブランブルのほっぺまでピンクだよ！",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "blush",
+   "text": "かまどのせいだ。おかわりまで残ったことは誰にも言うな。",
+   "pose": "blush"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "今夜のことは二度書いておかなくちゃ…。ひとさじだって、こぼれ落ちないように。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "おしゃべりはやめて、スープが冷める前にお食べなさい！　…待って。そのタルトを一切れちょうだい、ピップ。"
+  },
+  {
+   "stage": "exit",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "はいはーい！　最高の冬のごはんだよ！"
+  },
+  {
+   "who": "",
+   "text": "外では雪が庭を埋めていく。カブ屋敷の中、長い食卓の灯は真夜中を過ぎてもともり続けた。"
+  }
+ ],
+ "all_06.notes": [
+  {
+   "who": "Letter",
+   "text": "アラベラ！！　冬はカブ屋敷で晩ごはん！！　あたしはハチミツタルトを持ってくね。料理しないなんて言わせないよ、みんな知ってるんだから！！　――ピップ",
+   "sting": "comic"
+  },
+  {
+   "who": "Letter",
+   "text": "よう、陛下！　この冬、でっかいかまどに火を入れるんだってな。スパイスシチューを持ってくから、暖炉のそばの席を取っといてくれ！　――エンバー"
+  },
+  {
+   "who": "Letter",
+   "text": "アラベラへ。カブ屋敷の冬の夕べ、とても暖かそうね…。あなたのお料理の隣に並べる、星明かりのスープを持っていくわ。　――ルミ"
+  },
+  {
+   "who": "Letter",
+   "text": "冬。カブ屋敷の食卓。霜のお茶を持っていく。自分の発案でないふりはするな。　――ブランブル"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "（一朝のうちに書き置きが四通も扉の下に！？）か、勝手に押しかける気ですわ！　結構！　四品とも作って、わたくしの厨房が格上だと証明してさしあげますわ！",
+   "pose": "blush",
+   "emote": "shock-lines"
+  }
+ ],
+ "all_06.after": [
+  {
+   "who": "",
+   "text": "カブ屋敷に真夜中が訪れる。冷めていく暖炉のそばに、空の器が五つ、きちんと重ねられている。",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "（パンくずひとつ残さず、誰も真夜中まで帰らなかった。…この食卓には、やっぱり椅子が五つあるのが似合うみたい。）",
+   "pose": "tender"
+  }
+ ],
+ "all_06.goal_cook": [
+  {
+   "who": "",
+   "text": "長い食卓：冬の日に屋敷の暖炉へ行き、晩餐を作ろう。"
+  }
+ ],
+ "all_06.done": [
+  {
+   "who": "",
+   "text": "五脚の椅子のことは誰も口にせず、真夜中まで誰も帰らなかった。アラベラの体力+4——そしてご近所はみな、もっと深い話を胸に抱えている。"
+  }
+ ]
+}

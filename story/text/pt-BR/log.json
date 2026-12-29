@@ -1,0 +1,587 @@
+{
+ "log.pip_01": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Arrancar três cardos e replantá-los junto à minha cerca, já que Pip se recusa a me deixar expurgar ervas daninhas."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Replantei três cardos como perímetro antislime e ainda fiquei vigiando uma semente em vaso suspeitamente tímida."
+  }
+ ],
+ "log.pip_02": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Rastrear aqueles Slimes-Broto até o toco oco e recolhê-los com delicadeza numa cesta, sem esmagá-los."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Resgatei três slimes numa cesta feito uma babá. Agora eles administram a composteira do Solar."
+  }
+ ],
+ "log.pip_03": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Assar uma Torta de Mel com a receita de Saffron e levá-la a Pip antes que meu peito aperte ainda mais."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Entreguei uma Torta de Mel quentinha e meu primeiro pedido de desculpas sincero. Pip me perdoou antes mesmo de eu terminar."
+  }
+ ],
+ "log.pip_04": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Marchar até a Fazenda Folha-do-Sol e proferir ameaças motivacionais às seis Abóboras Roda-Solar murchas de Pip."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Intimidei seis abóboras até ganharem uma fita na feira e acabei flagrada resmungando para os meus próprios nabos."
+  }
+ ],
+ "log.pip_05": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Seguir as raízes cinzentas e apodrecidas fundo na Trilha das Raízes e cortar o monstro que sufoca os trevos."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Esmaguei o Chapéu-Praga depois que Pip protegeu um broto e a carreguei nas costas para casa em silêncio."
+  }
+ ],
+ "log.pip_06": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Produzir vasos, molduras e vidraças na bancada e instalar nossa estufa fria de vidro em plena luz do dia."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Construímos uma estufa fria compartilhada. Pip tomou a bancada esquerda e reparou para onde movi a semente tímida."
+  }
+ ],
+ "log.pip_07": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Encontrar Pip ao nascer do sol, plantar Milho-Estelar e Ervilha-Pérola nos Degraus do Trevo e religar o moinho."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Restaurei o moinho do terraço, ganhei tortas quentinhas e deixei minha asa dormente enquanto Pip dormia em mim."
+  }
+ ],
+ "log.pip_08": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Pip sumiu na manhã do Livro das Flores. Falar com Barnaby e descer sozinha até a cavidade mais funda da Trilha das Raízes."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Encontrei Pip chorando entre matos descartados porque nenhum escrivão jamais registrou um dente-de-leão de vala no Livro."
+  }
+ ],
+ "log.pip_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Colher cardo, dente-de-leão da toca e margarida do banco, tecer uma coroa e passar sorrateira por Barnaby até o livro."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Inscrevi Pip no Livro das Flores como Primeira da Sua Espécie e admiti como eu capinava a minha legião."
+  }
+ ],
+ "log.pip_10": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "A semente tímida enfim desabrochou. Semear com Pip a faixa comum entre o Solar do Nabo e a Fazenda Folha-do-Sol."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Plantei quarenta fileiras de 'Carranca da Arabella' com a minha parceira de lavoura absolutamente favorita deste prado."
+  }
+ ],
+ "log.ember_01": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Ember trancou a bancada. Engolir meu orgulho real e pedir a chave à fada da forja."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Disse 'por favor' em voz alta, destranquei a bancada e garanti uma Bomba de Alavanca e seis canos de cobre."
+  }
+ ],
+ "log.ember_02": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Cavar um canal e ajustar a válvula, o bico e a vedação do aspersor vazando de Ember até o medidor ficar no verde."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Corrigi seu erro de dois milímetros na vedação, discuti tolerâncias por uma hora e saí de lá com dois Aspersores."
+  }
+ ],
+ "log.ember_03": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Entrar na Gruta Submersa ao norte da nascente com Ember e resgatar o projeto da Fada-Engrenagem que ela 'deixou cair'."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Achei o projeto lacrado numa prateleira seca. Ember o escondeu só para ver se eu me daria ao trabalho."
+  }
+ ],
+ "log.ember_04": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Colher Pimentas-de-Fogo e Cebolas-de-Cobre, preparar Ensopado Picante e obrigar Ember a comer antes do sino da forja."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Sentei na bigorna até ela raspar a tigela e decretei jantares obrigatórios de manutenção de engenheira."
+  }
+ ],
+ "log.ember_05": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Voltar à Forja Roda-de-Cobre ao anoitecer e domar o protótipo superaquecido da Bomba a Vapor durante a seca."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Chamusquei minhas asas protegendo Ember de um cano estourado, consertei a caldeira e deixei escapar um 'nós'."
+  }
+ ],
+ "log.ember_06": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Caçar Slimes-Brasa nas Fendas de Brasa da Trilha das Raízes e correr de volta com três Núcleos de Brasa antes que esfriem."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Forjamos Braseiros de verdade e fiz questão de que Ember ficasse com o segundo para minha engenheira nunca passar frio."
+  }
+ ],
+ "log.ember_07": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Visitar a forja na árvore por três dias para fundir engrenagens, dar corda na mola e calibrar as asas de Sprocket."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Concluímos Sprocket — a primeira obra terminada de Ember em anos — e permiti que carregasse meu regador."
+  }
+ ],
+ "log.ember_08": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Seguir Ember pelo alçapão sob a Forja Roda-de-Cobre através de seu cofre de máquinas inacabadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Derrotei o Inacabado nº 99 e encarei noventa e nove covardes de latão deixados a um parafuso de serem julgados."
+  }
+ ],
+ "log.ember_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Reunir cada peça rara da Bomba Lunar, partir para Copperfall ao amanhecer e encarar os juízes da guilda."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Gritei para o salão inteiro, disse ao júri que ela supera todo ferreiro que já comandei e entreguei o calço à Ember."
+  }
+ ],
+ "log.ember_10": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Abrir as três válvulas principais do vale e arrancar o Nabo Brilho-Dourado gigante lá em casa."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Dois nomes gravados na Bomba Lunar, um martelo de forja no meu cinto e cada canteiro se regando sozinho."
+  }
+ ],
+ "log.lumi_01": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Visitar minha lavoura após o escurecer e semear três sementes de Repolho-da-Lua no círculo da lanterna de Lumi."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Aprendi o plantio noturno enquanto uma fada da lanterna avoada elogiou meu pior olhar fulminante como 'bem adorável'."
+  }
+ ],
+ "log.lumi_02": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Drenar o salão da Gruta Submersa, abrir a porta oeste com Lumi e harmonizar as pedras cantantes."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Abri o atalho da nascente e vi Lumi ler o próprio nome entalhado como se fosse de uma estranha."
+  }
+ ],
+ "log.lumi_03": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Preparar uma tigela de Sopa Luz-Estelar com Milho-Estelar e levá-la a Lumi após o crepúsculo."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Dividimos a sopa na varanda sob as primeiras estrelas — estritamente para observar o orvalho noturno, é óbvio."
+  }
+ ],
+ "log.lumi_04": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Regar trilhas luminosas pela lavoura ao anoitecer para guiar vaga-lumes aos cinco potes de lanterna estelar."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Acendi todas as lanternas da cerca e admiti em voz alta que meu antigo reino não tinha estrelas."
+  }
+ ],
+ "log.lumi_05": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Conter os lobos da lua nova enquanto a lanterna de Lumi vacila e reacender quatro postos de vigia apagados."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Acendi todos os postos, apenas para sentir Lumi esquecer meu nome por três segundos aterrorizantes."
+  }
+ ],
+ "log.lumi_06": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Prensar tinta de Sino-Noturno e ajudar Lumi a costurar e reencadernar os oito diários esfarelados no Observatório."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Descobri que sua lanterna solitária devora suas memórias — e achei uma anotação a tinta me chamando de gentil."
+  }
+ ],
+ "log.lumi_07": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Pegar a lente de Ember e as engrenagens de Chime, alinhar o telescópio de latão de Lumi e traçar uma constelação digna."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Restaurei o telescópio do Observatório e gravei no céu a Grande Arabella de sete estrelas e dois chifres."
+  }
+ ],
+ "log.lumi_08": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Drenar a comporta mais funda da Gruta Submersa com Lumi, atravessar o santuário sombrio e estilhaçar o Pavio Oco."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Li o pacto do santuário: uma chama de vigia partilhada por duas guardiãs não consome nenhuma memória."
+  }
+ ],
+ "log.lumi_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Preparar Óleo Estelar com os quatro ingredientes do vale e oferecer à lanterna de vigia uma memória de livre vontade."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Confessei o quanto me senti pequena e assustada na primeira noite. Nossa chama entrelaçada brilhou intenso."
+  }
+ ],
+ "log.lumi_10": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Levar nossa chama dourada e violeta às cinco lanternas do vale antes que a lua da colheita se ponha."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Iluminei cada estrada contra a escuridão e prometi Sopa Luz-Estelar em todos os outonos que virão."
+  }
+ ],
+ "log.bramble_01": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Salvar o que restou da primeira geada e plantar as Cenouras de Geada que aquela estranha gélida me largou."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Flagrada por Bramble lamentando um broto congelado. Aprendi que plantas resistentes ao frio dispensam minhas carrancas."
+  }
+ ],
+ "log.bramble_02": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Entrar na Caverna de Geada no terraço leste superior durante o inverno e deslizar os blocos de gelo com calma."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Parei de estilhaçar cristais, empurrei com jeito na quarta tentativa e conquistei sementes de Flor-de-Geada."
+  }
+ ],
+ "log.bramble_03": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Preparar Chá Gelado de Geada com pétalas de Flor-de-Geada e mel, e sentar diante de Bramble sem disparar a falar."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "Suportei um bule inteiro de Chá Gelado de Geada em silêncio sem dar uma única ordem — perturbador, mas estranhamente calmo."
+  }
+ ],
+ "log.bramble_04": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Envasar três potes de conservas de inverno e encarar Barnaby na Musgo & Chave sem dizer uma palavra."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Consegui quinze por cento acima do mercado com silêncio estratégico. Enfim o orgulho imperial rende Orvalho."
+  }
+ ],
+ "log.bramble_05": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Perseguir na nevasca os Lobos Ruivos que invadiram minha despensa e recuperar minhas provisões de inverno."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "Lutei costas com costas ao lado de Bramble na nevasca e dividi um pequeno braseiro até o amanhecer."
+  }
+ ],
+ "log.bramble_06": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Dispor seis árvores de Flor-de-Geada e três braseiros no terreno da ponte sem que uns arruínem os outros."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Plantei um pomar de neve permanente. Bramble disse que meus chifres combinam com a neve, sem chamá-los de fofos."
+  }
+ ],
+ "log.bramble_07": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Colher Cogumelos-Brilho e um Lírio-de-Geada para Vesper, cuidar de Bramble por três dias e fazer um véu de pólen."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Cuidei de uma fada do gelo espirrando por três manhãs e fingi não ouvir seu agradecimento."
+  }
+ ],
+ "log.bramble_08": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Pegar o relatório de Bramble ao Conselho, entregue por engano, e descer sozinha a escada da carcereira até o portão selado."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Descobri que Bramble era minha carcereira — li a carta de demissão que ela nunca enviou e saí em silêncio."
+  }
+ ],
+ "log.bramble_09": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Reunir Cristal de Geada, latão de Ember e uma lasca do meu chifre para conter e resselar o portão."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Selei meu próprio caminho de volta com um entalhe do meu chifre e perdoei a única carcereira que mantive por perto."
+  }
+ ],
+ "log.bramble_10": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Manter a vigília do solstício com Bramble no pomar de neve até a Flor do Solstício desabrochar ao amanhecer."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Ditei 'Sujeito permanece insuportável', vi a Flor do Solstício se abrir e fiquei para o chá de inverno."
+  }
+ ],
+ "log.all_03": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Tocar minha barraca de nabos na Feira da Primeira Colheita enquanto as quatro vizinhas inevitavelmente se intrometem."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Emboscada pelas quatro comparando minhas desculpas 'táticas' — perdi a discussão e vendi até a última caixa."
+  }
+ ],
+ "log.all_06": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Preparar Torta de Mel, Ensopado Picante, Sopa Luz-Estelar e Chá Gelado de Geada para o jantar de inverno no Solar do Nabo."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Pus cinco lugares à mesa sem perceber e mantive a lareira do Solar acesa com as amigas bem depois da meia-noite."
+  }
+ ],
+ "log.all_09": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Ler a intimação de fita dourada do Conselho esperando no quintal — a sentença acaba assim que o portão se acalmar."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Percebi que o caminho de volta ao meu antigo trono agora me assusta mais do que o exílio jamais assustou."
+  }
+ ],
+ "log.main": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Largada no Solar do Nabo com asas purpurinadas até aprender a fazer amizades genuínas. Ridículo!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Primeira colheita garantida — o Solar do Nabo está oficialmente sob comando agrícola imperial."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "A Trilha das Raízes se abre sob o toco oeste. Descer até sua câmara de raízes mais profunda."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Alcançar a comporta mais baixa da Gruta Submersa, ao norte da nascente superior."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Atravessar a Caverna de Geada a leste do terraço superior e chegar ao santuário de cristal."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Os três santuários profundos alcançados — a antiga porta de ferro atrás do santuário de geada foi desselada."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Descer cinco andares de cantaria da Cidadela Subterrânea, minha própria fortaleza enterrada, até o fundo."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "O salão do portão aguarda aos pés da cidadela, com névoa fria escapando pelas frestas de ferro."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "A intimação final do Conselho chegou. O que eu escolher diante do portão selará minha sentença."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Enfrentei minha própria Sombra da Imperatriz no limiar e escolhi o que realmente me pertence."
+  }
+ ],
+ "log.empty": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Zero crises pendentes. Pelo visto minhas vizinhas enfim aprenderam o básico de autossuficiência — mas vou conferir mesmo assim."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Nada urgente na pauta. Cavar outro canal, assar tortas extras ou ver quem precisa de uma visita severa."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Manhã tranquila pelo vale. Cuidar das lavouras, explorar uma masmorra ou tomar chá até alguém chamar."
+  }
+ ]
+}

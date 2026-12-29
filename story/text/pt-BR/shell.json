@@ -1,0 +1,167 @@
+{
+ "shell.music-off": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Silenciando os músicos do vale? Pois bem — marche então ao som da pura disciplina."
+  }
+ ],
+ "shell.sound-off": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Nem mesmo o tinido seco da minha foice?! Humf — guerra silenciosa será, então."
+  }
+ ],
+ "shell.text-slow": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Saboreando cada sílaba real num ritmo digno? Gosto sensato."
+  }
+ ],
+ "shell.text-instant": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Impaciente, não é?! Pois bem — leia meus decretos brilhantes de uma vez só e tente acompanhar!"
+  }
+ ],
+ "shell.shake-off": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Base firme, zero tremores. Até meus golpes mais pesados vão poupar seus olhos."
+  }
+ ],
+ "shell.fullscreen": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Agora contemple o Solar do Nabo em plena escala imperial — cada chifre e cada nabo reluzindo!"
+  }
+ ],
+ "shell.slot-overwrite": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Espere — pretende apagar uma crônica inteira e gravar por cima?! Confirme se realmente quer isso!"
+  }
+ ],
+ "shell.slot-empty": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Pergaminho em branco — mato fresco, canais vazios e um império à espera de ser arado."
+  }
+ ],
+ "shell.new-game": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Comece uma nova pena do zero — asas cintilantes, zero Orvalho e indignação máxima."
+  }
+ ],
+ "shell.how-to-play": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Manual Imperial de Campo: leia uma vez para parar de golpear slimes com a enxada."
+  }
+ ],
+ "shell.achievements-none": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Nenhuma honraria conquistada ainda? Pegue a foice e mereça algo digno de pendurar na minha parede!"
+  }
+ ],
+ "shell.achievements-all": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Todas as honrarias conquistadas — todas as vinte e quatro! Que o Conselho das Fadas emoldure esta página em ouro maciço!"
+  }
+ ],
+ "shell.save-failed": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Que ultraje! O registro se recusou a selar! Verifique o espaço em disco e salve de novo imediatamente!"
+  }
+ ],
+ "shell.pad-lost": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Alto! Seu controle sumiu no vazio! Reconecte-o antes que um slime nos pegue!"
+  }
+ ],
+ "shell.pad-found": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Controle reconectado! Segure firme — de volta aos negócios imperiais!"
+  }
+ ],
+ "shell.quit-unsaved": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Espere — há colheitas não salvas desde o último registro! Vai mesmo abandonar o trabalho de hoje?"
+  }
+ ],
+ "shell.demo": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Edição Demo — nabos e slimes na medida certa para provar que você não vai resistir!"
+  }
+ ],
+ "shell.slot-delete": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Reduzir a cinzas todo o registro da propriedade para sempre?! Pense duas vezes antes de confirmar!"
+  }
+ ],
+ "shell.slot-copy": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Duplicando a crônica imperial para um espaço livre. Sábia medida de contingência."
+  }
+ ],
+ "shell.controls-reset": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Todos os comandos voltaram ao padrão do Conselho — sem mais desculpas para errar a Guarda."
+  }
+ ],
+ "shell.glossary": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Um catálogo completo de cada pessoa, cultivo, bomba e praga sob minha supervisão."
+  }
+ ],
+ "shell.end-card": [
+  {
+   "who": "",
+   "text": "Arabella Fairy Groove. Exilada para colher, condenada a se importar — e mantendo cinco cadeiras postas para o chá."
+  }
+ ],
+ "shell.on": [
+  {
+   "who": "",
+   "text": "ligado"
+  }
+ ],
+ "shell.off": [
+  {
+   "who": "",
+   "text": "desligado"
+  }
+ ]
+}

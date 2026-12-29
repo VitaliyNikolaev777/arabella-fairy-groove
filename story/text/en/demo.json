@@ -1,0 +1,49 @@
+{
+ "demo.end": [
+  {
+   "who": "",
+   "text": "Grey spores drift slowly to the cavern floor. Arabella wipes soot and mushroom dust off her cheek, breathing hard."
+  },
+  {
+   "who": "",
+   "text": "The Blightcap lies defeated — and here, at the edge of the middle Rootway, the playable demo comes to a close."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "WAIT A SECOND!! What do you mean 'the demo comes to a close'?! I am covered in spores and I haven't even carried Pip home yet!!"
+  },
+  {
+   "who": "",
+   "text": "The rest of the valley — all forty heart events, three deeper dungeons, Copperfall, and the sealed Underkeep gate — awaits in the full release."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Unacceptable! You cannot freeze an empress mid-campaign! I have canals to expand, boilers to wrestle, and four neighbours who clearly cannot survive without me!"
+  },
+  {
+   "who": "",
+   "text": "Your Turnip Manor save is safely kept and will carry straight into the full game without losing a single sprout."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "H-hmph! Well... you had BETTER come back for the rest! Those turnips — and Pip — are counting on us!"
+  }
+ ],
+ "demo.card": [
+  {
+   "who": "",
+   "text": "The full release adds all forty heart events, four underground dungeons, eight pump tiers, Copperfall, and three endings — with no time limit."
+  },
+  {
+   "who": "",
+   "text": "Your demo save carries straight over into the full game, keeping every crop, canal, dish, and friendship."
+  },
+  {
+   "who": "",
+   "text": "Thank you for playing the Arabella Fairy Groove demo — wishlist now and return to Turnip Manor soon!"
+  }
+ ]
+}

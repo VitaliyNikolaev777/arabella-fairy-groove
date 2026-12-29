@@ -1,0 +1,448 @@
+{
+ "examine": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "shy-seed-1",
+   "text": "鉢に入った土くれ。ピップは「恥ずかしがり屋」だと言い張るけれど、ただの土壌標本ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "tag": "shy-seed-2",
+   "text": "あら…小さな緑の芽が出ていますわ！べ、別に毎朝確かめていたわけではなくてよ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "shy-seed-3",
+   "text": "もう丈夫な葉が二枚。日なたに移したのは、あくまで棚を空けるためですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "shy-seed-4",
+   "text": "細く黒い茎に、固いつぼみがひとつ。頑固な子ね。持ち主に似たのかしら。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "shy-seed-5",
+   "text": "濃い紫の花びらから金の縁がのぞいて…もうすぐ咲きそう。ゆっくりでいい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "shy-seed-6",
+   "text": "「アラベラのしかめっ面」、満開…と思ったら、見られた途端に花を閉じましたわ。ばかげた花。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "tag": "bed",
+   "text": "黒曜石の板よりずっと柔らかいですわ。べ、別に羽根布団が気に入ったわけではなくてよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "reflection",
+   "text": "恐ろしい角、鋭い眼光…そしてキラキラの妖精の羽。評議会も残酷な冗談がお好きですこと。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "scarecrow",
+   "text": "境界を守るわらの番兵。わたくしほどの威圧感はないけれど、役目は果たしていますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "wishing-well",
+   "text": "十二マス先まで届く清らかな水。願い事など愚か者のすること。働くのは実用的な水利ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "tag": "gate",
+   "text": "霜と古い石に閉ざされた重い鉄。かつてのわたくしのすべてへ戻る道。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "telescope",
+   "text": "磨かれた真鍮と、研いだ星ガラス。少しつつけば、まっすぐ「大アラベラ座」を指しますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "tag": "ninety-nine",
+   "text": "作りかけの輝く真鍮の骨組み。これほどの才が、評価されるネジ一本手前で止まっている。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "tea-table",
+   "text": "磁器のカップがふたつ、急ぐことなく。じっと座ることを、なぜかここで覚えた。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "pip-hat",
+   "text": "ピップの予備の麦わら帽子。花粉とタンポポの綿毛まみれ。そばにいると怒り続けられませんわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "windmill",
+   "text": "クローバーの段の上で回る大きな羽根。粉を挽き、段々畑に水をやる。まっとうな技術ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "beehive",
+   "text": "甘い黄金を作る、羽のある働き者たち。こちらが間合いを守れば、あちらも守りますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "oven",
+   "text": "サフランのレンガ窯は、いつも温かいハチミツとパンの香り。わたくしの威厳には危険ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "notice-board",
+   "text": "市の日取り、種の入荷、手袋の落とし物。小さな谷の便り…なぜか全部読んでしまう。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "valley-map",
+   "text": "カブ屋敷、四軒の隣人、四つの深い祠、曲がりくねる小川がひとつ。今のわたくしの全領土。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "sluice",
+   "text": "立派な水門ですわ。片方を開け、片方を閉じれば、丘全体がわたくしの指先に従いますの。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "reservoir",
+   "text": "日照りに備えて雨をため込む深い石の貯水槽。石に刻まれた先見の明、認めてあげますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "steam-pump",
+   "text": "水を二段上まで押し上げる、うなる鉄の獣。薪をくべたら、バルブから離れていなさい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "turbine-pump",
+   "text": "水路の流れだけで動き、燃料ゼロ、四十マス先まで届く。これこそ冷徹な効率ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "moon-pump",
+   "text": "真鍮に刻まれたふたつの名が、闇の中でうなっている。わたくしの土地に乾いた畝はもうない。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "flywheel",
+   "text": "昨日の勢いを風のない朝のために蓄える、重い真鍮のはずみ車。頑固さを勢いに変えたのね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "filter",
+   "text": "砂、木炭、細かい網の三層。泥水を星付きの作物に変えてくれますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "footbridge",
+   "text": "小川にかかる頑丈な板。もちろん飛び越えられますわ。橋はあくまで荷車のためですの。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "workbench",
+   "text": "エンバーの真鍮の留め金が、万力でまだ光っている。屈辱の「お願い」ひとつで開いたものね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "forge",
+   "text": "灰をかぶせた炭火。決して冷えきらせない。熱い鉄と頑固さの匂いがしますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "anvil",
+   "text": "無数のせっかちな打撃の跡が残る良い鋼。まず叩き、測るのは後。嫌いではありませんわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "tag": "boiler",
+   "text": "少し調子外れにうなっていますわ。ボイラーが歌うものではなくてよ。ガスケットを確認しなくては。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "seed-shelf",
+   "text": "種袋のひとつひとつに丸っこい丁寧な字、隅には応援の落書きまで。ばかげていますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "pepper-rack",
+   "text": "きれいに並べて干された赤い火唐辛子。目がうるむのは、空中のカプサイシン粒子のせいですわ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "wardrobe",
+   "text": "隣人の衣装棚をのぞくなど、いたしませんわ。…待って。中の外套、全部同じ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "fountain",
+   "text": "真鍮の水盤を回るぜんまい仕掛けの魚。かつてのわたくしの先鋒隊の半分より隊列が整っていますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "market-stall",
+   "text": "コッパーフォールのギルド価格。磨いた真鍮の追いはぎですわ…まあ、ネジ山は完璧だけれど。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "crystal",
+   "text": "鋭く青い霜石が、静かな冷気でうなっている。そっと押すこと。さもないと腹いせに砕けますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "tag": "armchair",
+   "text": "片方のひじ掛けだけ深くすり減り、背にはたたんだキルト。誰かがここに、長くひとりで座りすぎた。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "tall-clock",
+   "text": "ゆったり揺れる真鍮の振り子。この谷で急いでいるのは、わたくしだけですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "hearth",
+   "text": "よく手入れされた温かい暖炉。もっとも、カブ屋敷の煙突のほうが倍は煙の抜けがいいですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "guest-bed",
+   "text": "他人のベッド。整ったキルト、ふっくらした枕。わたくしには関係なくてよ。家に立派なベッドがありますもの。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "cold-frame",
+   "text": "日差しにぴたりと向けたガラス板。左がピップの作業台、右がわたくしの。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "sprocket",
+   "text": "真鍮の羽がかすかにうなり、じょうろは水平。…悪くない仕事よ、スプロケット。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "eyepiece",
+   "text": "エンバーが手で磨いた星ガラス。澄みきっていて、大アラベラ座がまっすぐ輝いて見えますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "iron-cage",
+   "text": "燃える燃え殻の核を抱える重い鉄の骨組み。二マス分の土を冷えから守りますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "glowcaps",
+   "text": "かすかにうなる、根の道の青白いキノコ。製本用のインクと、ヴェスパーのひどい薬の材料ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "frost-lily",
+   "text": "手のひらでも溶けない、冷たく透き通った花びら。高山の冬の雪の、澄んだ香りがしますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "windmill-derelict",
+   "text": "裂けた羽根に、固まった石臼。サフランの小麦粉が切れるわけですわ。ここには指揮官が必要ね。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "windmill-restored",
+   "text": "そよ風を受けて大きな羽根が軽やかに回り、谷じゅうのために黄金色の粉を挽いていますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "tag": "orchard-plot",
+   "text": "銀色の霜花の木と暖火鉢が、雪の斜面を分け合っている。花びら一枚しおれていませんわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "bookshelf",
+   "text": "綴じたばかりの帳面が八冊、整った紫のインク。縫い目の曲がりはひとつもなし…確かめましたわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "flour-sack",
+   "text": "段々畑の新しい穀物でふくらんだ袋。わたくしがいる限り、サフランの窯は二度と冷えませんわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "mailbox",
+   "text": "評議会の布告、ギルドの封印、ネリネの湿った指紋。中身が穏やかだったためしがありませんわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "handcart",
+   "text": "段々畑の収穫を一度で容赦なく運びきる、頑丈な樫の車輪ですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "compost",
+   "text": "助けた芽スライム三匹が、くずを黒い黄金に変えていますわ。労働者よ、ペットではなくてよ！"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "bench",
+   "text": "広場に面した、風雨にさらされた樫。谷の半分はこういうベンチになって隠居するのが夢だとか。"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "tag": "rootway-door",
+   "text": "わたくしの畑の西にある、うろのある切り株。湿った苔、青白い胞子、そして下で待つスライムたち。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "grotto-door",
+   "text": "泉の北にある古い石のアーチ。誰の杯も乾かぬようにと、ふたりの友が遠い昔に築いたもの。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "frost-door",
+   "text": "東の斜面の上、霧氷に埋もれた洞窟の口。羊毛越しにも噛みつく寒さですわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "tag": "keep-door",
+   "text": "氷の下に埋もれた黒い切石積み。かつてわたくしが従えたすべてへ続く、裏階段。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "portcullis",
+   "text": "通路をふさぐ重い鉄の歯。つながった巻き上げ機を見つければ、時計仕掛けのように上がりますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "winch",
+   "text": "油をさした鉄の巻き胴と鎖。回せば門がひとつ上がり、隣の門が下りますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "tag": "automaton-dormant",
+   "text": "物言わぬ真鍮の殻。完成までボルト一本のところで止まっている。通り過ぎれば歯車が目覚めるかも。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "tag": "scrap-heap",
+   "text": "曲がった歯車、回しかけの軸、チョークの数字。たった一日の失敗から、五年も隠れ続けた跡。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "tag": "weed-heap",
+   "text": "抜かれたアザミと捨てられたタンポポが、闇に積まれている。こんな所にいていい者などいない。"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "tag": "shrine-wall",
+   "text": "濡れた石に深く刻まれた古い文字。「ひとりの見張りの火は記憶を喰らう。分かち合う火は何も喰らわぬ。」"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "sluice-wheel",
+   "text": "重い石歯車のバルブ。回せば、水没した貯水庫全体がわたくしの命令で動きますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "shrine-lamp",
+   "text": "「最初の灯」、ようやく静かに。ふたつの炎がひとつに編まれ、何も奪わず明るく燃えている。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "tag": "warden-stair",
+   "text": "山荘から鉄の門へまっすぐ下りる、ブランブル専用の道。静かな石、長い見張り。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "valley-valve",
+   "text": "月ポンプから伸びる真鍮の主管バルブ。ひとひねりで隣人の農園まるごとに水が届きますわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "tag": "shared-lantern",
+   "text": "金と黄昏の紫が並んで燃えている。この輪の中へ踏み込む夜傘は一体もいませんわ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "field-sign",
+   "text": "カブ屋敷とサンリーフ農園の間に立つ、塗られた木の立て札。「アラベラのしかめっ面――見つめるべからず」"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "tea-set",
+   "text": "冷たい釉薬の盆に、そろいの磁器のカップがふたつ。どちらも温かく、どちらも使われている。"
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "stall.food.skewers": [
+  [
+   {
+    "who": "Skewer seller",
+    "text": "Step right up, little lady! Hot broth, sizzling turnip skewers, extra pepper glaze — first cup's poured tall for new faces!"
+   },
+   {
+    "who": "Arabella",
+    "face": "fury",
+    "text": "Call me 'little lady' one more time and I will skewer that apron to the awning pole! ...Put two of the charred ones on a plate. Strictly for protein."
+   },
+   {
+    "who": "Skewer seller",
+    "text": "Hah! Right you are, Your Fierceness! Two charred skewers, double glaze, zero 'little ladies' ever again!"
+   }
+  ],
+  [
+   {
+    "who": "Skewer seller",
+    "text": "Aha! My favourite scowling customer returns! Fresh copper-onion broth just hit a rolling boil — smell that steam!"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "I am not a 'regular.' I simply pass this corner while conducting brass procurement. Ladle it full, and do not skimp on the pepper."
+   }
+  ],
+  [
+   {
+    "who": "Skewer seller",
+    "text": "Wait, don't pay full price for that end-cut, boss — it's slightly lopsided! Take an extra skewer on the house so the weight's honest!"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "I do not accept charity from street carts! ...Keep the change anyway. A sovereign tips generously for acceptable char marks."
+   }
+  ],
+  [
+   {
+    "who": "Skewer seller",
+    "text": "Cold wind off the cliff today, eh? Nothing beats iron-skillet smoke and broth hot enough to wake your boots up!"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Hmph. Passable field rations. Though if you roasted Turnip Manor roots on that grate instead of pass turnips, your queue would double."
+   },
+   {
+    "who": "Skewer seller",
+    "text": "Bring me a crate and I'll name the Tuesday special after your horns — uh, after your manor!"
+   }
+  ],
+  [
+   {
+    "who": "Skewer seller",
+    "text": "Tossed a pinch of Firepepper dust into today's glaze! Made two guild apprentices weep before they even reached the bench!"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Pathetic mortal palates. Give me the spiciest stick on the rack — and a napkin, I am NOT dripping glaze on imperial wool again."
+   }
+  ],
+  [
+   {
+    "who": "Skewer seller",
+    "text": "You know, half the square stopped being jumpy about horns the day they saw you blowing on hot broth like everybody else!"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Slander!! I was aerating the surface to test its thermal density! Hand over the bowl and mind your coals!"
+   }
+  ]
+ ],
+ "stall.food.pies": [
+  [
+   {
+    "who": "Pie woman",
+    "text": "Turnip pie. Onion pie. Squash pie. Hot. No speeches."
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "I am an exiled Demon Empress, not a hurried ditch-digger! Do you not even ask what a sovereign desires?!"
+   },
+   {
+    "who": "Pie woman",
+    "text": "I asked. Turnip, onion, or squash. Pick before the crust sweats."
+   }
+  ],
+  [
+   {
+    "who": "Pie woman",
+    "text": "You again. Same glare. Same two coppers?"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "My glare is a weapon of statecraft! ...And yes, the onion one. Your crimping along the edge is suspiciously competent."
+   },
+   {
+    "who": "Pie woman",
+    "text": "Butter. Cold hands. Next."
+   }
+  ],
+  [
+   {
+    "who": "Pie woman",
+    "text": "Guild clerk stood here ten minutes lecturing me on pastry regulations. Sold him a cold one."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Hmph. At last, a merchant in this town with proper contempt for bureaucracy. Give me two hot ones."
+   },
+   {
+    "who": "Pie woman",
+    "text": "You're alright. Still costs four coppers."
+   }
+  ],
+  [
+   {
+    "who": "Pie woman",
+    "text": "Rain's coming. Pastry gets soggy if you walk slow. Eat it under the awning."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "I do not take marching orders from a rolling pin! (...Though she is right about the crust. I shall stand here strictly to inspect the roof.)"
+   }
+  ],
+  [
+   {
+    "who": "Pie woman",
+    "text": "Somebody down the lane said you used to command ten thousand soldiers."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Ten thousand and four hundred, at peak levy! Tremble accordingly!"
+   },
+   {
+    "who": "Pie woman",
+    "text": "Mm. Bet none of them could fold flaky suet at four in the morning. Turnip or squash?"
+   }
+  ],
+  [
+   {
+    "who": "Pie woman",
+    "text": "Last hot squash pie on the tray. Kept it under the cloth. Figured you'd show up."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "W-you set one aside for me?! Do not imagine I am flattered by —"
+   },
+   {
+    "who": "Pie woman",
+    "text": "It was blocking my elbow. Take it or leave it."
+   }
+  ]
+ ],
+ "stall.food.sweets": [
+  [
+   {
+    "who": "Confectioner",
+    "text": "Oh! Um — good day, Your — Miss — Your Majesty! Please, try a glazed Sunberry drop! Free sample! No charge! Please don't smite the sugar glass!"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "I have no intention of smiting confectionery! And I do not nibble street sugar like a sparrow —...Fine. Hand it over so you stop shaking."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "(Ugh. It melts instantly and tastes like warm orchard clover. Dangerous contraband.)"
+   }
+  ],
+  [
+   {
+    "who": "Confectioner",
+    "text": "I — I tried tempering honey brittle with a tiny pinch of frost-mint! Would you test one? You have such a decisive face, I'll know at once if it's awful!"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "You are recruiting an Empress as an unpaid quality inspector?! ...Hmph. Crisp snap. Acceptable balance. Barely."
+   },
+   {
+    "who": "Confectioner",
+    "text": "Oh thank goodness!! Here, take two more for the road — strictly as an inspection fee!"
+   }
+  ],
+  [
+   {
+    "who": "Confectioner",
+    "text": "Eep! Sorry, my sugar-tongs clattered! I wasn't flinching at your horns — well, only a little — here, have a caramel square!"
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "Stop throwing sweets at me whenever you get nervous! My pockets are already sticky from Tuesday's 'apology toffee'!"
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "(...Actually, Pip will steal the caramel square the second I get home. Keep them coming.)"
+   }
+  ],
+  [
+   {
+    "who": "Confectioner",
+    "text": "I bought two jars of Saffron's clover honey just to copy the glaze on your valley tarts! Did I get close? Please be brutally honest!"
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "Hmm... one degree too sweet on the finish, and the edge needs a touch more salt. Otherwise... annoyingly pleasant."
+   },
+   {
+    "who": "Confectioner",
+    "text": "More salt! Writing that down right now! Thank you, thank you!"
+   }
+  ],
+  [
+   {
+    "who": "Confectioner",
+    "text": "I sculpted little candy crowns out of barley sugar, then panicked and thought you might find them mocking, so I melted half of them down!"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "You melted perfectly good barley sugar out of fear?! Give me the surviving ones at once! A ruler confiscates unauthorised regalia!"
+   }
+  ],
+  [
+   {
+    "who": "Confectioner",
+    "text": "Oh, you came back again! I mean — of course you didn't come back FOR sweets, you were just passing! Here's a wrapped ribbon-drop anyway!"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Precisely. Pure geographic coincidence. ...Wrap two extra in clean paper. Strictly for diplomatic gifting."
+   }
+  ]
+ ],
+ "stall.seeds": [
+  [
+   {
+    "who": "Seed trader",
+    "text": "Step close, farmer! Out-of-season packets, dried tight in wax cloth — twice the usual coin, half the usual wait!"
+   },
+   {
+    "who": "Arabella",
+    "face": "anger",
+    "text": "Double price for seeds?! Highway robbery dressed up in canvas! My treasury does not subsidise wandering opportunists!"
+   },
+   {
+    "who": "Seed trader",
+    "text": "Three valleys east, folks pay triple just to see a Sunberry sprout in snow. Take your time. My axle's creaking till sundown."
+   }
+  ],
+  [
+   {
+    "who": "Seed trader",
+    "text": "Good soil under your fingernails — dark loam, bit of lime. Reminds me of the terraced orchards past Ironwater Pass."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Hmph. At least you have an eye for proper dirt. What exactly do you haul across three valleys that my own valley lacks?"
+   },
+   {
+    "who": "Seed trader",
+    "text": "Timing, mostly. Same seeds, wrong month, big profit for anyone bold enough to build a glass frame."
+   }
+  ],
+  [
+   {
+    "who": "Seed trader",
+    "text": "Heard talk two shires over about a horned farmer turning out turnips bright as brass lamps. Didn't expect to meet her in person."
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Rumour understates my yield by at least fifteen percent. Now show me what is hidden in the bottom drawer — not the tourist packets."
+   }
+  ],
+  [
+   {
+    "who": "Seed trader",
+    "text": "Mule threw a shoe on the ridge road, so I'm stuck in Copperfall another day. Lucky for you — my frost-hardy stock hasn't thawed."
+   },
+   {
+    "who": "Arabella",
+    "face": "determined",
+    "text": "Keep your mule shod and your packets dry. If even one seed in this overpriced pouch fails to sprout, I am tracking your wagon across three valleys."
+   },
+   {
+    "who": "Seed trader",
+    "text": "Hah! Fair deal. Never had a guarantee enforced by horns before."
+   }
+  ],
+  [
+   {
+    "who": "Seed trader",
+    "text": "Over in Saltfen, farmers sing to their cabbages to keep slugs off. What's the trick down in your valley?"
+   },
+   {
+    "who": "Arabella",
+    "face": "smug",
+    "text": "Fear, strict spacing, and disciplined irrigation. Singing is for bards. Produce responds to clear command."
+   },
+   {
+    "who": "Seed trader",
+    "text": "Might try shouting at my turnips next spring and see what happens."
+   }
+  ],
+  [
+   {
+    "who": "Seed trader",
+    "text": "Got any spare Arabella's Scowl seeds to trade? A collector down south offered forty silver just for a pressed petal."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Not for forty silver, not for four hundred! That insolent flower stays in my valley where I can keep an eye on its attitude!"
+   }
+  ]
+ ],
+ "stall.tea": [
+  [
+   {
+    "who": "Tea mistress",
+    "text": "Table by the window. Kettle's on."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "I did not ask for the window table! Well — actually, the sightline down the square is tactically sound, so I suppose it will do. Wait, aren't you going to recite a menu?"
+   },
+   {
+    "who": "Tea mistress",
+    "text": "Green, roasted, or frost. Sit."
+   }
+  ],
+  [
+   {
+    "who": "Tea mistress",
+    "text": "Mm. Same cup."
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "Do not 'mm' me like we have an unspoken arrangement! I simply happen to appreciate a room where nobody hammers brass or shouts about pie crusts —...Why are you still just pouring?"
+   },
+   {
+    "who": "Tea mistress",
+    "text": "Steam's better than talk."
+   }
+  ],
+  [
+   {
+    "who": "Tea mistress",
+    "text": "Rain's loud today.",
+    "after": "ember_07"
+   },
+   {
+    "who": "Arabella",
+    "face": "surprise",
+    "text": "It is! And my lower sluice nearly backed up at dawn, and Sprocket tried to eat a brass washer, and Pip insisted the squash looked 'lonely'— wait. Why am I telling you my whole morning?!"
+   },
+   {
+    "who": "Tea mistress",
+    "text": "Good spout. Drink."
+   }
+  ],
+  [
+   {
+    "who": "Tea mistress",
+    "text": "..."
+   },
+   {
+    "who": "Arabella",
+    "face": "pout",
+    "text": "Are you going to say nothing at all?! Fine! Two can play at stoic silence! ...Though for the record, your roasted oolong smells noticeably cleaner than Barnaby's cellar blend. There, I said it."
+   },
+   {
+    "who": "Tea mistress",
+    "text": "Warm pot."
+   }
+  ],
+  [
+   {
+    "who": "Tea mistress",
+    "text": "Four cups? Or one?"
+   },
+   {
+    "who": "Arabella",
+    "face": "blush",
+    "text": "One! Obviously one! I came up the pass alone to check gear prices — not that the others weren't busy, Pip has potting and Ember is bolting a valve and — stop nodding like you know them!"
+   },
+   {
+    "who": "Tea mistress",
+    "text": "One cup. Big biscuit."
+   }
+  ],
+  [
+   {
+    "who": "Tea mistress",
+    "text": "Sit a while."
+   },
+   {
+    "who": "Arabella",
+    "face": "neutral",
+    "text": "I have canals to inspect, spreadsheets to balance, and an entire valley refusing to stay quiet unless I glare at it! ...Five minutes. Just until the tea cools enough to drink."
+   },
+   {
+    "who": "Tea mistress",
+    "text": "No hurry."
+   }
+  ]
+ ],
+ "stall.tea.after": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I am not relaxing. I am conducting reconnaissance from a seated position."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "One hour of total silence and my shoulders dropped two inches. Clearly a hostile relaxation tactic."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "That woman said four words all afternoon and somehow talked me into ordering a second pot. Witchcraft."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "The rain stopped while I was staring into my cup. ...Fine. Even a sovereign benefits from sixty quiet minutes."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "My boots are dry, my hands are warm, and nobody asked me to mediate a vegetable dispute. Dangerous place."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I shall pay promptly and leave before I accidentally turn into the sort of person who 'drops by for tea.'"
+  }
+ ]
+}

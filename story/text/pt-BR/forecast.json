@@ -1,0 +1,34 @@
+{
+ "forecast": [
+  {
+   "who": "",
+   "tag": "sun",
+   "text": "Amanhã: Céu limpo e brisa constante — velas fortes para os moinhos e sol radiante em cada terraço."
+  },
+  {
+   "who": "",
+   "tag": "rain",
+   "text": "Amanhã: Chuva mansa no vale da alvorada ao anoitecer — todo canteiro aberto se rega sozinho e os reservatórios enchem até a borda."
+  },
+  {
+   "who": "",
+   "tag": "snow",
+   "text": "Amanhã: Neve macia de Inverno nas colinas — acenda seus braseiros perto dos canteiros sensíveis e deixe as Flores-de-Geada brilharem."
+  },
+  {
+   "who": "",
+   "tag": "frost",
+   "text": "Amanhã: Geada forte na madrugada — cultivos sensíveis sem proteção vão escurecer se não ficarem sob vidro ou proteção aquecida."
+  },
+  {
+   "who": "",
+   "tag": "still",
+   "text": "Amanhã: Calmaria total do nascer ao pôr do sol — Bombas de Moinho sem melhoria ficarão paradas o dia todo."
+  },
+  {
+   "who": "",
+   "tag": "storm",
+   "text": "Amanhã: Temporal forte descendo pela serra — chuva farta nos canteiros, rajadas intensas e pedras escorregadias no riacho."
+  }
+ ]
+}

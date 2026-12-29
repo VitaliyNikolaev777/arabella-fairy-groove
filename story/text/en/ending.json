@@ -1,0 +1,296 @@
+{
+ "ending.good": [
+  {
+   "who": "",
+   "text": "Golden light washes over Arabella. The Council's binding snaps cleanly — her full demon aura blazes back, and her glittery wings stay bright behind her.",
+   "sting": "triumph"
+  },
+  {
+   "who": "",
+   "text": "Beyond the open iron doors, the grand road to her obsidian throne gleams clear and inviting."
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "The curse is broken. Your power is yours again, and the way home is open.",
+   "pose": "sad"
+  },
+  {
+   "who": "Lumi",
+   "face": "sadness",
+   "text": "Ah... if you wish to return to your halls, Arabella, we will remember you every night.",
+   "pose": "sad"
+  },
+  {
+   "who": "",
+   "text": "Arabella gazes once at the dark road, then seizes the heavy iron doors and slams them shut with her own two hands."
+  },
+  {
+   "who": "",
+   "text": "A single violet flower — Arabella's Scowl — blooms across the iron seam, sealing it. Arabella crosses her arms and lifts her chin."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hmph! Let the Council hear this loud and clear: I am staying. Strictly for the harvest!",
+   "pose": "joy",
+   "emote": "turnip"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Who else would run the Moon Pump, check the turnips, and stop these four from fainting or freezing?!)",
+   "pose": "blush"
+  },
+  {
+   "stage": "exit",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Gasp!! You closed it!! You're really staying in our valley forever?!",
+   "pose": "joy",
+   "emote": "flower"
+  },
+  {
+   "stage": "exit",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "WHOA!! That's my co-inventor!! Forget the old name — we're calling this place the Groove from now on!",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Bramble",
+   "side": "right"
+  },
+  {
+   "who": "Bramble",
+   "face": "joy",
+   "text": "Arabella Fairy Groove. A terrible pun. I approve.",
+   "pose": "joy"
+  },
+  {
+   "stage": "exit",
+   "who": "Ember",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Lumi",
+   "side": "right"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "How lovely... a whole valley that finally knows its own name.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "S-stop cheering! It is merely an efficient relocation of imperial headquarters! ...Now come upstairs. I made soup.",
+   "pose": "tender",
+   "emote": "heart"
+  },
+  {
+   "who": "",
+   "text": "Arm in arm, the five of them climb out of the deep stone into the morning light of the Groove."
+  }
+ ],
+ "ending.good.letter": [
+  {
+   "who": "Letter",
+   "text": "Final Decree of the Fairy Council. Clause 1: Sentence served in full. Four genuine friendships verified beyond all bureaucratic doubt."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: Turnip Manor deeded permanently to Lady Arabella, wings optional, sickle retained."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: The valley registry has been updated to 'the Groove'. With unmeasured joy, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "'Unmeasured joy'?! ...Tch. Pin it beside the recipe shelf.",
+   "pose": "blush"
+  }
+ ],
+ "ending.tsundere": [
+  {
+   "who": "",
+   "text": "Morning at Turnip Manor. Nerine drops a briskly folded Council envelope onto the porch rail.",
+   "sting": "comic"
+  },
+  {
+   "who": "Letter",
+   "text": "Provisional Notice, Clause 1: While the Shadow was driven back, the Underkeep gate remains unsealed and your circle incomplete."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: Your stay at Turnip Manor is hereby extended until every bond reaches full bloom. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Extended?! More seasons of turnips, leaky valves, stubborn weeds, and endless tea?! What an outrageous bureaucratic delay!",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I demand a formal appeal! I have realms to — well, plots to irrigate first, obviously!",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Thank goodness. I wasn't ready to leave them yet. Not even close.)",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Fine! If the Council insists on prolonging my exile, I shall simply grow the finest harvest they have ever seen!",
+   "pose": "joy"
+  },
+  {
+   "who": "",
+   "text": "Far beneath the Frost Cavern, the cracked gate waits whenever she is ready to return."
+  }
+ ],
+ "ending.thorn": [
+  {
+   "who": "",
+   "text": "Arabella sets her small hand into the Shadow's cold palm. The glittery wings dissolve into ash.",
+   "sting": "sad"
+  },
+  {
+   "who": "Shadow",
+   "face": "mocking",
+   "text": "Wise choice, Empress. Leave the dirt and the turnips to the small things."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "...It is quieter this way.",
+   "pose": "sad"
+  },
+  {
+   "who": "Shadow",
+   "face": "contempt",
+   "text": "Far quieter. No weeds knocking at dawn. No clumsy mechanics. No lanterns asking your name."
+  },
+  {
+   "who": "",
+   "text": "Together they step through the iron doors. Behind them, the Underkeep slams shut in silence."
+  },
+  {
+   "stage": "exit",
+   "who": "Arabella",
+   "side": "left"
+  },
+  {
+   "stage": "exit",
+   "who": "Shadow",
+   "side": "right"
+  },
+  {
+   "who": "",
+   "text": "In the obsidian hall, ten thousand horns bow beneath a windowless stone ceiling."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "...Silence in the court.",
+   "pose": "calm"
+  },
+  {
+   "who": "",
+   "text": "Far above, in an empty cottage by an overgrown pond, the shy flower on the dusty windowsill has folded shut again."
+  }
+ ],
+ "ending.after": [
+  {
+   "who": "",
+   "text": "Sunlight pours across Turnip Manor. Sprocket chirps softly outside, already lifting the watering can.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Hmph. Full demon power restored, and what is the very first imperial crisis of the morning?",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "The south field needs harvesting, Pip wants help with cuttings, and Ember left a valve half-tight."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "(Exiled to harvest, doomed to care. ...I suppose I can live with that.) Sickle up. Back to work.",
+   "pose": "tender",
+   "emote": "heart"
+  }
+ ],
+ "ending.thorn.back": [
+  {
+   "who": "",
+   "text": "That road was never the only one. The morning before the gate opens fresh and bright over Turnip Manor."
+  },
+  {
+   "who": "",
+   "text": "The shy flower still waits on the sill, the sickle leans by the door, and every friendship remains yours to choose."
+  }
+ ],
+ "ending.good.groove": [
+  {
+   "who": "Pip",
+   "face": "blush",
+   "text": "Uh-oh! I painted the new valley sign in such a hurry I wrote 'Arabella Fairy Groove' with TWO O's! Should I scrape it off?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "(Two O's. 'Groove'. Ridiculous... and strangely catchy.) Leave it! An empress never admits a spelling error — the Groove it is!"
+  }
+ ],
+ "ending.good.done": [
+  {
+   "who": "",
+   "text": "The gate is sealed and the Groove is home. Every field, dungeon, and neighbour stays right here for as long as you wish to play."
+  }
+ ],
+ "ending.tsundere.done": [
+  {
+   "who": "",
+   "text": "The Shadow will return, and so may you. The gate hall stays open, and every bond made whole brings a friend down the stair to shatter one of her stages."
+  }
+ ]
+}

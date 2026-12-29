@@ -1,0 +1,74 @@
+{
+ "fight.level": [
+  {
+   "who": "",
+   "text": "Nível {level}!"
+  }
+ ],
+ "fight.tired_reap": [
+  {
+   "who": "",
+   "text": "Sem Vigor para girar na Ceifa. Coma ou beba antes."
+  }
+ ],
+ "fight.weak": [
+  {
+   "who": "",
+   "text": "Fraco!"
+  }
+ ],
+ "fight.glance": [
+  {
+   "who": "",
+   "text": "Armadura! Ataque por trás"
+  }
+ ],
+ "fight.bond_stolen": [
+  {
+   "who": "",
+   "text": "O Pavio Oco roubou isso! Acerte o peito de vidro luminoso dele ao inspirar para recuperar."
+  }
+ ],
+ "fight.bond_nobody": [
+  {
+   "who": "",
+   "text": "Ninguém me acompanha agora."
+  }
+ ],
+ "fight.bond_distant": [
+  {
+   "who": "",
+   "text": "{who} ainda não pode usar esse golpe. Fortaleça o elo."
+  }
+ ],
+ "fight.bond_used": [
+  {
+   "who": "",
+   "text": "Só dá para usar esse golpe uma vez por sala. Use a foice!"
+  }
+ ],
+ "fight.too_tired": [
+  {
+   "who": "",
+   "text": "Exausta."
+  }
+ ],
+ "fight.wrath_low": [
+  {
+   "who": "",
+   "text": "Ira ainda baixa. Continue atacando!"
+  }
+ ],
+ "fight.link": [
+  {
+   "who": "",
+   "text": "Golpe em dupla!"
+  }
+ ],
+ "fight.flare": [
+  {
+   "who": "",
+   "text": "Chama Demoníaca!"
+  }
+ ]
+}

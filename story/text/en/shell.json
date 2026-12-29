@@ -1,0 +1,167 @@
+{
+ "shell.music-off": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Silencing the valley's musicians? Very well — march to the sound of pure discipline instead."
+  }
+ ],
+ "shell.sound-off": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Not even the crisp ring of my sickle?! Hmph — silent warfare it is, then."
+  }
+ ],
+ "shell.text-slow": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Savouring every royal syllable at a dignified pace? Sensible taste."
+  }
+ ],
+ "shell.text-instant": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Impatient, are we?! Fine — read my brilliant decrees all at once and try to keep up!"
+  }
+ ],
+ "shell.shake-off": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Steady footing, zero tremors. Even my heaviest swings will spare your eyes."
+  }
+ ],
+ "shell.fullscreen": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Now behold Turnip Manor at full imperial scale — every horn and turnip gleaming!"
+  }
+ ],
+ "shell.slot-overwrite": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Wait — you mean to erase an entire chronicle and overwrite it?! Confirm if you truly intend this!"
+  }
+ ],
+ "shell.slot-empty": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Unclaimed parchment — fresh weeds, empty canals, and an empire waiting to be tilled."
+  }
+ ],
+ "shell.new-game": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Begin a fresh sentence from day one — glittery wings, zero Dew, and maximum indignation."
+  }
+ ],
+ "shell.how-to-play": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Imperial Field Manual: read it once so you stop swinging a hoe at slimes."
+  }
+ ],
+ "shell.achievements-none": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Zero honours claimed yet? Pick up the sickle and earn something worth pinning on my wall!"
+  }
+ ],
+ "shell.achievements-all": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Every last honour conquered — all twenty-four! Let the Fairy Council frame this page in solid gold!"
+  }
+ ],
+ "shell.save-failed": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Outrageous! The ledger refused to seal! Check your disk space and save again at once!"
+  }
+ ],
+ "shell.pad-lost": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Halt! Your controller just vanished into the void! Reconnect it before a slime catches us!"
+  }
+ ],
+ "shell.pad-found": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Controller reconnected! Grip tight — back to imperial business!"
+  }
+ ],
+ "shell.quit-unsaved": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Wait — you have unsaved harvests since your last entry! Really abandon today's work?"
+  }
+ ],
+ "shell.demo": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Demo Edition — just enough turnips and slimes to prove you cannot stay away!"
+  }
+ ],
+ "shell.slot-delete": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Burn an entire estate ledger to ash forever?! Think twice before confirming!"
+  }
+ ],
+ "shell.slot-copy": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Duplicating the imperial chronicle onto a fresh slot. Wise contingency planning."
+  }
+ ],
+ "shell.controls-reset": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Every binding restored to Council default — no more excuses for missed Braces."
+  }
+ ],
+ "shell.glossary": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A complete roll of every person, crop, pump, and pest under my supervision."
+  }
+ ],
+ "shell.end-card": [
+  {
+   "who": "",
+   "text": "Arabella Fairy Groove. Exiled to harvest, doomed to care — and keeping five chairs set for tea."
+  }
+ ],
+ "shell.on": [
+  {
+   "who": "",
+   "text": "on"
+  }
+ ],
+ "shell.off": [
+  {
+   "who": "",
+   "text": "off"
+  }
+ ]
+}

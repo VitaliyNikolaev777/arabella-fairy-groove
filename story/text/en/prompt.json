@@ -1,0 +1,173 @@
+{
+ "prompt.move": [
+  {
+   "who": "",
+   "text": "Walk across the farm and lanes to explore the valley."
+  }
+ ],
+ "prompt.tool": [
+  {
+   "who": "",
+   "text": "Press {prev} or {next} to switch the tool in your hand."
+  }
+ ],
+ "prompt.hoe": [
+  {
+   "who": "",
+   "text": "Press {use} with the Hoe to till loam or dig thistles."
+  }
+ ],
+ "prompt.sow": [
+  {
+   "who": "",
+   "text": "Choose seeds with {prev} or {next}, then press {use} on tilled soil."
+  }
+ ],
+ "prompt.water": [
+  {
+   "who": "",
+   "text": "Press {use} by water to fill the can, then soak soil."
+  }
+ ],
+ "prompt.harvest": [
+  {
+   "who": "",
+   "text": "Press {use} with the Sickle on ripe crops to harvest them."
+  }
+ ],
+ "prompt.sickle": [
+  {
+   "who": "",
+   "text": "Press {use} to swing the Sickle. Hold {use} to charge Reap."
+  }
+ ],
+ "prompt.brace": [
+  {
+   "who": "",
+   "text": "Hold {brace} to guard. Press just before impact to stagger foes."
+  }
+ ],
+ "prompt.hop": [
+  {
+   "who": "",
+   "text": "Press {hop} to leap over canals, gaps, and low attacks."
+  }
+ ],
+ "prompt.wrath": [
+  {
+   "who": "",
+   "text": "Press {wrath} when Wrath is full to trigger Demon Flare."
+  }
+ ],
+ "prompt.bond": [
+  {
+   "who": "",
+   "text": "Press {bond} to call your companion's signature skill in battle."
+  }
+ ],
+ "prompt.eat": [
+  {
+   "who": "",
+   "text": "Press {eat} to eat the dish selected in your lunch basket."
+  }
+ ],
+ "prompt.basket": [
+  {
+   "who": "",
+   "text": "Press {basket} to cycle to the next dish in your basket."
+  }
+ ],
+ "prompt.talk": [
+  {
+   "who": "",
+   "text": "Press {interact} beside a neighbour to talk or offer a gift."
+  }
+ ],
+ "prompt.door": [
+  {
+   "who": "",
+   "text": "Press {interact} at a doorway to step inside or outside."
+  }
+ ],
+ "prompt.sleep": [
+  {
+   "who": "",
+   "text": "Press {interact} beside the Manor bed to sleep until morning."
+  }
+ ],
+ "prompt.menu": [
+  {
+   "who": "",
+   "text": "Press {menu} to check hearts, tasks, bag, map notes, and settings."
+  }
+ ],
+ "prompt.canal": [
+  {
+   "who": "",
+   "text": "Press {use} with the Canal shovel to dig a water channel."
+  }
+ ],
+ "prompt.pipe": [
+  {
+   "who": "",
+   "text": "Select copper pipe and press {use} to extend your pipe line."
+  }
+ ],
+ "prompt.pump": [
+  {
+   "who": "",
+   "text": "Place a pump beside water with {use} to drive nearby pipes."
+  }
+ ],
+ "prompt.cook": [
+  {
+   "who": "",
+   "text": "Press {interact} at the scullery stove to cook harvested crops."
+  }
+ ],
+ "prompt.map": [
+  {
+   "who": "",
+   "text": "Walk off the west road of the farm to open the map."
+  }
+ ],
+ "prompt.gift": [
+  {
+   "who": "",
+   "text": "Select a dish with {basket} and press {interact} to gift it."
+  }
+ ],
+ "prompt.scoop": [
+  {
+   "who": "",
+   "text": "Weaken a slime until dazed, then press {interact} to scoop it."
+  }
+ ],
+ "prompt.harm": [
+  {
+   "who": "",
+   "tag": "burning",
+   "text": "Burning drains Health fast — keep moving or press {hop} to shake the flames out."
+  },
+  {
+   "who": "",
+   "tag": "chilled",
+   "text": "Chilled slows every step and swing — eat a warm dish or reach a brazier."
+  },
+  {
+   "who": "",
+   "tag": "frozen",
+   "text": "Frozen locks Arabella in ice — mash {use} or {hop} quickly to shatter free."
+  },
+  {
+   "who": "",
+   "tag": "rooted",
+   "text": "Rooted pins her boots to the floor — press {use} with the Sickle to cut free."
+  },
+  {
+   "who": "",
+   "tag": "poisoned",
+   "text": "Poisoned saps Health over time — drink Pollen Remedy to clear it at once."
+  }
+ ]
+}

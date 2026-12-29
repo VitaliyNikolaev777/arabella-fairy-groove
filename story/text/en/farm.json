@@ -1,0 +1,343 @@
+{
+ "farm.fainted": [
+  {
+   "who": "",
+   "text": "Arabella's knees give out — everything fades to black."
+  }
+ ],
+ "farm.fell_asleep": [
+  {
+   "who": "",
+   "text": "Arabella fell asleep on her feet..."
+  }
+ ],
+ "farm.goal_first_frost": [
+  {
+   "who": "",
+   "text": "The first frost. Something by the Manor door has gone black, and someone in white is standing over it."
+  }
+ ],
+ "farm.note_visiting": [
+  {
+   "who": "",
+   "text": "A visit to an earlier day: nothing here is kept (Settings, Test: travel back)"
+  }
+ ],
+ "farm.note_dry": [
+  {
+   "who": "",
+   "text": "{n} beds went dry: the source ran out"
+  }
+ ],
+ "farm.note_snow": [
+  {
+   "who": "",
+   "text": "snow falling"
+  }
+ ],
+ "farm.note_rain": [
+  {
+   "who": "",
+   "text": "rain: every bed is watered"
+  }
+ ],
+ "farm.note_still": [
+  {
+   "who": "",
+   "text": "no wind today"
+  }
+ ],
+ "farm.note_wilted": [
+  {
+   "who": "",
+   "text": "{n} thirsty crops wilted"
+  }
+ ],
+ "farm.note_asleep": [
+  {
+   "who": "",
+   "text": "{n} crops are waiting for their season"
+  }
+ ],
+ "farm.note_wood": [
+  {
+   "who": "",
+   "text": "the steam pump burned {n} Wood"
+  }
+ ],
+ "farm.note_stagnant": [
+  {
+   "who": "",
+   "text": "a dead-end canal has gone stagnant — loop it or open an outlet"
+  }
+ ],
+ "farm.note_drained": [
+  {
+   "who": "",
+   "text": "the Low Marsh has drained dry, revealing rich black loam"
+  }
+ ],
+ "farm.note_draining": [
+  {
+   "who": "",
+   "text": "the marsh is draining: day {n} of 3"
+  }
+ ],
+ "farm.note_sprocket": [
+  {
+   "who": "",
+   "text": "Sprocket watered {beds} beds and brought in {crops} crops"
+  }
+ ],
+ "farm.note_basket": [
+  {
+   "who": "",
+   "text": "lost {n} dishes from the basket"
+  }
+ ],
+ "farm.note_spoiled": [
+  {
+   "who": "",
+   "text": "{n} old dishes went off"
+  }
+ ],
+ "farm.note_frozen": [
+  {
+   "who": "",
+   "text": "frost took {n} crops"
+  }
+ ],
+ "farm.note_frost": [
+  {
+   "who": "",
+   "text": "frost on the ground"
+  }
+ ],
+ "farm.note_frost_tonight": [
+  {
+   "who": "",
+   "text": "Bramble sends word: frost tonight"
+  }
+ ],
+ "farm.hop_wide": [
+  {
+   "who": "",
+   "text": "Two tiles of water is too far to hop. A bridge will cross it."
+  }
+ ],
+ "farm.hop_pipe": [
+  {
+   "who": "",
+   "text": "Pipes are hopped over, not walked through: {button}"
+  }
+ ],
+ "farm.hop_canal": [
+  {
+   "who": "",
+   "text": "Canals are hopped over, not waded through: {button}"
+  }
+ ],
+ "farm.source_spent": [
+  {
+   "who": "",
+   "text": "{source} has no more to give: {n} beds beside the water stay dry. A bigger source or a reservoir would feed them."
+  }
+ ],
+ "farm.marsh_found": [
+  {
+   "who": "",
+   "text": "The marsh has found the creek. Leave the canal open for three mornings and it will be dry land."
+  }
+ ],
+ "farm.marsh_lost": [
+  {
+   "who": "",
+   "text": "The marsh is cut off again: {why}"
+  }
+ ],
+ "farm.gully": [
+  {
+   "who": "",
+   "text": "The creek runs in its gully, far below this terrace: a canal up here cannot draw from it. Cut the canal on the bottom terrace, or lift the water with a pump and pipes."
+  }
+ ],
+ "farm.wall_stays": [
+  {
+   "who": "",
+   "text": "The terrace wall stays. Water goes down a terrace through pipes: any running pump pushes it downhill, and pipes can be laid up and down the wall."
+  }
+ ],
+ "farm.night_seed": [
+  {
+   "who": "",
+   "text": "{crop} refuses daylight — wait until dusk to sow it."
+  }
+ ],
+ "farm.lantern_circle": [
+  {
+   "who": "",
+   "text": "Sow inside the circle of Lumi's lantern."
+  }
+ ],
+ "farm.thistle_hoe": [
+  {
+   "who": "",
+   "text": "Tch — Pip would never let me hear the end of it. Lift it with the hoe instead."
+  }
+ ],
+ "farm.jar_filled": [
+  {
+   "who": "",
+   "text": "A firefly settles in a jar: {n} of 5"
+  }
+ ],
+ "farm.wave": [
+  {
+   "who": "",
+   "text": "Wave {n} of {of}"
+  }
+ ],
+ "farm.sprocket_brought": [
+  {
+   "who": "",
+   "text": "Sprocket: {what}"
+  }
+ ],
+ "farm.lily_picked": [
+  {
+   "who": "",
+   "text": "+1 Frost Lily. The plant will flower again tomorrow."
+  }
+ ],
+ "farm.compost_wait": [
+  {
+   "who": "",
+   "text": "The compost slimes are still chomping away. Collect their work tomorrow."
+  }
+ ],
+ "farm.compost_got": [
+  {
+   "who": "",
+   "text": "+2 Slime compost. One of the slimes wobbles a greeting — strictly professional."
+  }
+ ],
+ "farm.honey_wait": [
+  {
+   "who": "",
+   "text": "The hives are still humming over fresh comb. Check again tomorrow."
+  }
+ ],
+ "farm.frost_shut": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Bitter air spills from the stone mouth, sharp enough to frost eyelashes. Nothing enters here until winter claims the slopes — or a live brazier lights the way."
+  }
+ ],
+ "farm.pep_grew": [
+  {
+   "who": "",
+   "text": "The sprout shoots up a full stage — out of pure disciplined terror."
+  },
+  {
+   "who": "",
+   "text": "The sprout snaps bolt upright like a fresh recruit and shoots up a full stage."
+  },
+  {
+   "who": "",
+   "text": "Startled into compliance, the sprout grows a full stage and pretends it meant to all along."
+  },
+  {
+   "who": "",
+   "text": "The sprout trembles, pulls its leaves to attention, and advances a full stage on command."
+  },
+  {
+   "who": "",
+   "text": "A crisp rustle, a reluctant salute, and the sprout springs a full stage taller."
+  },
+  {
+   "who": "",
+   "text": "The sprout surges up a full stage — and looks suspiciously as though it enjoyed being yelled at."
+  },
+  {
+   "who": "",
+   "text": "Fearing the soup pot, the sprout unfurls a full stage in record military time."
+  },
+  {
+   "who": "",
+   "text": "The sprout stiffens its stem, rises a full stage, and tries very hard not to look proud of itself."
+  },
+  {
+   "who": "",
+   "text": "Rather than argue with a shouting Empress, the sprout quietly grows a full stage on the spot."
+  }
+ ],
+ "farm.signpost": [
+  {
+   "who": "",
+   "text": "WEST ROAD. Pip's yard, Moss & Key, the forge, the observatory hill, the north ridge, Copperfall. Walk off the end of the lane to open the valley map."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "A whole valley of neighbours at the end of my lane. Wonderful."
+  }
+ ],
+ "farm.orchard_deed_hint": [
+  {
+   "who": "",
+   "text": "Barnaby at Moss & Key holds the deed."
+  }
+ ],
+ "farm.apple_eaten": [
+  {
+   "who": "",
+   "text": "An apple, eaten on the spot. Some Vigor back."
+  }
+ ],
+ "farm.rootway_first": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A root-choked stair descending beneath the stump, marked by small wet trails. Not my problem. Yet."
+  }
+ ],
+ "farm.bench_rest": [
+  {
+   "who": "",
+   "text": "Half an hour on the pond bench. The shoulders unclench, and a little Vigor returns."
+  }
+ ],
+ "farm.revived": [
+  {
+   "who": "",
+   "text": "Heart Beet Jam: back on her feet!"
+  }
+ ],
+ "farm.pep_grew_pip": [
+  {
+   "who": "",
+   "text": "The sprout shoots up a full stage, positively beaming at the praise."
+  },
+  {
+   "who": "",
+   "text": "The sprout unfurls a fresh leaf with an unmistakable little wiggle of pride."
+  },
+  {
+   "who": "",
+   "text": "The sprout perks up a full stage and seems thoroughly pleased with itself."
+  },
+  {
+   "who": "",
+   "text": "Flattered beyond reason, the sprout springs a full stage taller on the spot."
+  },
+  {
+   "who": "",
+   "text": "The sprout leans toward Pip's voice and blooms a full stage taller in pure delight."
+  },
+  {
+   "who": "",
+   "text": "Without a single threat in sight, the sprout shoots up a full stage just to show off."
+  }
+ ]
+}

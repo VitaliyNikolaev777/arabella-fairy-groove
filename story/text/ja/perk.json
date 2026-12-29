@@ -1,0 +1,170 @@
+{
+ "perk.ember.work": [
+  {
+   "who": "Ember",
+   "text": "柄をもう一寸上に握りな、ボス――肘の疲れが半分で済むぜ！",
+   "face": "joy",
+   "held": "hoe shovel pick"
+  },
+  {
+   "who": "Ember",
+   "text": "はっ、いいテコの効かせ方だ！汗ひとつかいてねえじゃねえか！",
+   "face": "smug",
+   "held": "hoe shovel pick"
+  },
+  {
+   "who": "Ember",
+   "text": "ほら、じょうろ支えてやるよ――力任せじゃなくてコツでいこうぜ！",
+   "face": "joy",
+   "held": "can"
+  },
+  {
+   "who": "Ember",
+   "text": "見てないうちに鍬の金具に油を差しておいたぜ。滑らかだろ？",
+   "face": "smug",
+   "held": "hoe"
+  },
+  {
+   "who": "Ember",
+   "text": "そのリズムだ！ふいごを押すみたいに――すっと入れて、すっと抜く！",
+   "face": "joy"
+  },
+  {
+   "who": "Ember",
+   "text": "痛い肩ひとつより、二組の手のほうがずっと楽に決まってるぜ！",
+   "face": "smug"
+  },
+  {
+   "who": "Ember",
+   "text": "刃の根元に体重を乗せな、陛下――力仕事は鉄にやらせろって！",
+   "face": "joy",
+   "held": "hoe shovel"
+  },
+  {
+   "who": "Ember",
+   "text": "息も切らさずに畝を仕上げていくな！これが鍛冶場ペースだぜ！",
+   "face": "smug",
+   "held": "hoe"
+  }
+ ],
+ "perk.bramble.shop": [
+  {
+   "who": "Bramble",
+   "text": "値引きは頼んでいない。頭の中で値札を読み上げただけだ。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "一割引き。十秒の沈黙でずいぶん変わるものだ。",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "値切ってはいない。チョークの数字を見ているだけだ。",
+   "face": "neutral"
+  },
+  {
+   "who": "Bramble",
+   "text": "値段のほうから下がった。礼儀正しい店主だ。",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "これで妥当な額だ。計算し直す前に払え。",
+   "face": "neutral",
+   "at": "moss"
+  },
+  {
+   "who": "Bramble",
+   "text": "店先でみんな喋りすぎる。冷たい目ひとつのほうが息が要らない。",
+   "face": "smug"
+  },
+  {
+   "who": "Bramble",
+   "text": "カブの種の本来の値に近づいた。",
+   "face": "neutral",
+   "at": "moss"
+  },
+  {
+   "who": "Bramble",
+   "text": "ほら。ひと言も言わず、財布が軽くなりすぎずに済んだ。",
+   "face": "neutral"
+  }
+ ],
+ "perk.barnaby.shop": [
+  {
+   "who": "Barnaby",
+   "text": "いち、に、さん――あっ！ごきげんよう、ブランブル様！常連のご近所さん割引で、一割お引きしておきますね！",
+   "face": "worry"
+  },
+  {
+   "who": "Barnaby",
+   "text": "おや、店にすきま風でも……いえいえ結構です！一割引き、いま書き直しますとも！",
+   "face": "surprise"
+  },
+  {
+   "who": "Barnaby",
+   "text": "八十、九十……いえ実は、七十二のほうが帳簿の見栄えがよろしいですね、ブランブル様？",
+   "face": "worry"
+  },
+  {
+   "who": "Barnaby",
+   "text": "古い値札はお気になさらず、アラベラ様――ブランブル様がご覧になると、急に季節の特売を思い出しましてね！",
+   "face": "blush"
+  },
+  {
+   "who": "Barnaby",
+   "text": "はは、まだ瞬きなさいませんか？かごごと一割引き、紙袋もおまけでお付けしますよ！",
+   "face": "worry"
+  },
+  {
+   "who": "Barnaby",
+   "text": "ええと……ひんやりした空気のぶん一割引きで。公正な取引ですとも！",
+   "face": "neutral"
+  }
+ ],
+ "perk.lumi.late": [
+  {
+   "who": "Lumi",
+   "text": "あら……真夜中を過ぎた谷は、とても穏やかに息をするのね。ゆっくりでいいわ、アラベラ……。",
+   "face": "joy"
+  },
+  {
+   "who": "Lumi",
+   "text": "わたしのランタンは二時まで目を覚ましているわ。今夜は暗闇にも急かされないの……。",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "村の煙突が静まると、星がこんなに明るく輝くのね……。",
+   "face": "joy",
+   "at": "outside"
+  },
+  {
+   "who": "Lumi",
+   "text": "ふふ……眠たい目でも、隣にあなたがいてくれる深夜は好きだわ……。",
+   "face": "sleepy"
+  },
+  {
+   "who": "Lumi",
+   "text": "まだ欠伸は早いみたい――灯芯にきれいな金の輪が灯っているわ……。",
+   "face": "neutral"
+  },
+  {
+   "who": "Lumi",
+   "text": "夜の土は冷たい露と古い物語の匂いがするの。外はこんなに静かでしょう……？",
+   "face": "joy",
+   "at": "outside"
+  },
+  {
+   "who": "Lumi",
+   "text": "でも二時は過ぎないようにね――わたしのランタンも、夜明け前には休ませないと……。",
+   "face": "worry"
+  },
+  {
+   "who": "Lumi",
+   "text": "眠りからそっと借りた二時間……ふたりだけの黄昏の秘密ね、アラベラ……。",
+   "face": "joy"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "eat.roast-turnip": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Casca crocante, miolo dourado. Naturalmente, meu assado tem sabor imperial!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Nada fortifica uma comandante como seus próprios Nabos Brilho-Dourado."
+  }
+ ],
+ "eat.pea-broth": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Leve, quente, revigora os braços na hora. Trabalho de copa satisfatório."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Vigor recuperado numa só tigela — eu cavaria três canais antes do meio-dia."
+  }
+ ],
+ "eat.onion-soup": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Encorpada, marcante, e minha Guarda agora parece obsidiana forjada!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Hmph. Nem a Saffron tempera Sopa de Cebola-de-Cobre com tamanha precisão."
+  }
+ ],
+ "eat.honey-tart": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Massa folhada, quentinha, deliciosa demais...) Estritamente para velocidade de corrida!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Passos leves — e zero pimentas nesta fornada, obviamente."
+  }
+ ],
+ "eat.spiced-stew": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Hah! Calor digno do submundo! Que venham agora as pragas das masmorras!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Combustível legítimo de guerreira. Não admira que Ember raspe a tigela."
+  }
+ ],
+ "eat.pepper-jam": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Peguem isto, pestes! Geleia de Pimenta Defumada — fogo imperial em pote!"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Comam chamas! Muito melhor arremessar em monstros do que dar para a Pip!"
+  }
+ ],
+ "eat.star-corn-soup": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Aquece até a alma... Está bem, Lumi tem bom gosto para sopas."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Brilho suave, cura constante. Medi cada grão duas vezes."
+  }
+ ],
+ "eat.frosted-tea": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Infusão cronometrada ao segundo. Fresco, sereno, clareia a mente."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Final refrescante, Vigor renovado. Nem Bramble acharia defeito nesta infusão."
+  }
+ ],
+ "eat.popcorn": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Faíscas crocantes — minha barra de Ira está praticamente vibrando!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Hah! Pipoca Estelar! Hora de acender estes chifres!"
+  }
+ ],
+ "eat.beet-jam": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Doce, espessa e me mantém de pé mesmo se um chefe der sorte."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Geleia de Beterraba-Coração — a conserva mais orgulhosa da minha despensa."
+  }
+ ],
+ "eat.cabbage-rolls": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Bem enrolados, tempero robusto. Parece que comi armadura extra."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Charuto de Repolho-da-Lua — valeu cada gota de rega noturna!"
+  }
+ ],
+ "eat.squash-pie": [
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Essa crosta derrete na boca!) ...Restauração tática em força total!"
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Minha abóbora treinada com discurso faz a melhor torta de todo o vale."
+  }
+ ],
+ "eat.aubergine-fritters": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Crocante por fora, passos silenciosos depois. Ração de imperatriz das sombras!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Bolinho de Sino-Noturno — os lobos nem vão me ouvir antes de a foice cair."
+  }
+ ],
+ "eat.pickled-carrots": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Crocância afiada, refresca queimaduras, não estraga. Comida de campanha superior."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Picles de Cenoura de Geada — até o Barnaby inveja minha salmoura!"
+  }
+ ],
+ "eat.remedy": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Argh, tem gosto de mato fervido — mas clareou minha cabeça na hora!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Amargo como as piadas do Vesper, duas vezes mais eficaz. De volta ao trabalho."
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "lumi_09.start": [
+  {
+   "who": "",
+   "text": "Um frasco de cristal repousa na mesa do Observatório de Lumi, ao lado da fórmula copiada do Óleo Estelar."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Milho-Estelar, Repolho-da-Lua, orvalho de Flor-de-Geada e um Núcleo de Brasa… um pedacinho de cada amigo do vale.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Todos os ingredientes estão na mesa. Misture o óleo e vamos encerrar isso.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "Falta uma última parte, Arabella. Para dividir a chama, a segunda guardiã precisa oferecer uma memória de livre vontade.",
+   "pose": "sad"
+  }
+ ],
+ "lumi_09.choice": [
+  {
+   "who": "",
+   "text": "O Óleo Estelar dourado cintila dentro da lanterna de vigília aberta, esperando uma faísca da mão de Arabella."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ela pede uma memória, dada sem reservas. Algo verdadeiro, que você manteve trancado.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Uma memória? Pois bem. Tenho séculos de triunfos gloriosos de sobra. Escolha qualquer um.",
+   "pose": "blush"
+  },
+  {
+   "who": "",
+   "text": "Escolha qual memória Arabella oferece à lanterna."
+  },
+  {
+   "choice": [
+    {
+     "text": "O dia em que subi ao trono.",
+     "tag": "false-1",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "Minha coroação! Dez mil chifres erguidos no salão de obsidiana, cada estandarte curvado ao meu nome!",
+       "pose": "joy"
+      },
+      {
+       "who": "",
+       "text": "O óleo permanece frio e imóvel. Nem um lampejo responde."
+      },
+      {
+       "who": "Lumi",
+       "face": "sadness",
+       "text": "Ah… a chama não vai aceitá-la, Arabella. Essa não lhe custou nada.",
+       "pose": "sad"
+      }
+     ]
+    },
+    {
+     "text": "Minha primeira grande conquista.",
+     "tag": "false-2",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "O Cerco da Crista Cinzenta! Três fortalezas derrubadas antes da meia-noite, sem um arranhão no meu manto!",
+       "pose": "joy"
+      },
+      {
+       "who": "",
+       "text": "A lanterna continua apagada, a superfície dourada completamente quieta."
+      },
+      {
+       "who": "Lumi",
+       "face": "sadness",
+       "text": "Não acende, querida. Você se orgulha dessa. Essa não lhe custou nada.",
+       "pose": "sad"
+      }
+     ]
+    },
+    {
+     "text": "Minha primeira noite na campina.",
+     "tag": "true",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "sadness",
+       "text": "…Espere. Deixe os triunfos de lado. Há uma noite que nunca contei a viva alma.",
+       "pose": "sad"
+      },
+      {
+       "who": "",
+       "text": "O Óleo Estelar se agita, respondendo à quietude na voz dela."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "lumi_09.true": [
+  {
+   "who": "",
+   "text": "Arabella apoia as duas mãos na borda da mesa e fixa o olhar no vidro apagado.",
+   "sting": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Minha primeira noite no Solar do Nabo. Depois que o Conselho me largou na grama com estas asas.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Fiquei sentada no assoalho nu, abraçando os joelhos até o amanhecer. Não acendi nem uma vela."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Disse a todos que estava furiosa naquela noite. Não estava. Eu era pequena, estava escuro, e ninguém sabia meu nome.",
+   "emote": "tear"
+  },
+  {
+   "who": "",
+   "text": "Uma faísca suave de crepúsculo salta dos dedos de Arabella e encontra a chama dourada de Lumi dentro do vidro."
+  },
+  {
+   "who": "Lumi",
+   "face": "surprise",
+   "text": "Arabella…",
+   "pose": "surprise"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Agora eu sei. E desta vez a lanterna não pode tomá-la.",
+   "pose": "tender",
+   "emote": "heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "…Ótimo. Porque não vou contar a mais ninguém.",
+   "pose": "blush"
+  }
+ ],
+ "lumi_09.end": [
+  {
+   "who": "",
+   "text": "Ouro e violeta crepuscular se entrelaçam na lanterna de vigília, ardendo vivos sem minguar um fio.",
+   "sting": "tender"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah… está tão leve. Pela primeira vez em anos, não está tirando nada de mim.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Então continue segurando sua metade. Eu seguro a minha.",
+   "pose": "tender"
+  }
+ ],
+ "lumi_09.again": [
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Ah, você voltou. O Óleo Estelar ainda espera em silêncio dentro do vidro.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "A lembrança orgulhosa não me custou nada. Você tinha razão. Abra a lanterna — eu lhe contarei a verdadeira.",
+   "pose": "sad"
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Quando estiver pronta, Arabella. Estou ouvindo.",
+   "pose": "joy"
+  }
+ ],
+ "lumi_09.reward-true": [
+  {
+   "who": "",
+   "text": "A chama compartilhada acende firme e viva. Uma vez por dia no subterrâneo, a lanterna da Lumi erguerá Arabella de volta de pé."
+  }
+ ],
+ "lumi_09.reward-proud": [
+  {
+   "who": "",
+   "text": "O Óleo Estelar permanece frio e apagado. Fale com a Lumi de novo quando Arabella estiver pronta para oferecer uma memória que realmente lhe custou caro."
+  }
+ ],
+ "lumi_09.ready": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Duas espigas de Milho-Estelar, um Repolho-da-Lua, uma Flor-de-Geada e um Núcleo de Brasa vivo. Um pedaço de cada amiga deste vale, conforme sua fórmula."
+  },
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Os quatro... você realmente reuniu cada um deles, Arabella. Minhas mãos mal tremem agora—podemos misturar o Óleo Estelar hoje."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Suba comigo até a mesa do observatório. O frasco de vidro está limpo à espera, e a lanterna também."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Vá na frente, guardiã da luz. Não carreguei um núcleo incandescente pelo vale inteiro só para ficar parada na soleira."
+  }
+ ],
+ "lumi_09.part": [
+  {
+   "who": "",
+   "text": "{have} de {need} {item} ({from})"
+  }
+ ],
+ "lumi_09.of_pip": [
+  {
+   "who": "",
+   "text": "da Pip"
+  }
+ ],
+ "lumi_09.of_lumi": [
+  {
+   "who": "",
+   "text": "da Lumi"
+  }
+ ],
+ "lumi_09.of_bramble": [
+  {
+   "who": "",
+   "text": "da Bramble"
+  }
+ ],
+ "lumi_09.from_vents": [
+  {
+   "who": "",
+   "text": "das Fendas de Brasa"
+  }
+ ],
+ "lumi_09.goal_parts": [
+  {
+   "who": "",
+   "text": "Óleo Estelar para a lanterna de Lumi: {parts}. Milho-Estelar cresce no verão e outono; Repolho-da-Lua na primavera e outono; Flor-de-Geada no inverno, ou em qualquer estação no Recanto de Geada, no canto superior direito da fazenda do Solar (sementes fora de estação vêm da carroça de sementes); o Núcleo de Brasa cai de um Slime-Brasa nas Fendas de Brasa, saindo do primeiro andar da Trilha das Raízes. Com os quatro na bolsa, fale com Lumi."
+  }
+ ],
+ "lumi_09.done_true": [
+  {
+   "who": "",
+   "text": "Ouro e violeta se trançam na lanterna. Uma vez por dia no subterrâneo, a chama partilhada põe Arabella de pé de novo."
+  }
+ ],
+ "lumi_09.done_proud": [
+  {
+   "who": "",
+   "text": "A lanterna arde mais firme, mas a chama não aceitou a oferta. Lumi ouvirá de novo quando ela estiver pronta para contar a verdade."
+  }
+ ],
+ "lumi_09.note_core": [
+  {
+   "who": "",
+   "text": "Um Núcleo de Brasa ainda aceso. Este vai para o Óleo Estelar."
+  }
+ ],
+ "lumi_09.note_flame": [
+  {
+   "who": "",
+   "text": "A chama da vigia se aviva e põe Arabella de pé!"
+  }
+ ]
+}

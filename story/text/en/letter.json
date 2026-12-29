@@ -1,0 +1,252 @@
+{
+ "letter.intro": [
+  {
+   "who": "Letter",
+   "text": "Decree of the Fairy Council. Clause 1: Former Demon Empress Arabella is hereby found guilty of severe, chronic lack of empathy."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: Her power is sealed until she learns to forge genuine friendships among the inhabitants of this valley."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: Turnip Manor, one sickle, and a pair of regulation wings are provided at Council expense. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "Letter",
+   "text": "Exiled to harvest, doomed to care."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "'Doomed to care'?! 'Regulation wings'?! Tch! I will crush this ridiculous probation and make them eat their parchment!"
+  }
+ ],
+ "letter.first-heart": [
+  {
+   "who": "Letter",
+   "text": "Interim Notice, Clause 1: Our records indicate you have formed one genuine bond without incinerating any neighbouring cottages."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: While your stated motives remain suspiciously logistical, the ledger accepts the result in full."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: Three friendships remain. Do keep watering. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "'Suspiciously logistical'?! Mind your own business, you winged bureaucrats!"
+  }
+ ],
+ "letter.year": [
+  {
+   "who": "Letter",
+   "text": "Annual Review, Clause 1: One full cycle of seasons has passed since your arrival at Turnip Manor."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: Please note there is no deadline on your sentence. Should you require four years or forty, the valley has plenty of turnip seed."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: Take all the time you need to soften. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Forty years?! Do they think I am slow?! I will master empathy on MY schedule, not theirs!"
+  }
+ ],
+ "letter.underkeep": [
+  {
+   "who": "Letter",
+   "text": "Urgent Advisory, Clause 1: All three deep shrines have been unsealed, opening the stair to the Underkeep."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: The iron gate at its foot connects directly to your former dominion. Approach with extreme caution and adequate snacks."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: Whatever awaits behind that door wears a familiar face. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "A warning wrapped in polite ink. Fine. Whatever is knocking on that gate, I will answer it myself."
+  }
+ ],
+ "letter.marsh": [
+  {
+   "who": "Letter",
+   "text": "Special Dispatch, Clause 1: Our surveyors report you have single-handedly drained the entire Low Marsh into the east creek without a permit."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: Three clerks argue this constitutes exemplary civic agriculture. Four insist it looks alarmingly like territorial conquest."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: The committee remains deadlocked, though the new Moon Cabbage yield is undeniable. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Rehabilitation OR conquest? Hmph! Why settle for one when I excel at both?!"
+  }
+ ],
+ "letter.first-boss": [
+  {
+   "who": "Letter",
+   "text": "Inquiry Notice, Clause 1: Our subterranean auditors report the total eradication of one century-old Blightcap specimen beneath the clover terraces."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: Technically, said fungus was listed under Rare Cavern Flora, though three clerks concede it was actively choking the valley's roots."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: The fine has been waived in view of your unusually spirited defence of a neighbour's sprout. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "A PROTECTED FUNGUS?! It knocked Pip out cold! Next time I mail the spores straight to their committee room!"
+  }
+ ],
+ "letter.all-five": [
+  {
+   "who": "Letter",
+   "text": "Midterm Audit, Clause 1: After three recounts, the ledger confirms all four assigned neighbours now regard you with unmistakable affection."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: Several senior councillors express mild alarm that you appear to be enjoying your exile rather more than the sentence anticipated."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: Please remember this is rehabilitation, not a holiday estate, even if the turnips are superb. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "E-enjoying myself?! Outrageous libel! I am enduring this charming little meadow under strict protest!"
+  }
+ ],
+ "letter.first-winter": [
+  {
+   "who": "Letter",
+   "text": "Seasonal Bulletin, Clause 1: Winter has formally commenced across the valley, accompanied by freezing temperatures and substantial snow."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: Tender crops will perish overnight without thermal aid. Frost-hardy roots and thick woollen socks are strongly advised."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: Should your wings frost over, do not thaw them directly inside the scullery oven. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Unsolicited frost advice from bureaucrats in heated chambers! I already have Heat Braziers and Frost Carrots — mind your own socks!"
+  }
+ ],
+ "letter.sprocket": [
+  {
+   "who": "Letter",
+   "text": "Registry Query, Clause 1: Neighbours report a small brass construct hovering across Turnip Manor, carrying a watering can and saluting scarecrows."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: Our statutes contain no licensing category for an autonomous clockwork fairy named 'Sprocket', nor for 'Dread Harvester Mark One'."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: Pending review, it is provisionally registered as an Agricultural Assistant of Unusual Charm. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "'Unusual Charm'?! Sprocket is a precision watering engine! ...Though I suppose it may keep the title."
+  }
+ ],
+ "letter.second-year": [
+  {
+   "who": "Letter",
+   "text": "Second-Year Note, Clause 1: Another full circle of seasons turns at Turnip Manor, and the valley looks noticeably greener for your hand."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: The Council sets no hurry, though the seal on the gate below was only forged to hold five years. Between us, the meadow seems quite fond of having you here."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: Keep the kettle warm and the canals clear. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Five years on the seal... Wait, did a Council clerk just write something almost nice?!) Hmph! Neither flattery nor old iron will rush my harvest schedule!"
+  }
+ ],
+ "letter.after-good": [
+  {
+   "who": "Letter",
+   "text": "Archive Closure, Clause 1: One week past the sealing of the Underkeep gate, all probation records for Lady Arabella are hereby closed in gold wax."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: This is the final official letter you shall receive from our chambers. Future correspondence will be strictly neighbourly, should you allow it."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: May Turnip Manor flourish through every season to come. With unmeasured warmth, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "File closed, forever. ...Tch. Strangely quiet mailbox ahead. Still — good riddance to probation."
+  }
+ ],
+ "letter.underkeep.arrives": [
+  {
+   "who": "",
+   "text": "A thick Council envelope stamped URGENT slides beneath the Manor door, then gets nudged six inches further inside with a broom handle."
+  }
+ ],
+ "letter.deed": [
+  {
+   "who": "Letter",
+   "text": "Property Notice, Clause 1: Our land clerk confirms Lady Arabella has purchased the deed to Orchard Rise in exact change."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: A brief tally reveals the exiled prisoner now legally owns more acreage in this valley than the Fairy Council itself."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: We request — politely — that you refrain from levying tariffs on passing bees. With measured optimism, the Fairy Council."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "More acreage than the Council?! Ahahaha! Tell their land clerk I am just getting warmed up!"
+  }
+ ],
+ "letter.note_with": [
+  {
+   "who": "",
+   "text": "With the letter:"
+  }
+ ],
+ "letter.note_pantry": [
+  {
+   "who": "",
+   "text": "in the pantry"
+  }
+ ]
+}

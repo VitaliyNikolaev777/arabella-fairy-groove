@@ -1,0 +1,300 @@
+{
+ "store.short": [
+  {
+   "who": "",
+   "text": "An action JRPG and farming sim about Arabella, a demon empress sentenced to turnips, glittery wings, and learning how to make real friends. Exiled to harvest, doomed to care."
+  }
+ ],
+ "store.about": [
+  {
+   "who": "",
+   "text": "Found guilty of lacking empathy, Demon Empress Arabella is stripped of her throne, handed glittery wings and a crescent sickle, and exiled to Turnip Manor until she learns how to make real friends."
+  },
+  {
+   "who": "",
+   "text": "Clear nine overgrown zones across three terraces, dig gravity-fed canals, and engineer brass pipe networks and pumps so your fields water themselves while you conquer the valley."
+  },
+  {
+   "who": "",
+   "text": "Win over four neighbours who refuse to fear you: Pip the ditch-born botanist, Ember the clockwork smith, Lumi the forgetful lantern keeper, and Bramble the deadpan frost warden."
+  },
+  {
+   "who": "",
+   "text": "Pack hot dishes in your lunch basket and dive into four underground dungeons — from spore caves and flooded sluices to the Underkeep, where the iron gate to your old throne waits."
+  },
+  {
+   "who": "",
+   "text": "Play at your own pace with no time limit across repeating seasons, deepen bonds through forty heart events, and face your own Shadow to decide which ending Arabella truly wants."
+  }
+ ],
+ "store.features": [
+  {
+   "who": "",
+   "text": "40 handcrafted heart events across four unforgettable fairy neighbours"
+  },
+  {
+   "who": "",
+   "text": "Real-time sickle combat with perfect Brace parries, Demon Flare, and companion combos"
+  },
+  {
+   "who": "",
+   "text": "Deep farm irrigation: hand-dug canals, sluice gates, copper pipes, and 8 pump tiers"
+  },
+  {
+   "who": "",
+   "text": "Four themed dungeons packed with puzzles, bosses, and solo or partner paths"
+  },
+  {
+   "who": "",
+   "text": "15 cookable dishes and preserves with lunch-basket buffs for farm and delve"
+  },
+  {
+   "who": "",
+   "text": "No deadline, multiple endings, and full post-credits play on desktop or Steam Deck"
+  }
+ ],
+ "store.deck": [
+  {
+   "who": "",
+   "text": "Plays entirely on a controller and was built from day one for Steam Deck's screen size and crisp readability."
+  }
+ ],
+ "store.faq": [
+  [
+   {
+    "who": "",
+    "text": "How long does a full playthrough take?"
+   },
+   {
+    "who": "",
+    "text": "Reaching the gate takes around 15 to 20 hours. Finishing all forty heart events, valley irrigation, and the good ending takes 25 to 35 hours."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Is there a time limit or fail state?"
+   },
+   {
+    "who": "",
+    "text": "No. Seasons repeat forever with no deadline, no missable achievements, and no game over — fainting simply wakes Arabella back at Turnip Manor."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Can I finish the game without befriending anyone?"
+   },
+   {
+    "who": "",
+    "text": "Yes. Every dungeon has a solo path and the final boss can be beaten completely alone — it is simply much harder and leads to a different ending."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Does it play well on Steam Deck and controllers?"
+   },
+   {
+    "who": "",
+    "text": "Yes. The entire game plays on a controller with remappable inputs and was built from the start for Steam Deck's 1280 x 800 display."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Are there romance options?"
+   },
+   {
+    "who": "",
+    "text": "No — the story is strictly about deep friendship, mutual trust, and four stubborn neighbours helping a former tyrant learn to care."
+   }
+  ],
+  [
+   {
+    "who": "",
+    "text": "Which languages are supported at launch?"
+   },
+   {
+    "who": "",
+    "text": "English at launch, with a full translator glossary prepared for future community and official localisations."
+   }
+  ]
+ ],
+ "store.banners": [
+  {
+   "who": "",
+   "text": "Master Canals and Pumps"
+  },
+  {
+   "who": "",
+   "text": "Reap Four Deep Dungeons"
+  },
+  {
+   "who": "",
+   "text": "Befriend Four Stubborn Fairies"
+  },
+  {
+   "who": "",
+   "text": "Cook, Pack, and Conquer"
+  }
+ ],
+ "store.news-launch": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "WHO authorized turning my humiliating Council probation into a playable release?! This is an imperial outrage!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Now complete strangers can watch me dig canals, argue with brass pumps, and threaten wilting Sunwheel Squash for hours on end!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "W-worst of all, they included all forty heart events — every single tea, every single soup, and that dreadful flower Pip named after my face!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Fine! If you insist on playing, at least keep my rows straight, time your perfect Braces, and do not let Ember skip dinner!"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "...Welcome to Turnip Manor. Don't make it strange, and enjoy the harvest."
+  }
+ ],
+ "store.screens": [
+  {
+   "who": "",
+   "text": "Dawn breaks across Turnip Manor's terraced, self-watering canals."
+  },
+  {
+   "who": "",
+   "text": "Real-time sickle combat and slime rescues deep inside the Rootway."
+  },
+  {
+   "who": "",
+   "text": "Evening soup and quiet stargazing on the Manor porch."
+  },
+  {
+   "who": "",
+   "text": "Midwinter dinner around the long table with all four neighbours."
+  },
+  {
+   "who": "",
+   "text": "Explore estates, Moss & Key, and clockwork Copperfall."
+  },
+  {
+   "who": "",
+   "text": "Cook fifteen dishes and preserves in the Manor scullery."
+  },
+  {
+   "who": "",
+   "text": "Slide ice crystals carefully through the frozen Frost Cavern."
+  },
+  {
+   "who": "",
+   "text": "Confront the Empress Shadow before the sealed Underkeep gate."
+  }
+ ],
+ "store.tags": [
+  {
+   "who": "",
+   "text": "Action RPG, Farming Sim, JRPG, Cozy, Story Rich, Hand-Painted, Anime, Dungeon Crawler, Female Protagonist, Controller"
+  }
+ ],
+ "store.mature": [
+  {
+   "who": "",
+   "text": "Mild cartoon fantasy combat with garden tools, slimes, wolves, and shadow bosses. No blood or bad language, and one optional bittersweet bad ending."
+  }
+ ],
+ "store.ai": [
+  {
+   "who": "",
+   "text": "All art, audio, and dialogue were created with generative AI tools and curated, corrected, and integrated by a human developer. Nothing is generated during gameplay."
+  },
+  {
+   "who": "",
+   "text": "All art, music, sound, and text were created with generative tools. A person chose every piece. Every asset was reviewed and corrected by hand. Nothing is generated during play. All files ship fixed."
+  }
+ ],
+ "store.reviews.arabella": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "3 out of 10. Glittery wings remain unremovable and the scarecrow lacks imperial gravitas. Still played forty hours strictly to inspect the canals."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "2 out of 10. Outrageous libel — I was NOT smiling at my sprouts! ...Though the hydraulic pipe mechanics are undeniably superb."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "1 out of 10. Forced me to say 'please' to unlock a workbench! Unacceptable humiliation. Would forge the Moon Pump again immediately."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "4 out of 10. Barnaby folds way too easily to weaponized silence, and threatening squash actually works. Fine, 5 out of 10."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "0 out of 10. Pip named a flower after my scowl and Lumi wrote I am 'kind' in ink! Do NOT buy this charming little valley!"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Fine — 6 out of 10, strictly for the Starlight Soup, Frost Tea, and forty-row turnip yield. Do not quote me."
+  }
+ ],
+ "store.news-alpha": [
+  {
+   "who": "",
+   "text": "Welcome to the first playable alpha of Arabella Fairy Groove! The full arc is playable from Turnip Manor's first morning through all forty heart events and all three endings."
+  },
+  {
+   "who": "",
+   "text": "What is in: all nine farm zones, open canals and eight pump tiers, four underground dungeons, fifteen cookable dishes, full controller support, and the complete soundtrack."
+  },
+  {
+   "who": "",
+   "text": "What is still rough: combat balance on later floors, late-game Dew prices, a few transition animations, and audio mix levels between adjacent tracks."
+  },
+  {
+   "who": "",
+   "text": "There is no time limit and no missable route — feel free to rush straight for the Underkeep solo or take five cosy years irrigating every terrace."
+  },
+  {
+   "who": "",
+   "text": "Spotted a stuck sluice, awkward line, or softlock? Post your save slot, current season, and what you were holding in the Steam discussion board."
+  },
+  {
+   "who": "",
+   "text": "Thank you for walking the Groove early — every bug report helps us sharpen the sickle before full release!"
+  }
+ ],
+ "store.news-patch": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "The following weeds have been pulled from Turnip Manor:"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Unacceptable tolerance errors have been hammered straight in today's update:"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Imperial inspection caught several insolent glitches — all purged below:"
+  }
+ ]
+}

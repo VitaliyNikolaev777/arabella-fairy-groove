@@ -1,0 +1,230 @@
+{
+ "pip_07.start": [
+  {
+   "who": "Saffron",
+   "face": "worry",
+   "text": "Aí está você, docinho, bem como eu esperava! Olha — trouxe o barril para provar que está raspado até o fundo, e as pás do moinho ainda nem se mexeram.",
+   "sting": "comic"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Sem farinha não tem pão, nem tortas! E os Degraus do Trevo ainda estão pelados depois do Inverno!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Então o sustento do vale depende de um moinho quebrado e uma encosta vazia. Francamente, o que vocês faziam antes de eu chegar?",
+   "pose": "joy",
+   "emote": "turnip"
+  },
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Esperávamos uma mocinha valente com uma foice, querida. Você e a Pip conseguem plantar naqueles terraços?"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Milho-Estelar e Ervilha-Pérola, além de uma Bomba de Moinho para puxar a água! Se formos rapidinho, colhemos até o pôr do sol!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Tsc. Pois bem. Considere os terraços anexados por hoje. Em marcha!",
+   "pose": "resolve"
+  }
+ ],
+ "pip_07.midday": [
+  {
+   "who": "",
+   "text": "As pás do moinho apanham a brisa do meio-dia num rangido fundo de madeira. A água escorre pelos degraus recém-semeados."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Olha como elas bebem!! Cada terraço já está ficando verdinho!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Nem uma única fileira torta. Afastem-se e admirem a verdadeira guerra agrícola.",
+   "pose": "joy"
+  }
+ ],
+ "pip_07.sunset": [
+  {
+   "who": "",
+   "text": "Cestos de Milho-Estelar dourado e Ervilha-Pérola alinham-se nos degraus do moinho enquanto o céu fica âmbar.",
+   "sting": "triumph"
+  },
+  {
+   "who": "Saffron",
+   "face": "joy",
+   "text": "Nossa senhora, olhem só esse grão! As mós estão cantando de novo! Tomem, meninas: Tortas de Mel quentinhas, direto do meu cesto."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Oba!! Tortas de Mel! Vem, Arabella, vamos comer no terraço mais alto pra ver o vale inteirinho!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Suponho que uma breve reposição calórica seja operacionalmente sensata. Mostre o caminho.",
+   "pose": "blush"
+  }
+ ],
+ "pip_07.picnic": [
+  {
+   "who": "",
+   "text": "O pôr do sol se apaga sobre os trevos. Meia torta repousa intacta enquanto a cabeça de Pip pende no ombro de Arabella.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Minha asa ficou dormente. Se eu me mexer, ela acorda. ...Repouso estritamente estratégico.)",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "sleepy",
+   "text": "Hum... parceira de plantação favorita...",
+   "pose": "calm",
+   "emote": "sleep"
+  },
+  {
+   "who": "",
+   "text": "Passos estalam pela crista. Nerine estaca de repente, de olhos arregalados atrás da bolsa de cartas."
+  },
+  {
+   "stage": "enter",
+   "who": "Nerine",
+   "side": "right"
+  },
+  {
+   "who": "Nerine",
+   "face": "surprise",
+   "text": "Ah! Ora, mas que coisa mais fofa—",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Nem uma palavra, mensageira. Acorde-a ou sopre uma sílaba disso na vila, e sua mala de cartas vai parar no riacho.",
+   "pose": "anger",
+   "emote": "anger-vein"
+  },
+  {
+   "who": "Nerine",
+   "face": "joy",
+   "text": "Bico calado! Nem passei por aqui! Boa noite, vocês duas!"
+  },
+  {
+   "stage": "exit",
+   "who": "Nerine",
+   "side": "right"
+  }
+ ],
+ "pip_07.early": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Aii, já passou das onze! O Dia do Moinho leva o dia inteirinho, do nascer ao pôr do sol — venha me buscar bem cedinho amanhã!",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Tsc. Uma campanha de dia inteiro, então. Esteja acordada ao amanhecer, Pip, pois não vou esperar.",
+   "pose": "blush"
+  }
+ ],
+ "pip_07.saffron": [
+  {
+   "who": "Saffron",
+   "text": "Ah, ainda bem que passou por aqui, docinho. Acabei de raspar o fundo do meu barril de farinha, e o velho moinho nos terraços da Pip não deu uma volta desde o degelo.",
+   "face": "worry"
+  },
+  {
+   "who": "Saffron",
+   "text": "Pip quer semear os Degraus do Trevo e fazer aquelas pás girarem de novo, só que é trabalho de um dia inteiro para dois pares de mãos.",
+   "face": "neutral"
+  },
+  {
+   "who": "Saffron",
+   "text": "Você poderia ir vê-la na Fazenda Folha-do-Sol logo cedo numa manhã, querida? Eu levo meu barril vazio estradinha acima para encontrar vocês duas.",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Como é que toda falta de farinha da vila acaba caindo no meu avental?) Tsc. Está bem. Logo cedo pela manhã, então — diga à Pip para não perder a hora.",
+   "face": "pout"
+  }
+ ],
+ "pip_07.goal_early": [
+  {
+   "who": "",
+   "text": "Dia do Moinho — fale com Pip na Fazenda Folha-do-Sol antes das 11h."
+  }
+ ],
+ "pip_07.goal_begin": [
+  {
+   "who": "",
+   "text": "Dia do Moinho, tudo na Fazenda Folha-do-Sol e tudo hoje: semeie os seis vasos de sementes da Pip nos Degraus do Trevo: 0 de 6"
+  }
+ ],
+ "pip_07.goal_sow": [
+  {
+   "who": "",
+   "text": "Dia do Moinho: semeie os seis vasos de sementes da Pip nos Degraus do Trevo: {n} de 6"
+  }
+ ],
+ "pip_07.goal_mill": [
+  {
+   "who": "",
+   "text": "Dia do Moinho: todos os seis semeados. Ligue o velho moinho no alto do quintal."
+  }
+ ],
+ "pip_07.goal_grown": [
+  {
+   "who": "",
+   "text": "Dia do Moinho: a água do moinho fez tudo crescer numa tarde. Colha os seis degraus: 0 de 6"
+  }
+ ],
+ "pip_07.goal_harvest": [
+  {
+   "who": "",
+   "text": "Dia do Moinho — faça a colheita ({n} de 6)"
+  }
+ ],
+ "pip_07.done": [
+  {
+   "who": "",
+   "text": "O moinho voltou a girar bem. Pip dá 3 Farinhas, 3 Milhos-Estelares e 3 Ervilhas-Pérola. A farinha que ela entrega toda semana dobra o rendimento de cada receita."
+  }
+ ],
+ "pip_07.note_not_sown": [
+  {
+   "who": "",
+   "text": "As pás não levam água para terra vazia. Semeie os seis vasos da Pip primeiro: {n} de 6."
+  }
+ ],
+ "pip_07.note_morning": [
+  {
+   "who": "",
+   "text": "Pip mandou 2 Farinhas do moinho"
+  }
+ ],
+ "pip_07.goal_saffron": [
+  {
+   "who": "",
+   "text": "Dia do Moinho — fale com Pip na Fazenda Folha-do-Sol antes das 11h."
+  }
+ ]
+}

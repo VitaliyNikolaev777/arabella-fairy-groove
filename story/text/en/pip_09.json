@@ -1,0 +1,285 @@
+{
+ "pip_09.start": [
+  {
+   "who": "",
+   "text": "Turnip Manor workbench, empty save for twine and shears. Arabella stares at the tabletop."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "A book written by clerks who forgot to look in the ditch. Ridiculous.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Three flowers. One from every place she stood her ground with me. Then I am going to the market square."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "If the Bloom Roll is missing a name, someone will simply have to write it in.",
+   "pose": "calm"
+  }
+ ],
+ "pip_09.gather": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "A thistle from the field edge. The first weed she refused to let me purge."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "A dandelion from the deep hollow. Growing in the dark without asking anyone's permission."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "And a daisy from Sunleaf Farm, right by the bench where we yelled at six gourds."
+  }
+ ],
+ "pip_09.barnaby": [
+  {
+   "who": "",
+   "text": "The Bloom Roll sits open on its wooden stand in the square. Barnaby polishes a jar three paces away.",
+   "sting": "comic"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Ahem. Do not mind me, shopkeeper. I am merely... inspecting the ink quality of your ledger.",
+   "pose": "blush"
+  },
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "Hmm? Oh, my eyesight's dreadful before noon. One, two, three jars to dust on this very far shelf over here.",
+   "emote": "dots"
+  },
+  {
+   "who": "Barnaby",
+   "face": "smug",
+   "text": "Funny thing, though. Lumi sewed a fresh clean page into the back last month. Plenty of room for a whole line."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Sensible woman. Keep dusting.",
+   "pose": "joy"
+  }
+ ],
+ "pip_09.roll": [
+  {
+   "who": "",
+   "text": "Townsfolk gather around the market stand. Arabella marches straight up to the desk, dips the pen, and writes.",
+   "sting": "triumph"
+  },
+  {
+   "stage": "enter",
+   "who": "Pip",
+   "side": "right"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "A-Arabella?! What are you doing with the Bloom Roll?!",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Correcting a clerical error. Read it aloud, Pip.",
+   "pose": "resolve"
+  },
+  {
+   "who": "",
+   "text": "On the fresh page, in bold dark ink, stands a single line: 'Pip. Dandelion, first of her kind.'"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Dandelion... first of her kind. You wrote me in. You even made a crown out of thistles and dandelions..."
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Arabella, why? Why do you care so much about one ditch weed?",
+   "pose": "sad"
+  },
+  {
+   "who": "",
+   "text": "Arabella sets the pen down. Her hands stay flat on the desk."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "I used to weed my legion. Anyone small, anyone slow. Out. I called it efficiency.",
+   "pose": "sad",
+   "emote": "tear"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "I told myself a strong garden had no room for things that grew crooked. I threw away everyone who wasn't useful on sight."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I was wrong, and I am not saying that twice either. Put the crown on, Pip.",
+   "pose": "blush"
+  },
+  {
+   "who": "",
+   "text": "Arabella holds out the woven crown of thistle, daisy, and gold dandelion without looking away."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "...Okay! Watch me wear it every single day!",
+   "pose": "joy"
+  }
+ ],
+ "pip_09.end": [
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Wait... everyone's clapping! Saffron's crying! Barnaby's wiping his glasses!",
+   "sting": "triumph",
+   "pose": "surprise"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "T-they had better be clapping. Now stand up straight, First of Her Kind.",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hehe! Yes, Your Majesty! Best crown in the whole wide meadow!",
+   "pose": "joy",
+   "emote": "flower"
+  }
+ ],
+ "pip_09.caught": [
+  {
+   "who": "Barnaby",
+   "face": "surprise",
+   "text": "Aha! Miss Arabella, why is the Bloom Roll tucked under your arm behind my carrot bin?"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "I-I was checking the binding for damp! Return to your jars, merchant!",
+   "pose": "blush"
+  },
+  {
+   "who": "Barnaby",
+   "face": "smug",
+   "text": "Right, right! Put it back on the desk — and next time, wait till I'm dusting the far shelf, eh?"
+  }
+ ],
+ "pip_09.early": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Morning, Arabella!! Oh, you've got your serious scheming scowl on today — I'll leave you to your top-secret farm business!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "It is NOT a scheming scowl! Carry on tending your beds and do not follow me into town!"
+  }
+ ],
+ "pip_09.picked": [
+  {
+   "who": "",
+   "text": "Arabella clips a sharp purple thistle from the edge of Thistle Common, right where Pip first stopped her hoe."
+  },
+  {
+   "who": "",
+   "text": "In the quiet dark of the deep hollow, Arabella lifts one stubborn gold dandelion cleanly by the stem."
+  },
+  {
+   "who": "",
+   "text": "Beside Pip's potting bench, Arabella picks a bright white daisy and tucks it carefully beside the other two."
+  }
+ ],
+ "pip_09.crown": [
+  {
+   "who": "",
+   "text": "The Thistle Crown is finished — slightly crooked, faintly prickly, and utterly unmistakable."
+  }
+ ],
+ "pip_09.reward": [
+  {
+   "who": "",
+   "text": "Pip wears the Thistle Crown with pride. Your thistle hedges now ward slimes away from twice as far."
+  }
+ ],
+ "pip_09.plan": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Right — operational blueprint! If I am weaving a crown for an unregistered ditch-weed, I am doing it with military precision."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "First: a thistle, dug up with the hoe on the Thistle Common, west of the Manor. Second: a dandelion from the deep hollow at the bottom of the Rootway."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Third: a daisy from beside the bench in Pip's yard at Sunleaf Farm — without letting her catch me picking flowers like a lovesick bard!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Once I have all three, back indoors at the Manor to weave the crown properly — not a single loose stem."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Then straight to the market square: the Bloom Roll sits on its stand outside Moss & Key. I get Pip's name inked in without Barnaby seeing, and justice is served!"
+  }
+ ],
+ "pip_09.goal_roll": [
+  {
+   "who": "",
+   "text": "The Thistle Crown is made. Borrow the Bloom Roll from its stand outside Moss & Key, on the market square, without Barnaby seeing."
+  }
+ ],
+ "pip_09.goal_weave": [
+  {
+   "who": "",
+   "text": "The Thistle Crown: all three flowers are in hand. Go indoors at the Manor to weave it."
+  }
+ ],
+ "pip_09.got": [
+  {
+   "who": "",
+   "text": " (got)"
+  }
+ ],
+ "pip_09.goal_flowers": [
+  {
+   "who": "",
+   "text": "The Thistle Crown, three flowers. A thistle: dig one up with the hoe, the Thistle Common west of the Manor is full of them{thistle}. A dandelion: at the bottom of the Rootway, in the deep hollow{dandelion}. A daisy: beside the bench in the yard at Sunleaf Farm{daisy}."
+  }
+ ],
+ "pip_09.crown_name": [
+  {
+   "who": "",
+   "text": "The Thistle Crown"
+  }
+ ],
+ "pip_09.crown_under": [
+  {
+   "who": "",
+   "text": "Thistle, dandelion and daisy, woven by an empress who has never woven anything."
+  }
+ ]
+}

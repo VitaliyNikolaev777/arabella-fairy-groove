@@ -1,0 +1,76 @@
+{
+ "load.greeting": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "Spring",
+   "text": "Spring morning, clean loam, and weeds begging for discipline. Sickle up!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "Spring",
+   "text": "Dandelion fluff on my sill already. Let us see what Pip has stirred up today."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "Spring",
+   "text": "Fresh thaw, fresh rows. Turnip Manor does not run itself — back to work."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "Summer",
+   "text": "Blazing summer sun. Check the canals, check the pumps, and keep Ember fed."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "Summer",
+   "text": "Prime Firepepper heat! Every terrace is going to shine before sundown."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "Summer",
+   "text": "Far too bright out here, yet the harvest waits for no empress. Move out!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "tag": "Autumn",
+   "text": "Crisp autumn air and long twilight ahead. Ideal weather for preserves and starlight."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "Autumn",
+   "text": "Golden leaves across the terraces. Time to reap what we sowed and prepare for frost."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "Autumn",
+   "text": "Moonmelons ripening and soup on the stove. ...Not the worst season to wake into."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "tag": "Winter",
+   "text": "Snow on the eaves. Check every Heat Brazier and inspect the Frostblooms."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "tag": "Winter",
+   "text": "Freezing wind off the cavern again. Buckle the cloak and keep the kettles hot."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "Winter",
+   "text": "Winter tries to halt lesser farms. Let it try its luck on Turnip Manor."
+  }
+ ]
+}

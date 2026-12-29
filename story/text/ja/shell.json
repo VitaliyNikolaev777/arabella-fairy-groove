@@ -1,0 +1,167 @@
+{
+ "shell.music-off": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "谷の楽師たちを黙らせますの？よろしい、ならば純然たる規律の響きに合わせて行進なさい。"
+  }
+ ],
+ "shell.sound-off": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "わたくしの鎌の澄んだ響きまで！？ふん、ならば無音の戦といきますわ。"
+  }
+ ],
+ "shell.text-slow": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "王者の言葉を一音ずつ、威厳ある速さで味わうのね？良い趣味ですわ。"
+  }
+ ],
+ "shell.text-instant": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "せっかちですこと！？よろしい、わたくしの見事な布告を一度に読んで、ついてきてごらんなさい！"
+  }
+ ],
+ "shell.shake-off": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "足元は安定、揺れはゼロ。わたくしの渾身の一振りでも、あなたの目は無事ですわ。"
+  }
+ ],
+ "shell.fullscreen": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "さあご覧なさい、帝国規模のカブ屋敷を！角もカブも、一つ残らず輝いていますわ！"
+  }
+ ],
+ "shell.slot-overwrite": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "お待ちなさい、年代記をまるごと消して上書きするつもり！？本気なら、確認なさい！"
+  }
+ ],
+ "shell.slot-empty": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "まっさらな羊皮紙ですわ。生えたての雑草、空の水路、そして耕されるのを待つ帝国。"
+  }
+ ],
+ "shell.new-game": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "一日目から新たな刑期を始めますわ。キラキラの羽、所持金ゼロデュー、そして最大級の憤慨とともに。"
+  }
+ ],
+ "shell.how-to-play": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "帝国野戦教範ですわ。一度読んで、スライムに鍬を振り回すのをおやめなさい。"
+  }
+ ],
+ "shell.achievements-none": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "栄誉がまだゼロですって？鎌を取って、わたくしの壁に飾る価値のあるものを勝ち取りなさい！"
+  }
+ ],
+ "shell.achievements-all": [
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "栄誉を一つ残らず制覇、全二十四個ですわ！妖精評議会にこのページを純金の額に入れさせなさい！"
+  }
+ ],
+ "shell.save-failed": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "言語道断ですわ！帳簿に封ができませんでしたの！空き容量を確かめて、今すぐもう一度セーブなさい！"
+  }
+ ],
+ "shell.pad-lost": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "お待ちなさい！コントローラーが虚無に消えましたわ！スライムに捕まる前に、つなぎ直しなさい！"
+  }
+ ],
+ "shell.pad-found": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "コントローラー再接続ですわ！しっかり握りなさい。帝国の務めに戻りますわよ！"
+  }
+ ],
+ "shell.quit-unsaved": [
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "お待ちなさい。前回の記録から、まだセーブしていない収穫がありますわ！本当に今日の働きを捨てますの？"
+  }
+ ],
+ "shell.demo": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "体験版ですわ。あなたが離れられなくなると証明するのに、ちょうどいい量のカブとスライムですことよ！"
+  }
+ ],
+ "shell.slot-delete": [
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "領地の帳簿を丸ごと、永遠に灰にするですって！？決定する前に、もう一度よくお考えなさい！"
+  }
+ ],
+ "shell.slot-copy": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "帝国年代記を新しいスロットに写しますわ。賢明な備えですこと。"
+  }
+ ],
+ "shell.controls-reset": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "すべての操作設定を評議会の初期設定に戻しましたわ。これで構えをしくじる言い訳はできませんわよ。"
+  }
+ ],
+ "shell.glossary": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "わたくしの監督下にある人、作物、ポンプ、害獣のすべてを記した完全な名簿ですわ。"
+  }
+ ],
+ "shell.end-card": [
+  {
+   "who": "",
+   "text": "Arabella Fairy Groove。収穫へ追放、世話焼きの刑。――そして、お茶の席には椅子が五つ。"
+  }
+ ],
+ "shell.on": [
+  {
+   "who": "",
+   "text": "オン"
+  }
+ ],
+ "shell.off": [
+  {
+   "who": "",
+   "text": "オフ"
+  }
+ ]
+}

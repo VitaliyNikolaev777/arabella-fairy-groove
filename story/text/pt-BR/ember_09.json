@@ -1,0 +1,298 @@
+{
+ "ember_09.start": [
+  {
+   "who": "",
+   "text": "Um enorme pergaminho cobre toda a bancada: a Bomba Lunar, uma obra hidráulica grandiosa o bastante para irrigar o vale inteiro."
+  },
+  {
+   "who": "Ember",
+   "face": "neutral",
+   "text": "É isso aqui. Minha obra-prima de verdade. Safras da fazenda pros óleos de vedação, latão do cofre e peças de cada andar das masmorras.",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Uma lista de compras absurdamente ambiciosa. Ótimo. Qualquer coisa menor não estaria à nossa altura.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Hehe. Assim que juntarmos as peças, levamos tudo pra Copperfall e montamos bem na frente dos juízes.",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Então reunamos cada parafuso e cristal. Nada de meias medidas.",
+   "pose": "calm"
+  }
+ ],
+ "ember_09.road": [
+  {
+   "who": "",
+   "text": "A carroça sacoleja pela estrada para Copperfall sob o sol do fim do verão. Ember não parou de falar por um quilômetro inteiro.",
+   "sting": "comic"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "E espera só o Rivet ver o acoplamento do volante! Pá! Zero folga! Eita, meu cinto tá torto? Eu tô cheirando a cebola?!",
+   "pose": "joy",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Você está gritando com os arbustos da estrada, Ember. Respire.",
+   "pose": "calm"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "…É. Beleza. Respirando. Ainda bem que você tá nessa carroça comigo.",
+   "pose": "sad"
+  }
+ ],
+ "ember_09.hall": [
+  {
+   "who": "",
+   "text": "O salão da guilda de Copperfall vibra com eixos em rotação. Três juízes observam atrás de uma alta balaustrada de carvalho."
+  },
+  {
+   "who": "Rivet",
+   "face": "neutral",
+   "text": "Ember. Cinco anos de atraso. Mostre latão, não desculpas."
+  },
+  {
+   "who": "Maris",
+   "face": "neutral",
+   "text": "Uma Bomba Lunar em um coletor de ciclo noturno único? Ambicioso. Monte-a no centro do salão para inspecionarmos cada junta."
+  },
+  {
+   "stage": "exit",
+   "who": "Rivet",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Chime",
+   "side": "right"
+  },
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "Você consegue, Ember!! Mostra pra eles o sifão de câmara dupla!"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Certo. Respira fundo. Bora montar essa belezinha.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Ferramentas prontas. Ignore a plateia e fique atenta às tolerâncias.",
+   "pose": "resolve"
+  }
+ ],
+ "ember_09.stall": [
+  {
+   "who": "",
+   "text": "Ember puxa a alavanca de partida. A Bomba Lunar estremece uma vez, tosse um anel de névoa e silencia.",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "Um murmúrio percorre o salão. Ember empalidece e suas botas dão meio giro em direção à porta de saída."
+  },
+  {
+   "who": "Rivet",
+   "face": "anger",
+   "text": "Travou de novo. Igual da última vez."
+  },
+  {
+   "who": "",
+   "text": "Arabella se coloca com firmeza entre Ember e a porta, virando-se para encarar o salão inteiro."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Eu tinha dez mil mãos e nunca usei as minhas. Ela me pôs uma chave inglesa nos dedos. Então sentem-se e deixem-na terminar.",
+   "pose": "anger",
+   "emote": "flame"
+  },
+  {
+   "stage": "exit",
+   "who": "Rivet",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Maris",
+   "side": "right"
+  },
+  {
+   "who": "Maris",
+   "face": "surprise",
+   "text": "…Palavras ousadas para uma assistente. Pois bem. O salão ainda é dela."
+  },
+  {
+   "who": "",
+   "text": "Arabella se volta para trás, estendendo a bandeja de latão sem um único tremor."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "A gaxeta de admissão está recuando dois milímetros sob carga. Conserte isso, Ember.",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "…Me passa o calço de dois milímetros, coinventora.",
+   "pose": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Tome. Agora faça-os escutar.",
+   "pose": "tender"
+  }
+ ],
+ "ember_09.end": [
+  {
+   "who": "",
+   "text": "O calço encaixa com um clique. Ember aciona a alavanca, e a Bomba Lunar desperta num rugido suave e prateado de água.",
+   "sting": "triumph"
+  },
+  {
+   "who": "Chime",
+   "face": "joy",
+   "text": "UAU!! Olha aquele arco de pressão!! Nem uma trepidada!!"
+  },
+  {
+   "who": "Maris",
+   "face": "joy",
+   "text": "Calibração impecável. Cada junta se mantém firme. A guilda reconhece a Bomba Lunar como Obra-Prima."
+  },
+  {
+   "stage": "exit",
+   "who": "Chime",
+   "side": "right"
+  },
+  {
+   "stage": "enter",
+   "who": "Rivet",
+   "side": "right"
+  },
+  {
+   "who": "Rivet",
+   "face": "smug",
+   "text": "Bom trabalho, Ember. Valeu os cinco anos."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Conseguimos, Arabella!! A gente terminou mesmo!!",
+   "pose": "joy",
+   "emote": "sparkle"
+  }
+ ],
+ "ember_09.late": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Eita, já passou das quatro! É uma manhã inteira de estrada até Copperfall e os juízes abrem ao meio-dia em ponto. Me encontra cedinho amanhã, beleza?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Hmph. Recuso-me a chegar atrasada diante de Rivet e Maris. Ao amanhecer, então — deixe a carroça engraxada."
+  }
+ ],
+ "ember_09.reward": [
+  {
+   "who": "",
+   "text": "Ember compartilha o coletor balanceado da Bomba Lunar. Suas Bombas de Moinho agora giram até em dias sem brisa alguma."
+  }
+ ],
+ "ember_09.ready": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Um Coração de Pressão, três Pimentas-de-Fogo, dois Cogumelos-Brilho e uma Flor-de-Geada. Confira a bandeja você mesma—cada item da sua lista está aqui."
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "text": "Mentira... TUDO isso?! Núcleo limpo, flor intacta, pimentas perfeitas—nossa, é real mesmo! Essa é a Bomba Lunar!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Pega sua capa, parceira! Vamos marchar direto para Copperfall—os juízes da Guilda se sentam ao meio-dia, e não vamos nos atrasar!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "'Parceira.' ...Vou junto apenas para supervisionar as tolerâncias e garantir que aqueles juízes pomposos se comportem. Anda!"
+  }
+ ],
+ "ember_09.part": [
+  {
+   "who": "",
+   "text": "{have} de {need} {item} ({from})"
+  }
+ ],
+ "ember_09.from_vault": [
+  {
+   "who": "",
+   "text": "do Cofre de Sucata"
+  }
+ ],
+ "ember_09.for_oil": [
+  {
+   "who": "",
+   "text": "para o óleo do selo"
+  }
+ ],
+ "ember_09.from_rootway": [
+  {
+   "who": "",
+   "text": "da Trilha das Raízes"
+  }
+ ],
+ "ember_09.from_cold": [
+  {
+   "who": "",
+   "text": "do lado frio do vale"
+  }
+ ],
+ "ember_09.goal_parts": [
+  {
+   "who": "",
+   "text": "Bomba Lunar — {parts}. Depois fale com Ember."
+  }
+ ],
+ "ember_09.joint_title": [
+  {
+   "who": "",
+   "text": "Monte a Bomba Lunar — junta {n} de 3"
+  }
+ ],
+ "ember_09.joint_how": [
+  {
+   "who": "",
+   "text": "Encaixe a peça ao passar pelo verde."
+  }
+ ],
+ "ember_09.done": [
+  {
+   "who": "",
+   "text": "A Guilda declara a Bomba Lunar uma obra-prima. Seu coletor equilibrado mantém as Bombas de Moinho girando mesmo sem vento."
+  }
+ ]
+}

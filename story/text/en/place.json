@@ -1,0 +1,38 @@
+{
+ "place.note_long_table": [
+  {
+   "who": "",
+   "text": "The Long Table: the hearth is ready whenever she is."
+  }
+ ],
+ "place.note_nothing": [
+  {
+   "who": "",
+   "text": "Nothing here worth imperial attention."
+  }
+ ],
+ "place.note_not_indoors": [
+  {
+   "who": "",
+   "text": "Not indoors. The tools are for the field."
+  }
+ ],
+ "place.note_not_here": [
+  {
+   "who": "",
+   "text": "Put the tool away — this is a neighbour's yard, not Turnip Manor."
+  }
+ ],
+ "place.note_saved": [
+  {
+   "who": "",
+   "text": "Saved. Arabella will wake at the Manor."
+  }
+ ],
+ "place.notices": [
+  {
+   "who": "",
+   "text": "Guild notices, a lost glove, the toll rates, and a hand-drawn poster for the fair with somebody's wings drawn suspiciously like hers."
+  }
+ ]
+}

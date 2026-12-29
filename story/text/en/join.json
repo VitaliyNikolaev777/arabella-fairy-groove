@@ -1,0 +1,132 @@
+{
+ "join.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ooh, an expedition?! Hoe's polished and snacks are packed! Lead the way, Arabella!"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Count me in! I'll keep the meanies tangled in vines while you do the swooshy sickle part!"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "Yay!! Farming partners on patrol! Watch out, dungeons, here we come!"
+  }
+ ],
+ "join.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Yo, finally! My hammer was starting to get bored! Point me at whatever needs cracking!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Right behind you, co-inventor! Cracked walls and armoured pests don't stand a chance!"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Heh, say no more! Let's go knock some sparks loose!"
+  }
+ ],
+ "join.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ah... I would be glad to walk with you. My lantern will keep you safe in the dark."
+  },
+  {
+   "who": "Lumi",
+   "face": "neutral",
+   "text": "Lead on, Arabella. Wherever shadows gather, our light will answer."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "How lovely... a quiet walk together. Stay inside my circle if you grow weary."
+  }
+ ],
+ "join.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Very well. Stay out of my line of frost, and try to keep up."
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Staff is ready. Let us see what thinks it can survive winter."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "I will watch your flank. Do not charge ahead without looking."
+  }
+ ],
+ "join.ask.pip": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I require a... a forager. For reconnaissance. You will do."
+  }
+ ],
+ "join.ask.ember": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "I need something broken, loudly. You have a hammer."
+  }
+ ],
+ "join.ask.lumi": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "It is dark down there and you own a lantern. That is the whole reason."
+  }
+ ],
+ "join.ask.bramble": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Walk with me. Or don't. I am not asking twice."
+  }
+ ],
+ "join.leave.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Okay! I'll go check on the seedlings. Call me anytime!"
+  }
+ ],
+ "join.leave.ember": [
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Back to the forge, then. Don't break anything without me!"
+  }
+ ],
+ "join.leave.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Then I will watch from the field. Good night, Arabella."
+  }
+ ],
+ "join.leave.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "As you like. The tea will be warm."
+  }
+ ],
+ "join.note": [
+  {
+   "who": "",
+   "text": "{button}: talk to her from anywhere"
+  }
+ ]
+}

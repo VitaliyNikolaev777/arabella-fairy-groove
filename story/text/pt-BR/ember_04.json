@@ -1,0 +1,280 @@
+{
+ "ember_04.start": [
+  {
+   "who": "",
+   "text": "Um estrondo metálico ecoa pela Forja Roda-de-Cobre. Ember escorrega direto do banquinho ao lado da bigorna.",
+   "sting": "shock"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Ember! O que no submundo... espere. Suas mãos estão geladas e sua chaleira está seca até o fundo.",
+   "pose": "surprise",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Ember",
+   "face": "sleepy",
+   "text": "E aí... tô bem, tô bem! Só... pulei o jantar desde terça. A relação das engrenagens tava QUASE fechando, sabe?",
+   "pose": "calm",
+   "emote": "sleep"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "(Três jantares pulados?! Idiota!) Silêncio! Uma engenheira funcionando na reserva é um risco tático!",
+   "pose": "anger"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Você não encosta em outra chave inglesa até eu pôr um Ensopado Picante bem quente na sua frente. Fique nesse banco. É uma ordem!",
+   "pose": "resolve"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Heh... beleza, beleza, Vossa Majestade. Minha estufa tem Pimentas-de-Fogo e Cebolas-de-Cobre, se você voltar antes do sino da forja!",
+   "pose": "sad"
+  }
+ ],
+ "ember_04.greenhouse": [
+  {
+   "who": "",
+   "text": "A estufa noturna de Ember brilha sob lâmpadas de cobre sobre fileiras aquecidas de Pimentas-de-Fogo e Cebolas-de-Cobre."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Ela construiu uma estufa aquecida inteira para temperos e mesmo assim esquece de se alimentar.)",
+   "pose": "blush"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Colher as pimentas e cebolas, cozinhar o ensopado e chegar à forja antes do sino. Logística simples.",
+   "pose": "calm"
+  }
+ ],
+ "ember_04.late": [
+  {
+   "who": "",
+   "text": "O sino da forja ressoa pelo crepúsculo. Ember mastiga, conformada, uma ponta de pão amanhecido duro feito pedra.",
+   "sting": "awkward"
+  },
+  {
+   "who": "Ember",
+   "face": "sleepy",
+   "text": "Perdeu o sino, né? Esquenta não. Achei uma casca atrás do fole. Crocante, igual limalha de latão!",
+   "pose": "calm"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Cuspa isso agora mesmo! Amanhã trarei ensopado de verdade antes do pôr do sol, e você vai esperar por ele!",
+   "pose": "anger"
+  }
+ ],
+ "ember_04.end": [
+  {
+   "who": "",
+   "text": "O vapor sobe de uma tigela pesada de ferro sobre a bancada. Ember ergue a colher e congela no meio da colherada.",
+   "sting": "tender"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Você trabalhou duro nesses projetos, então... faça uma pausa e coma direito, está bem?",
+   "pose": "sad"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "UOU!! Isso sim é comida de verdade!! Você sabe mesmo como abastecer uma inventora, Arabella!",
+   "pose": "joy",
+   "emote": "flame"
+  },
+  {
+   "who": "",
+   "text": "Arabella puxa um caixote e cruza os braços, vigiando até a colher raspar o fundo da tigela."
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "text": "Heh. Ficou mesmo até eu raspar o prato? Quer explicar isso aí, Vossa Majestade?"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(A cor finalmente voltou ao rosto dela.) Humf! Pura manutenção da engenheira-chefe!",
+   "pose": "blush",
+   "emote": "sweat-drop"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "A cada três noites, no mesmo horário. Se pular o jantar de novo, eu tranco a sua bancada."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Fechado! Melhor ordem permanente que já recebi!"
+  }
+ ],
+ "ember_04.lead": [
+  {
+   "who": "Ember",
+   "text": "Ah, oi, chefe! Na hora certa — segura essa braçadeira firme enquanto eu limo o dente? Quase fiz a relação cantar, só falta um fiozinho!",
+   "face": "joy"
+  },
+  {
+   "who": "Arabella",
+   "text": "Francamente, sua bancada parece uma avalanche de latão. Me dá essa chave antes que espane o parafuso — você está apertando os olhos feito coruja ao meio-dia.",
+   "face": "pout"
+  },
+  {
+   "who": "",
+   "text": "Ember passa a chave por cima da bigorna com um sorriso um pouco brilhante demais, e seus dedos roçam a palma de Arabella por meio segundo."
+  },
+  {
+   "who": "Arabella",
+   "text": "(Espera — a mão dela está fria feito pedra de riacho ao lado de uma fornalha acesa. Já mantive máquinas de guerra rodando três noites num cerco. Conheço esse olhar vidrado...)",
+   "face": "worry"
+  }
+ ],
+ "ember_04.learned": [
+  {
+   "who": "",
+   "text": "Aprendeu Ensopado Picante. Use 1 Pimenta-de-Fogo, 1 Nabo Brilho-Dourado e 1 Cebola-de-Cobre. Leve à forja antes das 18h."
+  }
+ ],
+ "ember_04.goal_stew": [
+  {
+   "who": "",
+   "text": "Cozinhe Ensopado Picante e leve a Ember antes das 18:00. A estufa dela, no pátio da forja, tem pimentas e cebolas."
+  }
+ ],
+ "ember_04.shared": [
+  {
+   "who": "",
+   "text": "A estufa da Ember, no pátio da forja, está liberada para colheita: duas Pimentas-de-Fogo e duas Cebolas-de-Cobre por dia."
+  }
+ ],
+ "ember_04.note_counted": [
+  {
+   "who": "",
+   "text": "Já colhida por hoje. Ember conta todas."
+  }
+ ],
+ "ember_04.note_picked": [
+  {
+   "who": "",
+   "text": "Da estufa, +2 Pimentas-de-Fogo e +2 Cebolas-de-Cobre"
+  }
+ ],
+ "ember_04.plan": [
+  {
+   "who": "Arabella",
+   "text": "(Nenhuma martelada vinda da estrada do riacho hoje de manhã. Nenhuma marca de fuligem no portão, nenhuma fada da forja gritando sobre folgas de latão.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Ela recuperou o projeto ontem. Conhecendo aquela maluca teimosa, estendeu o papel na bigorna e não levantou o nariz dele desde então.)",
+   "face": "pout"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Eu conheço esse tipo de silêncio. Já tive mestres ferreiros calados assim antes de uma campanha — e nenhum deles lembrou de se levantar até alguém obrigar.)",
+   "face": "worry"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Vou marchar até a Forja Roda-de-Cobre hoje. Estritamente uma inspeção do nosso projeto. Ninguém pode chamar de preocupação se eu for de cara fechada.)",
+   "face": "determined"
+  }
+ ],
+ "ember_04.goal_check": [
+  {
+   "who": "",
+   "text": "Dê uma olhada em Ember dentro da Forja Roda-de-Cobre."
+  }
+ ],
+ "ember_04.others.pip": [
+  [
+   {
+    "who": "Pip",
+    "text": "Você viu a Ember? A lâmpada da forja dela está acesa quando acordo E quando vou dormir! Deixei uma cenoura crocante no degrau dela e ainda está lá paradinha!",
+    "face": "worry"
+   },
+   {
+    "who": "Pip",
+    "text": "Até minha abóbora mais preguiçosa tira um cochilo à noite! Ela deve estar construindo algo ENORME lá dentro!",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Pip",
+    "text": "A Ember acenou para mim pela janela da forja ontem, só que estava segurando uma chave inglesa como se fosse uma colher! Haha — espera, isso é meio estranho, né?",
+    "face": "worry"
+   }
+  ]
+ ],
+ "ember_04.others.lumi": [
+  [
+   {
+    "who": "Lumi",
+    "text": "Há uma luz no vale que não se apaga mais... a Forja Roda-de-Cobre. Eu a conto todas as noites, logo depois das estrelas.",
+    "face": "worry"
+   }
+  ],
+  [
+   {
+    "who": "Lumi",
+    "text": "Ouvi o fole dela suspirando às três da manhã lá da encosta. Até uma lanterna de vigília precisa esfriar o vidro de vez em quando...",
+    "face": "neutral"
+   }
+  ]
+ ],
+ "ember_04.others.bramble": [
+  [
+   {
+    "who": "Bramble",
+    "text": "A chaminé da forja não esfria há dias. O ferro descansa entre uma têmpera e outra. Ela também devia.",
+    "face": "neutral"
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "text": "Passei pelo quintal dela ao amanhecer. Marteladas lá dentro, pão intocado no corrimão. Nenhuma ferreira aguenta muito tempo vivendo de faíscas.",
+    "face": "worry"
+   }
+  ]
+ ],
+ "ember_04.others.saffron": [
+  {
+   "who": "Saffron",
+   "text": "Docinho, você viu a nossa Ember ultimamente? Faz dias que ela não passa para pegar os pãezinhos da manhã, e olha que costuma sentir o cheiro de canela lá da ponte.",
+   "face": "worry"
+  },
+  {
+   "who": "Saffron",
+   "text": "Escute o que digo, quando uma ferreira esquece do estômago, encrenca não tarda. Se passar pela forja, veja se ela pôs algo quente para dentro.",
+   "face": "neutral"
+  }
+ ],
+ "ember_04.others.barnaby": [
+  {
+   "who": "Barnaby",
+   "text": "Anotação curiosa no meu livro esta semana, Srta. Arabella. Um, dois, três dias seguidos, e nenhum biscoito nem lata de chá na conta da Ember.",
+   "face": "neutral"
+  },
+  {
+   "who": "Barnaby",
+   "text": "Bastante óleo de lampião na última vez que passou correndo, veja bem — o dobro do jarro de sempre. Faz um mercador se perguntar quando ela dorme.",
+   "face": "worry"
+  }
+ ]
+}

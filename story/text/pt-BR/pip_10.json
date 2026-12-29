@@ -1,0 +1,151 @@
+{
+ "pip_10.start": [
+  {
+   "who": "",
+   "text": "O sol da manhã bate no parapeito do Solar. No vaso da semente tímida, há uma flor violeta-escura com bordas douradas.",
+   "sting": "tender"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Nossa!! Arabella, olha só!! Ela abriu!!",
+   "pose": "surprise",
+   "emote": "flower"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Isso... não está no seu almanaque. Eu conferi cada página.",
+   "pose": "surprise"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "É novinha em folha! E olha quantas sementinhas na vagem! Vamos semear toda a faixa entre nossas duas fazendas!",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Um campo compartilhado, então. Traga sua enxada. Temos quarenta fileiras para arar.",
+   "pose": "calm"
+  }
+ ],
+ "pip_10.rows": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Lembra quando você tentou cortar meus cardos logo na sua primeira manhã?"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Estavam invadindo propriedade. E agora guardam metade da minha cerca."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "E os slimes na cesta! Parecia que você estava carregando brasa viva!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "Produzem um adubo excepcional. Pare de rir e mantenha sua fileira reta."
+  },
+  {
+   "who": "Pip",
+   "face": "neutral",
+   "text": "Você nunca me fez sentir como uma erva daninha, Arabella. Nem uma vez."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Porque você nunca foi uma, Pip. Termine o seu sulco."
+  }
+ ],
+ "pip_10.name": [
+  {
+   "who": "",
+   "text": "A última semente repousa na terra escura. Atrás delas, a flor do vaso fecha as pétalas no exato instante em que Arabella a olha.",
+   "sting": "comic"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Espere. Ela fechou no momento em que me virei. Por que está se escondendo de mim?",
+   "pose": "surprise"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Hihi!! Ela só abre quando ninguém está olhando! Já sei qual nome dar!",
+   "pose": "joy"
+  },
+  {
+   "who": "Pip",
+   "face": "smug",
+   "text": "Carranca da Arabella!"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "C-Carranca da QUÊ?! Você não pode batizar uma espécie botânica inédita com a minha cara!",
+   "pose": "blush",
+   "emote": "shock-lines"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Tarde demais! A primeira da espécie tem direito de batizar! É rabugentinha por fora e ouro puro por dentro!"
+  }
+ ],
+ "pip_10.vow": [
+  {
+   "who": "",
+   "text": "Uma brisa morna de Primavera varre o campo recém-semeado entre o Solar do Nabo e a Fazenda Folha-do-Sol.",
+   "sting": "tender"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Arabella! Você é a minha parceira de colheita favorita de todas, mesmo quando finge que está emburrada!",
+   "pose": "tender",
+   "emote": "heart"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "E-eu NÃO estou fingindo estar emburrada! ...Embora, suponho, você não seja a pior parceira de lavoura deste prado.",
+   "pose": "blush"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Isso quer dizer que somos amigas de verdade? Para todo o sempre?",
+   "pose": "joy"
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Sim, Pip. Amigas de verdade. Agora vamos regar este canteiro antes do pôr do sol.",
+   "pose": "tender"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Quem chegar por último no canal deve uma Torta de Mel!!"
+  }
+ ],
+ "pip_10.reward": [
+  {
+   "who": "",
+   "text": "O campo compartilhado floresce em segredo. A cada poucos dias, maços frescos de Carranca da Arabella seguem sozinhos direto para o mercado."
+  }
+ ],
+ "pip_10.note_morning": [
+  {
+   "who": "",
+   "text": "Pip vendeu as Carrancas! +150 de Orvalho"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "intro.council": [
+  {
+   "who": "",
+   "text": "High in a frozen hall of white stone, the Fairy Council pronounced sentence upon Arabella — conqueror of the Ash Marches, Demon Empress, found guilty of possessing no empathy whatsoever."
+  },
+  {
+   "who": "Council",
+   "text": "Your imperial power is sealed. Wings have been issued in the standard size. You are hereby remanded to Turnip Manor until you learn how to make genuine friends."
+  },
+  {
+   "who": "",
+   "text": "Beside her, a solemn robed clerk stepped forward carrying a single pale turnip on a crimson velvet cushion."
+  },
+  {
+   "who": "Council",
+   "text": "Your starter root. Please sign for the cushion. The cushion must be returned."
+  },
+  {
+   "who": "",
+   "text": "Down on the flagstones, tiny and furious under a shaft of cold light, the former Empress stared at the vegetable for three full seconds."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Keep your wretched cushion, and mark my words — I will burn this entire courtroom down with that turnip!"
+  }
+ ],
+ "intro.wake": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Ugh... my head... A patchwork quilt? Pine rafters? And why are these glittery WINGS still bolted to my back?!"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "The whole room smells of damp loam and raw turnips. Truly, the Council's taste in punishment is beneath contempt."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "W-well, fine! If I am stuck on this hillside, I will run this farm with demonic efficiency — not because I care what those fairies think!"
+  },
+  {
+   "who": "",
+   "text": "Pinned squarely to the wooden bedpost sits a crisp envelope weighted down with a heavy wax seal."
+  }
+ ],
+ "intro.valley": [
+  {
+   "who": "",
+   "text": "She throws the cottage door open onto sunrise. Terraced fields step cleanly down the hillside, linked by a bright mountain creek and small timber bridges."
+  },
+  {
+   "who": "",
+   "text": "Below the Manor, four distant roofs send thin ribbons of morning smoke into the valley air — a windmill, a waterwheel forge, a glass dome, and a quiet chalet against the pines."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Disgusting! Sunlight, birdsong, gentle terraced slopes — it is aggressively, intolerably pleasant!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "(...Wait. Look at the drop on that creek. With two sluice gates and a gravity canal, you could irrigate every terrace before noon.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Stop it, Arabella!)"
+  }
+ ],
+ "intro.controls": [
+  {
+   "who": "",
+   "text": "Move with the stick or WASD. Swing the tool in your hand with X (J). Talk and open doors with A (E). Change tool with L1 / R1 (Q / Tab)."
+  }
+ ],
+ "intro.goal": [
+  {
+   "who": "",
+   "text": "Look around the farm. Someone is waving by the pond."
+  }
+ ]
+}

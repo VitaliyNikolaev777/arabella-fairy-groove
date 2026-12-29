@@ -1,0 +1,252 @@
+{
+ "letter.intro": [
+  {
+   "who": "Letter",
+   "text": "Decreto do Conselho das Fadas. Cláusula 1: A ex-Imperatriz Demônio Arabella é declarada culpada de grave e crônica falta de empatia."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Seu poder segue selado até que aprenda a firmar amizades genuínas entre os habitantes deste vale."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: O Solar do Nabo, uma foice e um par de asas regulamentares são fornecidos pelo Conselho. Com otimismo moderado, Conselho das Fadas."
+  },
+  {
+   "who": "Letter",
+   "text": "Exilada para colher, condenada a se importar."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "“Condenada a se importar”?! “Asas regulamentares”?! Tch! Vou esmagar essa condicional ridícula e fazê-los engolir esse pergaminho!"
+  }
+ ],
+ "letter.first-heart": [
+  {
+   "who": "Letter",
+   "text": "Aviso Provisório, Cláusula 1: Nossos registros indicam que você firmou um vínculo genuíno sem incinerar nenhuma casa vizinha."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Embora seus motivos declarados sigam suspeitamente logísticos, o registro aceita o resultado integralmente."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: Restam três amizades. Continue regando. Com otimismo moderado, Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "“Suspeitamente logísticos”?! Cuidem da própria vida, seus burocratas alados!"
+  }
+ ],
+ "letter.year": [
+  {
+   "who": "Letter",
+   "text": "Revisão Anual, Cláusula 1: Um ciclo completo de estações se passou desde sua chegada ao Solar do Nabo."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Note que não há prazo para sua pena. Quer precise de quatro anos ou quarenta, o vale tem sementes de nabo de sobra."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: Leve todo o tempo que precisar para amolecer. Com otimismo moderado, Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "Quarenta anos?! Acham que sou lenta?! Vou dominar a empatia no MEU cronograma, não no deles!"
+  }
+ ],
+ "letter.underkeep": [
+  {
+   "who": "Letter",
+   "text": "Aviso Urgente, Cláusula 1: Os três santuários profundos tiveram o selo rompido, abrindo a escada para a Cidadela Subterrânea."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: O portão de ferro ao pé dela liga-se direto ao seu antigo domínio. Aproxime-se com extrema cautela e lanches adequados."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: O que aguarda atrás daquela porta traz um rosto conhecido. Com otimismo moderado, Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Um aviso embrulhado em tinta polida. Pois bem. Seja o que for que bate àquele portão, eu mesma vou atender."
+  }
+ ],
+ "letter.marsh": [
+  {
+   "who": "Letter",
+   "text": "Despacho Especial, Cláusula 1: Nossos agrimensores relatam que você drenou sozinha todo o Brejo Baixo para o riacho leste sem alvará."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Três escrivães defendem tratar-se de agricultura cívica exemplar. Quatro insistem que parece, de forma alarmante, conquista territorial."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: O comitê segue empatado, embora a nova safra de Repolho-da-Lua seja inegável. Com cauteloso otimismo, Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Reabilitação OU conquista? Hum! Por que escolher uma quando sou exímia em ambas?!"
+  }
+ ],
+ "letter.first-boss": [
+  {
+   "who": "Letter",
+   "text": "Notificação de Inquérito, Cláusula 1: Nossos auditores subterrâneos relatam a erradicação total de um Chapéu-Praga centenário sob os terraços de trevo."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Tecnicamente, tal fungo constava na Flora Rara de Caverna, embora três escrivães admitam que ele sufocava ativamente as raízes do vale."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: A multa foi dispensada diante de sua defesa incomumente fervorosa do broto de uma vizinha. Com otimismo comedido, o Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "UM FUNGO PROTEGIDO?! Ele nocauteou a Pip! Da próxima vez, despacho os esporos pelo correio direto para a sala do comitê!"
+  }
+ ],
+ "letter.all-five": [
+  {
+   "who": "Letter",
+   "text": "Auditoria Intermediária, Cláusula 1: Após três recontagens, o registro confirma que todas as quatro vizinhas designadas nutrem por você afeto inequívoco."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Diversos conselheiros seniores manifestam leve alarme por você parecer apreciar o exílio bem mais do que a sentença previa."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: Lembre-se de que isto é reabilitação, não casa de veraneio, ainda que os nabos sejam excelentes. Com otimismo comedido, o Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "A-apreciando?! Que calúnia ultrajante! Estou suportando este campinho encantador sob o mais estrito protesto!"
+  }
+ ],
+ "letter.first-winter": [
+  {
+   "who": "Letter",
+   "text": "Boletim Sazonal, Cláusula 1: O Inverno começou formalmente no vale, acompanhado de temperaturas congelantes e neve substancial."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Cultivos sensíveis perecerão durante a noite sem auxílio térmico. Raízes resistentes ao gelo e meias grossas de lã são recomendadas."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: Caso suas asas congelem, não as descongele diretamente dentro do forno da cozinha. Com otimismo comedido, o Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Conselhos de geada não solicitados de burocratas em salões aquecidos! Já tenho Braseiros e Cenouras de Geada — cuidem das próprias meias!"
+  }
+ ],
+ "letter.sprocket": [
+  {
+   "who": "Letter",
+   "text": "Consulta de Registro, Cláusula 1: Vizinhos relatam um pequeno construto de latão pairando no Solar do Nabo, carregando um regador e saudando espantalhos."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Nossos estatutos não preveem licença para uma fada mecânica autônoma chamada 'Sprocket', tampouco para 'Ceifador Terrível Modelo Um'."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: Até nova revisão, fica registrado provisoriamente como Assistente Agrícola de Charme Incomum. Com otimismo comedido, o Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "'Charme Incomum'?! Sprocket é uma máquina de rega de precisão! ...Embora eu suponha que ele possa manter o título."
+  }
+ ],
+ "letter.second-year": [
+  {
+   "who": "Letter",
+   "text": "Nota do Segundo Ano, Cláusula 1: Mais um ciclo completo de estações gira no Solar do Nabo, e o vale está visivelmente mais verde graças às suas mãos."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: O Conselho não impõe pressa, embora o selo no portão lá embaixo só tenha sido forjado para durar cinco anos. Cá entre nós, a campina parece bem satisfeita em tê-la aqui."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: Mantenha a chaleira quente e os canais limpos. Com otimismo comedido, o Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(Cinco anos no selo... Espera, um escrivão do Conselho acabou de escrever algo quase gentil?!) Humf! Nem bajulação nem ferro velho vão apressar minha colheita!"
+  }
+ ],
+ "letter.after-good": [
+  {
+   "who": "Letter",
+   "text": "Encerramento de Arquivo, Cláusula 1: Uma semana após o selamento da Cidadela Subterrânea, o processo de condicional de Lady Arabella é encerrado em cera dourada."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Esta é a última carta oficial de nossas câmaras. Futuras correspondências serão estritamente de vizinhança, caso você permita."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: Que o Solar do Nabo floresça em todas as estações vindouras. Com carinho sem medida, o Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "tearful-smile",
+   "text": "Arquivo encerrado, para sempre. ...Tsc. A caixa de correio vai ficar estranhamente quieta. Ainda assim — já vai tarde, condicional."
+  }
+ ],
+ "letter.underkeep.arrives": [
+  {
+   "who": "",
+   "text": "Um envelope grosso do Conselho carimbado URGENTE desliza sob a porta do Solar e ainda é empurrado mais um palmo para dentro com um cabo de vassoura."
+  }
+ ],
+ "letter.deed": [
+  {
+   "who": "Letter",
+   "text": "Aviso de Propriedade, Cláusula 1: Nosso escrivão confirma que Lady Arabella comprou a escritura da Encosta do Pomar com quantia exata."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 2: Uma breve apuração revela que a prisioneira exilada agora possui legalmente mais terras no vale que o próprio Conselho das Fadas."
+  },
+  {
+   "who": "Letter",
+   "text": "Cláusula 3: Solicitamos — educadamente — que não cobre tarifas das abelhas de passagem. Com moderado otimismo, o Conselho das Fadas."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Mais terras do que o Conselho?! Ahahaha! Diga ao escrivão deles que eu mal comecei a me aquecer!"
+  }
+ ],
+ "letter.note_with": [
+  {
+   "who": "",
+   "text": "Com a carta:"
+  }
+ ],
+ "letter.note_pantry": [
+  {
+   "who": "",
+   "text": "na despensa"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "deed.offer": [
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "Ah, Miss Arabella — since you cleared that Blightcap out of the roots, there's a yellowed parchment I've been sitting on for twelve years."
+  },
+  {
+   "who": "Barnaby",
+   "face": "smug",
+   "text": "The deed to Orchard Rise, right beside your east fence. Good apple ground, two sturdy hives, and nobody else in the valley has the nerve to work it."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Twelve years gathering dust behind your counter? Then the soil is practically begging for imperial annexation. Name your price, merchant."
+  },
+  {
+   "who": "Barnaby",
+   "face": "neutral",
+   "text": "One, two, three... fifteen hundred Dew, seal and chain key included. And no Bramble staring — the Council fixed that sum itself."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Fifteen hundred Dew for an entire orchard ridge, fruit trees, and fresh honey? Honestly, that is a steal.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hmph! Steep for overgrown timber — yet I suppose Turnip Manor requires an eastern province."
+  },
+  {
+   "choice": [
+    {
+     "text": "Pay 1,500 Dew and take the deed.",
+     "tag": "pay",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "smug",
+       "text": "Count it out, Barnaby. Fifteen hundred Dew, exact change. Hand over the key and the parchment."
+      },
+      {
+       "who": "Barnaby",
+       "face": "joy",
+       "text": "Paid in full! Orchard Rise is officially yours, Lady Arabella!"
+      }
+     ]
+    },
+    {
+     "text": "Not yet — hold the parchment.",
+     "tag": "wait",
+     "lines": [
+      {
+       "who": "Arabella",
+       "face": "pout",
+       "text": "Keep that parchment under your counter until I clear my treasury. Do not dare sell it to anyone else."
+      },
+      {
+       "who": "Barnaby",
+       "face": "smug",
+       "text": "Wouldn't dream of it, Miss Arabella. Twelve years waited — a few more days won't hurt."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "deed.signed": [
+  {
+   "who": "",
+   "text": "Barnaby's brass key clicks cleanly inside the padlock. The rusted chain slips away and the east orchard gate swings wide."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "At last — Orchard Rise is annexed under the banner of Turnip Manor!"
+  },
+  {
+   "who": "",
+   "text": "Warm sunlight spills across mossy apple boughs and humming wooden beehives along the slope."
+  },
+  {
+   "who": "Arabella",
+   "face": "joy",
+   "text": "Fruit trees, fresh clover honey, and clean eastern ground. Come — let us inspect my new province!"
+  }
+ ]
+}

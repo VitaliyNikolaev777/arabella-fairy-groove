@@ -1,0 +1,338 @@
+{
+ "game.pip_06": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "win",
+   "text": "Eba, solzinho o dia inteiro!! Minhas mudinhas vão amar ficar aqui!"
+  },
+  {
+   "who": "Pip",
+   "face": "worry",
+   "tag": "fail",
+   "text": "Ih, a sombra do telhado bate bem ali! Vamos puxar mais pro sol!"
+  }
+ ],
+ "game.ember_07.cast": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "win",
+   "text": "UAU, golpe bem no alvo!! Olha esses dentes de latão afiadinhos!"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "fail",
+   "text": "Opa, pegou no molde! Descarta essa engrenagem e funde de novo bem quente!"
+  }
+ ],
+ "game.ember_07.spring": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "win",
+   "text": "Travou no ponto exato!! Tá ouvindo esse zumbido limpo?"
+  },
+  {
+   "who": "Ember",
+   "face": "surprise",
+   "tag": "fail",
+   "text": "Opa — deu corda demais! Abaixa!! Ainda bem que forjei uma mola reserva!"
+  }
+ ],
+ "game.ember_07.wings": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "win",
+   "text": "Pura harmonia!! Essas asas de cobre cantam feito um diapasão!"
+  },
+  {
+   "who": "Ember",
+   "face": "pout",
+   "tag": "fail",
+   "text": "Credo, tá zunindo feito marimbondo bravo! De volta pro calibrador!"
+  }
+ ],
+ "game.lumi_06": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "win",
+   "text": "Ah... todas as páginas alinhadas e limpinhas. Que lindos são seus pontos."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "tag": "fail",
+   "text": "Oh, céus, a lombada entortou um pouquinho... vamos passar a linha de novo, com calma."
+  }
+ ],
+ "game.lumi_07": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "tag": "win",
+   "text": "Lá estão elas — cada estrela nítida como alfinetes de prata!"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "fail",
+   "text": "Hum... ainda está meio enevoado. Gire o anel de latão só um sopro a mais."
+  }
+ ],
+ "game.bramble_06": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "tag": "win",
+   "text": "Todos os canteiros aquecidos, nenhuma Flor-de-Geada chamuscada. Trabalho limpo."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "fail",
+   "text": "Algo nesse traçado não verá a primavera. Mova um braseiro."
+  }
+ ],
+ "game.pip_09": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "tag": "win",
+   "text": "Passei pelo balcão sem ser vista. Furtividade de imperatriz das sombras."
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "tag": "fail",
+   "text": "Tsc — ele olhou para trás! Aja com naturalidade e tente de novo!"
+  }
+ ],
+ "game.ember_09": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "win",
+   "text": "Encaixou perfeitinho!! Nem um fio de folga nessa junta!"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "fail",
+   "text": "Travou no colarinho — puxe de volta e encaixe de novo!"
+  }
+ ],
+ "game.sun_grid.title": [
+  {
+   "who": "",
+   "text": "Onde pôr a estufa fria?"
+  }
+ ],
+ "game.sun_grid.how": [
+  {
+   "who": "",
+   "text": "Observe a sombra do telhado ao longo do dia. Ponha a estufa onde sempre bate sol.\n{interact} colocar"
+  }
+ ],
+ "game.timing.buttons": [
+  {
+   "who": "",
+   "text": "{how}\n{use} ou {interact} golpear"
+  }
+ ],
+ "game.timing.score": [
+  {
+   "who": "",
+   "text": "{hits} de {need} feitos   ·   restam {left} tentativas"
+  }
+ ],
+ "game.hold.buttons": [
+  {
+   "who": "",
+   "text": "{how}\nSegure {use}, solte no verde"
+  }
+ ],
+ "game.hold.tries": [
+  {
+   "who": "",
+   "text": "{tries} chances"
+  }
+ ],
+ "game.pitch.title": [
+  {
+   "who": "",
+   "text": "Afinar as asas"
+  }
+ ],
+ "game.pitch.how": [
+  {
+   "who": "",
+   "text": "Ajuste o tom até o diapasão parar de vibrar e mantenha a posição.\n{up} / {down} ou analógico"
+  }
+ ],
+ "game.pitch.count": [
+  {
+   "who": "",
+   "text": "Asa {n} de 2{holding}   ·   {seconds} s"
+  }
+ ],
+ "game.pitch.holding": [
+  {
+   "who": "",
+   "text": "   ·   mantendo"
+  }
+ ],
+ "game.stitch.title": [
+  {
+   "who": "",
+   "text": "Costurar a lombada"
+  }
+ ],
+ "game.stitch.how": [
+  {
+   "who": "",
+   "text": "Siga o fio. Pressione cada direção na ordem."
+  }
+ ],
+ "game.rings.title": [
+  {
+   "who": "",
+   "text": "Ajustar o foco no céu"
+  }
+ ],
+ "game.rings.how": [
+  {
+   "who": "",
+   "text": "{left} / {right} giram o aro externo   ·   {up} / {down} giram o aro interno"
+  }
+ ],
+ "game.constellation.title": [
+  {
+   "who": "",
+   "text": "Nomear constelação"
+  }
+ ],
+ "game.constellation.how": [
+  {
+   "who": "",
+   "text": "Ligue sete estrelas, quaisquer sete.   {interact} marcar   ·   {hop} desfazer"
+  }
+ ],
+ "game.orchard.title": [
+  {
+   "who": "",
+   "text": "Planejar o pomar de neve"
+  }
+ ],
+ "game.orchard.how": [
+  {
+   "who": "",
+   "text": "Ponha 6 árvores de Flor-de-Geada e 3 braseiros nos quadrados vazios.   {use} árvore   ·   {brace} braseiro   ·   {hop} limpar   ·   {interact} pronto\nOs nabos são canteiros delicados: cada um precisa estar dentro do brilho de um braseiro (a dois passos dele), senão congela.\nNenhuma árvore pode ficar dentro de um brilho, senão queima. Árvore no lugar errado fica vermelha; canteiro frio fica azul."
+  }
+ ],
+ "game.orchard.count": [
+  {
+   "who": "",
+   "text": "Árvores {trees} de 6   ·   Braseiros {braziers} de 3"
+  }
+ ],
+ "game.orchard.ready": [
+  {
+   "who": "",
+   "text": "Tudo no lugar: aperte {interact}."
+  }
+ ],
+ "game.orchard.wrong": [
+  {
+   "who": "",
+   "text": "Canteiros ainda frios: {cold}   ·   Árvores queimando: {hot}"
+  }
+ ],
+ "game.sneak.title": [
+  {
+   "who": "",
+   "text": "Pedir o Livro das Flores"
+  }
+ ],
+ "game.sneak.how": [
+  {
+   "who": "",
+   "text": "Segure direita para passar de fininho pelas barracas\nPare sempre que Barnaby se virar"
+  }
+ ],
+ "game.sneak.looking": [
+  {
+   "who": "",
+   "text": "Ele está olhando. Não respire."
+  }
+ ],
+ "game.sneak.turning": [
+  {
+   "who": "",
+   "text": "Ele está virando…"
+  }
+ ],
+ "game.sneak.away": [
+  {
+   "who": "",
+   "text": "De costas. Vá!"
+  }
+ ],
+ "game.sow.title": [
+  {
+   "who": "",
+   "text": "O campo em comum"
+  }
+ ],
+ "game.sow.how": [
+  {
+   "who": "",
+   "text": "{use} ou {interact} para semear a próxima casa"
+  }
+ ],
+ "game.sow.count": [
+  {
+   "who": "",
+   "text": "{sown} de {all}"
+  }
+ ],
+ "game.vigil.title": [
+  {
+   "who": "",
+   "text": "Vigília do solstício"
+  }
+ ],
+ "game.vigil.how": [
+  {
+   "who": "",
+   "text": "Faça o que a noite pede na direção indicada"
+  }
+ ],
+ "game.vigil.tasks": [
+  {
+   "who": "",
+   "text": "Tirar a neve do botão"
+  },
+  {
+   "who": "",
+   "text": "Mover o braseiro um passo"
+  },
+  {
+   "who": "",
+   "text": "Servir o chá"
+  },
+  {
+   "who": "",
+   "text": "Sentar"
+  }
+ ],
+ "game.vigil.count": [
+  {
+   "who": "",
+   "text": "{n} de {rounds}"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "bramble_03.no_tea": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Frostbloom petals and honey. Steep it until it stops steaming. Then come and sit."
+  }
+ ],
+ "bramble_03.start": [
+  {
+   "who": "",
+   "text": "Two cups on the bench. Bramble pours, sits, and says nothing at all."
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "(Say something. Anything. Why is she just SITTING there? ...Why is this not unpleasant?)"
+  }
+ ],
+ "bramble_03.silence_begins": [
+  {
+   "who": "",
+   "text": "The silence begins."
+  }
+ ],
+ "bramble_03.silence_goes_on": [
+  {
+   "who": "",
+   "text": "The silence goes on."
+  }
+ ],
+ "bramble_03.answers_1": [
+  {
+   "who": "",
+   "text": "\"So. Frost. Cold, is it not.\""
+  },
+  {
+   "who": "",
+   "text": "(Say nothing. Drink the tea.)"
+  },
+  {
+   "who": "",
+   "text": "\"I once froze an entire river. For fun.\""
+  },
+  {
+   "who": "",
+   "text": "\"Is this the part where you poison me?\""
+  }
+ ],
+ "bramble_03.answers_2": [
+  {
+   "who": "",
+   "text": "\"Your staff is adequate.\""
+  },
+  {
+   "who": "",
+   "text": "\"I am not uncomfortable!\""
+  },
+  {
+   "who": "",
+   "text": "(Say nothing. Drink the tea.)"
+  },
+  {
+   "who": "",
+   "text": "\"Say something!\""
+  }
+ ],
+ "bramble_03.answers_3": [
+  {
+   "who": "",
+   "text": "\"The tea is. Fine. It is fine.\""
+  },
+  {
+   "who": "",
+   "text": "\"Are we finished?\""
+  },
+  {
+   "who": "",
+   "text": "\"...Do you do this with everyone?\""
+  },
+  {
+   "who": "",
+   "text": "(Say nothing. Drink the tea.)"
+  }
+ ],
+ "bramble_03.quiet": [
+  {
+   "who": "",
+   "text": "Snow ticks against the cup. It is... not unpleasant."
+  }
+ ],
+ "bramble_03.pot_empty": [
+  {
+   "who": "",
+   "text": "The pot is empty. Nobody has commanded anything. Nobody has flattered anyone."
+  }
+ ],
+ "bramble_03.lasted": [
+  {
+   "who": "",
+   "text": "Eleven seconds."
+  },
+  {
+   "who": "",
+   "text": "Four minutes. A record, apparently."
+  },
+  {
+   "who": "",
+   "text": "Nearly the whole pot."
+  }
+ ],
+ "bramble_03.once_more": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "{lasted} Again."
+  }
+ ],
+ "bramble_03.second_cup": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "You talk less than I expected. Stay for the second cup."
+  },
+  {
+   "who": "Arabella",
+   "face": "sleepy",
+   "text": "(I did not say one single word, and I did not even need to. What is WRONG with me?!) ...One more cup. Strictly for hydration."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "If you are going underground, I will walk with you. Somebody should keep count."
+  },
+  {
+   "who": "",
+   "text": "You learned to sit still. Bramble can now walk with you: her staff freezes enemies from a distance.  ♥ Bramble: 3"
+  }
+ ],
+ "bramble_03.plan": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "(Five seeds like chips of blue glass, and one sentence about petals. The frost fairy hands out words as if they were rationed.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "blush",
+   "text": "(She believes I only know how to push. ...I was calibrating.)"
+  },
+  {
+   "who": "Arabella",
+   "text": "(As if a Demon Empress cannot sit still across a tea table without blurting out a word! Clearly that was a challenge.)",
+   "face": "smug"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Frostblooms only answer to snowmelt and cold dirt. Once I raise a proper winter harvest, I will steep her precious Frost Tea to the letter.)",
+   "face": "neutral"
+  },
+  {
+   "who": "Arabella",
+   "text": "(Then I shall march up to Frostbloom Chalet, set the cups down, and out-sit the Frost Fairy at her own table. Purely a matter of imperial pride.)",
+   "face": "determined"
+  }
+ ]
+}

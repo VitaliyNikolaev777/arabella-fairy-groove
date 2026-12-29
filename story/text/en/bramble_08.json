@@ -1,0 +1,215 @@
+{
+ "bramble_08.letter": [
+  {
+   "who": "Nerine",
+   "face": "joy",
+   "text": "Post for Turnip Manor! Sealed wax, fresh from Frostbloom Chalet — oh! Wait, no, that's the Council pouch! Arabella, don't--",
+   "sting": "shock"
+  },
+  {
+   "who": "",
+   "text": "The wax seal is already broken in Arabella's fingers. Nerine freezes, pale, and backs out the door."
+  },
+  {
+   "stage": "exit",
+   "who": "Nerine",
+   "side": "right"
+  },
+  {
+   "who": "Letter",
+   "text": "Warden's Report, Frostbloom Post. Clause 1: Underkeep gate remains intact. Subject shows no sign of seeking passage home."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 2: Subject continues tending crops with absurd ferocity. Neighbours are no longer alarmed by her horns."
+  },
+  {
+   "who": "Letter",
+   "text": "Clause 3: Subject stayed three days to nurse a cold she did not cause. The Council's assessment of her empathy was... incomplete."
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "'The subject.' Warden's Report. Every cup of tea... every single day since I arrived.",
+   "pose": "anger",
+   "emote": "broken-heart"
+  }
+ ],
+ "bramble_08.descent": [
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "(A warden. She never wanted a neighbour. She was assigned to watch the cage.)",
+   "pose": "anger"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "(Down through the Frost Cavern. Past the wolves. Right down her neat little private stair.)"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "(Of course. Nobody sits in the cold with a demon for free. There is always a ledger.)",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "(Open the portcullis. Let us see what she has been guarding.)",
+   "pose": "resolve"
+  }
+ ],
+ "bramble_08.gate": [
+  {
+   "who": "",
+   "text": "Deep below the cavern, black iron doors loom in ancient masonry. Frost cracks along the threshold.",
+   "sting": "mystery"
+  },
+  {
+   "who": "",
+   "text": "Low voices rise through the seams of the stone: 'My queen... come home, my queen...'"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "The gate. The very door the Council threw me through. It has been under her house this whole time.",
+   "pose": "surprise"
+  },
+  {
+   "who": "",
+   "text": "The whispers press closer against the iron: 'The throne waits, my queen. Break the frost.'"
+  }
+ ],
+ "bramble_08.truth": [
+  {
+   "who": "",
+   "text": "Bramble stands before the sealed doors, crystal staff lowered, an unsealed envelope in her other hand.",
+   "sting": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "Nerine told me. You found the report.",
+   "pose": "sad"
+  },
+  {
+   "who": "Arabella",
+   "face": "anger",
+   "text": "All those pots of tea. Was any of it you? Or was all of it the report?",
+   "pose": "anger",
+   "emote": "broken-heart"
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "At first, the report. The Council put me here to guard the gate and watch the prisoner. Wardens keep no friends."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "So I was a file number. A winter chore you kept polite so I wouldn't kick the door down.",
+   "pose": "sad"
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "No. Not for a long time."
+  },
+  {
+   "who": "",
+   "text": "Bramble holds out the unsealed letter, its ink dry and creased from being folded and unfolded."
+  },
+  {
+   "who": "Bramble",
+   "face": "sadness",
+   "text": "Read the last one. 'She is my friend. Find another warden.' I couldn't send it. Then I'd have had no reason to be near you.",
+   "emote": "tear"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "...You wrote that, and kept it in your pocket."
+  },
+  {
+   "who": "Bramble",
+   "face": "worry",
+   "text": "I was a coward, Arabella. I didn't know how to stay without an assignment."
+  },
+  {
+   "who": "",
+   "text": "Arabella reads the single sheet once, folds it carefully along its crease, and lays it on a stone ledge."
+  },
+  {
+   "who": "",
+   "text": "Without another word, she turns her back on the gate hall and walks up the long stair alone."
+  },
+  {
+   "stage": "exit",
+   "who": "Arabella",
+   "side": "left"
+  }
+ ],
+ "bramble_08.away": [
+  [
+   {
+    "who": "Bramble",
+    "face": "sadness",
+    "text": "I know what I owe you, Arabella. Until we settle the gate, I cannot pretend nothing broke."
+   },
+   {
+    "who": "Arabella",
+    "face": "grim",
+    "text": "...Fine. Keep your distance until I decide what comes next."
+   }
+  ],
+  [
+   {
+    "who": "Bramble",
+    "face": "neutral",
+    "text": "The tea table is still open if you want silence. I will not walk at your back while you doubt me."
+   },
+   {
+    "who": "Arabella",
+    "face": "sadness",
+    "text": "I am not asking you to walk with me yet. Stay by your post."
+   }
+  ]
+ ],
+ "bramble_08.before": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "The tea is hot. Sit, if you like, though keep quiet — I have a long report to finish before Nerine's round."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Always scribbling reports on a frost orchard. Fine — pour my cup and keep your ink away from the tray."
+  }
+ ],
+ "bramble_08.reward": [
+  {
+   "who": "",
+   "text": "Bramble climbs the warden's stair alone. Until the gate is settled, she will not walk at Arabella's side."
+  }
+ ],
+ "bramble_08.goal_stair": [
+  {
+   "who": "",
+   "text": "Descend the warden's stair behind the Frost Cavern's crystal shrine to confront Bramble at the gate — alone."
+  }
+ ],
+ "bramble_08.note_early": [
+  {
+   "who": "",
+   "text": "Nothing to do here yet. Something will come to the Manor door in the morning."
+  }
+ ],
+ "bramble_08.done": [
+  {
+   "who": "",
+   "text": "Bramble climbs the stair alone and will not walk beside Arabella until the gate is settled. Wait a week."
+  }
+ ]
+}

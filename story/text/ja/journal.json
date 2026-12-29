@@ -1,0 +1,178 @@
+{
+ "journal.road": [
+  {
+   "who": "",
+   "text": "カブ屋敷に着く。"
+  },
+  {
+   "who": "",
+   "text": "最初の収穫を取り入れる。"
+  },
+  {
+   "who": "",
+   "text": "古い樫の木の下の根の道を下り、木を腐らせているものを片づける。"
+  },
+  {
+   "who": "",
+   "text": "沈みの洞窟の水門を開ける。"
+  },
+  {
+   "who": "",
+   "text": "霜の洞窟の底にたどり着く。"
+  },
+  {
+   "who": "",
+   "text": "三つすべての底に立つ。"
+  },
+  {
+   "who": "",
+   "text": "地下城を抜けて下りる道を見つける。"
+  },
+  {
+   "who": "",
+   "text": "門の間にたどり着く。"
+  },
+  {
+   "who": "",
+   "text": "召喚に応じる。"
+  },
+  {
+   "who": "",
+   "text": "女帝の影と向き合う。"
+  }
+ ],
+ "journal.between": [
+  {
+   "who": "",
+   "text": "本当の友の作り方を学ぶ。"
+  }
+ ],
+ "journal.together_titles": [
+  {
+   "who": "",
+   "text": "初めての収穫祭"
+  },
+  {
+   "who": "",
+   "text": "長い食卓"
+  },
+  {
+   "who": "",
+   "text": "召喚状"
+  }
+ ],
+ "journal.served": [
+  {
+   "who": "",
+   "text": "刑期は満了した。"
+  }
+ ],
+ "journal.served_text": [
+  {
+   "who": "",
+   "text": "彼女は収穫のために残る。"
+  }
+ ],
+ "journal.now": [
+  {
+   "who": "",
+   "text": "現在：{goal}"
+  }
+ ],
+ "journal.all_five": [
+  {
+   "who": "",
+   "text": "五人みんな"
+  }
+ ],
+ "journal.all_five_later": [
+  {
+   "who": "",
+   "text": "五人そろって  ·  これから"
+  }
+ ],
+ "journal.card_not_met": [
+  {
+   "who": "",
+   "text": "まだ出会っていない。"
+  }
+ ],
+ "journal.card_season": [
+  {
+   "who": "",
+   "text": "{season}待ち。"
+  }
+ ],
+ "journal.card_under_way": [
+  {
+   "who": "",
+   "text": "進行中。"
+  }
+ ],
+ "journal.card_ready": [
+  {
+   "who": "",
+   "text": "準備完了：話しかけよう。"
+  }
+ ],
+ "journal.card_soon": [
+  {
+   "who": "",
+   "text": "何か考え事があるようだ。もうすぐ話してくれるはず。"
+  }
+ ],
+ "journal.card_time": [
+  {
+   "who": "",
+   "text": "まだ時間が必要：毎日話し、一緒に歩き、お弁当を分け、喜ぶ贈り物を届けよう。"
+  }
+ ],
+ "journal.line_all": [
+  {
+   "who": "",
+   "text": "全十話"
+  }
+ ],
+ "journal.line_not_met": [
+  {
+   "who": "",
+   "text": "まだ出会っていない"
+  }
+ ],
+ "journal.line_season": [
+  {
+   "who": "",
+   "text": "{season}待ち"
+  }
+ ],
+ "journal.line_under_way": [
+  {
+   "who": "",
+   "text": "進行中"
+  }
+ ],
+ "journal.line_ready": [
+  {
+   "who": "",
+   "text": "準備完了"
+  }
+ ],
+ "journal.line_time": [
+  {
+   "who": "",
+   "text": "時間が必要"
+  }
+ ],
+ "journal.first_harvest": [
+  {
+   "who": "",
+   "text": "初収穫"
+  }
+ ],
+ "journal.first_canal": [
+  {
+   "who": "",
+   "text": "最初の水路"
+  }
+ ]
+}

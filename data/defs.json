@@ -1,0 +1,2208 @@
+{
+ "TW": 128,
+ "TH": 96,
+ "M": {
+  "meadow": 0,
+  "clover": 1,
+  "straw": 2,
+  "loam": 3,
+  "tilled": 4,
+  "watered": 5,
+  "path": 6,
+  "stone": 7,
+  "pond": 8,
+  "canalBed": 9,
+  "canal": 10,
+  "creek": 11,
+  "marsh": 12,
+  "canalIce": 13,
+  "snow": 14,
+  "frost": 15,
+  "terrace": 16,
+  "wall": 17,
+  "boards": 18,
+  "kitchen": 19,
+  "forgeFloor": 20,
+  "marble": 21,
+  "rug": 22,
+  "canalStale": 23
+ },
+ "GROUND_NAMES": [
+  "meadow",
+  "clover",
+  "straw",
+  "loam",
+  "tilled",
+  "watered",
+  "path",
+  "stone",
+  "pond",
+  "canal-bed",
+  "canal",
+  "creek",
+  "marsh",
+  "canal-ice",
+  "snow",
+  "frosted-grass",
+  "terrace",
+  "retaining-wall",
+  "boards",
+  "kitchen",
+  "forge-floor",
+  "marble",
+  "rug",
+  "canal-stale"
+ ],
+ "GROUND_SHEETS": [
+  {
+   "key": "ground",
+   "materials": [
+    "meadow",
+    "clover",
+    "straw",
+    "loam",
+    "tilled",
+    "watered",
+    "path",
+    "stone",
+    "pond"
+   ]
+  },
+  {
+   "key": "gs-water-ground",
+   "materials": [
+    "canal-bed",
+    "canal",
+    "creek",
+    "marsh",
+    "canal-ice",
+    "canal-stale"
+   ]
+  },
+  {
+   "key": "gs-farm-ground",
+   "materials": [
+    "snow",
+    "frosted-grass",
+    "terrace",
+    "retaining-wall"
+   ]
+  },
+  {
+   "key": "gs-indoor-ground",
+   "materials": [
+    "boards",
+    "kitchen",
+    "forge-floor",
+    "marble",
+    "rug"
+   ]
+  }
+ ],
+ "CROPS": {
+  "golden-glow-turnip": {
+   "id": "golden-glow-turnip",
+   "name": "Golden Glow Turnip",
+   "days": 4,
+   "sell": 30,
+   "seed": 10,
+   "thirst": 2,
+   "seasons": "Spring Summer Autumn"
+  },
+  "firepepper": {
+   "id": "firepepper",
+   "name": "Firepepper",
+   "days": 6,
+   "sell": 55,
+   "seed": 20,
+   "thirst": 1,
+   "seasons": "Summer"
+  },
+  "frost-carrot": {
+   "id": "frost-carrot",
+   "name": "Frost Carrot",
+   "days": 5,
+   "sell": 40,
+   "seed": 15,
+   "thirst": 2,
+   "seasons": "Autumn Winter",
+   "hardy": true
+  },
+  "moon-cabbage": {
+   "id": "moon-cabbage",
+   "name": "Moon Cabbage",
+   "days": 6,
+   "sell": 60,
+   "seed": 20,
+   "thirst": 3,
+   "seasons": "Spring Autumn",
+   "night": true
+  },
+  "sunwheel-squash": {
+   "id": "sunwheel-squash",
+   "name": "Sunwheel Squash",
+   "days": 8,
+   "sell": 95,
+   "seed": 30,
+   "thirst": 2,
+   "seasons": "Summer Autumn"
+  },
+  "heart-beet": {
+   "id": "heart-beet",
+   "name": "Heart Beet",
+   "days": 5,
+   "sell": 45,
+   "seed": 15,
+   "thirst": 2,
+   "seasons": "Spring Summer"
+  },
+  "star-corn": {
+   "id": "star-corn",
+   "name": "Star Corn",
+   "days": 7,
+   "sell": 80,
+   "seed": 25,
+   "thirst": 2,
+   "seasons": "Summer Autumn"
+  },
+  "nightbell-aubergine": {
+   "id": "nightbell-aubergine",
+   "name": "Nightbell Aubergine",
+   "days": 7,
+   "sell": 75,
+   "seed": 25,
+   "thirst": 2,
+   "seasons": "Autumn"
+  },
+  "copper-onion": {
+   "id": "copper-onion",
+   "name": "Copper Onion",
+   "days": 4,
+   "sell": 28,
+   "seed": 10,
+   "thirst": 1,
+   "seasons": "Spring Summer Autumn Winter"
+  },
+  "pearl-peas": {
+   "id": "pearl-peas",
+   "name": "Pearl Peas",
+   "days": 5,
+   "sell": 42,
+   "seed": 15,
+   "thirst": 3,
+   "seasons": "Spring"
+  },
+  "sunberry": {
+   "id": "sunberry",
+   "name": "Sunberry",
+   "days": 5,
+   "sell": 50,
+   "seed": 18,
+   "thirst": 2,
+   "seasons": "Spring Summer"
+  },
+  "frostbloom": {
+   "id": "frostbloom",
+   "name": "Frostbloom",
+   "days": 6,
+   "sell": 70,
+   "seed": 25,
+   "thirst": 2,
+   "seasons": "Winter",
+   "hardy": true
+  },
+  "dandelion": {
+   "id": "dandelion",
+   "name": "Dandelion",
+   "days": 3,
+   "sell": 12,
+   "seed": 4,
+   "thirst": 1,
+   "seasons": "Spring Summer Autumn Winter"
+  },
+  "arabellas-scowl": {
+   "id": "arabellas-scowl",
+   "name": "Arabella's Scowl",
+   "days": 5,
+   "sell": 110,
+   "seed": 0,
+   "thirst": 2,
+   "seasons": "Spring Summer Autumn"
+  },
+  "midwinter-bloom": {
+   "id": "midwinter-bloom",
+   "name": "Midwinter Bloom",
+   "days": 8,
+   "sell": 220,
+   "seed": 0,
+   "thirst": 2,
+   "seasons": "Winter",
+   "hardy": true
+  }
+ },
+ "PUMPS": {
+  "lever-pump": {
+   "id": "lever-pump",
+   "name": "Lever Pump",
+   "reach": 6,
+   "lift": 0,
+   "needs": "hand",
+   "cost": 80,
+   "text": "6 pipes, level ground, worked by hand each morning"
+  },
+  "frog-pump": {
+   "id": "frog-pump",
+   "name": "Frog Pump",
+   "reach": 10,
+   "lift": 0,
+   "cost": 200,
+   "text": "10 pipes, level ground, runs by itself"
+  },
+  "windmill-pump": {
+   "id": "windmill-pump",
+   "name": "Windmill Pump",
+   "reach": 16,
+   "lift": 1,
+   "needs": "wind",
+   "cost": 450,
+   "text": "16 pipes, lifts one terrace, stops on still days"
+  },
+  "waterwheel-pump": {
+   "id": "waterwheel-pump",
+   "name": "Waterwheel Pump",
+   "reach": 24,
+   "lift": 1,
+   "needs": "creek",
+   "cost": 600,
+   "text": "24 pipes, lifts one terrace, must stand on the creek"
+  },
+  "steam-pump": {
+   "id": "steam-pump",
+   "name": "Steam Pump",
+   "reach": 30,
+   "lift": 2,
+   "needs": "fuel",
+   "cost": 900,
+   "text": "30 pipes, lifts two terraces, burns one Wood each morning",
+   "gate": "ember_05"
+  },
+  "turbine-pump": {
+   "id": "turbine-pump",
+   "name": "Turbine Pump",
+   "reach": 40,
+   "lift": 2,
+   "needs": "flow",
+   "cost": 1400,
+   "text": "40 pipes, lifts two terraces, must stand beside a flowing canal",
+   "gate": "ember_05"
+  },
+  "moon-pump": {
+   "id": "moon-pump",
+   "name": "Moon Pump",
+   "reach": 999,
+   "lift": 2,
+   "cost": 3000,
+   "text": "no limit on pipes, lifts two terraces, fills every reservoir overnight",
+   "gate": "ember_09"
+  }
+ },
+ "FITTINGS": [
+  [
+   "sluice",
+   1,
+   30,
+   "a gate on a canal: shut it to send the water down the other branch"
+  ],
+  [
+   "footbridge",
+   1,
+   160,
+   "one bridge over two tiles of water: the creek, or a canal dug two wide"
+  ],
+  [
+   "reservoir",
+   1,
+   250,
+   "fills on a rainy day; for three dry days after it waters the eight beds round it, and adds 30 beds to any canal, pond or pipe it stands beside"
+  ],
+  [
+   "sluice-valve",
+   1,
+   60,
+   "a tap on a pipe",
+   "ember_02"
+  ],
+  [
+   "flywheel-pump",
+   1,
+   500,
+   "beside a windmill or steam pump: keeps it turning through one idle day",
+   "ember_05"
+  ],
+  [
+   "triple-filter",
+   1,
+   700,
+   "set in a canal: the water is clean from there on, and beds it reaches give a second crop now and then",
+   "ember_05"
+  ]
+ ],
+ "TOOLS": [
+  {
+   "id": "sickle",
+   "name": "Sickle",
+   "kind": "tool",
+   "short": "Sickle",
+   "icon": "st-tools-sickle-copper"
+  },
+  {
+   "id": "hoe",
+   "name": "Hoe",
+   "kind": "tool",
+   "short": "Hoe",
+   "icon": "st-tools-hoe"
+  },
+  {
+   "id": "can",
+   "name": "Watering can",
+   "kind": "tool",
+   "short": "Can",
+   "icon": "obj-watering-can"
+  },
+  {
+   "id": "shovel",
+   "name": "Canal shovel",
+   "kind": "tool",
+   "short": "Shovel",
+   "icon": "st-tools-canal-shovel"
+  },
+  {
+   "id": "pick",
+   "name": "Pickaxe",
+   "kind": "tool",
+   "short": "Pick",
+   "icon": "st-tools-pickaxe"
+  }
+ ],
+ "PROPS": {
+  "tuft": {
+   "tex": "prop-tuft",
+   "size": 75.52,
+   "block": false,
+   "cut": "sickle",
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "daisies": {
+   "tex": "prop-daisies",
+   "size": 94.72,
+   "block": false,
+   "cut": "sickle",
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "dandelions": {
+   "tex": "prop-dandelions",
+   "size": 96,
+   "block": false,
+   "cut": "sickle",
+   "drop": "dandelion",
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "thistle": {
+   "tex": "prop-thistle",
+   "size": 102.4,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "sprout": {
+   "tex": "prop-sprout",
+   "size": 58.88,
+   "block": false,
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "leaves": {
+   "tex": "prop-leaves",
+   "size": 97.28,
+   "block": false,
+   "cut": "sickle",
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "turnip": {
+   "tex": "prop-turnip",
+   "size": 117.76,
+   "block": false,
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "peppers": {
+   "tex": "prop-peppers",
+   "size": 125.44,
+   "block": false,
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "pebbles": {
+   "tex": "prop-pebbles",
+   "size": 74.24,
+   "block": false,
+   "cut": "sickle",
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "boulder": {
+   "tex": "prop-boulder",
+   "size": 126.72,
+   "block": true,
+   "cut": "pick",
+   "drop": "stone",
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "stump": {
+   "tex": "prop-stump",
+   "size": 113.92,
+   "block": true,
+   "cut": "pick",
+   "drop": "wood",
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "mushrooms": {
+   "tex": "prop-mushrooms",
+   "size": 93.44,
+   "block": false,
+   "cut": "sickle",
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "lily": {
+   "tex": "prop-lily",
+   "size": 102.4,
+   "block": false,
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "reeds": {
+   "tex": "prop-reeds",
+   "size": 126.72,
+   "block": false,
+   "cut": "sickle",
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "bucket": {
+   "tex": "prop-bucket",
+   "size": 96,
+   "block": true,
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "basket": {
+   "tex": "prop-basket",
+   "size": 102.4,
+   "block": true,
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "oak": {
+   "tex": "obj-oak",
+   "size": 400.8727272727273,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "cherry-blossom": {
+   "tex": "obj-cherry-blossom",
+   "size": 363.7581395348837,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "spruce": {
+   "tex": "obj-spruce",
+   "size": 406.27532467532467,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "apple-tree": {
+   "tex": "obj-apple-tree",
+   "size": 326.9614035087719,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "hedge": {
+   "tex": "obj-hedge",
+   "size": 181.82243902439026,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "rose-arch": {
+   "tex": "obj-rose-arch",
+   "size": 312.25679012345677,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "fence": {
+   "tex": "obj-fence",
+   "size": 169.285549132948,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "garden-gate": {
+   "tex": "obj-garden-gate",
+   "size": 207.75953757225437,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "wishing-well": {
+   "tex": "obj-wishing-well",
+   "size": 283.52831168831165,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "mailbox": {
+   "tex": "obj-mailbox",
+   "size": 198.3749019607843,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "handcart": {
+   "tex": "obj-handcart",
+   "size": 221.39957894736844,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "beehive": {
+   "tex": "obj-beehive",
+   "size": 176.93164556962026,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "lamppost": {
+   "tex": "obj-lamppost",
+   "size": 239.616,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "fountain": {
+   "tex": "obj-fountain",
+   "size": 261.9914893617021,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "bench-end": {
+   "tex": "",
+   "size": 0,
+   "block": true
+  },
+  "bench": {
+   "tex": "obj-bench",
+   "size": 349.44,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "woodpile": {
+   "tex": "obj-woodpile",
+   "size": 169.14070588235296,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "scarecrow": {
+   "tex": "obj-scarecrow",
+   "size": 182.83951807228914,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "water-pump": {
+   "tex": "obj-water-pump",
+   "size": 189.06898550724637,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "barrel": {
+   "tex": "obj-barrel",
+   "size": 185.3819259259259,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "crate": {
+   "tex": "obj-crate",
+   "size": 163.70162162162163,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "flour-sack": {
+   "tex": "obj-flour-sack",
+   "size": 146.8910344827586,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "seed-shelf": {
+   "tex": "obj-seed-shelf",
+   "size": 206.72752941176472,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "market-stall": {
+   "tex": "obj-market-stall",
+   "size": 304.4765957446809,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "treasure-chest": {
+   "tex": "obj-treasure-chest",
+   "size": 184.44337349397588,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "bed": {
+   "tex": "obj-bed",
+   "size": 240.7319760479042,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "dining-table": {
+   "tex": "obj-dining-table",
+   "size": 204.0641916167665,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "chair": {
+   "tex": "obj-chair",
+   "size": 185.2104347826087,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "hearth": {
+   "tex": "obj-hearth",
+   "size": 242.78880829015546,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "wardrobe": {
+   "tex": "obj-wardrobe",
+   "size": 241.71789473684208,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "rug": {
+   "tex": "obj-rug",
+   "size": 314.3897872340426,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "anvil": {
+   "tex": "obj-anvil",
+   "size": 207.48358620689652,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "forge": {
+   "tex": "obj-forge",
+   "size": 272.7336585365854,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "workbench": {
+   "tex": "obj-workbench",
+   "size": 246.7955056179775,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "boiler": {
+   "tex": "obj-boiler",
+   "size": 338.69772151898735,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "telescope": {
+   "tex": "obj-telescope",
+   "size": 245.61577464788735,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "crystal": {
+   "tex": "obj-crystal",
+   "size": 195.24266666666668,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "armchair": {
+   "tex": "obj-armchair",
+   "size": 195.98222222222222,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "tea-table": {
+   "tex": "st-copperfall-tea-table",
+   "size": 256,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "bookcase": {
+   "tex": "obj-bookcase",
+   "size": 235.45034013605442,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "tall-clock": {
+   "tex": "obj-tall-clock",
+   "size": 260.0483720930232,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "mirror": {
+   "tex": "obj-mirror",
+   "size": 213.45103448275864,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "frost-lily": {
+   "tex": "obj-frost-lily",
+   "size": 138.1751898734177,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "pepper-rack": {
+   "tex": "obj-pepper-rack",
+   "size": 214.70967741935485,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "watering-can": {
+   "tex": "obj-watering-can",
+   "size": 120.59105882352942,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "seed-drill": {
+   "tex": "obj-seed-drill",
+   "size": 193.21417142857143,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "sunflowers": {
+   "tex": "obj-sunflowers",
+   "size": 166.63942446043166,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "moonmelon": {
+   "tex": "obj-moonmelon",
+   "size": 178.00930232558136,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "star-lantern": {
+   "tex": "obj-star-lantern",
+   "size": 176.09574803149604,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "groove-fifth-chair": {
+   "tex": "st-groove-farm-fifth-chair",
+   "size": 134.4,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "groove-kettle-warm": {
+   "tex": "st-groove-farm-kettle-warm",
+   "size": 134.4,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "groove-scowl-vase": {
+   "tex": "st-groove-farm-scowl-vase",
+   "size": 134.4,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "groove-midwinter-wreath": {
+   "tex": "st-groove-farm-midwinter-wreath",
+   "size": 134.4,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "groove-long-table-set": {
+   "tex": "st-groove-farm-long-table-set",
+   "size": 192,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "stall-food": {
+   "tex": "obj-market-stall",
+   "size": 304.4765957446809,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "stall-seeds": {
+   "tex": "st-copperfall-seed-wagon",
+   "size": 256,
+   "block": true,
+   "oy": 1,
+   "foot": 0.95
+  },
+  "tea-house": {
+   "tex": "st-copperfall-tea-house",
+   "size": 832,
+   "block": true,
+   "oy": 1,
+   "foot": 0.95
+  },
+  "stall-sweets": {
+   "tex": "st-copperfall-stall-sweets-1",
+   "size": 243.2,
+   "block": true,
+   "oy": 1,
+   "foot": 0.95
+  },
+  "stall-skewers": {
+   "tex": "st-copperfall-stall-skewers-1",
+   "size": 243.2,
+   "block": true,
+   "oy": 1,
+   "foot": 0.95
+  },
+  "stall-pies": {
+   "tex": "st-copperfall-stall-pies-1",
+   "size": 243.2,
+   "block": true,
+   "oy": 1,
+   "foot": 0.95
+  },
+  "tea-wall": {
+   "tex": "",
+   "size": 128,
+   "block": true
+  },
+  "vendor-grill": {
+   "tex": "",
+   "size": 128,
+   "block": true
+  },
+  "vendor-pies": {
+   "tex": "",
+   "size": 128,
+   "block": true
+  },
+  "vendor-sweets": {
+   "tex": "",
+   "size": 128,
+   "block": true
+  },
+  "ember-greenhouse": {
+   "tex": "st-farm-objects-2-cold-frame-wide",
+   "size": 371.2,
+   "block": true,
+   "oy": 0.953125,
+   "foot": 0.97,
+   "tall": 0.6666666666666666
+  },
+  "ember-glass": {
+   "tex": "",
+   "size": 128,
+   "block": true
+  },
+  "notice-pillar": {
+   "tex": "st-copperfall-notice-pillar",
+   "size": 153.6,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "cf-produce-crates": {
+   "tex": "st-copperfall-dressing-produce-crates",
+   "size": 160,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "cf-flower-cart": {
+   "tex": "st-copperfall-dressing-flower-cart",
+   "size": 160,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "cf-copper-pots": {
+   "tex": "st-copperfall-dressing-copper-pots",
+   "size": 160,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "cf-well": {
+   "tex": "st-copperfall-dressing-well",
+   "size": 160,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "cf-bench-market": {
+   "tex": "st-copperfall-dressing-bench-market",
+   "size": 160,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "cf-sacks": {
+   "tex": "st-copperfall-dressing-sacks",
+   "size": 160,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "cf-awning-post": {
+   "tex": "st-copperfall-dressing-awning-post",
+   "size": 160,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "cf-street-musician-stool": {
+   "tex": "st-copperfall-dressing-street-musician-stool",
+   "size": 160,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "cf-cat-barrel-1": {
+   "tex": "st-copperfall-dressing-cat-barrel-1",
+   "size": 160,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "road-sign": {
+   "tex": "st-farm-objects-2-field-sign",
+   "size": 153.6,
+   "block": true,
+   "oy": 1,
+   "foot": 0.9
+  },
+  "orchard-hedge": {
+   "tex": "obj-hedge",
+   "size": 181.82243902439026,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "orchard-gate": {
+   "tex": "obj-hedge",
+   "size": 181.82243902439026,
+   "block": true,
+   "oy": 0.9663461538461539,
+   "foot": 0.9
+  },
+  "hedge-thistle": {
+   "tex": "prop-thistle",
+   "size": 115.2,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.975,
+   "foot": 0.8
+  },
+  "sprinkler": {
+   "tex": "pump-sprinkler",
+   "size": 161.50683544303797,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.984375,
+   "foot": 0.58
+  },
+  "lever-pump": {
+   "tex": "pump-lever-pump",
+   "size": 196.54193548387096,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.984375,
+   "foot": 0.62
+  },
+  "frog-pump": {
+   "tex": "pump-frog-pump",
+   "size": 215.2987725631769,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.984375,
+   "foot": 0.62
+  },
+  "windmill-pump": {
+   "tex": "pump-windmill-pump",
+   "size": 261.4211764705882,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.984375,
+   "foot": 0.62
+  },
+  "waterwheel-pump": {
+   "tex": "pump-waterwheel-pump",
+   "size": 314.3441860465116,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.984375,
+   "foot": 0.62
+  },
+  "steam-pump": {
+   "tex": "pump-steam-pump",
+   "size": 372.84338576779027,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.984375,
+   "foot": 0.62
+  },
+  "turbine-pump": {
+   "tex": "pump-turbine-pump",
+   "size": 254.8622222222222,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.984375,
+   "foot": 0.62
+  },
+  "moon-pump": {
+   "tex": "pump-moon-pump",
+   "size": 213.9022222222222,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.984375,
+   "foot": 0.62
+  },
+  "reservoir": {
+   "tex": "pump-reservoir",
+   "size": 367.83298141263936,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.984375,
+   "foot": 0.9
+  },
+  "flywheel-pump": {
+   "tex": "pump-flywheel-pump",
+   "size": 274.55612121212124,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.984375,
+   "foot": 0.9
+  },
+  "triple-filter": {
+   "tex": "pump-triple-filter",
+   "size": 199.73752808988763,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.984375,
+   "foot": 0.9
+  },
+  "compost": {
+   "tex": "st-farm-objects-compost",
+   "size": 217.6,
+   "block": true,
+   "oy": 0.967391304347826,
+   "foot": 1
+  },
+  "brazier": {
+   "tex": "st-farm-objects-brazier",
+   "size": 192,
+   "block": true,
+   "cut": "hoe",
+   "oy": 0.967391304347826,
+   "foot": 1
+  },
+  "grotto-door": {
+   "tex": "st-world-objects-grotto",
+   "size": 537.6,
+   "block": true,
+   "oy": 0.9736842105263158,
+   "foot": 1
+  },
+  "frost-door": {
+   "tex": "st-world-objects-frost-cavern",
+   "size": 537.6,
+   "block": true,
+   "oy": 0.9736842105263158,
+   "foot": 1
+  },
+  "rootway": {
+   "tex": "st-farm-objects-stump",
+   "size": 422.4,
+   "block": true,
+   "oy": 0.967391304347826,
+   "foot": 1
+  }
+ },
+ "cropLook": {
+  "golden-glow-turnip": {
+   "sprout": {
+    "tex": "st-growth-a-golden-glow-turnip-sprout",
+    "size": 147.8,
+    "oy": 0.9659090909090909
+   },
+   "young": {
+    "tex": "st-growth-a-golden-glow-turnip-young",
+    "size": 183.0,
+    "oy": 0.9659090909090909
+   },
+   "ripe": {
+    "tex": "root-ripe-turnip",
+    "size": 265.8,
+    "oy": 0.9921875
+   }
+  },
+  "firepepper": {
+   "sprout": {
+    "tex": "st-growth-a-firepepper-sprout",
+    "size": 147.8,
+    "oy": 0.9659090909090909
+   },
+   "young": {
+    "tex": "st-growth-a-firepepper-young",
+    "size": 183.0,
+    "oy": 0.9659090909090909
+   },
+   "ripe": {
+    "tex": "plant-firepepper",
+    "size": 180.8,
+    "oy": 0.984375
+   }
+  },
+  "frost-carrot": {
+   "sprout": {
+    "tex": "st-growth-a-frost-carrot-sprout",
+    "size": 147.8,
+    "oy": 0.9659090909090909
+   },
+   "young": {
+    "tex": "st-growth-a-frost-carrot-young",
+    "size": 183.0,
+    "oy": 0.9659090909090909
+   },
+   "ripe": {
+    "tex": "plant-frost-carrot",
+    "size": 173.9,
+    "oy": 0.984375
+   }
+  },
+  "moon-cabbage": {
+   "sprout": {
+    "tex": "st-growth-a-moon-cabbage-sprout",
+    "size": 147.8,
+    "oy": 0.9659090909090909
+   },
+   "young": {
+    "tex": "st-growth-a-moon-cabbage-young",
+    "size": 183.0,
+    "oy": 0.9659090909090909
+   },
+   "ripe": {
+    "tex": "plant-moon-cabbage",
+    "size": 170.9,
+    "oy": 0.984375
+   }
+  },
+  "sunwheel-squash": {
+   "sprout": {
+    "tex": "st-growth-a-sunwheel-squash-sprout",
+    "size": 147.8,
+    "oy": 0.9659090909090909
+   },
+   "young": {
+    "tex": "st-growth-a-sunwheel-squash-young",
+    "size": 183.0,
+    "oy": 0.9659090909090909
+   },
+   "ripe": {
+    "tex": "plant-sunwheel-squash",
+    "size": 174.2,
+    "oy": 0.984375
+   }
+  },
+  "heart-beet": {
+   "sprout": {
+    "tex": "st-growth-b-heart-beet-sprout",
+    "size": 147.8,
+    "oy": 0.9651162790697675
+   },
+   "young": {
+    "tex": "st-growth-b-heart-beet-young",
+    "size": 183.0,
+    "oy": 0.9651162790697675
+   },
+   "ripe": {
+    "tex": "plant-heart-beet",
+    "size": 181.9,
+    "oy": 0.984375
+   }
+  },
+  "star-corn": {
+   "sprout": {
+    "tex": "st-growth-b-star-corn-sprout",
+    "size": 147.8,
+    "oy": 0.9651162790697675
+   },
+   "young": {
+    "tex": "st-growth-b-star-corn-young",
+    "size": 183.0,
+    "oy": 0.9651162790697675
+   },
+   "ripe": {
+    "tex": "plant-star-corn",
+    "size": 190.9,
+    "oy": 0.984375
+   }
+  },
+  "nightbell-aubergine": {
+   "sprout": {
+    "tex": "st-growth-b-nightbell-aubergine-sprout",
+    "size": 147.8,
+    "oy": 0.9651162790697675
+   },
+   "young": {
+    "tex": "st-growth-b-nightbell-aubergine-young",
+    "size": 183.0,
+    "oy": 0.9651162790697675
+   },
+   "ripe": {
+    "tex": "plant-nightbell-aubergine",
+    "size": 185.5,
+    "oy": 0.984375
+   }
+  },
+  "copper-onion": {
+   "sprout": {
+    "tex": "st-growth-b-copper-onion-sprout",
+    "size": 147.8,
+    "oy": 0.9651162790697675
+   },
+   "young": {
+    "tex": "st-growth-b-copper-onion-young",
+    "size": 183.0,
+    "oy": 0.9651162790697675
+   },
+   "ripe": {
+    "tex": "plant-copper-onion",
+    "size": 192.1,
+    "oy": 0.984375
+   }
+  },
+  "pearl-peas": {
+   "sprout": {
+    "tex": "st-growth-b-pearl-peas-sprout",
+    "size": 147.8,
+    "oy": 0.9651162790697675
+   },
+   "young": {
+    "tex": "st-growth-b-pearl-peas-young",
+    "size": 183.0,
+    "oy": 0.9651162790697675
+   },
+   "ripe": {
+    "tex": "plant-pearl-peas",
+    "size": 202.3,
+    "oy": 0.984375
+   }
+  },
+  "sunberry": {
+   "sprout": {
+    "tex": "st-growth-c-sunberry-sprout",
+    "size": 147.8,
+    "oy": 0.967391304347826
+   },
+   "young": {
+    "tex": "st-growth-c-sunberry-young",
+    "size": 183.0,
+    "oy": 0.967391304347826
+   },
+   "ripe": {
+    "tex": "st-crops-new-sunberry-plant",
+    "size": 192,
+    "oy": 0.9693877551020408
+   }
+  },
+  "frostbloom": {
+   "sprout": {
+    "tex": "st-growth-c-frostbloom-sprout",
+    "size": 147.8,
+    "oy": 0.967391304347826
+   },
+   "young": {
+    "tex": "st-growth-c-frostbloom-young",
+    "size": 183.0,
+    "oy": 0.967391304347826
+   },
+   "ripe": {
+    "tex": "st-crops-new-frostbloom-plant",
+    "size": 192,
+    "oy": 0.9693877551020408
+   }
+  },
+  "dandelion": {
+   "sprout": {
+    "tex": "st-growth-c-dandelion-sprout",
+    "size": 147.8,
+    "oy": 0.967391304347826
+   },
+   "young": {
+    "tex": "st-growth-c-dandelion-young",
+    "size": 183.0,
+    "oy": 0.967391304347826
+   },
+   "ripe": {
+    "tex": "st-crops-new-dandelion-plant",
+    "size": 192,
+    "oy": 0.9693877551020408
+   }
+  },
+  "arabellas-scowl": {
+   "sprout": {
+    "tex": "st-crops-fill-arabellas-scowl-sprout",
+    "size": 147.8,
+    "oy": 0.9716981132075472
+   },
+   "young": {
+    "tex": "st-crops-fill-arabellas-scowl-young",
+    "size": 183.0,
+    "oy": 0.9716981132075472
+   },
+   "ripe": {
+    "tex": "st-crops-new-arabellas-scowl-plant",
+    "size": 192,
+    "oy": 0.9693877551020408
+   }
+  },
+  "midwinter-bloom": {
+   "sprout": {
+    "tex": "st-growth-c-midwinter-bloom-sprout",
+    "size": 147.8,
+    "oy": 0.967391304347826
+   },
+   "young": {
+    "tex": "st-growth-c-midwinter-bloom-young",
+    "size": 183.0,
+    "oy": 0.967391304347826
+   },
+   "ripe": {
+    "tex": "st-crops-new-midwinter-bloom-plant",
+    "size": 192,
+    "oy": 0.9693877551020408
+   }
+  }
+ },
+ "items": {
+  "sickle": {
+   "id": "sickle",
+   "name": "Sickle",
+   "kind": "tool",
+   "short": "Sickle",
+   "icon": "st-tools-sickle-copper"
+  },
+  "hoe": {
+   "id": "hoe",
+   "name": "Hoe",
+   "kind": "tool",
+   "short": "Hoe",
+   "icon": "st-tools-hoe"
+  },
+  "can": {
+   "id": "can",
+   "name": "Watering can",
+   "kind": "tool",
+   "short": "Can",
+   "icon": "obj-watering-can"
+  },
+  "shovel": {
+   "id": "shovel",
+   "name": "Canal shovel",
+   "kind": "tool",
+   "short": "Shovel",
+   "icon": "st-tools-canal-shovel"
+  },
+  "pick": {
+   "id": "pick",
+   "name": "Pickaxe",
+   "kind": "tool",
+   "short": "Pick",
+   "icon": "st-tools-pickaxe"
+  },
+  "golden-glow-turnip": {
+   "id": "golden-glow-turnip",
+   "name": "Golden Glow Turnip",
+   "kind": "crop",
+   "icon": "icon-golden-glow-turnip",
+   "short": "Eat"
+  },
+  "firepepper": {
+   "id": "firepepper",
+   "name": "Firepepper",
+   "kind": "crop",
+   "icon": "icon-firepepper",
+   "short": "Eat"
+  },
+  "frost-carrot": {
+   "id": "frost-carrot",
+   "name": "Frost Carrot",
+   "kind": "crop",
+   "icon": "icon-frost-carrot",
+   "short": "Eat"
+  },
+  "moon-cabbage": {
+   "id": "moon-cabbage",
+   "name": "Moon Cabbage",
+   "kind": "crop",
+   "icon": "icon-moon-cabbage",
+   "short": "Eat"
+  },
+  "sunwheel-squash": {
+   "id": "sunwheel-squash",
+   "name": "Sunwheel Squash",
+   "kind": "crop",
+   "icon": "icon-sunwheel-squash",
+   "short": "Eat"
+  },
+  "heart-beet": {
+   "id": "heart-beet",
+   "name": "Heart Beet",
+   "kind": "crop",
+   "icon": "icon-heart-beet",
+   "short": "Eat"
+  },
+  "star-corn": {
+   "id": "star-corn",
+   "name": "Star Corn",
+   "kind": "crop",
+   "icon": "icon-star-corn",
+   "short": "Eat"
+  },
+  "nightbell-aubergine": {
+   "id": "nightbell-aubergine",
+   "name": "Nightbell Aubergine",
+   "kind": "crop",
+   "icon": "icon-nightbell-aubergine",
+   "short": "Eat"
+  },
+  "copper-onion": {
+   "id": "copper-onion",
+   "name": "Copper Onion",
+   "kind": "crop",
+   "icon": "icon-copper-onion",
+   "short": "Eat"
+  },
+  "pearl-peas": {
+   "id": "pearl-peas",
+   "name": "Pearl Peas",
+   "kind": "crop",
+   "icon": "icon-pearl-peas",
+   "short": "Eat"
+  },
+  "sunberry": {
+   "id": "sunberry",
+   "name": "Sunberry",
+   "kind": "crop",
+   "icon": "st-crops-new-sunberry-harvest",
+   "short": "Eat"
+  },
+  "frostbloom": {
+   "id": "frostbloom",
+   "name": "Frostbloom",
+   "kind": "crop",
+   "icon": "st-crops-new-frostbloom-harvest",
+   "short": "Eat"
+  },
+  "dandelion": {
+   "id": "dandelion",
+   "name": "Dandelion",
+   "kind": "crop",
+   "icon": "st-crops-new-dandelion-harvest",
+   "short": "Eat"
+  },
+  "arabellas-scowl": {
+   "id": "arabellas-scowl",
+   "name": "Arabella's Scowl",
+   "kind": "crop",
+   "icon": "st-crops-new-arabellas-scowl-harvest",
+   "short": "Eat"
+  },
+  "midwinter-bloom": {
+   "id": "midwinter-bloom",
+   "name": "Midwinter Bloom",
+   "kind": "crop",
+   "icon": "st-crops-new-midwinter-bloom-harvest",
+   "short": "Eat"
+  },
+  "seed-golden-glow-turnip": {
+   "id": "seed-golden-glow-turnip",
+   "name": "Golden Glow Turnip seeds",
+   "kind": "seed",
+   "icon": "icon-golden-glow-turnip",
+   "short": "Seeds"
+  },
+  "seed-firepepper": {
+   "id": "seed-firepepper",
+   "name": "Firepepper seeds",
+   "kind": "seed",
+   "icon": "icon-firepepper",
+   "short": "Seeds"
+  },
+  "seed-frost-carrot": {
+   "id": "seed-frost-carrot",
+   "name": "Frost Carrot seeds",
+   "kind": "seed",
+   "icon": "icon-frost-carrot",
+   "short": "Seeds"
+  },
+  "seed-moon-cabbage": {
+   "id": "seed-moon-cabbage",
+   "name": "Moon Cabbage seeds",
+   "kind": "seed",
+   "icon": "icon-moon-cabbage",
+   "short": "Seeds"
+  },
+  "seed-sunwheel-squash": {
+   "id": "seed-sunwheel-squash",
+   "name": "Sunwheel Squash seeds",
+   "kind": "seed",
+   "icon": "icon-sunwheel-squash",
+   "short": "Seeds"
+  },
+  "seed-heart-beet": {
+   "id": "seed-heart-beet",
+   "name": "Heart Beet seeds",
+   "kind": "seed",
+   "icon": "icon-heart-beet",
+   "short": "Seeds"
+  },
+  "seed-star-corn": {
+   "id": "seed-star-corn",
+   "name": "Star Corn seeds",
+   "kind": "seed",
+   "icon": "icon-star-corn",
+   "short": "Seeds"
+  },
+  "seed-nightbell-aubergine": {
+   "id": "seed-nightbell-aubergine",
+   "name": "Nightbell Aubergine seeds",
+   "kind": "seed",
+   "icon": "icon-nightbell-aubergine",
+   "short": "Seeds"
+  },
+  "seed-copper-onion": {
+   "id": "seed-copper-onion",
+   "name": "Copper Onion seeds",
+   "kind": "seed",
+   "icon": "icon-copper-onion",
+   "short": "Seeds"
+  },
+  "seed-pearl-peas": {
+   "id": "seed-pearl-peas",
+   "name": "Pearl Peas seeds",
+   "kind": "seed",
+   "icon": "icon-pearl-peas",
+   "short": "Seeds"
+  },
+  "seed-sunberry": {
+   "id": "seed-sunberry",
+   "name": "Sunberry seeds",
+   "kind": "seed",
+   "icon": "st-crops-new-sunberry-harvest",
+   "short": "Seeds"
+  },
+  "seed-frostbloom": {
+   "id": "seed-frostbloom",
+   "name": "Frostbloom seeds",
+   "kind": "seed",
+   "icon": "st-crops-new-frostbloom-harvest",
+   "short": "Seeds"
+  },
+  "seed-dandelion": {
+   "id": "seed-dandelion",
+   "name": "Dandelion seeds",
+   "kind": "seed",
+   "icon": "st-crops-new-dandelion-harvest",
+   "short": "Seeds"
+  },
+  "seed-arabellas-scowl": {
+   "id": "seed-arabellas-scowl",
+   "name": "Arabella's Scowl seeds",
+   "kind": "seed",
+   "icon": "st-crops-new-arabellas-scowl-harvest",
+   "short": "Seeds"
+  },
+  "seed-midwinter-bloom": {
+   "id": "seed-midwinter-bloom",
+   "name": "Midwinter Bloom seeds",
+   "kind": "seed",
+   "icon": "st-crops-new-midwinter-bloom-harvest",
+   "short": "Seeds"
+  },
+  "lever-pump": {
+   "id": "lever-pump",
+   "name": "Lever Pump",
+   "kind": "place",
+   "icon": "pump-lever-pump",
+   "short": "Place"
+  },
+  "frog-pump": {
+   "id": "frog-pump",
+   "name": "Frog Pump",
+   "kind": "place",
+   "icon": "pump-frog-pump",
+   "short": "Place"
+  },
+  "windmill-pump": {
+   "id": "windmill-pump",
+   "name": "Windmill Pump",
+   "kind": "place",
+   "icon": "pump-windmill-pump",
+   "short": "Place"
+  },
+  "waterwheel-pump": {
+   "id": "waterwheel-pump",
+   "name": "Waterwheel Pump",
+   "kind": "place",
+   "icon": "pump-waterwheel-pump",
+   "short": "Place"
+  },
+  "steam-pump": {
+   "id": "steam-pump",
+   "name": "Steam Pump",
+   "kind": "place",
+   "icon": "pump-steam-pump",
+   "short": "Place"
+  },
+  "turbine-pump": {
+   "id": "turbine-pump",
+   "name": "Turbine Pump",
+   "kind": "place",
+   "icon": "pump-turbine-pump",
+   "short": "Place"
+  },
+  "moon-pump": {
+   "id": "moon-pump",
+   "name": "Moon Pump",
+   "kind": "place",
+   "icon": "pump-moon-pump",
+   "short": "Place"
+  },
+  "honey": {
+   "id": "honey",
+   "name": "Honey",
+   "kind": "mat",
+   "icon": "st-drops-honey",
+   "short": ""
+  },
+  "wood": {
+   "id": "wood",
+   "name": "Wood",
+   "kind": "mat",
+   "icon": "st-drops-firewood",
+   "short": ""
+  },
+  "stone": {
+   "id": "stone",
+   "name": "Stone",
+   "kind": "mat",
+   "icon": "st-drops-stone",
+   "short": ""
+  },
+  "thistle": {
+   "id": "thistle",
+   "name": "Thistle",
+   "kind": "place",
+   "icon": "prop-thistle",
+   "short": "Plant"
+  },
+  "sprinkler": {
+   "id": "sprinkler",
+   "name": "Sprinkler",
+   "kind": "place",
+   "icon": "pump-sprinkler",
+   "short": "Place"
+  },
+  "fertiliser": {
+   "id": "fertiliser",
+   "name": "Slime compost",
+   "kind": "place",
+   "icon": "st-farm-objects-compost",
+   "short": "Feed"
+  },
+  "brazier": {
+   "id": "brazier",
+   "name": "Heat Brazier",
+   "kind": "place",
+   "icon": "st-farm-objects-brazier",
+   "short": "Place"
+  },
+  "pipe": {
+   "id": "pipe",
+   "name": "Copper pipe",
+   "kind": "place",
+   "icon": "st-drops-pipe-bundle",
+   "short": "Lay"
+  },
+  "sluice": {
+   "id": "sluice",
+   "name": "Sluice gate",
+   "kind": "place",
+   "icon": "st-pipes-sluice-closed",
+   "short": "Gate"
+  },
+  "footbridge": {
+   "id": "footbridge",
+   "name": "Footbridge",
+   "kind": "place",
+   "icon": "st-pipes-footbridge",
+   "short": "Bridge"
+  },
+  "sluice-valve": {
+   "id": "sluice-valve",
+   "name": "Sluice valve",
+   "kind": "place",
+   "icon": "pump-sluice-valve",
+   "short": "Valve"
+  },
+  "reservoir": {
+   "id": "reservoir",
+   "name": "Reservoir",
+   "kind": "place",
+   "icon": "pump-reservoir",
+   "short": "Place"
+  },
+  "flywheel-pump": {
+   "id": "flywheel-pump",
+   "name": "Flywheel",
+   "kind": "place",
+   "icon": "pump-flywheel-pump",
+   "short": "Place"
+  },
+  "triple-filter": {
+   "id": "triple-filter",
+   "name": "Triple filter",
+   "kind": "place",
+   "icon": "pump-triple-filter",
+   "short": "Place"
+  },
+  "frost-lily": {
+   "id": "frost-lily",
+   "name": "Frost Lily",
+   "kind": "mat",
+   "icon": "st-items-2-frost-lily",
+   "short": ""
+  }
+ },
+ "lookup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  0,
+  1,
+  2,
+  16,
+  4,
+  5,
+  6,
+  17,
+  8,
+  9,
+  10,
+  18,
+  12,
+  13,
+  14,
+  19,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  20,
+  21,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  22,
+  23,
+  0,
+  1,
+  2,
+  16,
+  4,
+  5,
+  20,
+  24,
+  8,
+  9,
+  10,
+  18,
+  12,
+  13,
+  22,
+  25,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  26,
+  27,
+  28,
+  29,
+  0,
+  1,
+  2,
+  16,
+  4,
+  5,
+  6,
+  17,
+  8,
+  9,
+  10,
+  18,
+  26,
+  27,
+  28,
+  30,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  20,
+  21,
+  8,
+  9,
+  10,
+  11,
+  26,
+  27,
+  31,
+  32,
+  0,
+  1,
+  2,
+  16,
+  4,
+  5,
+  20,
+  24,
+  8,
+  9,
+  10,
+  18,
+  26,
+  27,
+  31,
+  33,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  34,
+  10,
+  35,
+  12,
+  36,
+  14,
+  37,
+  0,
+  1,
+  2,
+  16,
+  4,
+  5,
+  6,
+  17,
+  8,
+  34,
+  10,
+  38,
+  12,
+  36,
+  14,
+  39,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  20,
+  21,
+  8,
+  34,
+  10,
+  35,
+  12,
+  36,
+  22,
+  40,
+  0,
+  1,
+  2,
+  16,
+  4,
+  5,
+  20,
+  24,
+  8,
+  34,
+  10,
+  38,
+  12,
+  36,
+  22,
+  41,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  34,
+  10,
+  35,
+  26,
+  42,
+  28,
+  43,
+  0,
+  1,
+  2,
+  16,
+  4,
+  5,
+  6,
+  17,
+  8,
+  34,
+  10,
+  38,
+  26,
+  42,
+  28,
+  44,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  20,
+  21,
+  8,
+  34,
+  10,
+  35,
+  26,
+  42,
+  31,
+  45,
+  0,
+  1,
+  2,
+  16,
+  4,
+  5,
+  20,
+  24,
+  8,
+  34,
+  10,
+  38,
+  26,
+  42,
+  31,
+  46
+ ],
+ "buildings": {
+  "arabella": {
+   "name": "Turnip Manor",
+   "width": 489,
+   "height": 471,
+   "pivot": [
+    271,
+    537
+   ],
+   "door": [
+    259,
+    536
+   ]
+  },
+  "ember": {
+   "name": "Copperwheel Forge",
+   "width": 524,
+   "height": 459,
+   "pivot": [
+    271,
+    537
+   ],
+   "door": [
+    233,
+    536
+   ]
+  },
+  "bramble": {
+   "name": "Frostbloom Chalet",
+   "width": 490,
+   "height": 523,
+   "pivot": [
+    271,
+    537
+   ],
+   "door": [
+    277,
+    536
+   ]
+  },
+  "lumi": {
+   "name": "Twilight Observatory",
+   "width": 516,
+   "height": 507,
+   "pivot": [
+    271,
+    537
+   ],
+   "door": [
+    277,
+    536
+   ]
+  },
+  "pip": {
+   "name": "Sunleaf Farm",
+   "width": 490,
+   "height": 495,
+   "pivot": [
+    271,
+    537
+   ],
+   "door": [
+    324,
+    536
+   ]
+  },
+  "barnaby": {
+   "name": "Moss & Key",
+   "width": 523,
+   "height": 492,
+   "pivot": [
+    271,
+    537
+   ],
+   "door": [
+    267,
+    536
+   ]
+  }
+ },
+ "pipes": {
+  "cell": [
+   368,
+   368
+  ],
+  "pivot": [
+   184,
+   356
+  ],
+  "labels": [
+   "straight",
+   "elbow",
+   "tee",
+   "cross",
+   "riser",
+   "outlet",
+   "tap",
+   "frozen-pipe",
+   "sluice-closed",
+   "sluice-open",
+   "spillway",
+   "footbridge"
+  ]
+ }
+}

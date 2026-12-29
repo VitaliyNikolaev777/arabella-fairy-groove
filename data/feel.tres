@@ -1,0 +1,438 @@
+[gd_resource type="Resource" script_class="FightFeel" load_steps=36 format=3]
+
+[ext_resource type="Script" path="res://feel/fight_feel.gd" id="1"]
+[ext_resource type="Script" path="res://feel/creature_feel.gd" id="2"]
+
+[sub_resource type="Resource" id="c_sprout_slime"]
+script = ExtResource("2")
+health = 6
+damage = 3
+speed = 110.0
+xp = 6
+element = "sprout"
+tell = 0.5
+weight = 0.5
+small = true
+style = "plain"
+
+[sub_resource type="Resource" id="c_spring_slime"]
+script = ExtResource("2")
+health = 8
+damage = 3
+speed = 130.0
+xp = 8
+element = "water"
+tell = 0.5
+weight = 0.6
+small = false
+style = "plain"
+
+[sub_resource type="Resource" id="c_cinder_slime"]
+script = ExtResource("2")
+health = 10
+damage = 5
+speed = 130.0
+xp = 12
+element = "fire"
+tell = 0.5
+weight = 0.7
+small = false
+style = "plain"
+
+[sub_resource type="Resource" id="c_redcap"]
+script = ExtResource("2")
+health = 14
+damage = 4
+speed = 90.0
+xp = 14
+element = "sprout"
+tell = 0.8
+weight = 1.1
+small = false
+style = "spores"
+
+[sub_resource type="Resource" id="c_chanterelle"]
+script = ExtResource("2")
+health = 12
+damage = 4
+speed = 120.0
+xp = 14
+element = "sprout"
+tell = 0.75
+weight = 1.0
+small = false
+style = "spores"
+
+[sub_resource type="Resource" id="c_nightcap"]
+script = ExtResource("2")
+health = 16
+damage = 6
+speed = 100.0
+xp = 18
+element = "none"
+tell = 0.7
+weight = 1.2
+small = false
+style = "spores"
+
+[sub_resource type="Resource" id="c_pond_crab"]
+script = ExtResource("2")
+health = 12
+damage = 4
+speed = 95.0
+xp = 14
+element = "water"
+tell = 0.5
+weight = 1.4
+small = false
+style = "circle"
+
+[sub_resource type="Resource" id="c_drip_bat"]
+script = ExtResource("2")
+health = 7
+damage = 3
+speed = 200.0
+xp = 12
+element = "water"
+tell = 0.5
+weight = 0.5
+small = false
+style = "curve"
+
+[sub_resource type="Resource" id="c_rime_wisp"]
+script = ExtResource("2")
+health = 10
+damage = 5
+speed = 120.0
+xp = 16
+element = "frost"
+tell = 0.5
+weight = 0.6
+small = false
+style = "curve"
+
+[sub_resource type="Resource" id="c_hollow_armour"]
+script = ExtResource("2")
+health = 40
+damage = 9
+speed = 80.0
+xp = 45
+element = "none"
+tell = 0.8
+weight = 3.0
+small = false
+style = "sweep"
+
+[sub_resource type="Resource" id="c_gargoyle"]
+script = ExtResource("2")
+health = 34
+damage = 10
+speed = 150.0
+xp = 45
+element = "none"
+tell = 0.6
+weight = 2.4
+small = false
+style = "line"
+
+[sub_resource type="Resource" id="c_shadow_imp"]
+script = ExtResource("2")
+health = 9
+damage = 5
+speed = 260.0
+xp = 16
+element = "none"
+tell = 0.3
+weight = 0.7
+small = false
+style = "dash"
+
+[sub_resource type="Resource" id="c_brass_automaton"]
+script = ExtResource("2")
+health = 30
+damage = 8
+speed = 120.0
+xp = 36
+element = "fire"
+tell = 0.75
+weight = 2.6
+small = false
+style = "sweep"
+
+[sub_resource type="Resource" id="c_gear_drone"]
+script = ExtResource("2")
+health = 10
+damage = 5
+speed = 230.0
+xp = 18
+element = "fire"
+tell = 0.5
+weight = 0.8
+small = false
+style = "line"
+
+[sub_resource type="Resource" id="c_scrap_crawler"]
+script = ExtResource("2")
+health = 16
+damage = 6
+speed = 150.0
+xp = 22
+element = "fire"
+tell = 0.5
+weight = 1.1
+small = false
+style = "dash"
+
+[sub_resource type="Resource" id="c_blightcap"]
+script = ExtResource("2")
+health = 110
+damage = 6
+speed = 85.0
+xp = 160
+element = "sprout"
+tell = 0.5
+weight = 9.0
+small = false
+style = "plain"
+
+[sub_resource type="Resource" id="c_unfinished_99"]
+script = ExtResource("2")
+health = 170
+damage = 8
+speed = 95.0
+xp = 260
+element = "fire"
+tell = 0.5
+weight = 9.0
+small = false
+style = "plain"
+
+[sub_resource type="Resource" id="c_hollow_wick"]
+script = ExtResource("2")
+health = 150
+damage = 7
+speed = 110.0
+xp = 260
+element = "none"
+tell = 0.5
+weight = 9.0
+small = false
+style = "plain"
+
+[sub_resource type="Resource" id="c_empress_shadow"]
+script = ExtResource("2")
+health = 350
+damage = 8
+speed = 120.0
+xp = 600
+element = "none"
+tell = 0.5
+weight = 9.0
+small = false
+style = "plain"
+
+[sub_resource type="Resource" id="c_root_grub"]
+script = ExtResource("2")
+health = 9
+damage = 4
+speed = 150.0
+xp = 10
+element = "sprout"
+tell = 0.7
+weight = 0.5
+small = true
+style = "plain"
+
+[sub_resource type="Resource" id="c_drip_jelly"]
+script = ExtResource("2")
+health = 13
+damage = 4
+speed = 105.0
+xp = 14
+element = "water"
+tell = 0.5
+weight = 0.8
+small = false
+style = "plain"
+
+[sub_resource type="Resource" id="c_rime_hare"]
+script = ExtResource("2")
+health = 11
+damage = 5
+speed = 250.0
+xp = 18
+element = "frost"
+tell = 0.35
+weight = 0.6
+small = false
+style = "dash"
+
+[sub_resource type="Resource" id="c_spanner_imp"]
+script = ExtResource("2")
+health = 12
+damage = 5
+speed = 215.0
+xp = 20
+element = "fire"
+tell = 0.4
+weight = 0.8
+small = false
+style = "dash"
+
+[sub_resource type="Resource" id="c_ash_moth"]
+script = ExtResource("2")
+health = 8
+damage = 4
+speed = 225.0
+xp = 14
+element = "fire"
+tell = 0.4
+weight = 0.5
+small = false
+style = "curve"
+
+[sub_resource type="Resource" id="c_drowned_candle"]
+script = ExtResource("2")
+health = 12
+damage = 5
+speed = 115.0
+xp = 16
+element = "water"
+tell = 0.5
+weight = 1.0
+small = false
+style = "plain"
+
+[sub_resource type="Resource" id="c_hollow_page"]
+script = ExtResource("2")
+health = 22
+damage = 7
+speed = 135.0
+xp = 30
+element = "none"
+tell = 0.65
+weight = 1.7
+small = false
+style = "sweep"
+
+[sub_resource type="Resource" id="c_elite_sprout_slime"]
+script = ExtResource("2")
+health = 34
+damage = 6
+speed = 135.0
+xp = 60
+element = "sprout"
+tell = 0.5
+weight = 1.6
+small = false
+style = "plain"
+
+[sub_resource type="Resource" id="c_elite_redcap"]
+script = ExtResource("2")
+health = 48
+damage = 7
+speed = 110.0
+xp = 80
+element = "sprout"
+tell = 0.65
+weight = 2.0
+small = false
+style = "spores"
+
+[sub_resource type="Resource" id="c_elite_frost_wolf"]
+script = ExtResource("2")
+health = 58
+damage = 9
+speed = 225.0
+xp = 110
+element = "frost"
+tell = 0.5
+weight = 2.0
+small = false
+style = "circle"
+
+[sub_resource type="Resource" id="c_elite_gear_drone"]
+script = ExtResource("2")
+health = 40
+damage = 8
+speed = 240.0
+xp = 95
+element = "fire"
+tell = 0.45
+weight = 1.4
+small = false
+style = "line"
+
+[sub_resource type="Resource" id="c_timber_wolf"]
+script = ExtResource("2")
+health = 22
+damage = 6
+speed = 210.0
+xp = 26
+element = "none"
+tell = 0.5
+weight = 1.1
+small = false
+style = "circle"
+
+[sub_resource type="Resource" id="c_russet_wolf"]
+script = ExtResource("2")
+health = 26
+damage = 7
+speed = 220.0
+xp = 30
+element = "none"
+tell = 0.5
+weight = 1.2
+small = false
+style = "circle"
+
+[sub_resource type="Resource" id="c_midnight_wolf"]
+script = ExtResource("2")
+health = 32
+damage = 9
+speed = 230.0
+xp = 40
+element = "none"
+tell = 0.5
+weight = 1.4
+small = false
+style = "circle"
+
+[resource]
+script = ExtResource("1")
+creatures = Dictionary[String, ExtResource("2")]({
+"sprout-slime": SubResource("c_sprout_slime"),
+"spring-slime": SubResource("c_spring_slime"),
+"cinder-slime": SubResource("c_cinder_slime"),
+"redcap": SubResource("c_redcap"),
+"chanterelle": SubResource("c_chanterelle"),
+"nightcap": SubResource("c_nightcap"),
+"pond-crab": SubResource("c_pond_crab"),
+"drip-bat": SubResource("c_drip_bat"),
+"rime-wisp": SubResource("c_rime_wisp"),
+"hollow-armour": SubResource("c_hollow_armour"),
+"gargoyle": SubResource("c_gargoyle"),
+"shadow-imp": SubResource("c_shadow_imp"),
+"brass-automaton": SubResource("c_brass_automaton"),
+"gear-drone": SubResource("c_gear_drone"),
+"scrap-crawler": SubResource("c_scrap_crawler"),
+"blightcap": SubResource("c_blightcap"),
+"unfinished-99": SubResource("c_unfinished_99"),
+"hollow-wick": SubResource("c_hollow_wick"),
+"empress-shadow": SubResource("c_empress_shadow"),
+"root-grub": SubResource("c_root_grub"),
+"drip-jelly": SubResource("c_drip_jelly"),
+"rime-hare": SubResource("c_rime_hare"),
+"spanner-imp": SubResource("c_spanner_imp"),
+"ash-moth": SubResource("c_ash_moth"),
+"drowned-candle": SubResource("c_drowned_candle"),
+"hollow-page": SubResource("c_hollow_page"),
+"elite-sprout-slime": SubResource("c_elite_sprout_slime"),
+"elite-redcap": SubResource("c_elite_redcap"),
+"elite-frost-wolf": SubResource("c_elite_frost_wolf"),
+"elite-gear-drone": SubResource("c_elite_gear_drone"),
+"timber-wolf": SubResource("c_timber_wolf"),
+"russet-wolf": SubResource("c_russet_wolf"),
+"midnight-wolf": SubResource("c_midnight_wolf")
+})
