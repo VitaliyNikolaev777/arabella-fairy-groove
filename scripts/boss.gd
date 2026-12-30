@@ -14,6 +14,8 @@ const DEFS := {
 	# Flares where she stands; reaches out and takes something if the reach lands; then draws the light in, glass chest open: hit it
 	# then to get the last thing back.
 	"hollow-wick": {"name": "The Hollow Wick", "first": ["flare", "grab", "draw", "flare"], "second": ["grab", "flare", "draw", "grab", "flare", "draw"], "height": 4.2},
+	# Runs her down in a straight line, and trips over a groove cut across it; breaks the ice up round her; howls for hares.
+	"frost-wolf": {"name": "The Crowned Frost Wolf", "first": ["charge", "rime", "charge"], "second": ["charge", "charge", "rime", "summon"], "height": 3.0},
 	"empress-shadow": {"name": "The Empress Shadow", "first": ["slam"], "second": ["slam"], "height": 3.6},
 }
 ## The Empress Shadow's stages, in the order she goes through them. Finale sets which she has.
@@ -27,10 +29,10 @@ const STAGE := {
 }
 ## What the Hollow Wick takes, in order.
 const STEAL_ORDER := ["bond", "basket", "brace"]
-const LANDS := {"slam": "boss-slam", "punch": "boss-slam", "steam": "steam-ring", "gears": "gear-bounce-a", "flare": "wick-flare", "grab": "wick-steal"}
+const LANDS := {"slam": "boss-slam", "punch": "boss-slam", "steam": "steam-ring", "gears": "gear-bounce-a", "flare": "wick-flare", "grab": "wick-steal", "charge": "wolf-lunge", "rime": "empress-spike"}
 const STAGE_SOUND := {"forge": "empress-pillar", "frost": "empress-spike", "legion": "empress-summon", "crown": "empress-swing"}
 ## The painted effect where an attack lands (two frames where there are two), by attack or else by the Empress's stage.
-const BURST := {"punch": ["fist-shockwave"], "steam": ["steam-puff"], "gears": ["gear-spin-1", "gear-spin-2"], "grab": ["reach-hand"], "flare": ["stolen-light"]}
+const BURST := {"punch": ["fist-shockwave"], "steam": ["steam-puff"], "gears": ["gear-spin-1", "gear-spin-2"], "grab": ["reach-hand"], "flare": ["stolen-light"], "rime": ["ice-spike-1", "ice-spike-2"]}
 const STAGE_BURST := {"forge": ["fire-pillar-1", "fire-pillar-2"], "frost": ["ice-spike-1", "ice-spike-2"], "night": ["eyes-in-dark", "dark-patch"], "legion": ["summon-ring"], "crown": ["black-sickle-arc"]}
 
 var second := false
@@ -55,6 +57,9 @@ var _pose := "idle"
 var _posed := ""              # a pose held for a staged scene
 var _flip := false
 var _hurt_t := 0.0
+var _run := Vector2.ZERO      # the Frost Wolf's run: how fast, and for how long yet
+var _run_t := 0.0
+var _down := 0.0              # it has tripped and lies open this long: every blow counts double
 
 func _init(r: Node, k: String, at_x: float, at_y: float) -> void:
 	super(r, k, at_x, at_y)
@@ -93,6 +98,11 @@ func _picture() -> Array:
 		elif _pose == "slam":
 			key = "st-boss-extras-2-shadow-swing-3" if crown else "st-empress-shadow-sweep"
 		return [Tex.tex(key) if Tex.exists(key) else Tex.tex("st-empress-shadow-idle"), tall, 0.97]
+	if kind == "frost-wolf":
+		var look := "dazed" if _down > 0 or _pose == "defeated" else str({"windup": "idle", "slam": "attack", "hurt": "hurt"}.get(_pose, "idle"))
+		if _pose == "move" and _down <= 0:
+			look = "move-%d" % (1 + int(_t * 7) % 2)
+		return [Tex.tex("st-enemies-3-elite-frost-wolf-" + look), tall, 0.97]
 	var extra := _pose in ["windup", "slam", "defeated"]
 	var pat := str(_now.get("kind", ""))
 	var sheet := "boss-extras" if extra else "bosses"
@@ -174,6 +184,59 @@ func freeze() -> bool:
 	Sfx.play("freeze", 0.7)
 	return true
 
+## A seed thrown into the Blightcap's cap while it stands open to breathe out: it chokes, and the spores never come.
+func seeded() -> bool:
+	if kind != "blightcap" or not _open() or _now.get("kind", "") != "spores" or _now["struck"]:
+		return false
+	Fight.effect(room, "st-fx-vines", x, y - 210, {"size": 330.0, "depth": y + 5, "alpha": 0.95, "grow": 1.2, "delay": 0.7, "time": 0.5})
+	_choke()
+	return true
+
+## The deep can over the Hollow Wick's flames as they flare: they go out, and it has to breathe in, its glass chest open.
+func drenched() -> bool:
+	if kind != "hollow-wick" or not _open() or _now.get("kind", "") != "flare" or _now["struck"]:
+		return false
+	Fight.effect(room, "st-fx-2-steam", x, y - 160, {"size": 340.0, "depth": y + 5, "alpha": 0.95, "rise": 60.0, "grow": 1.3, "delay": 0.3, "time": 0.6})
+	_clear_rings()
+	_now = {"kind": "draw", "t": 0.0, "struck": false, "spots": []}
+	Sfx.play("wick-out", 0.8)
+	return true
+
+## The magnet hoe on No. 99 while it vents and its panels stand open: one of them comes away, and with it the steam.
+func magnetised() -> bool:
+	if kind != "unfinished-99" or not _open() or _now.get("kind", "") != "steam" or _now["struck"]:
+		return false
+	var off := Fight.picture(room, "st-boss-extras-2-fallen-panel", x, y - 170, 150, 150, y + 8)
+	if off:
+		var tw := off.create_tween().set_parallel()
+		tw.tween_property(off, "position", off.position + Vector2(-190 if _flip else 190, 150), 0.5).set_ease(Tween.EASE_IN)
+		tw.tween_property(off, "rotation", 7.0, 0.5)
+		tw.tween_property(off, "modulate:a", 0.0, 0.25).set_delay(0.6)
+		tw.chain().tween_callback(off.get_parent().queue_free)
+	Sfx.play("panel-fall")
+	_choke()
+	return true
+
+## The Frost Wolf's feet go into a groove.
+func _trip() -> void:
+	_run_t = 0.0
+	_clear_rings()
+	_down = 3.0
+	_hold = 3.0
+	_cool = maxf(_cool, 3.2)
+	Sfx.play("hit-hard", 0.8)
+	Sfx.play("wolf-die", 0.5)
+	room.shake(0.25, 9.0)
+	Fight.effect(room, "st-fx-2-snow-gust", x, y - 30, {"size": 300.0, "depth": y + 5, "alpha": 0.95, "grow": 1.3, "time": 0.6})
+	Hud.toast(Story.text("dungeon.boss_tripped"), 1500)
+
+func _choke() -> void:
+	_clear_rings()
+	_cool = maxf(_cool, 2.4)
+	_hold = maxf(_hold, 2.4)
+	hit(Fight.sickle_power() * 2, Vector2(x, y), 0)
+	_hurt_t = 0.8
+
 func hit(dmg: int, _from: Vector2, _knock: float, el := "", _heavy := false) -> bool:
 	if dead or paused or _guard > 0:
 		return false   # nothing lands while it gathers itself at half
@@ -192,6 +255,8 @@ func hit(dmg: int, _from: Vector2, _knock: float, el := "", _heavy := false) -> 
 		if back:
 			room.event("boss-return", back)
 		Sfx.play("wick-out", 0.8)
+	if _down > 0:
+		dmg *= 2
 	hp -= dmg
 	_hurt_t = 0.12
 	_flash = 0.07
@@ -291,6 +356,18 @@ func _spots(what: String, p: Player, u: Vector2) -> Array:
 		"punch":
 			for i in range(1, 6):
 				out.append(_ring(x + u.x * i * 165, y + u.y * i * 165, 105))
+		"charge":
+			# as far as the ice goes; a groove on the way ends it
+			for i in range(1, 7):
+				var at := Vector2(x + u.x * i * 150, y + u.y * i * 150)
+				if room.blocked_px(at.x, at.y):
+					break
+				out.append(_ring(at.x, at.y, 92))
+		"rime":
+			out = [_ring(p.px, p.py, 105)]
+			for i in (5 if second else 3):
+				var an := i * TAU / (5 if second else 3) + _n
+				out.append(_ring(p.px + cos(an) * 215, p.py + sin(an) * 150, 95))
 		"steam":
 			for i in 8:
 				out.append(_ring(x + cos(i * 0.785) * 250, y + sin(i * 0.785) * 175, 110))
@@ -309,6 +386,8 @@ func _spots(what: String, p: Player, u: Vector2) -> Array:
 ## The attack lands on every marked spot.
 func _land(a: Dictionary, p: Player) -> void:
 	a["struck"] = true
+	if a["kind"] == "charge":
+		_set_off(a)
 	Sfx.play(LANDS.get(a["kind"], "shroom-spore"), 0.8)
 	room.shake(0.16, 8.0)
 	for s: Dictionary in a["spots"]:
@@ -321,6 +400,24 @@ func _land(a: Dictionary, p: Player) -> void:
 		tw.parallel().tween_property(ring, "scale", ring.scale * 1.2, 0.26)
 		tw.tween_callback(ring.queue_free)
 	a["spots"] = []
+
+## The Frost Wolf runs down the line it has marked, or as far as the first groove in it.
+func _set_off(a: Dictionary) -> void:
+	if a["spots"].is_empty():
+		return
+	var end: Dictionary = a["spots"][-1]
+	var to := Vector2(end["x"], end["y"])
+	var cut: Vector2i = room.groove_on(Vector2(x, y), to) if room.has_method("groove_on") else Vector2i(-1, -1)
+	if cut.x >= 0:
+		to = Vector2((cut.x + 0.5) * Defs.TW, (cut.y + 0.6) * Defs.TH)
+		var far := Vector2(x, y).distance_to(to) + 40.0
+		for s: Dictionary in a["spots"]:
+			if Vector2(s["x"] - x, s["y"] - y).length() > far:
+				s["ring"].queue_free()
+		a["spots"] = a["spots"].filter(func(s: Dictionary) -> bool: return Vector2(s["x"] - x, s["y"] - y).length() <= far)
+		a["cut"] = cut
+	_run_t = clampf(Vector2(x, y).distance_to(to) / 1500.0, 0.08, 0.6)
+	_run = (to - Vector2(x, y)) / _run_t
 
 func _strike_her(a: Dictionary, s: Dictionary, p: Player) -> void:
 	var r := p.hurt(int(stats["dmg"]) + (2 if second else 0), Vector2(s["x"], s["y"]))
@@ -359,6 +456,15 @@ func tick(dt: float, p: Player) -> void:
 	_flash = maxf(0.0, _flash - dt)
 	_hurt_t = maxf(0.0, _hurt_t - dt)
 	_guard = maxf(0.0, _guard - dt)
+	if G.locked == 0 and not paused:
+		_down = maxf(0.0, _down - dt)
+		if _run_t > 0:
+			var step := minf(dt, _run_t)
+			_run_t -= step
+			_move(_run.x * step, _run.y * step, 34.0)
+			if _run_t <= 0 and _now.has("cut"):
+				room.close_groove(_now["cut"])
+				_trip()
 	var tell := 0.75 if second else 1.0
 	if G.locked > 0 or paused:
 		_pose = _posed if _posed != "" else "idle"

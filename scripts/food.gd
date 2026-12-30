@@ -97,6 +97,29 @@ func cook() -> void:
 		Hud.toast(Story.text("food.note_cooked_two" if two else "food.note_cooked", {"dish": _dish_name(id)}), 3000)
 		await _linger()
 
+# ---- over a witchlight ----
+## Dishes of a single ingredient that she knows and has the ingredient for.
+func simple_dishes() -> Array:
+	return G.s["recipes"].filter(func(id: String) -> bool: return Defs.DISHES.has(id) and _dish(id)["needs"].size() == 1 and _can_cook(id))
+
+## One of them, straight into the lunch basket.
+func cook_simple() -> void:
+	var known := simple_dishes()
+	var tiles: Array = known.map(func(id: String) -> Dictionary: return {"name": _dish(id)["name"], "icon": "st-food-" + id, "text": "%s.\nNeeds %s" % [_capital(_dish(id)["text"]), _needs_text(id)]})
+	var at: int = await Hud.shelf(Story.text("dungeon.witchlight_cook"), tiles, 0, "cook")
+	if at < 0:
+		return
+	var id: String = known[at]
+	if not G.stack_into(G.s["basket"], id, 3, G.s["basketSlots"]):
+		Hud.toast(Story.text("dungeon.witchlight_full"), 1800)
+		return
+	for k: String in _dish(id)["needs"]:
+		G.give(k, -_dish(id)["needs"][k])
+	Sfx.play("cook")
+	G.set_flag("cooked_" + id, true)
+	Achieve.check()
+	Hud.toast(Story.text("dungeon.witchlight_cooked", {"dish": _dish_name(id)}), 1800)
+
 ## Move dishes between the pantry and the basket: two grids, as in the cellar.
 func pack_basket() -> void:
 	await Hud.larder(func(k: Dictionary) -> String: return "keeps" if _dish(k["id"]).get("keeps") else _age(k["made"]))

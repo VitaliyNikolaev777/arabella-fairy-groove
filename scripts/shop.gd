@@ -9,11 +9,11 @@ const TEA_COST := 40
 ## Seeds Barnaby has in each season. Gift crops appear once their fairy has handed over the first packet.
 const IN_SEASON := {
 	"Spring": ["golden-glow-turnip", "pearl-peas", "sunberry", "copper-onion", "heart-beet"],
-	"Summer": ["firepepper", "star-corn", "sunwheel-squash", "copper-onion", "heart-beet", "golden-glow-turnip"],
-	"Autumn": ["nightbell-aubergine", "moon-cabbage", "sunwheel-squash", "star-corn", "golden-glow-turnip", "frost-carrot"],
+	"Summer": ["firepepper", "star-corn", "sunwheel-squash", "moonmelon", "copper-onion", "heart-beet", "golden-glow-turnip"],
+	"Autumn": ["nightbell-aubergine", "moon-cabbage", "moonmelon", "sunwheel-squash", "star-corn", "golden-glow-turnip", "frost-carrot"],
 	"Winter": ["frost-carrot", "frostbloom", "copper-onion"],
 }
-const GIFT := {"sunberry": "pip_01", "moon-cabbage": "lumi_01", "frost-carrot": "bramble_01", "frostbloom": "bramble_02"}
+const GIFT := {"sunberry": "pip_01", "moon-cabbage": "lumi_01", "moonmelon": "lumi_01", "frost-carrot": "bramble_01", "frostbloom": "bramble_02"}
 
 func _capital(text: String) -> String:
 	return text.substr(0, 1).to_upper() + text.substr(1)

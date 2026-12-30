@@ -120,6 +120,8 @@ func _bag() -> Array:
 ## Pages that appear as the story opens them: [label, what opens it].
 func _extra_pages() -> Array:
 	var out: Array = []
+	if Stage.is_active("Dungeon") and not DungeonMap.place_of(Stage.place.room_id).is_empty():
+		out.append(["Map of this place", map_page])
 	if Story.has("teach.move"):
 		out.append(["How to play", teach_page])
 	var tiles := _bag_tiles()
@@ -135,6 +137,12 @@ func _extra_pages() -> Array:
 	if G.flag("bookshelf"):
 		out.append(["Bookshelf", bookshelf_page])
 	return out
+
+## The dungeon she is in, as far as she has seen it (scripts/dungeon/maps.gd, drawn by ui/map_page.gd).
+func map_page() -> void:
+	var here: Node = Stage.place
+	var map := DungeonMap.page(here.room_id, Vector2(here.player.px / Defs.TW, here.player.py / Defs.TH))
+	await Hud.ask_page({"look": "map", "title": map["title"], "options": [], "deco": [], "map": map}, "ui-open")
 
 ## One tile for each thing, with how many there are and its sentence in the valley's words underneath.
 func _bag_tiles() -> Array:
@@ -237,6 +245,23 @@ func gear_page() -> void:
 			text += "\nOiled today: %s." % today
 		tiles.append({"name": Defs.SICKLES[sickle], "icon": SICKLE_ICONS[sickle], "text": text, "count": "oiled" if today != "" else "in hand"})
 		does.append(func() -> void: Hud.toast(Defs.SICKLES[sickle], 1600))
+		# The tools found underground: always at work down there, and on the farm unless she puts them aside.
+		for t: Array in [["has_pouch", "pouch_off", "Seed pouch", "st-gear-seed-pouch", "Sows three beds in a row. Underground its seed grows a vine on soft soil."],
+				["has_deep_can", "deep_can_off", "Deep can", "obj-watering-can", "Waters three beds in a row. Underground it turns wheels, fills basins and puts out pale flames."],
+				["has_ice_shovel", "ice_shovel_off", "Ice shovel", "st-tools-canal-shovel", "Digs three squares of canal in a row. Underground it cuts grooves in the ice for crystals to follow."],
+				["has_magnet_hoe", "magnet_hoe_off", "Magnet hoe", "st-tools-hoe", "Tills three beds in a row. Underground it draws iron crates to her and takes the plates off machines."]]:
+			if not G.flag(t[0]):
+				continue
+			var aside := bool(G.flag(t[1]))
+			var how := "On the farm it does one bed at a time now: choose it to change that." if aside else "Choose it to do one bed at a time on the farm."
+			var many := "one bed" if aside else "three beds"
+			if t[0] == "has_ice_shovel":
+				how = "On the farm it digs one square at a time now: choose it to change that." if aside else "Choose it to dig one square at a time on the farm."
+				many = "one square" if aside else "three squares"
+			tiles.append({"name": t[2], "icon": t[3], "text": "%s\n%s" % [Lang.t(t[4]), Lang.t(how)], "count": many})
+			does.append(func() -> void:
+				G.set_flag(t[1], not aside)
+				Sfx.play("equip"))
 		for id in _owned("apron"):
 			var worn: bool = gear["apron"] == id
 			tiles.append(_gear_tile(id, "She is wearing it: choose it to take it off." if worn else "Choose it to put it on.", "worn" if worn else ""))

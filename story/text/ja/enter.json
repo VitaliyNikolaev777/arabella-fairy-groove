@@ -552,5 +552,152 @@
    "face": "blush",
    "text": "ここの平らな場所には全部、小さなネジがのっていますわ！（…なぜこの屋根裏は、温かい懐中時計の中に入ったみたいなの？）"
   }
+ ],
+ "enter.rootway-store": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "乾いていて、掃き清めてある。誰かがこの部屋の世話をしているのね。"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "tag": "pip",
+   "text": "ここ、種の引き出しのにおいがする！"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "でも、客は歓迎されてないみたいだな。"
+  }
+ ],
+ "enter.rootway-garden": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "庭。こんな地下に。誰が水をやっているの？"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "きっと、割れ目に落っこちた種がみんな集まったんだよ！"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "lumi",
+   "text": "お日さまを見たことがないのに……それでも育ったのね。"
+  }
+ ],
+ "enter.grotto-cistern": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "静かな水。静かな水は信用しない。"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "巨人の洗い桶みたい！"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "tag": "bramble",
+   "text": "あんな水、一分で凍らせられるわ。丁寧に頼まれればね。"
+  }
+ ],
+ "enter.grotto-wheels": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "水車がひとつ、水盤がふたつ、扉がひとつ。造り方を心得ていたのね。"
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "ember",
+   "text": "あの水車、見ろよ！ 釘が一本も使ってない！"
+  }
+ ],
+ "enter.grotto-dark": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "壁から壁まで、黒い水。明かりなしでは一歩も進まないわ。"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "lumi",
+   "text": "ああ……水の下に床があるわ。ランタンのそばを離れないで。"
+  }
+ ],
+ "enter.frost-store": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "鉤に、そりに、掃いた氷。つまり貯蔵庫ね。"
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "芋にはいい。足には、あまりよくない。"
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "tag": "pip",
+   "text": "雪だるまのおなかの中みたい！"
+  }
+ ],
+ "enter.frost-lake": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "湖だわ。考えごとの途中で凍ったみたい。"
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "tag": "lumi",
+   "text": "あの黒い水……中に、何か立っているわ。"
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "ember",
+   "text": "いまの軋み、氷だよな？ 氷だって言って。"
+  }
+ ],
+ "enter.vault-store": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "装甲板が、大きさ順に。くず鉄を整頓するなんて、誰かしら。"
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "tag": "ember",
+   "text": "本業から逃げてただけだって！"
+  }
+ ],
+ "enter.vault-crane": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "鎖に、鉤に、真ん中には大穴。もちろんそうよね。"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "起重機は壊れてる。穴のほうは、わざとな。"
+  }
  ]
 }

@@ -207,6 +207,18 @@ weight = 9.0
 small = false
 style = "plain"
 
+[sub_resource type="Resource" id="c_frost_wolf"]
+script = ExtResource("2")
+health = 130
+damage = 7
+speed = 130.0
+xp = 220
+element = "frost"
+tell = 0.5
+weight = 9.0
+small = false
+style = "plain"
+
 [sub_resource type="Resource" id="c_hollow_wick"]
 script = ExtResource("2")
 health = 150
@@ -419,6 +431,7 @@ creatures = Dictionary[String, ExtResource("2")]({
 "scrap-crawler": SubResource("c_scrap_crawler"),
 "blightcap": SubResource("c_blightcap"),
 "unfinished-99": SubResource("c_unfinished_99"),
+"frost-wolf": SubResource("c_frost_wolf"),
 "hollow-wick": SubResource("c_hollow_wick"),
 "empress-shadow": SubResource("c_empress_shadow"),
 "root-grub": SubResource("c_root_grub"),

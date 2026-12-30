@@ -29,6 +29,7 @@ const WILD := ["thistle", "dandelions", "tuft", "daisies", "leaves", "boulder", 
 const ZONES := [[2, 15, 20, 22], [2, 26, 20, 31], [2, 1, 21, 12], [34, 1, 55, 12], [2, 34, 25, 46], [28, 34, 55, 46], [42, 26, 55, 31], [24, 26, 29, 31]]
 const HOME := [2, 15, 43, 31]       ## the terrace the Manor stands on, as far as the Orchard Rise
 const DANDELIONS := 8               ## as many as grow there again in Spring
+const WELL := 12                    ## beds a wishing well keeps wet (Arabella says the number herself: examine.json, "wishing-well")
 
 var ground := PackedByteArray()
 var elev := PackedByteArray()
@@ -125,21 +126,14 @@ static func from_world(d: Dictionary) -> FarmModel:
 	if d.has("supply"):
 		for k in d["supply"]:
 			f.supply[k] = int(d["supply"][k])
-	f._widen_benches()
 	f.compute_water()
 	return f
 
-## A bench is two squares wide. The second, "bench-end", is the free one beside it: on the left, or else on the right. Saves from before
-## get it here too; with something of the player's on both sides the bench stays on its one square.
-func _widen_benches() -> void:
-	for k: int in props.keys().filter(func(n: int) -> bool: return props[n]["kind"] == "bench"):
-		if bench_side(k) != 0:
-			continue
-		for dx: int in [-1, 1]:
-			var x: int = k % FW + dx
-			if inside(x, k / FW) and is_free(x, k / FW):
-				props[k + dx] = {"kind": "bench-end"}
-				break
+## For a while the bench by the pond took a second square, "bench-end": saves from then are rid of it.
+func _drop_bench_ends() -> void:
+	for k: int in props.keys():
+		if props[k]["kind"] == "bench-end":
+			props.erase(k)
 
 ## Dandelions that came up again before they were marked: those standing where the new valley had none.
 func _know_the_new_dandelions() -> void:
@@ -150,13 +144,6 @@ func _know_the_new_dandelions() -> void:
 	for k: int in props:
 		if props[k]["kind"] == "dandelions" and not first.has(k):
 			props[k]["again"] = 1
-
-## Which side the bench's second square is on: -1, 1, or 0 for none.
-func bench_side(k: int) -> int:
-	for dx: int in [-1, 1]:
-		if inside(k % FW + dx, k / FW) and kind_at(k + dx) == "bench-end":
-			return dx
-	return 0
 
 func to_save() -> Dictionary:
 	return {
@@ -179,7 +166,7 @@ static func from_save(d: Dictionary) -> FarmModel:
 	f.drained = d["drained"]
 	f.clean_harvests = d["clean_harvests"]
 	f.rainy = d["rainy"]
-	f._widen_benches()
+	f._drop_bench_ends()
 	f._know_the_new_dandelions()
 	f.compute_water()
 	# Nobody has told it yet whether it is winter or a day without wind (Estate.settle does): what this first look would soak is not kept,
@@ -630,7 +617,7 @@ func near_water(x: int, y: int) -> bool:
 		for dx in [-1, 0, 1]:
 			if inside(x + dx, y + dy):
 				var k := idx(x + dx, y + dy)
-				if is_water(ground[k]) or filled[k]:
+				if is_water(ground[k]) or filled[k] or kind_at(k) == "wishing-well":
 					return true
 	return false
 
@@ -698,7 +685,7 @@ func pump_idle(k: int) -> String:
 			by_flow = true
 		if ground[n] == Defs.M["creek"]:
 			by_creek = true
-		if is_water(ground[n]) or filled[n]:
+		if is_water(ground[n]) or filled[n] or kind_at(n) == "wishing-well":
 			by_water = true
 	if needs == "wind" and still and not flywheel:
 		return "no wind today"
@@ -757,8 +744,16 @@ func compute_water() -> void:
 	owner.resize(N)
 	owner.fill(-1)
 	var ran: Dictionary = {}
-	for start in N:
-		if not is_water(ground[start]) or seen[start]:
+	# Ponds and the creek first, then each wishing well that no other water has reached.
+	var springs: Array[int] = []
+	for k in N:
+		if is_water(ground[k]):
+			springs.append(k)
+	for k: int in props:
+		if props[k]["kind"] == "wishing-well":
+			springs.append(k)
+	for start in springs:
+		if seen[start]:
 			continue
 		var body: Array[int] = [start]
 		seen[start] = 1
@@ -785,6 +780,9 @@ func compute_water() -> void:
 			if body.has(idx(at.x, at.y)):
 				sup = supply[spot]
 				name = SOURCE_NAMES.get(spot, spot)
+		if kind_at(start) == "wishing-well":
+			sup = WELL
+			name = "Wishing well"
 		# Breadth-first, so nearer fields drink first.
 		var wave: Array[int] = body.duplicate()
 		var order: Array[int] = []
@@ -811,6 +809,11 @@ func compute_water() -> void:
 				# A canal that runs into other water has somewhere to go, so it never stagnates.
 				if canal[cur] and is_water(ground[k]) and owner[k] != start:
 					has_outlet = true
+				# A well that this water touches joins it and brings its own beds along.
+				if not seen[k] and kind_at(k) == "wishing-well":
+					seen[k] = 1
+					sup += WELL
+					wave.append(k)
 				if canal[k] and canal[k] != 2 and not iced[k] and not filled[k] and elev[k] <= water_level(cur):
 					filled[k] = 1
 					pure[k] = pure[cur] | filter[k]

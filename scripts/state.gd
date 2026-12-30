@@ -458,6 +458,9 @@ func apply_oil(id: String) -> bool:
 ## The tool bar: the tools, then everything in the bag that can be held (seeds, crops, things to set down).
 func hotbar() -> Array:
 	var bar: Array = []
+	if Hud.underground:   # down there: what works down there
+		return ["sickle"] + (["pouch"] if flag("has_pouch") else []) + (["can"] if flag("has_deep_can") else []) \
+			+ (["shovel"] if flag("has_ice_shovel") else []) + (["hoe"] if flag("has_magnet_hoe") else [])
 	for t in Defs.TOOLS:
 		if t["id"] != "pick" or flag("has_pick"):
 			bar.append(t["id"])

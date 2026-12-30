@@ -134,7 +134,7 @@ func _hearts() -> void:
 func _give() -> void:
 	while true:
 		var ids: Array = Defs.ITEMS.keys()
-		var n := await Hud.choose("Take", ["Back", "1000 Dew", "All recipes", "Full Health, Vigor and Wrath"] + ids.map(func(x: String) -> String: return Defs.ITEMS[x]["name"]))
+		var n := await Hud.choose("Take", ["Back", "1000 Dew", "All recipes", "Full Health, Vigor and Wrath", "The four dungeon tools", "Put the dungeon tools back", "Who comes along"] + ids.map(func(x: String) -> String: return Defs.ITEMS[x]["name"]))
 		match n:
 			0: return
 			1: G.s["dew"] += 1000
@@ -143,8 +143,14 @@ func _give() -> void:
 				G.s["hp"] = G.s["maxHp"]
 				G.s["vigor"] = G.s["maxVigor"]
 				G.s["wrath"] = 100
+			4, 5:
+				for f: String in ["has_pouch", "has_deep_can", "has_ice_shovel", "has_magnet_hoe"]:
+					G.set_flag(f, n == 4)
+			6:
+				var who := await Hud.choose("Who comes along?", ["Nobody"] + G.FAIRIES.map(func(x: String) -> String: return x.capitalize()))
+				G.s["party"] = "" if who == 0 else G.FAIRIES[who - 1]
 			_:
-				var id: String = ids[n - 4]
+				var id: String = ids[n - 7]
 				if Defs.DISHES.has(id):
 					G.stack_into(G.s["basket"], id, 3, G.s["basketSlots"])
 				else:

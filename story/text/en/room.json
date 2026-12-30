@@ -319,5 +319,217 @@
    "who": "",
    "text": "The way is open. Walk through."
   }
+ ],
+ "room.rootway-1.need_trapdoor": [
+  {
+   "who": "",
+   "text": "A trapdoor, bolted from below."
+  }
+ ],
+ "room.rootway-2.need_key": [
+  {
+   "who": "",
+   "text": "A round door behind the roots, locked. The keyhole has been oiled."
+  }
+ ],
+ "room.rootway-2.goal_locked": [
+  {
+   "who": "",
+   "text": "Floor 2, the spore hall. The door behind the roots is locked."
+  }
+ ],
+ "room.rootway-2.goal_open": [
+  {
+   "who": "",
+   "text": "Floor 2: the spore hall."
+  }
+ ],
+ "room.rootway-2.key": [
+  {
+   "who": "",
+   "text": "A brass key with a cogwheel for a handle."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Hidden on the far side of a hole. Somebody was very careful. Or very good at jumping."
+  }
+ ],
+ "room.rootway-store.goal": [
+  {
+   "who": "",
+   "text": "Floor 2: the seed store."
+  }
+ ],
+ "room.rootway-garden.goal": [
+  {
+   "who": "",
+   "text": "Floor 2: the sunken garden."
+  }
+ ],
+ "room.rootway-garden.chest": [
+  {
+   "who": "",
+   "text": "+120 Dew and 4 Heart Beet seeds."
+  }
+ ],
+ "room.grotto-2.gallery_chest": [
+  {
+   "who": "",
+   "text": "+100 Dew and 4 Pearl Peas seeds."
+  }
+ ],
+ "room.grotto-cistern.goal": [
+  {
+   "who": "",
+   "text": "The old cistern."
+  }
+ ],
+ "room.grotto-wheels.goal": [
+  {
+   "who": "",
+   "text": "The wheel hall. The door wants both basins full."
+  }
+ ],
+ "room.grotto-wheels.goal_done": [
+  {
+   "who": "",
+   "text": "The wheel hall. The door stands open."
+  }
+ ],
+ "room.grotto-dark.goal": [
+  {
+   "who": "",
+   "text": "The black basin."
+  }
+ ],
+ "room.frost-store.goal": [
+  {
+   "who": "",
+   "text": "The ice cellar."
+  }
+ ],
+ "room.frost-lake.goal": [
+  {
+   "who": "",
+   "text": "The frozen lake. Two crystals, two plates."
+  }
+ ],
+ "room.frost-lake.goal_done": [
+  {
+   "who": "",
+   "text": "The frozen lake. The way up stands open."
+  }
+ ],
+ "room.frost-wolf.need": [
+  {
+   "who": "",
+   "text": "The wolf stands between her and that door."
+  }
+ ],
+ "room.frost-wolf.goal": [
+  {
+   "who": "",
+   "text": "The Crowned Frost Wolf: the line on the ice is its run, the rings are spikes of ice."
+  }
+ ],
+ "room.frost-wolf.goal_done": [
+  {
+   "who": "",
+   "text": "The howling floor, and nobody howling."
+  }
+ ],
+ "room.frost-wolf.enter": [
+  {
+   "who": "",
+   "text": "The wind drops. Out of the white comes a wolf the size of a horse, with a crown between its ears."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "That is a very small crown. I should know."
+  }
+ ],
+ "room.frost-wolf.won": [
+  {
+   "who": "",
+   "text": "The wolf looks at her for a long time. Then it lies down, puts its chin on its paws, and lets her pass."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Keep the crown. It suits you better than it did me."
+  }
+ ],
+ "room.frost-3.need_wolf": [
+  {
+   "who": "",
+   "text": "The door is frozen shut. Behind it something large walks up and down."
+  }
+ ],
+ "room.frost-3.shrine_ice": [
+  {
+   "who": "",
+   "text": "The shrine lies under a shell of old ice. It is so cold that the air hums. From behind the wall comes a long howl."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "So that is who keeps it cold. There is another way round, past the wolf den."
+  }
+ ],
+ "room.frost-3.goal_ice": [
+  {
+   "who": "",
+   "text": "The crystal shrine, under a shell of ice. The other way round begins at the wolf den."
+  }
+ ],
+ "room.vault-store.goal": [
+  {
+   "who": "",
+   "text": "The plate store."
+  }
+ ],
+ "room.vault-store.goal_shut": [
+  {
+   "who": "",
+   "text": "The plate store. The gate wants weight on the plate."
+  }
+ ],
+ "room.vault-crane.goal_early": [
+  {
+   "who": "",
+   "text": "The crane hall. Too wide to hop. The plate store lies off the long gallery."
+  }
+ ],
+ "room.vault-crane.goal": [
+  {
+   "who": "",
+   "text": "The crane hall. The crates are back in their places whenever she comes in again."
+  }
+ ],
+ "room.vault-crane.goal_done": [
+  {
+   "who": "",
+   "text": "The crane hall. The short way stands open."
+  }
+ ],
+ "room.keep.need_pouch": [
+  {
+   "who": "",
+   "text": "This floor wants a vine. The seed pouch lies in the seed store, on floor 2 of the Rootway."
+  }
+ ],
+ "room.keep.need_can": [
+  {
+   "who": "",
+   "text": "This floor wants water. The deep can lies in the old cistern of the Sunken Grotto."
+  }
+ ],
+ "room.keep.need_shovel": [
+  {
+   "who": "",
+   "text": "This floor wants a groove in the ice. The ice shovel lies in the cellar behind the wolf den, in the Frost Cavern."
+  }
  ]
 }

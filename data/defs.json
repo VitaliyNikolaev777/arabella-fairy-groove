@@ -138,6 +138,16 @@
    "seasons": "Spring Autumn",
    "night": true
   },
+  "moonmelon": {
+   "id": "moonmelon",
+   "name": "Moonmelon",
+   "days": 8,
+   "sell": 105,
+   "seed": 35,
+   "thirst": 3,
+   "seasons": "Summer Autumn",
+   "night": true
+  },
   "sunwheel-squash": {
    "id": "sunwheel-squash",
    "name": "Sunwheel Squash",
@@ -318,6 +328,12 @@
    1,
    160,
    "one bridge over two tiles of water: the creek, or a canal dug two wide"
+  ],
+  [
+   "wishing-well",
+   1,
+   300,
+   "a source of its own, wherever it stands: water for 12 beds, beside it or along a canal dug from it"
   ],
   [
    "reservoir",
@@ -571,7 +587,8 @@
    "size": 283.52831168831165,
    "block": true,
    "oy": 0.9663461538461539,
-   "foot": 0.9
+   "foot": 0.9,
+   "cut": "hoe"
   },
   "mailbox": {
    "tex": "obj-mailbox",
@@ -1254,6 +1271,23 @@
     "oy": 0.984375
    }
   },
+  "moonmelon": {
+   "sprout": {
+    "tex": "st-growth-c-moonmelon-sprout",
+    "size": 147.8,
+    "oy": 0.967391304347826
+   },
+   "young": {
+    "tex": "st-growth-c-moonmelon-young",
+    "size": 183.0,
+    "oy": 0.967391304347826
+   },
+   "ripe": {
+    "tex": "st-crops-fill-moonmelon-ripe",
+    "size": 192,
+    "oy": 0.9716981132075472
+   }
+  },
   "sunwheel-squash": {
    "sprout": {
     "tex": "st-growth-a-sunwheel-squash-sprout",
@@ -1506,6 +1540,13 @@
    "icon": "icon-moon-cabbage",
    "short": "Eat"
   },
+  "moonmelon": {
+   "id": "moonmelon",
+   "name": "Moonmelon",
+   "kind": "crop",
+   "icon": "st-items-moonmelon",
+   "short": "Eat"
+  },
   "sunwheel-squash": {
    "id": "sunwheel-squash",
    "name": "Sunwheel Squash",
@@ -1609,6 +1650,13 @@
    "name": "Moon Cabbage seeds",
    "kind": "seed",
    "icon": "icon-moon-cabbage",
+   "short": "Seeds"
+  },
+  "seed-moonmelon": {
+   "id": "seed-moonmelon",
+   "name": "Moonmelon seeds",
+   "kind": "seed",
+   "icon": "st-items-moonmelon",
    "short": "Seeds"
   },
   "seed-sunwheel-squash": {
@@ -1819,6 +1867,13 @@
    "name": "Reservoir",
    "kind": "place",
    "icon": "pump-reservoir",
+   "short": "Place"
+  },
+  "wishing-well": {
+   "id": "wishing-well",
+   "name": "Wishing Well",
+   "kind": "place",
+   "icon": "obj-wishing-well",
    "short": "Place"
   },
   "flywheel-pump": {

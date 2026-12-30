@@ -161,6 +161,12 @@
    "text": "O riacho corre na ravina, bem abaixo deste terraço: um canal aqui em cima não o alcança. Cave no terraço inferior ou eleve a água com bomba e canos."
   }
  ],
+ "farm.well": [
+  {
+   "who": "",
+   "text": "Água para {n} canteiros: os que ficam ao lado dele ou ao longo de um canal cavado a partir dele."
+  }
+ ],
  "farm.wall_stays": [
   {
    "who": "",

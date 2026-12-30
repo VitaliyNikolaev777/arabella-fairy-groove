@@ -299,6 +299,18 @@
    "text": "Thirsty nocturnal produce. Keep it beside a canal and roll it with Pearl Peas for sturdy defence."
   }
  ],
+ "book.crop.moonmelon": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "They are sown after dark and fill slowly for eight nights. A ripe one shines just enough to find it by."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Expensive, heavy and it drinks like a canal. It also outsells every cabbage. ...The glow is irrelevant."
+  }
+ ],
  "book.crop.sunwheel-squash": [
   {
    "who": "Lumi",

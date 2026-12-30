@@ -92,7 +92,8 @@ func _start_brawl() -> void:
 			if did == "shatter" and _blocks.any(func(b: Dictionary) -> bool: return Vector2((b["x"] + 0.5) * TW - by.x, (b["y"] + 0.5) * TH - by.y).length() < 430):
 				_shatter()
 			elif did == "root":
-				_cut_roots(player.px, player.py, TW * 6)}
+				_cut_roots(player.px, player.py, TW * 6)
+			_bond_work(did, by)}
 	Fight.STOLEN.clear()
 	Fight.start_fight(_brawl)
 
@@ -135,7 +136,7 @@ func event(what: String, arg: Variant = null) -> void:
 		"boss-summon":
 			if boss and enemies.size() < 4:
 				for dx: float in [-170.0, 170.0]:
-					_spawn("shadow-imp" if boss.kind == "empress-shadow" else "redcap", boss.x + dx, boss.y + 60)
+					_spawn({"empress-shadow": "shadow-imp", "frost-wolf": "rime-hare"}.get(boss.kind, "redcap"), boss.x + dx, boss.y + 60)
 		"boss-phase":
 			_boss_half()
 		"boss-stage":
@@ -187,7 +188,9 @@ func _boss_shout(pair: int, by_friend := false) -> void:
 	if boss == null:
 		return
 	var id := "finale.barks" if boss.kind == "empress-shadow" else "bark.boss." + ("ninety-nine" if boss.kind == "unfinished-99" else boss.kind)
-	if by_friend:
+	if by_friend and Story.has(id + "." + friend.id):
+		Bark.say(self, friend.x, friend.y, Story.any_of(id + "." + friend.id), Companion.VOICE)
+	elif by_friend:
 		Bark.say(self, friend.x, friend.y, Story.nth(id, pair), Companion.VOICE)
 	else:
 		_bark(Story.nth(id, pair))
@@ -199,7 +202,7 @@ func _boss_tells(kind: String, second: bool) -> void:
 		return
 	if second:
 		_boss_shout(2)
-	elif kind == "slam" or kind == "steam" or friend == null:
+	elif kind in ["slam", "steam", "charge"] or friend == null:
 		_boss_shout(0)
 	else:
 		_boss_shout(1, true)

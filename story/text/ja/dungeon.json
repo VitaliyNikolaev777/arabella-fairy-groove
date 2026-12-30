@@ -200,5 +200,161 @@
    "who": "",
    "text": "部屋を制圧！  +40デュー"
   }
+ ],
+ "dungeon.sealed": [
+  {
+   "who": "",
+   "text": "出口が閉ざされた。敵が立っているかぎり開かない。"
+  }
+ ],
+ "dungeon.vine_lets_go": [
+  {
+   "who": "",
+   "text": "蔓は同時に二本まで。いちばん古い蔓がほどけた。"
+  }
+ ],
+ "dungeon.floor_falls": [
+  {
+   "who": "",
+   "text": "床が去っていくわ。当然のように。"
+  }
+ ],
+ "dungeon.cracked_wall": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "床から天井まで走るひび。隙間風まで来る。鎌ではなく、鎚の仕事ね。"
+  }
+ ],
+ "dungeon.live_roots": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "この根は生きている。互いにしがみついて。……しがみつき合うものを、わたしは切らない。"
+  }
+ ],
+ "dungeon.blight_roots": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "芯まで灰色で、角のように硬い。鎌が滑るわ。養っているものは、もっと下にいる。"
+  }
+ ],
+ "dungeon.boss_seeded": [
+  {
+   "who": "",
+   "text": "種が傘に根を張った。胞子は出てこない。"
+  }
+ ],
+ "dungeon.charm": [
+  {
+   "who": "",
+   "text": "{what}：{does}。メニューの「装備と油」で身につけられる。"
+  }
+ ],
+ "dungeon.can_filled": [
+  {
+   "who": "",
+   "text": "じょうろを満たした。"
+  }
+ ],
+ "dungeon.can_empty": [
+  {
+   "who": "",
+   "text": "じょうろは空だ。"
+  }
+ ],
+ "dungeon.boss_drenched": [
+  {
+   "who": "",
+   "text": "炎が消えた。光を求めて、息を吸い込む。"
+  }
+ ],
+ "dungeon.pale_flame": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "何もないところで燃える、青白い炎。鎌など気にもしない。水なら、気にするかもしれないわ。"
+  }
+ ],
+ "dungeon.grate": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "落とし格子。取っ手も鍵穴もない。向こう側から開くのね。"
+  }
+ ],
+ "dungeon.witchlight": [
+  {
+   "who": "",
+   "text": "魔女灯"
+  }
+ ],
+ "dungeon.witchlight_where": [
+  {
+   "who": "",
+   "text": "どの灯まで歩く？"
+  }
+ ],
+ "dungeon.witchlight_cook": [
+  {
+   "who": "",
+   "text": "魔女灯の上で  ·  材料ひとつ、そのままお弁当かごへ"
+  }
+ ],
+ "dungeon.witchlight_full": [
+  {
+   "who": "",
+   "text": "お弁当かごはいっぱい。"
+  }
+ ],
+ "dungeon.witchlight_cooked": [
+  {
+   "who": "",
+   "text": "{dish}をお弁当かごに入れた。"
+  }
+ ],
+ "dungeon.groove_closes": [
+  {
+   "who": "",
+   "text": "溝は同時に四マスまで。いちばん古い溝が凍りついた。"
+  }
+ ],
+ "dungeon.boss_tripped": [
+  {
+   "who": "",
+   "text": "狼の足が溝にはまった。今だ！"
+  }
+ ],
+ "dungeon.boss_magnetised": [
+  {
+   "who": "",
+   "text": "ゆるんだ装甲板がはがれ、蒸気も抜けた。"
+  }
+ ],
+ "dungeon.lasting_hp": [
+  {
+   "who": "",
+   "text": "最大体力 +{n}（ずっと）"
+  }
+ ],
+ "dungeon.lasting_vigor": [
+  {
+   "who": "",
+   "text": "最大気力 +{n}（ずっと）"
+  }
+ ],
+ "dungeon.counterweight": [
+  {
+   "who": "",
+   "text": "「つりあいおもり」：構えてから「刈り取り」までが、ずっと早くなる。"
+  }
+ ],
+ "dungeon.iron_crate": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "鉄のかたまりで、取っ手もない。押すなんてお断り。向こうから来てもらわないと。"
+  }
  ]
 }

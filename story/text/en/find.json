@@ -1,0 +1,241 @@
+{
+ "find.seed-pouch": [
+  {
+   "who": "",
+   "text": "A velvet pouch with a turnip stitched on it. She tips the seeds out into her hand. It is still full."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "It does not run out. My treasury never managed that."
+  },
+  {
+   "who": "",
+   "text": "The Seed Pouch. On soft soil its seed grows a vine at once: across a gap, or down onto a plate. In the field it sows three beds in a row."
+  }
+ ],
+ "find.seed-pouch.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Arabella! It LIKES you! It never stops for just anybody!"
+  }
+ ],
+ "find.charm-whetstone": [
+  {
+   "who": "",
+   "text": "A grey whetstone, tied up like a present."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "For whom, it does not say. For me, then."
+  }
+ ],
+ "find.charm-whetstone.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Whoa. That's proper old quarry stone. Go on, try it on the last swing."
+  }
+ ],
+ "find.charm-turnip": [
+  {
+   "who": "",
+   "text": "A brass medal on a red cord. There is a turnip on it."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "A medal. At last. ...It is a turnip."
+  }
+ ],
+ "find.charm-turnip.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "First prize! You won first prize, Arabella!"
+  }
+ ],
+ "find.deep-can": [
+  {
+   "who": "",
+   "text": "A watering can. A faded green thread is wound round its handle."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Heavier than mine. And not a speck of rust, after all this time under water."
+  },
+  {
+   "who": "",
+   "text": "The Deep Can. Down here its water turns wheels, fills basins, wakes dry roots and puts out pale flames. In the field it waters three beds in a row."
+  }
+ ],
+ "find.deep-can.pip": [
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Green thread, with a double knot! That's how I do mine!"
+  }
+ ],
+ "find.deep-can.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Hold it to your ear... it sounds like a well."
+  }
+ ],
+ "find.charm-snowflake": [
+  {
+   "who": "",
+   "text": "A snowflake of white crystal on a cord. It is cold, and it stays cold."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Cold that does as it is told. I approve."
+  }
+ ],
+ "find.charm-snowflake.bramble": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "It will not melt. I looked at it twice."
+  }
+ ],
+ "find.charm-plate": [
+  {
+   "who": "",
+   "text": "A brass plate the size of a palm. Nothing is engraved on it."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "No name and no title. They were saving it for somebody important."
+  }
+ ],
+ "find.charm-plate.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "It catches the lantern so nicely... hold it up, like a mirror."
+  }
+ ],
+ "find.ice-shovel": [
+  {
+   "who": "",
+   "text": "A shovel, hung on a hook among old sledges. One pair of hands has worn its handle smooth."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Sharp, clean and put back where it belongs. Somebody here has standards."
+  },
+  {
+   "who": "",
+   "text": "The Ice Shovel. It cuts grooves in the ice, four squares at a time, and a crystal that slides into a groove follows it round the corner. Cut a groove again and the ice closes over it. In the field it digs three squares of canal in a row."
+  }
+ ],
+ "find.ice-shovel.bramble": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Mine. I wondered where I had left it. Keep it, you will need it more."
+  }
+ ],
+ "find.magnet-hoe": [
+  {
+   "who": "",
+   "text": "A hoe with a red magnet riveted behind the blade. The label on it says: No. 61. FAILED."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "It failed at being only a hoe. I know the feeling."
+  },
+  {
+   "who": "",
+   "text": "The Magnet Hoe. It draws an iron crate along its line until it stands before her; one that stands there already it pushes off again. It pulls the plates off machines. In the field it tills three beds in a row."
+  }
+ ],
+ "find.magnet-hoe.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Sixty-one! It kept stealing my spanners! ...Huh. It's kind of brilliant, isn't it?"
+  }
+ ],
+ "find.honey-jar": [
+  {
+   "who": "",
+   "text": "A jar of honey on a shelf of ice. Somebody has inked a star on the lid."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Put by for a hard winter. I have had several."
+  }
+ ],
+ "find.honey-jar.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Then this was for you all along... eat slowly."
+  }
+ ],
+ "find.counterweight": [
+  {
+   "who": "",
+   "text": "Three small gears on a ring, filed until they run without a sound."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "It fits the end of my sickle. Exactly."
+  }
+ ],
+ "find.counterweight.ember": [
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "I, uh... might've measured it. While you were asleep on the bench."
+  }
+ ],
+ "find.clay-pot": [
+  {
+   "who": "",
+   "text": "A clay pot under a cloth. Something in it breathes, and pops a bubble. It is dough, still rising."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Somebody has fed this every day since I ruled upstairs. It has outlasted my empire."
+  }
+ ],
+ "find.clay-pot.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "It waved at me! Can we name it? Please say we can name it!"
+  }
+ ],
+ "find.frost-lily": [
+  {
+   "who": "",
+   "text": "A soldier's helmet, filled with earth. A frost lily grows in it."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "One of my soldiers grew a flower. It was never reported."
+  }
+ ],
+ "find.frost-lily.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Then they kept one thing safe. Well kept, too."
+  }
+ ]
+}

@@ -113,6 +113,12 @@
    "text": "Silver-veined nocturnal head that wakes only when sown after dark and drinks deeply beside canals."
   }
  ],
+ "item.moonmelon": [
+  {
+   "who": "",
+   "text": "Violet globe with a light like a star inside. It swells only by night, and it is heavy, cool and always thirsty."
+  }
+ ],
  "item.sunwheel-squash": [
   {
    "who": "",
@@ -291,6 +297,12 @@
   {
    "who": "",
    "text": "Deep stone catch-basin that hoards rainy-day runoff and feeds your network through dry spells."
+  }
+ ],
+ "item.wishing-well": [
+  {
+   "who": "",
+   "text": "A stone ring around a spring of its own. Twelve beds of water wherever it is built, wishes not included."
   }
  ],
  "item.brazier": [

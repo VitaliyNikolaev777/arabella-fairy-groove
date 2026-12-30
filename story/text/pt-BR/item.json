@@ -113,6 +113,12 @@
    "text": "Repolho noturno de veias prateadas que só brota semeado à noite e bebe à vontade junto aos canais."
   }
  ],
+ "item.moonmelon": [
+  {
+   "who": "",
+   "text": "Globo violeta com uma luz de estrela por dentro. Só cresce à noite. Pesado, fresco e sempre com sede."
+  }
+ ],
  "item.sunwheel-squash": [
   {
    "who": "",
@@ -291,6 +297,12 @@
   {
    "who": "",
    "text": "Reservatório fundo de pedra que guarda a água da chuva e abastece sua rede nos períodos de seca."
+  }
+ ],
+ "item.wishing-well": [
+  {
+   "who": "",
+   "text": "Um anel de pedra em volta de uma nascente própria. Água para doze canteiros onde quer que seja construído. Desejos não inclusos."
   }
  ],
  "item.brazier": [

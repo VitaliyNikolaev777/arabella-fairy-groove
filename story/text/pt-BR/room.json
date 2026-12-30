@@ -319,5 +319,217 @@
    "who": "",
    "text": "A passagem está aberta. Atravesse."
   }
+ ],
+ "room.rootway-1.need_trapdoor": [
+  {
+   "who": "",
+   "text": "Um alçapão, trancado por baixo."
+  }
+ ],
+ "room.rootway-2.need_key": [
+  {
+   "who": "",
+   "text": "Uma porta redonda atrás das raízes, trancada. A fechadura foi lubrificada."
+  }
+ ],
+ "room.rootway-2.goal_locked": [
+  {
+   "who": "",
+   "text": "2º piso, o salão dos esporos. A porta atrás das raízes está trancada."
+  }
+ ],
+ "room.rootway-2.goal_open": [
+  {
+   "who": "",
+   "text": "2º piso: o salão dos esporos."
+  }
+ ],
+ "room.rootway-2.key": [
+  {
+   "who": "",
+   "text": "Uma chave de latão com uma engrenagem no lugar do cabo."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Escondida do outro lado de um buraco. Alguém foi muito cuidadoso. Ou muito bom de pulo."
+  }
+ ],
+ "room.rootway-store.goal": [
+  {
+   "who": "",
+   "text": "2º piso: depósito de sementes."
+  }
+ ],
+ "room.rootway-garden.goal": [
+  {
+   "who": "",
+   "text": "2º piso: o jardim afundado."
+  }
+ ],
+ "room.rootway-garden.chest": [
+  {
+   "who": "",
+   "text": "+120 de Orvalho e 4 sementes de Beterraba-Coração."
+  }
+ ],
+ "room.grotto-2.gallery_chest": [
+  {
+   "who": "",
+   "text": "+100 de Orvalho e 4 sementes de Ervilhas-Pérola."
+  }
+ ],
+ "room.grotto-cistern.goal": [
+  {
+   "who": "",
+   "text": "A cisterna velha."
+  }
+ ],
+ "room.grotto-wheels.goal": [
+  {
+   "who": "",
+   "text": "O salão da roda. A porta quer as duas bacias cheias."
+  }
+ ],
+ "room.grotto-wheels.goal_done": [
+  {
+   "who": "",
+   "text": "O salão da roda. A porta está aberta."
+  }
+ ],
+ "room.grotto-dark.goal": [
+  {
+   "who": "",
+   "text": "A bacia negra."
+  }
+ ],
+ "room.frost-store.goal": [
+  {
+   "who": "",
+   "text": "O porão de gelo."
+  }
+ ],
+ "room.frost-lake.goal": [
+  {
+   "who": "",
+   "text": "O lago congelado. Dois cristais, duas placas."
+  }
+ ],
+ "room.frost-lake.goal_done": [
+  {
+   "who": "",
+   "text": "O lago congelado. A subida está aberta."
+  }
+ ],
+ "room.frost-wolf.need": [
+  {
+   "who": "",
+   "text": "O lobo está entre ela e aquela porta."
+  }
+ ],
+ "room.frost-wolf.goal": [
+  {
+   "who": "",
+   "text": "O Lobo de Geada Coroado: a linha no gelo é a investida, os círculos são estacas de gelo."
+  }
+ ],
+ "room.frost-wolf.goal_done": [
+  {
+   "who": "",
+   "text": "O salão dos uivos, e ninguém uivando."
+  }
+ ],
+ "room.frost-wolf.enter": [
+  {
+   "who": "",
+   "text": "O vento cessa. Do branco sai um lobo do tamanho de um cavalo, com uma coroa entre as orelhas."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Que coroa pequenininha. Eu entendo do assunto."
+  }
+ ],
+ "room.frost-wolf.won": [
+  {
+   "who": "",
+   "text": "O lobo olha para ela por um bom tempo. Então se deita, apoia o queixo nas patas e a deixa passar."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Fique com a coroa. Combina mais com você do que combinava comigo."
+  }
+ ],
+ "room.frost-3.need_wolf": [
+  {
+   "who": "",
+   "text": "A porta está presa no gelo. Atrás dela, algo grande anda de um lado para o outro."
+  }
+ ],
+ "room.frost-3.shrine_ice": [
+  {
+   "who": "",
+   "text": "O santuário está sob uma casca de gelo antigo. Faz tanto frio que o ar zumbe. De trás da parede vem um uivo longo."
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Então é ele quem mantém o frio. Há outro caminho, passando pela toca dos lobos."
+  }
+ ],
+ "room.frost-3.goal_ice": [
+  {
+   "who": "",
+   "text": "Santuário de cristal, sob uma casca de gelo. O outro caminho começa na toca dos lobos."
+  }
+ ],
+ "room.vault-store.goal": [
+  {
+   "who": "",
+   "text": "O depósito de placas."
+  }
+ ],
+ "room.vault-store.goal_shut": [
+  {
+   "who": "",
+   "text": "O depósito de placas. A grade pede peso sobre a placa."
+  }
+ ],
+ "room.vault-crane.goal_early": [
+  {
+   "who": "",
+   "text": "O salão dos guindastes. Largo demais para saltar. O depósito de placas fica junto à galeria longa."
+  }
+ ],
+ "room.vault-crane.goal": [
+  {
+   "who": "",
+   "text": "O salão dos guindastes. Sempre que ela volta, os caixotes estão de novo no lugar."
+  }
+ ],
+ "room.vault-crane.goal_done": [
+  {
+   "who": "",
+   "text": "O salão dos guindastes. O atalho está aberto."
+  }
+ ],
+ "room.keep.need_pouch": [
+  {
+   "who": "",
+   "text": "Este piso pede uma vinha. A bolsa de sementes está no depósito de sementes, no 2º piso da Trilha das Raízes."
+  }
+ ],
+ "room.keep.need_can": [
+  {
+   "who": "",
+   "text": "Este piso pede água. O regador fundo está na cisterna velha da Gruta Submersa."
+  }
+ ],
+ "room.keep.need_shovel": [
+  {
+   "who": "",
+   "text": "Este piso pede um sulco no gelo. A pá de gelo está no porão atrás da toca dos lobos, na Caverna de Geada."
+  }
  ]
 }

@@ -1,6 +1,6 @@
 extends DungeonHappenings
 ## Every underground room. What is in a room comes from data/rooms.json and room_hooks.gd; this scene builds and runs it.
-## The parts are in scripts/dungeon/: room.gd, puzzles.gd, shades.gd, happenings.gd. (Game/src/scenes/dungeon.ts)
+## The parts are in scripts/dungeon/: room.gd, puzzles.gd, tools.gd, iron.gd, shades.gd, happenings.gd. (Game/src/scenes/dungeon.ts)
 
 const KIND := "Dungeon"
 
@@ -10,6 +10,8 @@ var _pip: Npc = null           # Pip in the Rootway, while the runaway slimes ar
 
 ## Where she stands when nobody has said by which door she came: the lowest open square nearest to the middle.
 func _way_in() -> Array:
+	if _def.get("start"):
+		return _def["start"]
 	for y in range(_h - 2, 0, -1):
 		for off in _w / 2:
 			for x: int in [_w / 2 - off, _w / 2 + off]:
@@ -40,6 +42,7 @@ func _ready() -> void:
 		_fitting(str(f[0]), int(f[1]), int(f[2]))
 	for t: Dictionary in _list("things"):
 		_place_thing(t)
+	_set_up_tools()
 	_mimic_today()
 	_was_open = _doors_open()
 	for d in _doors:
@@ -70,11 +73,14 @@ func _ready() -> void:
 func _people_the_room() -> void:
 	# During Pip's rescue the Rootway holds only the three runaways, and they are not to be killed.
 	_rescue = room_id == "rootway-1" and bool(G.flag("pip_02_started")) and not G.flag("pip_02")
-	var spawns := _variety(_list("spawns"))
+	var spawns := _variety(_hooks["spawns"].call() if _hooks.has("spawns") else _list("spawns"))
 	_spawned = spawns.size()
 	for sp: Array in (spawns.slice(0, 3) if _rescue else spawns):
 		var at := _open_floor((sp[1] + 0.5) * TW, (sp[2] + 0.7) * TH)
-		_spawn(sp[0], at.x, at.y).spare = _rescue
+		var e := _spawn(sp[0], at.x, at.y)
+		e.spare = _rescue
+		if sp.size() > 3 and sp[3] == "plated":
+			e.wear_plate()
 	if _rescue:
 		_pip = Npc.new(self, "pip", "Pip", 9.5 * TW, 9.4 * TH)
 		_sorted.add_child(_pip)
@@ -93,6 +99,7 @@ func _exit_tree() -> void:
 		_let_go()
 	Fight.STOLEN.clear()
 	Hud.underground = false
+	G.s["slot"] = 0   # the tool bar is a longer one up there
 	Hud.objective = ""
 	Hud.prompt = ""
 	Hud.boss = {}
@@ -123,6 +130,9 @@ func target() -> Dictionary:
 	var block := _block_at(cell)
 	if not block.is_empty():
 		return {"label": "Push the crystal, gently", "run": _push.bind(block, player.dir())}
+	var tool := _tool_target()
+	if not tool.is_empty():
+		return tool
 	for n in _npcs:
 		if n["npc"].visible and not _going.has(n["npc"]) and _near(n["npc"].x, n["npc"].y):
 			return {"label": "Talk to %s" % G.fairy_data(n["npc"].id)["name"], "run": _talk_to.bind(n)}
@@ -139,6 +149,9 @@ func target() -> Dictionary:
 			return _chest_offer(c)
 	if _witch != null and _near((_witch.x + 0.5) * TW, (_witch.y + 1) * TH, 190):
 		return {"label": "Rest at the witchlight", "run": _rest}
+	var look := _tool_look()
+	if not look.is_empty():
+		return look
 	var ex := _exit_at(cell.x, cell.y)
 	var shut := _need(ex) if not ex.is_empty() else ""
 	if shut == "":
@@ -157,6 +170,9 @@ func _chest_offer(c: Dictionary) -> Dictionary:
 	if at >= basket.size():
 		return {"label": "The mimic wants something from the lunch basket", "run": func() -> void: Sfx.play("ui-error")}
 	return {"label": "Feed the mimic: %s" % Defs.DISHES[basket[at]["id"]]["name"], "run": _feed_mimic.bind(c)}
+
+func _rescuing() -> bool:
+	return _rescue
 
 func _look_at(id: String) -> void:
 	if id.ends_with("throne-empty"):
@@ -181,25 +197,39 @@ func _talk_to(n: Dictionary) -> void:
 	npc.look_at_px(player.px)
 	tell(func() -> Variant: return await n["talk"].call(self), npc.rest)
 
-## A witchlight is where the fairy at Arabella's side can be changed.
+## A witchlight: another fairy at Arabella's side, a walk to another light of this dungeon, or something simple cooked over it.
 func _rest() -> void:
+	G.set_flag("witch_" + room_id)
 	# a fairy with a quest ready or under way stays home for it
 	var able: Array = G.FAIRIES.filter(func(f: String) -> bool: return G.can_join(f) and not Tale.quest_busy(f))
-	if able.is_empty():
+	var lights: Array = [] if _rescue else DungeonMap.others(room_id)
+	var dishes := Food.simple_dishes()
+	if able.is_empty() and lights.is_empty() and dishes.is_empty():
 		Hud.toast(Story.text("dungeon.witchlight_nobody"), 1800)
 		return
 	var rows: Array = ["Carry on"]
+	var does: Array = [Callable()]
 	for f: String in able:
 		rows.append("Call %s" % G.fairy_data(f)["name"])
-	rows.append("Go on alone")
-	var pick: int = await Hud.choose(Story.text("dungeon.witchlight_ask"), rows)
-	if pick <= 0 or not is_inside_tree():
-		return
+		does.append(_call.bind(f))
+	if not able.is_empty():
+		rows.append("Go on alone")
+		does.append(_call.bind(""))
+	if not lights.is_empty():
+		rows.append("Walk to another witchlight")
+		does.append(_to_light.bind(lights))
+	if not dishes.is_empty():
+		rows.append("Cook something simple")
+		does.append(Food.cook_simple)
+	var pick: int = await Hud.choose(Story.text("dungeon.witchlight_ask" if not able.is_empty() else "dungeon.witchlight"), rows)
+	if pick > 0 and is_inside_tree():
+		await does[pick].call()
+
+func _call(who: String) -> void:
 	Sfx.play("witchlight")
 	Sfx.play("swap", 0.7)
-	G.s["party"] = "" if pick > able.size() else able[pick - 1]
-	if G.s["party"]:
-		var who: String = G.s["party"]
+	G.s["party"] = who
+	if who != "":
 		var comes := Story.text("dungeon.witchlight_comes", {"who": Lang.t(str(G.fairy_data(who)["name"]))})
 		if Perks.first_time(who):
 			Hud.toast(comes + "\n" + Story.text("party.perk." + who), 3200)
@@ -207,6 +237,14 @@ func _rest() -> void:
 			Hud.toast(comes, 1800)
 	else:
 		Hud.toast(Story.text("dungeon.witchlight_alone"), 1600)
+
+## From one light to another she has rested at: out of this room and into that one, as through a door.
+func _to_light(lights: Array) -> void:
+	var pick: int = await Hud.choose(Story.text("dungeon.witchlight_where"), ["Stay here"] + lights.map(func(id: String) -> String: return str(Defs.ROOMS[id]["name"])))
+	if pick <= 0 or not is_inside_tree() or _leaving:
+		return
+	Sfx.play("witchlight")
+	_go({"to": lights[pick - 1], "entry": DungeonMap.beside_light(lights[pick - 1])})
 
 func _ask_keep() -> void:
 	var pick: int = await Hud.choose(Story.text("room.keep.ask"), Story.texts("room.keep.ask_answers"))
@@ -290,9 +328,8 @@ func _tick_free(dt: float) -> bool:
 		if sickle:
 			player.swing(_swung)
 		else:
-			Hud.toast(Story.text("dungeon.take_sickle"), 1000)
-	if Inp.pressed("next"):
-		s["slot"] = 0
+			_use_tool(G.selected())
+	_turn_tools()
 	if Inp.pressed("menu"):
 		Hud.open_menu()
 	Fight.fight_input(_brawl, sickle)
@@ -305,6 +342,7 @@ func _process(delta: float) -> void:
 	_tick_npcs()
 	_tick_cast(dt)
 	_tick_chests()
+	_tick_tools(dt)
 	if G.locked == 0 and not _leaving and not Hud.swallow():
 		if not _tick_free(dt) or not is_inside_tree():
 			return
@@ -331,6 +369,9 @@ func _count_the_living() -> void:
 		_tell_hook("thinned")
 	if not enemies.is_empty():
 		return
+	if G.has_charm("charm-turnip") and not _rescue and int(G.s["hp"]) < int(G.s["maxHp"]):
+		G.s["hp"] = mini(int(G.s["maxHp"]), int(G.s["hp"]) + 5)
+		Sfx.play("cure", 0.7)
 	if _hooks.has("cleared") and not _story and not G.flag("done_" + room_id):
 		G.set_flag("done_" + room_id)
 		_tell_hook("cleared")

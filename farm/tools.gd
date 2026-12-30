@@ -41,6 +41,39 @@ func use() -> void:
 func _tired() -> void:
 	Hud.toast("Too tired. Eat something or sleep.", 1400)
 
+## The squares a tool or a seed goes to: the one in front of her, and with what she has found underground the two behind it as well.
+## (Each can be put aside on the Gear page: the second flag.)
+const LONG := {"can": ["has_deep_can", "deep_can_off"], "shovel": ["has_ice_shovel", "ice_shovel_off"], "hoe": ["has_magnet_hoe", "magnet_hoe_off"]}
+func row(id: String) -> Array:
+	var out: Array = [Vector2i(yard.tx, yard.ty)]
+	var tool: Array = LONG.get(id, ["has_pouch", "pouch_off"])
+	if not G.flag(tool[0]) or G.flag(tool[1]):
+		return out
+	var d := Vector2i(yard.player.dir())
+	for i in [1, 2]:
+		var c: Vector2i = out[0] + d * i
+		if FarmModel.inside(c.x, c.y) and f.elev[FarmModel.idx(c.x, c.y)] == f.elev[FarmModel.idx(out[0].x, out[0].y)]:
+			out.append(c)
+	return out
+
+func dry_bed(c: Vector2i) -> bool:
+	var k := FarmModel.idx(c.x, c.y)
+	return f.ground[k] == Defs.M["tilled"] and not f.wet[k]
+
+func free_bed(c: Vector2i) -> bool:
+	var k := FarmModel.idx(c.x, c.y)
+	return f.ground[k] == Defs.M["tilled"] and not f.crops.has(k) and not f.props.has(k)
+
+## Beds to be: grass that can be tilled.
+func fresh(c: Vector2i) -> bool:
+	return f.is_free(c.x, c.y) and f.ground[FarmModel.idx(c.x, c.y)] != Defs.M["tilled"]
+
+## Ground a canal can be dug in. (Filling one in again is done a square at a time.)
+func diggable(c: Vector2i) -> bool:
+	var k := FarmModel.idx(c.x, c.y)
+	return not f.canal[k] and not f.stair_at(c.x, c.y) and not FarmModel.wall(k) and not f.house_at(c.x, c.y) and not f.props.has(k) and not f.crops.has(k) \
+		and not f.pipe[k] and not f.is_water(f.ground[k])
+
 func _pay(vigor: int) -> bool:
 	if G.spend_vigor(vigor):
 		return true
@@ -142,13 +175,15 @@ func _water() -> void:
 	if G.s["can"] <= 0:
 		Hud.toast("The can is empty. Fill it at water.", 1400)
 		return
-	if f.ground[_k] != Defs.M["tilled"] or f.wet[_k] or not _pay(1):
+	var beds := row("can").filter(dry_bed)
+	if beds.is_empty() or not _pay(1):
 		return
 	yard.player.swing(func(_c: int) -> void:
 		Sfx.play("water-can")
-		if f.water_by_hand(tx, ty):
-			G.s["can"] -= 1
-			yard.sync_ground()
+		for c: Vector2i in beds:
+			if G.s["can"] > 0 and f.water_by_hand(c.x, c.y):
+				G.s["can"] -= 1
+		yard.sync_ground()
 	, "water")
 
 func _hoe() -> void:
@@ -191,10 +226,12 @@ func _hoe() -> void:
 	elif f.is_free(tx, ty) and not tilled:
 		if not _pay(2):
 			return
+		var beds := row("hoe").filter(fresh)
 		yard.player.swing(func(_c: int) -> void:
 			Sfx.play("hoe")
-			if f.till(tx, ty):
-				yard.sync_ground()
+			for c: Vector2i in beds:
+				f.till(c.x, c.y)
+			yard.sync_ground()
 		, "hoe")
 	elif tilled and not f.crops.has(k) and kind == "":
 		# A second stroke on an empty bed smooths it back to grass (asked on build 15).
@@ -230,6 +267,7 @@ func _dig() -> void:
 	var tx := _tx
 	var ty := _ty
 	var k := _k
+	var more := row("shovel").slice(1).filter(diggable) if diggable(Vector2i(tx, ty)) else []
 	yard.player.swing(func(_c: int) -> void:
 		if not f.canal[k] and (f.stair_at(tx, ty) or FarmModel.wall(k)):
 			Sfx.play("ui-error")
@@ -243,6 +281,8 @@ func _dig() -> void:
 		if not f.dig(tx, ty):
 			G.s["vigor"] += 3
 			return
+		for c: Vector2i in more:
+			f.dig(c.x, c.y)
 		Sfx.play("dig")
 		yard.sync_ground()
 		if f.canal[k] and f.above_creek(tx, ty) and G.once_per_day("hint_gully"):
@@ -278,12 +318,17 @@ func _sow(id: String) -> void:
 		if not G.flag("lumi_01") and not yard.folk.lit(_tx, _ty):
 			Hud.toast(Story.text("farm.lantern_circle"), 1600)
 			return
-	if not f.plant(_tx, _ty, crop["id"]):
+	var beds := row(id).filter(free_bed)
+	if beds.is_empty():
 		Hud.toast("Seeds need tilled, empty soil.", 1200)
 		return
-	Sfx.play("plant")
-	G.give(id, -1)
-	yard.redraw_crop(_k)
+	Sfx.play("sow-row" if beds.size() > 1 else "plant")
+	for c: Vector2i in beds:
+		if G.have(id) < 1 or (by_night and not G.flag("lumi_01") and not yard.folk.lit(c.x, c.y)):
+			break
+		if f.plant(c.x, c.y, crop["id"]):
+			G.give(id, -1)
+			yard.redraw_crop(FarmModel.idx(c.x, c.y))
 	if by_night:
 		Tale.lumi_sown()
 	var told := "told_%s_%s" % [crop["id"], G.season()]

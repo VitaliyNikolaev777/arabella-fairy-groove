@@ -58,6 +58,7 @@ func _on_tile(tx: int, ty: int) -> Dictionary:
 		return _pump(k, kind)
 	match kind:
 		"reservoir": return {"label": "Reservoir", "run": _reservoir.bind(k)}
+		"wishing-well": return {"label": "Look at the wishing well", "run": _well}
 		"workbench": return {"label": "Workbench", "run": Shop.workbench}
 		"handcart": return {"label": "Handcart", "run": Shop.cart}
 		"compost": return {"label": "Collect compost", "run": _compost}
@@ -79,7 +80,7 @@ func _on_tile(tx: int, ty: int) -> Dictionary:
 		"apple-tree", "cherry-blossom":
 			if G.flag("orchard_deed") and tx >= 45 and ty >= 15 and ty <= 21:
 				return {"label": "Pick an apple" if _apple_ripe(tx, ty, kind) else "Look at the tree", "run": _tree.bind(tx, ty, kind)}
-		"bench", "bench-end": return {"label": "Sit down", "run": _sit}
+		"bench": return {"label": "Sit down", "run": _sit}
 		"mailbox":
 			var post: int = G.s["post"].size()
 			if post:
@@ -176,6 +177,13 @@ func _reservoir(k: int) -> void:
 		Hud.toast("Holds %d dry day%s of water: it waters the eight beds round it, and gives 30 more beds to whatever it stands beside." % [n, "s" if n > 1 else ""], 2600)
 	else:
 		Hud.toast("Empty. It fills when it rains.", 2600)
+
+## What she thinks of wishes, the first time; what the well does, every time.
+func _well() -> void:
+	if not G.flag("well_looked"):
+		G.set_flag("well_looked")
+		await Hud.say([Story.one("examine", "wishing-well")])
+	Hud.toast(Story.text("farm.well", {"n": FarmModel.WELL}), 2600)
 
 func _compost() -> void:
 	if int(G.flag("compost_day")) == int(G.s["day"]):

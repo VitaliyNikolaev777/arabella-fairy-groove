@@ -232,6 +232,8 @@ func sickle_strike(p: Player, enemies: Array, combo: int, struck: Array = []) ->
 	var c := Vector2(p.px + d.x * reach, p.py - 24 + d.y * reach * 0.875)
 	var hits := 0
 	var dmg := int(round((sickle_power() + (2 if combo == 3 else 0)) * _strength(p)))
+	if combo == 3 and G.has_charm("charm-whetstone"):
+		dmg = int(ceil(dmg * 1.4))
 	var levelled := false
 	for e: Enemy in enemies:
 		if e.dead or struck.has(e) or Vector2(e.x - c.x, e.y - 20 - c.y).length() >= Feel.now.reach_wide:

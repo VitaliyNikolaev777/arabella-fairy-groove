@@ -3322,5 +3322,75 @@
    "text": "Shield held! Now pay for that!",
    "face": "determined"
   }
+ ],
+ "bark.boss.frost-wolf": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "It runs straight! Out of the line!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Here it comes! Hop!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Mind the ice! It is coming up!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "It never looks at its feet!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Tired already, your majesty?"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "I have been howled at by ambassadors!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Enough. Lie down."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Good wolf."
+  }
+ ],
+ "bark.boss.frost-wolf.pip": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "It's running! It's running right at you!"
+  }
+ ],
+ "bark.boss.frost-wolf.ember": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "No brakes on that thing! Trip it!"
+  }
+ ],
+ "bark.boss.frost-wolf.lumi": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "The ice sings before it breaks... listen, and step aside."
+  }
+ ],
+ "bark.boss.frost-wolf.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "It cannot turn on ice. Neither can you. Stand still first."
+  }
  ]
 }

@@ -1,5 +1,5 @@
 class_name DungeonShades
-extends DungeonPuzzles
+extends DungeonIron
 ## The light and the weather of a room: the pitch dark of the drowned shrine, the whiteout of the snowfields, the night the
 ## guardians bring with them, the marks under the Empress, and Bramble's ring of frost.
 

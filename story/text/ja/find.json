@@ -1,0 +1,241 @@
+{
+ "find.seed-pouch": [
+  {
+   "who": "",
+   "text": "カブの刺繍が入ったビロードの小袋。手のひらに種をあけてみる。袋はまだいっぱいだ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "空にならない。わたしの国庫にも、できなかったことよ。"
+  },
+  {
+   "who": "",
+   "text": "「種の小袋」。やわらかな土に投げると、すぐに蔓が育つ。穴の上に渡したり、仕掛けの床を押さえたり。畑では、並んだ三つの畝に一度に種をまける。"
+  }
+ ],
+ "find.seed-pouch.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "アラベラ！ その子、あなたのこと気に入ったんだよ！ 誰にでもそうじゃないんだから！"
+  }
+ ],
+ "find.charm-whetstone": [
+  {
+   "who": "",
+   "text": "贈り物のように紐をかけた、灰色の砥石。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "誰宛てとは書いていない。つまり、わたし宛てね。"
+  }
+ ],
+ "find.charm-whetstone.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "おお、昔の石切り場の本物だ。ほら、最後のひと振りで試してみな。"
+  }
+ ],
+ "find.charm-turnip": [
+  {
+   "who": "",
+   "text": "赤い紐のついた真鍮のメダル。カブが彫ってある。"
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "勲章。ついに。……カブだわ。"
+  }
+ ],
+ "find.charm-turnip.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "一等賞！ 一等賞だよ、アラベラ！"
+  }
+ ],
+ "find.deep-can": [
+  {
+   "who": "",
+   "text": "じょうろだ。持ち手に、色あせた緑の糸が巻いてある。"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "わたしのより重い。これほど長く水の底にあって、錆ひとつない。"
+  },
+  {
+   "who": "",
+   "text": "「深いじょうろ」。地下では、水車を回し、水盤を満たし、乾いた根を目覚めさせ、青白い炎を消す。畑では、並んだ三つの畝に一度に水をやれる。"
+  }
+ ],
+ "find.deep-can.pip": [
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "緑の糸で、二重結び！ わたしの結び方とおんなじ！"
+  }
+ ],
+ "find.deep-can.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "耳に当ててごらん……井戸の音がするわ。"
+  }
+ ],
+ "find.charm-snowflake": [
+  {
+   "who": "",
+   "text": "紐のついた白い水晶の雪片。冷たい。いつまでも冷たい。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "言うことを聞く寒さ。気に入ったわ。"
+  }
+ ],
+ "find.charm-snowflake.bramble": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "溶けないわよ。二回見たもの。"
+  }
+ ],
+ "find.charm-plate": [
+  {
+   "who": "",
+   "text": "手のひらほどの真鍮の板。何も刻まれていない。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "名前も称号もない。よほど大切な誰かのために、取っておいたのね。"
+  }
+ ],
+ "find.charm-plate.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "ランタンの光をきれいに受けるのね……鏡みたいに、かざしてみて。"
+  }
+ ],
+ "find.ice-shovel": [
+  {
+   "who": "",
+   "text": "古いそりの間、鉤に掛かったシャベル。持ち手は、ひとりの手ですり減ってなめらかだ。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "よく研がれて、きれいで、決まった場所に戻してある。ここの誰かは、分かっているわね。"
+  },
+  {
+   "who": "",
+   "text": "「氷のシャベル」。氷に溝を彫る。一度に四マスまで。溝に滑りこんだ結晶は、溝に沿って角を曲がる。同じ溝をもう一度彫ると、氷が閉じる。畑では、並んだ三マスの水路を一度に掘れる。"
+  }
+ ],
+ "find.ice-shovel.bramble": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "私のだ。どこに置いたかと思っていた。持っていけ。お前のほうが要る。"
+  }
+ ],
+ "find.magnet-hoe": [
+  {
+   "who": "",
+   "text": "刃の裏に赤い磁石を鋲で留めた鍬。札にはこうある：「六十一号。失敗」。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "「ただの鍬」には、なりそこねたのね。その気持ち、分かるわ。"
+  },
+  {
+   "who": "",
+   "text": "「磁石の鍬」。鉄の箱をまっすぐ手前まで引き寄せ、すでに目の前にある箱は押し返す。機械の装甲板もはがす。畑では、並んだ三つの畝を一度に耕せる。"
+  }
+ ],
+ "find.magnet-hoe.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "六十一号！ こいつ、あたしのスパナを片っ端から盗んでさ！ ……へえ。けっこう、すごくない？"
+  }
+ ],
+ "find.honey-jar": [
+  {
+   "who": "",
+   "text": "氷の棚に、蜂蜜の瓶。蓋に星がひとつ描いてある。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "つらい冬のためにとっておいたのね。わたしにも、何度かあったわ。"
+  }
+ ],
+ "find.honey-jar.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "それなら、はじめからあなたのためのものね……ゆっくり食べて。"
+  }
+ ],
+ "find.counterweight": [
+  {
+   "who": "",
+   "text": "輪に通した小さな歯車が三つ。音もなく回るまで、やすりがかけてある。"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "わたしの鎌の柄にはまるわ。ぴったり。"
+  }
+ ],
+ "find.counterweight.ember": [
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "えっと……測ったかも。あんたがベンチで寝てるあいだに。"
+  }
+ ],
+ "find.clay-pot": [
+  {
+   "who": "",
+   "text": "布をかぶった土の壺。中で何かが息をして、ぷくりと泡を立てた。パン種だ。まだ膨らんでいる。"
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "わたしが上で治めていた頃から、誰かが毎日えさをやっていたのよ。わたしの帝国より長生きだわ。"
+  }
+ ],
+ "find.clay-pot.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "いま、手を振ったよ！ 名前つけていい？ ねえ、つけていいって言って！"
+  }
+ ],
+ "find.frost-lily": [
+  {
+   "who": "",
+   "text": "土を詰めた兵士の兜。霜ユリが一輪、そこに咲いている。"
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "わたしの兵のひとりが、花を育てていた。報告は、なかったわ。"
+  }
+ ],
+ "find.frost-lily.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "なら、ひとつは守りとおしたわけだ。手入れもいい。"
+  }
+ ]
+}

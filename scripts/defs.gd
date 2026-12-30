@@ -101,6 +101,14 @@ func item(id: String) -> Dictionary:
 		var it: Dictionary = ITEMS[id].duplicate()
 		it["icon"] = ["st-tools-sickle-copper", "st-tools-sickle-brass", "st-tools-sickle-moonsteel"][G.s["gear"]["sickle"]]
 		return it
+	if id == "can" and G.s and G.flag("has_deep_can"):
+		var it: Dictionary = ITEMS[id].duplicate()
+		it["name"] = "Deep can"
+		return it
+	if G.s and ((id == "shovel" and G.flag("has_ice_shovel")) or (id == "hoe" and G.flag("has_magnet_hoe"))):
+		var it: Dictionary = ITEMS[id].duplicate()
+		it["name"] = "Ice shovel" if id == "shovel" else "Magnet hoe"
+		return it
 	if ITEMS.has(id):
 		return ITEMS[id]
 	return {"id": id, "name": id, "kind": "mat", "short": ""}

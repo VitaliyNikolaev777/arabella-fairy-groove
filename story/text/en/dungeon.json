@@ -200,5 +200,161 @@
    "who": "",
    "text": "Room cleared!  +40 Dew"
   }
+ ],
+ "dungeon.sealed": [
+  {
+   "who": "",
+   "text": "The way out has dropped shut. It stays shut while they stand."
+  }
+ ],
+ "dungeon.vine_lets_go": [
+  {
+   "who": "",
+   "text": "Only two vines hold at a time. The oldest lets go."
+  }
+ ],
+ "dungeon.floor_falls": [
+  {
+   "who": "",
+   "text": "The floor is leaving. Naturally."
+  }
+ ],
+ "dungeon.cracked_wall": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "A crack from floor to ceiling, and a draught through it. It wants a hammer, not a sickle."
+  }
+ ],
+ "dungeon.live_roots": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "These are alive, and holding on to each other. I do not cut things that hold on to each other."
+  }
+ ],
+ "dungeon.blight_roots": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Grey to the core, and hard as horn. The sickle slides off. Whatever feeds them is further down."
+  }
+ ],
+ "dungeon.boss_seeded": [
+  {
+   "who": "",
+   "text": "The seed takes root in its cap. The spores never come."
+  }
+ ],
+ "dungeon.charm": [
+  {
+   "who": "",
+   "text": "{what}: {does}. Put it on from the menu, under Gear and oils."
+  }
+ ],
+ "dungeon.can_filled": [
+  {
+   "who": "",
+   "text": "The can is full."
+  }
+ ],
+ "dungeon.can_empty": [
+  {
+   "who": "",
+   "text": "The can is empty."
+  }
+ ],
+ "dungeon.boss_drenched": [
+  {
+   "who": "",
+   "text": "Its flames go out. It gasps for light."
+  }
+ ],
+ "dungeon.pale_flame": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "A pale flame with nothing under it. It does not care for my sickle. It might care for water."
+  }
+ ],
+ "dungeon.grate": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "A portcullis. No lever, no keyhole. It opens from the other side."
+  }
+ ],
+ "dungeon.witchlight": [
+  {
+   "who": "",
+   "text": "The witchlight"
+  }
+ ],
+ "dungeon.witchlight_where": [
+  {
+   "who": "",
+   "text": "Which light does she walk to?"
+  }
+ ],
+ "dungeon.witchlight_cook": [
+  {
+   "who": "",
+   "text": "Over the witchlight  ·  one ingredient, straight into the lunch basket"
+  }
+ ],
+ "dungeon.witchlight_full": [
+  {
+   "who": "",
+   "text": "The lunch basket is full."
+  }
+ ],
+ "dungeon.witchlight_cooked": [
+  {
+   "who": "",
+   "text": "{dish}, into the lunch basket."
+  }
+ ],
+ "dungeon.groove_closes": [
+  {
+   "who": "",
+   "text": "Only four squares stay cut at a time. The oldest freezes over."
+  }
+ ],
+ "dungeon.boss_tripped": [
+  {
+   "who": "",
+   "text": "The wolf's feet go into the groove. Now!"
+  }
+ ],
+ "dungeon.boss_magnetised": [
+  {
+   "who": "",
+   "text": "A loose panel comes away, and the steam with it."
+  }
+ ],
+ "dungeon.lasting_hp": [
+  {
+   "who": "",
+   "text": "+{n} Health, for good"
+  }
+ ],
+ "dungeon.lasting_vigor": [
+  {
+   "who": "",
+   "text": "+{n} Vigor, for good"
+  }
+ ],
+ "dungeon.counterweight": [
+  {
+   "who": "",
+   "text": "The Counterweight: a held blow winds up into a Reap much sooner."
+  }
+ ],
+ "dungeon.iron_crate": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Solid iron, and no handle. I refuse to push. It would have to come to me."
+  }
  ]
 }

@@ -161,6 +161,12 @@
    "text": "The creek runs in its gully, far below this terrace: a canal up here cannot draw from it. Cut the canal on the bottom terrace, or lift the water with a pump and pipes."
   }
  ],
+ "farm.well": [
+  {
+   "who": "",
+   "text": "Water for {n} beds: the ones beside it, or along a canal dug from it."
+  }
+ ],
  "farm.wall_stays": [
   {
    "who": "",

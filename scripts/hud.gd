@@ -52,6 +52,7 @@ var art: Control
 var games: Control
 var lists: Control
 var journal: Control
+var map_page: Control
 var sheet: Control
 var veil: ColorRect
 var talk: Control
@@ -83,6 +84,7 @@ func _ready() -> void:
 	games = _add("res://ui/ui_layer.gd")
 	lists = _add("res://ui/lists.gd")
 	journal = _add("res://ui/journal_pages.gd")
+	map_page = _add("res://ui/map_page.gd")
 	sheet = _add("res://ui/sheet.gd")
 	veil = _cover()
 	add_child(art.late_box)      # comic panels told in the dark

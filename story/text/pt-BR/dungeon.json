@@ -200,5 +200,161 @@
    "who": "",
    "text": "Sala limpa!  +40 de Orvalho"
   }
+ ],
+ "dungeon.sealed": [
+  {
+   "who": "",
+   "text": "A saída se fechou. Só abre quando eles caírem."
+  }
+ ],
+ "dungeon.vine_lets_go": [
+  {
+   "who": "",
+   "text": "Só duas vinhas aguentam por vez. A mais antiga se solta."
+  }
+ ],
+ "dungeon.floor_falls": [
+  {
+   "who": "",
+   "text": "O chão está indo embora. Naturalmente."
+  }
+ ],
+ "dungeon.cracked_wall": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Uma rachadura do chão ao teto, com vento passando. Isso pede um martelo, não uma foice."
+  }
+ ],
+ "dungeon.live_roots": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Estas estão vivas, abraçadas umas às outras. Eu não corto coisas que se abraçam."
+  }
+ ],
+ "dungeon.blight_roots": [
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Cinzentas até o miolo, duras como chifre. A foice escorrega. O que as alimenta está mais abaixo."
+  }
+ ],
+ "dungeon.boss_seeded": [
+  {
+   "who": "",
+   "text": "A semente cria raiz no chapéu dele. Os esporos não vêm."
+  }
+ ],
+ "dungeon.charm": [
+  {
+   "who": "",
+   "text": "{what}: {does}. Para usar, vá ao menu, em Itens e óleos."
+  }
+ ],
+ "dungeon.can_filled": [
+  {
+   "who": "",
+   "text": "O regador está cheio."
+  }
+ ],
+ "dungeon.can_empty": [
+  {
+   "who": "",
+   "text": "O regador está vazio."
+  }
+ ],
+ "dungeon.boss_drenched": [
+  {
+   "who": "",
+   "text": "As chamas se apagam. Ele arfa em busca de luz."
+  }
+ ],
+ "dungeon.pale_flame": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Uma chama pálida, queimando sobre nada. Ela não liga para a minha foice. Para água, talvez ligue."
+  }
+ ],
+ "dungeon.grate": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Uma grade. Sem alavanca, sem fechadura. Abre pelo outro lado."
+  }
+ ],
+ "dungeon.witchlight": [
+  {
+   "who": "",
+   "text": "Fogo-fátuo"
+  }
+ ],
+ "dungeon.witchlight_where": [
+  {
+   "who": "",
+   "text": "Até qual fogo-fátuo ela caminha?"
+  }
+ ],
+ "dungeon.witchlight_cook": [
+  {
+   "who": "",
+   "text": "Sobre o fogo-fátuo  ·  um só ingrediente, direto para a cesta de almoço"
+  }
+ ],
+ "dungeon.witchlight_full": [
+  {
+   "who": "",
+   "text": "A cesta de almoço está cheia."
+  }
+ ],
+ "dungeon.witchlight_cooked": [
+  {
+   "who": "",
+   "text": "{dish}, direto para a cesta de almoço."
+  }
+ ],
+ "dungeon.groove_closes": [
+  {
+   "who": "",
+   "text": "Só quatro quadrados ficam cortados por vez. O mais antigo congela de novo."
+  }
+ ],
+ "dungeon.boss_tripped": [
+  {
+   "who": "",
+   "text": "As patas do lobo afundam no sulco. Agora!"
+  }
+ ],
+ "dungeon.boss_magnetised": [
+  {
+   "who": "",
+   "text": "Uma placa solta se desprende, e o vapor vai junto."
+  }
+ ],
+ "dungeon.lasting_hp": [
+  {
+   "who": "",
+   "text": "+{n} de Vida, para sempre"
+  }
+ ],
+ "dungeon.lasting_vigor": [
+  {
+   "who": "",
+   "text": "+{n} de Vigor, para sempre"
+  }
+ ],
+ "dungeon.counterweight": [
+  {
+   "who": "",
+   "text": "O Contrapeso: o golpe carregado vira Ceifa bem mais cedo."
+  }
+ ],
+ "dungeon.iron_crate": [
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Ferro maciço, e sem alça. Eu me recuso a empurrar. Ele que venha até mim."
+  }
  ]
 }

@@ -12,7 +12,7 @@ const BEATS := {"water": "fire", "fire": "sprout", "sprout": "water"}
 const DARK := ["nightcap", "midnight-wolf", "hollow-armour", "gargoyle", "shadow-imp", "hollow-wick", "empress-shadow"]
 const SCRAP := ["brass-automaton", "gear-drone", "scrap-crawler", "unfinished-99", "spanner-imp", "elite-gear-drone"]
 const SHROOMS := ["redcap", "chanterelle", "nightcap", "elite-redcap"]
-const BOSSES := ["blightcap", "unfinished-99", "hollow-wick", "empress-shadow"]
+const BOSSES := ["blightcap", "unfinished-99", "hollow-wick", "empress-shadow", "frost-wolf"]
 
 var room: Node
 var kind := ""
@@ -27,6 +27,9 @@ var spare := false
 ## Turns blows from the front until something cracks it. (No creature starts with it since build 17: getting behind one was close to
 ## impossible, so the hollow armour is only tough now.)
 var armoured := false
+## Wears a brass plate: blows hardly mark it until the magnet hoe has taken that away (scripts/dungeon/iron.gd).
+var plated := false
+var _plate: Sprite2D
 ## A gargoyle or a brass worker is a statue until Arabella walks past it.
 var asleep := false
 
@@ -54,6 +57,7 @@ var pause := 0.0
 var _turn := 1.0            # which way round her it goes
 var _rest := 0.0            # until it may attack again
 var _round := 0.0           # how long it has been going round her
+var _reeling := false       # thrown back by her brace: it needs a moment when it lands
 var _thrown := false        # a heavy blow sent it flying: a wall will stun it
 var _bend := 0.0            # how its jump curves, in radians a second
 var _zone: Dictionary = {}  # the marked floor its blow will land on: x, y, r, ring
@@ -127,8 +131,8 @@ func _init(r: Node, k: String, at_x: float, at_y: float) -> void:
 	_badge = Sprite2D.new()
 	_badge.visible = false
 	add_child(_badge)
-	if k == "empress-shadow":
-		return   # her poses are loose pictures, not a sheet: boss.gd draws them
+	if k == "empress-shadow" or k == "frost-wolf":
+		return   # their poses are loose pictures, not a sheet of their own: boss.gd draws them
 	var big: float = BIG.get(k, 1.0)
 	var m: Dictionary = Defs.DUNGEON["enemies"].get(k, {})
 	if not m.is_empty():
@@ -179,6 +183,10 @@ func hit(dmg: int, from: Vector2, knock: float, el := "", heavy := false) -> boo
 		el = ""
 		Sfx.play("armour-clang", 0.6)
 		room.event("glance", self)
+	if plated and dmg < 900:
+		dmg = maxi(1, dmg / 3)
+		knock *= 0.4
+		Sfx.play("armour-clang", 0.6)
 	var w := weakness(kind, el)
 	if w > 1.0:
 		dmg = int(ceil(dmg * w))
@@ -265,6 +273,38 @@ func root(seconds: float, how := "") -> void:
 ## Ember's hammer: the plate is split for good.
 func crack() -> void:
 	armoured = false
+
+func wear_plate() -> void:
+	var t := Tex.tex("st-boss-extras-2-fallen-panel")
+	if not kind in SCRAP or t == null:
+		return
+	plated = true
+	_plate = Sprite2D.new()
+	_plate.texture = t
+	_plate.scale = Vector2.ONE * 118.0 / t.get_width()
+	add_child(_plate)
+
+## The magnet has hold of it: its plate flies off, and it is dragged a little way and stands dazed.
+func tugged(to: Vector2) -> void:
+	if dead or mode == "dazed":
+		return
+	asleep = false
+	_drop_zone()
+	if plated:
+		plated = false
+		Sfx.play("panel-fall")
+		_flash = 0.07
+		var p := _plate
+		var tw := p.create_tween().set_parallel()
+		tw.tween_property(p, "position", p.position + (to - Vector2(x, y)) * 0.6 + Vector2(0, -30), 0.35).set_ease(Tween.EASE_OUT)
+		tw.tween_property(p, "rotation", 5.0, 0.35)
+		tw.tween_property(p, "modulate:a", 0.0, 0.2).set_delay(0.3)
+		tw.chain().tween_callback(p.queue_free)
+	mode = "hurt"
+	_t = 0.0
+	_v = (to - Vector2(x, y)).limit_length(1.0) * 620.0 / maxf(1.0, float(stats["weight"]))
+	_reeling = true
+	_rest = 0.0
 
 ## Lift a dazed creature off the floor.
 func scoop() -> void:
@@ -427,6 +467,12 @@ func _wound(p: Player) -> void:
 	var r := p.hurt(stats["dmg"], Vector2(x, y))
 	if r == -1:
 		stagger()
+		if G.has_charm("charm-plate"):   # thrown back first, and dazed where it lands
+			mode = "hurt"
+			_t = 0.0
+			_v = (Vector2(x, y) - Vector2(p.px, p.py)).normalized() * Feel.now.push_third * 1.25 / float(stats["weight"])
+			_thrown = true
+			_reeling = true
 		room.event("parry", self)
 	elif r > 0:
 		room.event("player-hurt", r)
@@ -550,6 +596,9 @@ func tick(dt: float, p: Player) -> void:
 			_v *= pow(0.86, dt * 60.0)
 			if _t > Feel.now.flinch:
 				mode = "chase"
+				if _reeling:
+					_reeling = false
+					stagger()
 		"stun":
 			pose = "hurt"
 			if _held == "frozen":
@@ -570,7 +619,10 @@ func tick(dt: float, p: Player) -> void:
 	if m != Vector2.ZERO:
 		var was := Vector2(x, y)
 		_move(m.x, m.y, 20.0)
-		if _thrown and mode == "hurt" and _v.length() > 170.0 and was.distance_to(Vector2(x, y)) < m.length() * 0.3:
+		var stopped := _thrown and mode == "hurt" and was.distance_to(Vector2(x, y)) < m.length() * 0.3
+		if stopped and _v.length() > 40.0 and room.has_method("gulps") and room.gulps(self, _v.normalized()):
+			return   # over the edge
+		if stopped and _v.length() > 170.0:
 			_thrown = false
 			Sfx.play("hit-hard", 0.8)
 			Fight.shake(room, 0.1, Feel.now.shake)
@@ -622,4 +674,6 @@ func _place(pose: String, hop: float) -> void:
 		_spr.offset = Vector2(-0.5 * t.get_width(), -_oy * t.get_height())
 		_spr.flip_h = flip
 	_spr.position = Vector2(0, -roundf(hop))
+	if plated and _plate:
+		_plate.position = Vector2(-6.0 if flip else 6.0, -_spr.texture.get_height() * _sc * (0.36 if kind != "gear-drone" else 0.42) - roundf(hop))
 	position = Vector2(roundf(x), y)

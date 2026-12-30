@@ -60,6 +60,8 @@ func _place_thing(t: Dictionary) -> void:
 			_stones.append({"x": x, "y": y, "note": int(t["note"]), "sprite": _art("singing-stone", x, y)})
 			_solid[cell] = true
 		"chest":
+			if _thing_hooks(t).has("absent") and _thing_hooks(t)["absent"].call():
+				return   # not here yet: it would stand open, as if somebody had been at it
 			_place_chest(t)
 			_solid[cell] = true
 		"barrier":
@@ -91,7 +93,7 @@ func _place_chest(t: Dictionary) -> void:
 	# The great gate is opened like a chest and has none: "__DEFAULT" is the Phaser name for an empty picture.
 	var blank := tex == "__DEFAULT"
 	# Chests by make: iron for strongboxes, timber where nothing else is said.
-	var rank := "iron" if tex.begins_with("strongbox") else ("wood" if tex == "" else "")
+	var rank := "iron" if tex.begins_with("strongbox") else ("wood" if tex == "" else ("gilt" if tex.contains("gilt") else ""))
 	# A real chest stays where it stood once it is emptied, with its lid up, and a shrine stays a shrine: only things she truly
 	# carries off (a crystal broken from the wall) are gone afterwards (build 15: she seemed to pocket the chest and the shrine).
 	var stays := "st-chests-chest-%s-open" % rank if rank != "" else ("same" if tex == "shrine" else "")
@@ -193,16 +195,23 @@ func _shatter() -> void:
 	Sfx.play("freeze", 0.6)
 	Fight.flash(self, Color8(190, 230, 255), 0.16)
 	for k in _blocks:
-		k["x"] = k["home"][0]
-		k["y"] = k["home"][1]
-		if k["tween"] and k["tween"].is_valid():
-			k["tween"].kill()
-		var sp: Sprite2D = k["sprite"]
-		sp.position = Vector2((k["x"] + 0.5) * TW, (k["y"] + 1) * TH - 8)
-		sp.modulate.a = 0.0
-		sp.create_tween().tween_property(sp, "modulate:a", 1.0, 0.5)
+		_send_home(k)
 	_check_doors()
 	Hud.toast(Story.text("dungeon.shatter"), 2200)
+
+func _send_home(k: Dictionary) -> void:
+	k["x"] = k["home"][0]
+	k["y"] = k["home"][1]
+	_stop_sliding(k)
+	var sp: Sprite2D = k["sprite"]
+	sp.position = Vector2((k["x"] + 0.5) * TW, (k["y"] + 1) * TH - 8)
+	sp.modulate.a = 0.0
+	sp.create_tween().tween_property(sp, "modulate:a", 1.0, 0.5)
+
+## Before a crystal or a crate is set going again: two slides at once would pull its picture about.
+func _stop_sliding(k: Dictionary) -> void:
+	if k["tween"] and k["tween"].is_valid():
+		k["tween"].kill()
 
 # ---------------- the singing stones ----------------
 func _ring(note: int, say := true) -> void:
@@ -294,6 +303,12 @@ func _turn(v: Dictionary) -> void:
 	Sfx.play("canal-fill" if rose else "canal-drain", 0.8)
 	shake(0.14, 3.0)
 
+## A basin runs dry for as long as she stays down here.
+func drain(pool: String) -> void:
+	_st["pools"][pool] = false
+	_ground.refresh_all()
+	Sfx.play("canal-drain", 0.8)
+
 # ---------------- one chain, two gates: whichever was up comes down ----------------
 func _turn_winch() -> void:
 	_st["winch"] = 0 if _st["winch"] else 1
@@ -341,6 +356,8 @@ func _open_chest(c: Dictionary) -> void:
 		Sfx.play("strongbox" if c["tex"] == "strongbox-shut" else "chest")
 	if c["tex"] == "":
 		Sfx.play("chest-wood", 0.8)
+	elif c["tex"].contains("gilt"):
+		Sfx.play("chest-gilt", 0.9)
 	var honest: bool = c["mimic"] == ""
 	Fight.tell(self, func() -> Variant: return await c["open"].call(), func(_out: Variant) -> void:
 		_goal()
@@ -428,13 +445,13 @@ func _mimic_today() -> void:
 	var key := "mimic_" + room_id
 	var day := int(G.s["day"])
 	var salt := _salt(3, 991)
-	if _def.get("boss") or spawns.is_empty() or room_id == "rootway-1" or int(G.s["seen"].get(key, 0)) == day or G.day_roll(day, salt) > 0.2:
+	if _def.get("boss") or _def.get("sealed") or spawns.is_empty() or room_id == "rootway-1" or int(G.s["seen"].get(key, 0)) == day or G.day_roll(day, salt) > 0.2:
 		return
 	var at: Array = entry if entry.size() == 2 else [_w / 2, _h - 2]
 	var open_cells: Array = []
 	for y in range(3, _h - 3):
 		for x in range(2, _w - 2):
-			if Vector2(x - at[0], y - at[1]).length() <= 3 or spawns.any(func(s: Array) -> bool: return s[1] == x and s[2] == y):
+			if Vector2(x - at[0], y - at[1]).length() <= 3 or spawns.any(func(s: Array) -> bool: return s[1] == x and s[2] == y) or _reserved(x, y):
 				continue
 			var clear := true
 			for dy in range(-1, 2):

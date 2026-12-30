@@ -3322,5 +3322,75 @@
    "text": "O escudo segurou! Agora pague!",
    "face": "determined"
   }
+ ],
+ "bark.boss.frost-wolf": [
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Ele corre em linha reta! Sai da linha!"
+  },
+  {
+   "who": "Arabella",
+   "face": "grim",
+   "text": "Lá vem ele! Salta!"
+  },
+  {
+   "who": "Arabella",
+   "face": "worry",
+   "text": "Cuidado com o gelo! Está subindo!"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "Ele nunca olha para as patas!"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Já cansou, majestade?"
+  },
+  {
+   "who": "Arabella",
+   "face": "fury",
+   "text": "Já uivaram para mim embaixadores piores!"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Basta. Deita."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Bom lobo."
+  }
+ ],
+ "bark.boss.frost-wolf.pip": [
+  {
+   "who": "Pip",
+   "face": "worry",
+   "text": "Ele tá correndo! Bem na sua direção!"
+  }
+ ],
+ "bark.boss.frost-wolf.ember": [
+  {
+   "who": "Ember",
+   "face": "worry",
+   "text": "Aquilo não tem freio! Passa uma rasteira!"
+  }
+ ],
+ "bark.boss.frost-wolf.lumi": [
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "text": "O gelo canta antes de quebrar... escute, e saia de lado."
+  }
+ ],
+ "bark.boss.frost-wolf.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "No gelo ele não faz curva. Nem você. Pare primeiro."
+  }
  ]
 }

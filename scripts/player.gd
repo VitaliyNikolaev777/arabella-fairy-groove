@@ -217,6 +217,8 @@ func afflict_by(el: String, kind: String) -> void:
 func afflict(kind: String) -> void:
 	if G.has_buff("defence") and kind in ["chilled", "burning"]:
 		return   # a sturdy meal keeps weather off
+	if G.has_charm("charm-snowflake") and kind in ["chilled", "frozen"]:
+		return
 	harm = kind
 	harm_t = HARM_TIME[kind]
 	_harm_tick = 0.0
@@ -369,7 +371,7 @@ func tick(dt: float) -> void:
 		_hold_t += dt
 	else:
 		_hold_t = 0.0
-	if mode == "move" and _hold_t > Feel.now.reap_hold:
+	if mode == "move" and _hold_t > Feel.now.reap_hold * (0.62 if G.flag("has_counterweight") else 1.0):
 		mode = "charge"
 		_t = 0.0
 		Sfx.play("reap-charge", 0.6)

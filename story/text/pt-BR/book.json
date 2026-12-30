@@ -299,6 +299,18 @@
    "text": "Hortaliça noturna e sedenta. Mantenha-a junto a um canal e enrole com Ervilha-Pérola para defesa sólida."
   }
  ],
+ "book.crop.moonmelon": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "São semeados depois do anoitecer e crescem devagar por oito noites. Um maduro brilha só o bastante para ser encontrado."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Caro, pesado e bebe como um canal. Também vende mais que qualquer repolho. ...O brilho é irrelevante."
+  }
+ ],
  "book.crop.sunwheel-squash": [
   {
    "who": "Lumi",

@@ -552,5 +552,152 @@
    "face": "blush",
    "text": "Toda superfície plana aqui tem parafusinhos! (...Por que este sótão inteiro parece o interior quentinho de um relógio de bolso?)"
   }
+ ],
+ "enter.rootway-store": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Seco, e bem varrido. Alguém cuida desta sala."
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "tag": "pip",
+   "text": "Aqui tem cheiro de gaveta de sementes!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "Mas parece que não gostam muito de visita."
+  }
+ ],
+ "enter.rootway-garden": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Um jardim. Aqui embaixo. Quem rega isto?"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "Aposto que é toda semente que já caiu numa fresta!"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "lumi",
+   "text": "Nunca viu o sol... e cresceu mesmo assim."
+  }
+ ],
+ "enter.grotto-cistern": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Água quieta. Eu não confio em água quieta."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "Parece a bacia de lavar louça de um gigante!"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "tag": "bramble",
+   "text": "Eu congelaria isso num minuto. Se alguém pedisse com jeito."
+  }
+ ],
+ "enter.grotto-wheels": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Uma roda, duas bacias e uma porta. Então eles sabiam construir."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "ember",
+   "text": "Olha essa roda! Nem um prego nela!"
+  }
+ ],
+ "enter.grotto-dark": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Água negra, de parede a parede. Nem mais um passo sem luz."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "lumi",
+   "text": "Ah... há um piso por baixo. Fique perto da lanterna."
+  }
+ ],
+ "enter.frost-store": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Ganchos, trenós, gelo varrido. Um porão, então."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "Bom para batatas. Nem tanto para os pés."
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "tag": "pip",
+   "text": "É como estar dentro de uma bola de neve!"
+  }
+ ],
+ "enter.frost-lake": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Um lago. Congelado no meio de um pensamento."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "tag": "lumi",
+   "text": "Aquela água preta... tem alguma coisa ali dentro."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "ember",
+   "text": "Esse rangido foi o gelo, né? Diz que foi o gelo."
+  }
+ ],
+ "enter.vault-store": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Placas de armadura, empilhadas por tamanho. Quem organiza sucata?"
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "tag": "ember",
+   "text": "Eu tava fugindo do trabalho de verdade, tá?"
+  }
+ ],
+ "enter.vault-crane": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Correntes, ganchos e um buraco no meio. Naturalmente."
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "O guindaste quebrou. Já o buraco é de propósito."
+  }
  ]
 }

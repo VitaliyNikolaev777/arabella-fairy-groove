@@ -552,5 +552,152 @@
    "face": "blush",
    "text": "Every flat surface here has tiny screws on it! (...Why does the whole loft feel like stepping inside a warm pocket watch?)"
   }
+ ],
+ "enter.rootway-store": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Dry, and swept clean. Somebody looks after this room."
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "tag": "pip",
+   "text": "It smells like a seed drawer in here!"
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "Looks like they're not keen on visitors, though."
+  }
+ ],
+ "enter.rootway-garden": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "A garden. Down here. Who waters it?"
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "Every seed that ever fell down a crack, I bet!"
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "lumi",
+   "text": "It has never seen the sun... and it grew anyway."
+  }
+ ],
+ "enter.grotto-cistern": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Quiet water. I do not trust quiet water."
+  },
+  {
+   "who": "Pip",
+   "face": "joy",
+   "tag": "pip",
+   "text": "It's like a giant's washing-up bowl!"
+  },
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "tag": "bramble",
+   "text": "I could freeze that in a minute. If somebody asked nicely."
+  }
+ ],
+ "enter.grotto-wheels": [
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "A wheel, two basins and a door. So they knew how to build."
+  },
+  {
+   "who": "Ember",
+   "face": "joy",
+   "tag": "ember",
+   "text": "Look at that wheel! Not one nail in it!"
+  }
+ ],
+ "enter.grotto-dark": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Black water, wall to wall. Not one step further without a light."
+  },
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "tag": "lumi",
+   "text": "Ah... there is a floor under it. Stay close to the lantern."
+  }
+ ],
+ "enter.frost-store": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Hooks, sledges, swept ice. A cellar, then."
+  },
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "tag": "bramble",
+   "text": "Good for potatoes. Less so for feet."
+  },
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "tag": "pip",
+   "text": "It's like the inside of a snowball!"
+  }
+ ],
+ "enter.frost-lake": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "A lake. Frozen in the middle of a thought."
+  },
+  {
+   "who": "Lumi",
+   "face": "worry",
+   "tag": "lumi",
+   "text": "The black water there... there is something standing in it."
+  },
+  {
+   "who": "Ember",
+   "face": "worry",
+   "tag": "ember",
+   "text": "That creak was the ice, right? Tell me that was the ice."
+  }
+ ],
+ "enter.vault-store": [
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Armour plates, stacked by size. Who sorts scrap?"
+  },
+  {
+   "who": "Ember",
+   "face": "blush",
+   "tag": "ember",
+   "text": "I was avoiding real work, okay?"
+  }
+ ],
+ "enter.vault-crane": [
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Chains, hooks, and a hole down the middle. Naturally."
+  },
+  {
+   "who": "Ember",
+   "face": "smug",
+   "tag": "ember",
+   "text": "The crane's broken. The hole's on purpose, though."
+  }
  ]
 }

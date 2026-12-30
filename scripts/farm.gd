@@ -229,6 +229,16 @@ func _draw_cursor() -> void:
 	box.set_border_width_all(3)
 	box.set_corner_radius_all(10)
 	_cursor.draw_style_box(box, Rect2(tx * TW + 2.5, ty * TH + 2.5, TW - 5, TH - 5))
+	# the squares further on that a tool found underground will do at the same time
+	var held := G.selected()
+	if held in ["can", "hoe", "shovel"] or held.begins_with("seed-"):
+		var fits: Callable = {"can": _tools.dry_bed, "hoe": _tools.fresh, "shovel": _tools.diggable}.get(held, _tools.free_bed)
+		if held in ["hoe", "shovel"] and not fits.call(Vector2i(tx, ty)):
+			return
+		box.border_color.a *= 0.55
+		for c: Vector2i in _tools.row(held).slice(1):
+			if fits.call(c):
+				_cursor.draw_style_box(box, Rect2(c.x * TW + 2.5, c.y * TH + 2.5, TW - 5, TH - 5))
 
 # ---- what stands on it ----
 func average_hearts() -> float:
@@ -256,7 +266,8 @@ func _own_picture(k: int, kind: String) -> Array:
 			if Estate.is_orchard_tree(k):
 				own = ["st-orchard-rise-old-apple-tree-" + tree_look(), 2.4]
 		"scarecrow": own = ["st-farm-life-scarecrow-" + ("plain" if hearts < 4 else ("ribbon" if hearts <= 7 else "crow")), 1.5]
-		"bench": own = ["st-farm-life-bench-by-the-pond", 2.7]
+		"wishing-well": own = ["st-props-winter-wishing-well" if G.season() == "Winter" else "obj-wishing-well", 1.9]
+		"bench": own = ["st-farm-life-bench-by-the-pond", 1.7]
 		"mailbox": own = ["st-farm-life-mailbox-flag-" + ("down" if G.s["post"].is_empty() else "up"), 1.5]
 	return own if not own.is_empty() and Tex.exists(own[0]) else []
 
@@ -269,8 +280,6 @@ func redraw_prop(k: int) -> void:
 	if def.is_empty() or str(def.get("tex", "")) == "":
 		return
 	var foot := Vector2((k % FW + 0.5) * TW, (k / FW) * TH + TH * float(def.get("foot", 0.9)))
-	if kind == "bench":   # in the middle of its two squares
-		foot.x += TW / 2.0 * farm.bench_side(k)
 	var own := _own_picture(k, kind)
 	var s: Sprite2D
 	if not own.is_empty():

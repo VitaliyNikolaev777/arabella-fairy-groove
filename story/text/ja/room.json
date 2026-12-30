@@ -319,5 +319,217 @@
    "who": "",
    "text": "道は開いた。進もう。"
   }
+ ],
+ "room.rootway-1.need_trapdoor": [
+  {
+   "who": "",
+   "text": "跳ね上げ戸。下からかんぬきがかかっている。"
+  }
+ ],
+ "room.rootway-2.need_key": [
+  {
+   "who": "",
+   "text": "根の奥に丸い扉。鍵がかかっている。鍵穴には油がさしてある。"
+  }
+ ],
+ "room.rootway-2.goal_locked": [
+  {
+   "who": "",
+   "text": "第2層、胞子の広間。根の奥の扉には鍵がかかっている。"
+  }
+ ],
+ "room.rootway-2.goal_open": [
+  {
+   "who": "",
+   "text": "第2層：胞子の広間。"
+  }
+ ],
+ "room.rootway-2.key": [
+  {
+   "who": "",
+   "text": "持ち手が歯車の形をした、真鍮の鍵。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "穴の向こう側に隠すとは。よほど用心深い者か、よほど跳ぶのが得意な者ね。"
+  }
+ ],
+ "room.rootway-store.goal": [
+  {
+   "who": "",
+   "text": "第2層：種の蔵。"
+  }
+ ],
+ "room.rootway-garden.goal": [
+  {
+   "who": "",
+   "text": "第2層：沈んだ庭。"
+  }
+ ],
+ "room.rootway-garden.chest": [
+  {
+   "who": "",
+   "text": "+120デューと、ハートビーツの種4つ。"
+  }
+ ],
+ "room.grotto-2.gallery_chest": [
+  {
+   "who": "",
+   "text": "+100デューと、真珠エンドウの種4つ。"
+  }
+ ],
+ "room.grotto-cistern.goal": [
+  {
+   "who": "",
+   "text": "古い貯水槽。"
+  }
+ ],
+ "room.grotto-wheels.goal": [
+  {
+   "who": "",
+   "text": "水車の間。二つの水盤が満ちると扉が開く。"
+  }
+ ],
+ "room.grotto-wheels.goal_done": [
+  {
+   "who": "",
+   "text": "水車の間。扉は開いている。"
+  }
+ ],
+ "room.grotto-dark.goal": [
+  {
+   "who": "",
+   "text": "黒い水盤。"
+  }
+ ],
+ "room.frost-store.goal": [
+  {
+   "who": "",
+   "text": "氷の貯蔵庫。"
+  }
+ ],
+ "room.frost-lake.goal": [
+  {
+   "who": "",
+   "text": "凍った湖。結晶2つに、プレート2枚。"
+  }
+ ],
+ "room.frost-lake.goal_done": [
+  {
+   "who": "",
+   "text": "凍った湖。上への道は開いている。"
+  }
+ ],
+ "room.frost-wolf.need": [
+  {
+   "who": "",
+   "text": "あの扉の前に、狼が立ちはだかっている。"
+  }
+ ],
+ "room.frost-wolf.goal": [
+  {
+   "who": "",
+   "text": "冠の霜狼：氷の上の線は突進、輪は氷の棘だ。"
+  }
+ ],
+ "room.frost-wolf.goal_done": [
+  {
+   "who": "",
+   "text": "遠吠えの間。もう吠える者はいない。"
+  }
+ ],
+ "room.frost-wolf.enter": [
+  {
+   "who": "",
+   "text": "風がやむ。白い闇から、馬ほどもある狼が現れた。耳の間に、冠をのせて。"
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "ずいぶん小さな冠ね。わたしには分かるのよ。"
+  }
+ ],
+ "room.frost-wolf.won": [
+  {
+   "who": "",
+   "text": "狼は長いあいだ彼女を見つめ、やがて伏せて、前足に顎をのせ、道をあけた。"
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "冠はとっておきなさい。わたしより、よく似合うわ。"
+  }
+ ],
+ "room.frost-3.need_wolf": [
+  {
+   "who": "",
+   "text": "扉は凍りついている。その向こうで、大きな何かが行ったり来たりしている。"
+  }
+ ],
+ "room.frost-3.shrine_ice": [
+  {
+   "who": "",
+   "text": "祠は古い氷の殻に覆われている。冷たさで空気がうなる。壁の向こうから、長い遠吠え。"
+  },
+  {
+   "who": "Arabella",
+   "face": "determined",
+   "text": "冷やしているのは、あいつね。回り道があるはず。狼の巣穴の先に。"
+  }
+ ],
+ "room.frost-3.goal_ice": [
+  {
+   "who": "",
+   "text": "氷に覆われた結晶の祠。回り道は、狼の巣穴から。"
+  }
+ ],
+ "room.vault-store.goal": [
+  {
+   "who": "",
+   "text": "装甲板の倉庫。"
+  }
+ ],
+ "room.vault-store.goal_shut": [
+  {
+   "who": "",
+   "text": "装甲板の倉庫。格子を開けるには、プレートに重しがいる。"
+  }
+ ],
+ "room.vault-crane.goal_early": [
+  {
+   "who": "",
+   "text": "起重機の間。跳ぶには広すぎる。装甲板の倉庫は、長い回廊の脇にある。"
+  }
+ ],
+ "room.vault-crane.goal": [
+  {
+   "who": "",
+   "text": "起重機の間。入りなおすたび、箱は元の場所に戻っている。"
+  }
+ ],
+ "room.vault-crane.goal_done": [
+  {
+   "who": "",
+   "text": "起重機の間。近道が開いている。"
+  }
+ ],
+ "room.keep.need_pouch": [
+  {
+   "who": "",
+   "text": "この層には蔓がいる。種の小袋は、根の道 第2層、種の蔵にある。"
+  }
+ ],
+ "room.keep.need_can": [
+  {
+   "who": "",
+   "text": "この層には水がいる。深いじょうろは、沈みの洞窟の古い貯水槽にある。"
+  }
+ ],
+ "room.keep.need_shovel": [
+  {
+   "who": "",
+   "text": "この層には氷の溝がいる。氷のシャベルは、霜の洞窟、狼の巣穴の奥の貯蔵庫にある。"
+  }
  ]
 }

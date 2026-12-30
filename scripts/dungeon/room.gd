@@ -2,8 +2,8 @@ class_name DungeonRoom
 extends Node2D
 ## A room underground, as something to stand in: the floor, the walls, the furniture and the creatures, and what blocks the way.
 ## Built from data/rooms.json and RoomHooks. The scene script is scripts/dungeon.gd; it grows out of this file in steps:
-## room.gd (what is there) <- puzzles.gd (what can be moved, turned, opened) <- shades.gd (dark, snow, lights) <-
-## happenings.gd (story and what the fight reports) <- dungeon.gd (every frame, and what the button does).
+## room.gd (what is there) <- puzzles.gd (what can be moved, turned, opened) <- tools.gd (what the seed pouch, the deep can and the fairies
+## work on) <- iron.gd (the ice shovel and the magnet hoe) <- shades.gd (dark, snow, lights) <- happenings.gd (story and what the fight reports) <- dungeon.gd (every frame, and what the button does).
 ## (Game/src/scenes/dungeon.ts)
 
 const TW := Defs.TW
@@ -100,6 +100,9 @@ func _build_ground() -> void:
 	var cell := func(x: int, y: int) -> int:
 		if x < 0 or y < 0 or x >= _w or y >= _h:
 			return -1
+		var over := _ground_over(x, y)
+		if over >= 0:
+			return over
 		var c := _ch(x, y)
 		if _is_pool(c):
 			return DEEP if _st["pools"].get(c, false) else SHALLOWS
@@ -147,6 +150,14 @@ func _build_walls() -> void:
 		var top := _h * TH - (64.0 if _wall(x, _h - 1) else 0.0)
 		for k in 3:
 			_sheet_piece(caps, Rect2(3 * 128, 3 * 128, 128, 128), Vector2(x * TW, top + k * TH), Vector2(TW, TH), (_h + 2) * TH)
+	# The same at the left, where the room asks for it: what lies in its corner comes out from behind the gauges.
+	for x in range(-_rock_left(), 0):
+		for y in range(-1, _h + 3):
+			_sheet_piece(caps, Rect2(3 * 128, 3 * 128, 128, 128), Vector2(x * TW, y * TH - 64), Vector2(TW, TH), y * TH + TH)
+
+## Columns of solid rock to be seen beyond the left wall.
+func _rock_left() -> int:
+	return int(_def.get("rock_left", 0))
 
 func _sheet_piece(t: Texture2D, region: Rect2, top_left: Vector2, size: Vector2, depth: float) -> void:
 	if t == null:
@@ -282,16 +293,16 @@ func _salt(seed_: int, wrap: int) -> int:
 func _variety(spawns: Array) -> Array:
 	var out: Array = []
 	for s: Array in spawns:
-		out.append([str(s[0]), s[1], s[2]])
-	if _def.get("boss") or (room_id == "rootway-1" and not G.flag("pip_02")):
+		out.append([str(s[0]), s[1], s[2]] + s.slice(3))
+	if _def.get("boss") or _def.get("sealed") or (room_id == "rootway-1" and not G.flag("pip_02")):
 		return out
 	var salt := _salt(7, 997)
 	var day := int(G.s["day"])
 	if EXTRA.has(_area):
 		for i in range(1, out.size()):
-			if G.day_roll(day, salt + i * 13) < 0.34:
+			if out[i].size() == 3 and G.day_roll(day, salt + i * 13) < 0.34:
 				out[i][0] = EXTRA[_area]
-	if out.size() >= 2 and BEATEN.has(_area) and G.flag(BEATEN[_area]) and G.day_roll(day, salt + 5) < 0.34:
+	if out.size() >= 2 and out[0].size() == 3 and BEATEN.has(_area) and G.flag(BEATEN[_area]) and G.day_roll(day, salt + 5) < 0.34:
 		out[0][0] = CROWNED[_area]
 	return out
 
@@ -308,6 +319,12 @@ func foot_wall() -> float:
 
 ## Cells shut by something that moves (blocks, doors, gates): puzzles.gd knows.
 func _shut_cell(_x: int, _y: int) -> bool:
+	return false
+
+## A floor of its own in a cell, whatever the plan's patches say, or -1; and cells that must stay free: tools.gd knows.
+func _ground_over(_x: int, _y: int) -> int:
+	return -1
+func _reserved(_x: int, _y: int) -> bool:
 	return false
 
 ## The bodies of what cannot be walked through (scripts/walls.gd).
@@ -368,7 +385,7 @@ func _follow(delta: float) -> void:
 
 func _build_camera() -> void:
 	_cam = Camera2D.new()
-	_cam.limit_left = 0
+	_cam.limit_left = -int(_rock_left() * TW)
 	_cam.limit_top = -64
 	_cam.limit_right = int(_w * TW)
 	_cam.limit_bottom = int(_h * TH + 190)   # as in the yards: the last line comes up clear of the tool bar

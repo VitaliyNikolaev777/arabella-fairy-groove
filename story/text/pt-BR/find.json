@@ -1,0 +1,241 @@
+{
+ "find.seed-pouch": [
+  {
+   "who": "",
+   "text": "Uma bolsinha de veludo com um nabo bordado. Ela despeja as sementes na mão. A bolsa continua cheia."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Ela não acaba. Meu tesouro nunca conseguiu isso."
+  },
+  {
+   "who": "",
+   "text": "A Bolsa de Sementes. Em terra macia, a semente vira vinha na hora: por cima de um vão, ou sobre uma placa. Na lavoura, semeia três canteiros em fila."
+  }
+ ],
+ "find.seed-pouch.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Arabella! Ela GOSTOU de você! Não é assim com qualquer um!"
+  }
+ ],
+ "find.charm-whetstone": [
+  {
+   "who": "",
+   "text": "Uma pedra de amolar cinzenta, amarrada feito presente."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Não diz para quem. Então é para mim."
+  }
+ ],
+ "find.charm-whetstone.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "Uau. Isso é pedra antiga de pedreira, da boa. Vai, testa no último golpe."
+  }
+ ],
+ "find.charm-turnip": [
+  {
+   "who": "",
+   "text": "Uma medalha de latão num cordão vermelho. Tem um nabo gravado."
+  },
+  {
+   "who": "Arabella",
+   "face": "pout",
+   "text": "Uma medalha. Finalmente. ...É um nabo."
+  }
+ ],
+ "find.charm-turnip.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Primeiro lugar! Você ganhou o primeiro lugar, Arabella!"
+  }
+ ],
+ "find.deep-can": [
+  {
+   "who": "",
+   "text": "Um regador. Há um fio verde desbotado enrolado na alça."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Mais pesado que o meu. E nem um pontinho de ferrugem, depois de tanto tempo debaixo d'água."
+  },
+  {
+   "who": "",
+   "text": "O Regador Fundo. Aqui embaixo, sua água gira rodas, enche bacias, desperta raízes secas e apaga chamas pálidas. Na lavoura, rega três canteiros em fila."
+  }
+ ],
+ "find.deep-can.pip": [
+  {
+   "who": "Pip",
+   "face": "surprise",
+   "text": "Fio verde, com nó duplo! É assim que eu faço os meus!"
+  }
+ ],
+ "find.deep-can.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Encoste no ouvido... tem som de poço."
+  }
+ ],
+ "find.charm-snowflake": [
+  {
+   "who": "",
+   "text": "Um floco de neve de cristal branco num cordão. É frio, e continua frio."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Um frio que obedece. Eu aprovo."
+  }
+ ],
+ "find.charm-snowflake.bramble": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "Não vai derreter. Eu olhei duas vezes."
+  }
+ ],
+ "find.charm-plate": [
+  {
+   "who": "",
+   "text": "Uma placa de latão do tamanho da palma da mão. Não há nada gravado."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Sem nome e sem título. Estavam guardando para alguém importante."
+  }
+ ],
+ "find.charm-plate.lumi": [
+  {
+   "who": "Lumi",
+   "face": "joy",
+   "text": "Ela pega a luz da lanterna tão bem... segure como um espelho."
+  }
+ ],
+ "find.ice-shovel": [
+  {
+   "who": "",
+   "text": "Uma pá pendurada num gancho, entre trenós velhos. Um só par de mãos gastou o cabo até ficar liso."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Afiada, limpa e guardada no lugar. Alguém aqui tem padrões."
+  },
+  {
+   "who": "",
+   "text": "A Pá de Gelo. Corta sulcos no gelo, quatro quadrados por vez, e o cristal que entra num sulco segue por ele na curva. Corte o sulco de novo e o gelo se fecha. Na lavoura, cava três quadrados de canal em fila."
+  }
+ ],
+ "find.ice-shovel.bramble": [
+  {
+   "who": "Bramble",
+   "face": "smug",
+   "text": "É minha. Eu me perguntava onde tinha deixado. Fique com ela, vai precisar mais."
+  }
+ ],
+ "find.magnet-hoe": [
+  {
+   "who": "",
+   "text": "Uma enxada com um ímã vermelho rebitado atrás da lâmina. Na etiqueta: Nº 61. FRACASSO."
+  },
+  {
+   "who": "Arabella",
+   "face": "smug",
+   "text": "Fracassou em ser só uma enxada. Conheço a sensação."
+  },
+  {
+   "who": "",
+   "text": "A Enxada Magnética. Puxa um caixote de ferro em linha reta até parar diante dela; o que já está ali, ela empurra de volta. Arranca as placas das máquinas. Na lavoura, ara três canteiros em fila."
+  }
+ ],
+ "find.magnet-hoe.ember": [
+  {
+   "who": "Ember",
+   "face": "joy",
+   "text": "A sessenta e um! Ela vivia roubando minhas chaves! ...Hã. Até que é genial, né?"
+  }
+ ],
+ "find.honey-jar": [
+  {
+   "who": "",
+   "text": "Um pote de mel numa prateleira de gelo. Alguém desenhou uma estrela na tampa."
+  },
+  {
+   "who": "Arabella",
+   "face": "neutral",
+   "text": "Guardado para um inverno difícil. Já tive vários."
+  }
+ ],
+ "find.honey-jar.lumi": [
+  {
+   "who": "Lumi",
+   "face": "sleepy",
+   "text": "Então era para você desde o começo... coma devagar."
+  }
+ ],
+ "find.counterweight": [
+  {
+   "who": "",
+   "text": "Três engrenagens pequenas numa argola, limadas até girar sem fazer som."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Cabe na ponta da minha foice. Direitinho."
+  }
+ ],
+ "find.counterweight.ember": [
+  {
+   "who": "Ember",
+   "face": "blush",
+   "text": "Eu, é... talvez tenha medido. Quando você dormiu no banco."
+  }
+ ],
+ "find.clay-pot": [
+  {
+   "who": "",
+   "text": "Um pote de barro sob um pano. Algo lá dentro respira e solta uma bolha. É massa, ainda crescendo."
+  },
+  {
+   "who": "Arabella",
+   "face": "surprise",
+   "text": "Alguém alimenta isto todo dia desde que eu reinava lá em cima. Durou mais que o meu império."
+  }
+ ],
+ "find.clay-pot.pip": [
+  {
+   "who": "Pip",
+   "face": "joy",
+   "text": "Ela acenou pra mim! A gente pode dar um nome? Diz que pode!"
+  }
+ ],
+ "find.frost-lily": [
+  {
+   "who": "",
+   "text": "Um capacete de soldado, cheio de terra. Nele cresce um lírio-de-geada."
+  },
+  {
+   "who": "Arabella",
+   "face": "sadness",
+   "text": "Um dos meus soldados cultivou uma flor. Nunca me informaram."
+  }
+ ],
+ "find.frost-lily.bramble": [
+  {
+   "who": "Bramble",
+   "face": "neutral",
+   "text": "Então guardaram uma coisa a salvo. E guardaram bem."
+  }
+ ]
+}
